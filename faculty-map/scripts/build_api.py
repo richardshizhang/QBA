@@ -430,18 +430,28 @@ def bare(url):
     return re.sub(r"^https?://(www\.)?|/$", "", url)
 
 
+def main_area(r):
+    areas = r["research"]["areas"]
+    return areas.get("qcb/field") or areas["all/field"]
+
+
+def in_a_line(r):
+    topics = "; ".join(t["topic"] for t in r["research"]["topics"][:2])
+    return (f'<li><a href="directory/{esc(r["id"])}.html">{esc(r["name"])}</a>: '
+            f'{esc(main_area(r))}{". " + esc(topics) if topics else ""}</li>')
+
+
 def in_words(r):
     """One person, as a few labelled lines that make sense on their own.
 
     The name is a plain heading: reader modes drop a heading that's only a link."""
-    areas = r["research"]["areas"]
     role = r["title"] or ""
     new = latest_paper(r)
     if r["department"] and r["department"] not in role:
         role = f"{role}, {r['department']}" if role else r["department"]
     kind = r["group_name"] if r["group"] != "related" else "Related field, not QCB faculty"
     lines = [
-        ("Research area", esc(areas.get("qcb/field") or areas["all/field"])),
+        ("Research area", esc(main_area(r))),
         ("Topics", esc("; ".join(t["topic"] for t in r["research"]["topics"]))),
         ("Key terms", esc(", ".join(r["research"]["terms"][:8]))),
         ("Demonstrated methods", esc(method_line(r, "demonstrated"))),
@@ -464,6 +474,10 @@ def write_page_section(records, index):
     # article and drop its neighbours, which lost 60 of the 161.
     groups = "\n".join(f"<h3>{esc(title)} ({len(rows)})</h3>\n" + "\n".join(map(in_words, rows))
                        for title, rows in faculty_groups(records))
+    # Chat assistants may read only the start of a long page (Claude's reader stopped near 40,000
+    # characters), so everyone gets one short line before anyone gets a full entry.
+    short = "\n".join(f"<h4>{esc(title)}</h4>\n<ul>\n" + "\n".join(map(in_a_line, rows)) + "\n</ul>"
+                      for title, rows in faculty_groups(records))
     url = lambda path: f'<a href="{path or "./"}">{SITE}{path}</a>'
     section = f"""<section class="everyone" id="everyone" aria-labelledby="everyone-title">
 <h2 id="everyone-title" tabindex="-1">Everyone on the map, in words</h2>
@@ -472,6 +486,9 @@ def write_page_section(records, index):
 <p><b>How to read the methods.</b> Demonstrated: shown in their papers or on the lab's website. Firsthand: reported by a student who worked there. Potential: the lab makes data this method could use, but we haven't seen them use it. Labels come from word matching, so some are wrong or missing.</p>
 <p><b>What it can't tell you.</b> Nothing here says whether a lab is taking students, and neither similar research nor a listed grant means that it is. New directions and unpublished work don't show. Check the lab's website and ask.</p>
 <p><b>Using ChatGPT or Claude?</b> Paste this page's address, {url("")}, and say what you're interested in and what you'd like to learn. There's more on each person (lab size, grants, co-authors, contact) in the faculty directory, {url("directory/")}. The same data as JSON is at {url("api/index.json")}, and {url("llms.txt")} is a guide for AI tools.</p>
+<h3>Everyone in one line</h3>
+<p>All {len(records)} people, each with a research area and up to two main topics. A name opens that person's own page, with their methods, papers and links. The same people are described more fully below this list.</p>
+{short}
 {groups}
 </section>"""
     with open(PAGE, encoding="utf-8") as f:
