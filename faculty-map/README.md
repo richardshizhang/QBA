@@ -2,20 +2,20 @@
 
 An interactive map of USC's Quantitative and Computational Biology faculty (core, joint and emeritus). Faculty who work on similar problems or use similar techniques sit close together, and lines connect people who have published together.
 
-- **Two map views, t-SNE and UMAP**, animate between each other. Nearby means similar research; distances between far-apart groups don't mean much.
-- **3D** turns either map view into a globe that spins slowly. Drag to turn it, Pause stops it, and marks in front are bigger and darker.
-- **Tree** shows the full hierarchy of who is similar to whom, cut into 9 clusters. **List** has everyone in a table.
-- **Mark size** shows lab size, so bigger marks are bigger labs.
-- **Dark mode** follows the system until someone flips the switch, and their choice stays in that browser.
-- **Constellation** redraws the 3D map as a night sky, just for fun: faculty are stars, and comets run along shared-paper lines curved over the sphere. Positions don't change.
-- **Tutorial** walks through the real page in 12 steps, and people can try each control as they go.
-- **Click a person** for their photo, lab size, h-index, citations, papers per year, research terms, QCB co-authors, most similar colleagues, and recent papers. **Click a line** for the papers a pair share.
-- **QCB PhD students** fan out around their lab's mark when it's selected, and the panel lists them with their papers.
-- **Randomize** highlights someone at random, working through everyone on show before anyone repeats.
-- **Save** faculty to a list with their emails and lab websites, marked with a star on the map. It stays in the browser, and Copy list takes it elsewhere.
-- **Search** by name or topic, such as "cancer" or "MRI", to light up who works on it. A PhD student's name finds their lab.
-- **Filter** by core, joint and emeritus faculty, and show all collaborations, the closest only, or none.
-- **Find your place on the map.** Type your interests and experience and a "You" dot flies in, with lines to your closest faculty labeled with shared keywords. Or throw a dot: flick it from the corner, or drag it anywhere, to see who works near that spot and what the area is about. It all runs in the browser, so nothing typed is sent anywhere.
+**How the page is laid out.** It has the same look as the [course map](../course-dependency-graph/) and the [homepage](../website/): a clear top bar, the map on the left, plain words on the right and one row of controls at the bottom left. On a phone or tablet the words are a sheet that scrolls up over the map.
+
+- **The opening.** The map starts as the homepage's dotted globe, then opens out into the flat map. It holds the globe longer on a first visit. Any click, key or scroll skips it, and people who ask their system for less motion go straight to the flat map.
+- **Search**, under the headline. Type a name or topic, such as "cancer" or "MRI", to light up who works on it. A PhD student's name finds their lab. Press Find and a red "You" dot flies in, with lines to your closest faculty labeled with shared keywords. It all runs in the browser, so nothing typed is sent anywhere.
+- **Throw a dot** instead: click it, or drag it onto the map, to see who works near that spot and what the area is about. **Pick someone at random** works through everyone on show before anyone repeats.
+- **Research areas** are listed under the search box with a dot per professor. Pick one for its people and the words that set it apart.
+- **Pick a person** for a card with their photo, lab size, h-index, citations, papers per year, research terms, methods, grants, co-authors, most similar colleagues and recent papers. Dark lines join them to people they've published with, and their QCB PhD students fan out around their dot. **Pick a line** for the papers a pair share.
+- **Dot size** shows lab size, so bigger dots are bigger labs.
+- **Controls** at the bottom left: By field or By technique, Flat or 3D, Filters, and zoom. **Filters** holds everything else: Add related fields, which faculty groups to show, only labs with an active grant, how many co-author lines to draw, and the layout (t-SNE, UMAP, Tree or List). On a phone, Flat and 3D are in there too.
+- **Layouts.** t-SNE and UMAP animate between each other. Nearby means similar research; distances between far-apart groups don't mean much. **Tree** shows the full hierarchy of who is similar to whom, cut into 9 clusters. **List** has everyone in a table.
+- **3D** folds the map back into the globe, where everyone is a ball of particles. Drag to turn it, and Pause stops the spin. **Constellation**, under Filters in 3D, redraws it as a night sky, just for fun. Positions don't change.
+- **Save** faculty to a list with their emails and lab websites, marked with a star on the map. The bookmark in the top bar opens it. It stays in the browser, and Copy list takes it elsewhere.
+- **The ⓘ in the top bar** explains how to read the map and how it was made. The button beside it is **dark mode**, which follows the system until someone presses it, and their choice stays in that browser.
+- **The tour** is 10 steps on the real page, and only starts if someone asks for it (under the areas, or behind the ⓘ). Next, the arrow keys or a click on the map move it on. Using any other control leaves the tour and keeps the map as it is.
 - **For AI assistants and agents.** A plain-text [faculty directory](directory/) and [`llms.txt`](llms.txt) let ChatGPT or Claude read the map from a pasted link, and a button under your matches copies a ready-made prompt. A JSON API (`api/`) and an [MCP server](mcp/) let agents search faculty with the same matcher.
 
 Open `index.html` in a browser. It's a static page with no build step and no dependencies beyond a Google Font and the GoatCounter visit counter.
@@ -42,7 +42,7 @@ Emeriti are included. The adjunct member (UCLA) is left out.
 | `index.html` | The whole page: layout, drawing and interaction. |
 | `history.html` | Generated page: how QCB grew, with a sourced timeline, faculty per research area over time, when each person joined and who left. Don't edit by hand. |
 | `map-data.js` | Generated data (`window.QCB_MAP`): the QCB faculty, arranged by field and by technique. Don't edit by hand. |
-| `map-data-extended.js` | Generated data (`window.QCB_MAP_EXTENDED`), about 930 KB: everyone else on the expanded map, loaded when someone turns on "Expand into related fields". |
+| `map-data-extended.js` | Generated data (`window.QCB_MAP_EXTENDED`), about 930 KB: everyone else on the expanded map, loaded when someone turns on "Add related fields". |
 | `match-data.js` | Generated table for matching typed text (`window.QCB_MATCH`), about 3 MB, or 1.4 MB as sent. The page loads it only when someone clicks into the text box. |
 | `match-data-extended.js` | The same table for all 161 people (`window.QCB_MATCH_EXTENDED`), about 4 MB, or 2 MB as sent, loaded the first time someone matches text on the expanded map. |
 | `scripts/build_map_data.py` | Combines the layouts, rosters, edges, features, papers and methods into `map-data.js` and `map-data-extended.js`. |
@@ -201,22 +201,26 @@ Two faculty members are linked when both are kept authors of the same paper. Eac
 
 Strengths run from 0.01 to about 100: Toga and Thompson share 683 papers going back to their UCLA lab. The map will need a log scale for line widths. 39 of the 48 faculty have at least one QCB co-author. The other 9 are listed at the end of the collaboration report.
 
+### Shared look
+
+The colors, type sizes, margins and bar height are in `index.html`'s `:root` block, with the same names and values as the course map's. They're copied, not shared in a file, because each map is served from its own folder and the course map is also published as a single page. Change both together.
+
 ### Colors on the map
 
-Nine clusters is more than color alone can carry: on a scatter any two hues can sit side by side, and eight hues can't all stay distinct for colorblind readers. So the cluster names are written on the map, hovering a legend entry highlights that cluster, and the List view has everything as text. Hues were assigned by computing which clusters are neighbors in either layout and choosing the arrangement that keeps neighbors most distinct. The ninth cluster reuses a hue as a hollow marker rather than adding a ninth color: "Protein structure & drug design" shares its hue with "Gene regulation & genome structure", its neighbor in the tree.
+Nine clusters is more than color alone can carry: on a scatter any two hues can sit side by side, and eight hues can't all stay distinct for colorblind readers. So the cluster names are written on the map, pointing at one in the list of areas highlights it, and the List layout has everything as text. Cardinal red is kept for you: your dot, your pick, your matches and the main button. Lines to co-authors are ink. Hues were assigned by computing which clusters are neighbors in either layout and choosing the arrangement that keeps neighbors most distinct. The ninth cluster reuses a hue as a hollow marker rather than adding a ninth color: "Protein structure & drug design" shares its hue with "Gene regulation & genome structure", its neighbor in the tree.
 
 ### Fields, techniques and related fields
 
 The page opens on the QCB faculty by field, as it always has. Two controls change the map:
 
 - **By field / By technique** swaps what positions and clusters are built from: SPECTER2 embeddings of papers, or the method profiles from `scripts/build_methods.py`.
-- **Expand into related fields** adds the other 113 people in `scripts/combined.py`. `map-data-extended.js` and `match-data-extended.js` load on first use, so the default page doesn't pay for them.
+- **Add related fields** adds the other 113 people in `scripts/combined.py`. `map-data-extended.js` and `match-data-extended.js` load on first use, so the default page doesn't pay for them.
 
-Both controls float over the top of the map. Each map opens on its own layout: expanded By field opens on MDS, and the others on t-SNE (`OPENS_ON` in `index.html`). A layout someone picks stays on any map that has it.
+By field and By technique are in the row under the map. Add related fields is under Filters, and also a link below the list of areas. Each map opens on its own layout: expanded By field opens on MDS, and the others on t-SNE (`OPENS_ON` in `index.html`). A layout someone picks stays on any map that has it.
 
 Each combination is a "world" in the data, with its own positions, clusters, tree and similarity matrix. People are numbered QCB first, so a person keeps their number in every world and a selection survives a switch. Everyone is laid out again on the expanded map, so QCB faculty move. The expanded maps use the t-SNE and MDS that were chosen for them, where the QCB maps use t-SNE and UMAP.
 
-Clicking someone shows their methods in the panel, strongest evidence first. Opening a method shows its evidence and lights up every lab that has it.
+Picking someone shows their methods in their card, strongest evidence first. Opening a method shows its evidence and lights up every lab that has it.
 
 ### Matching a student to faculty
 
@@ -235,11 +239,11 @@ Each term stores only the people it points at most, 10 on the QCB map and 16 on 
 
 **Where the dot goes.** t-SNE and UMAP have no exact way to add a new point, so the dot sits at the weighted average of its closest matches, nudged off any mark it would cover. That's an estimate of where it belongs. A thrown dot works in reverse: it blends the people nearest where it lands, and is compared with everyone by cosine similarity using the faculty similarity matrix.
 
-**Percentages** compare each person with the dot's closest match, who is always 100%. A typed dot's scores come from word matches and a thrown dot's from cosine similarity, so the two aren't comparable with each other.
+**The list shows an order, not a score.** A percentage of the top match would read like a compatibility rating, which this isn't. A typed dot's order comes from word matches and a thrown dot's from cosine similarity, so the two aren't comparable with each other.
 
 ### For AI assistants and agents
 
-Many students paste a link into ChatGPT or Claude rather than use the map. Those assistants fetch the page's HTML without running its JavaScript, so on the map they'd see only the intro. The intro and the footer therefore link to `directory/`, a plain HTML page with every QCB faculty member's research area, topics, methods, lab size, active grants, co-authors and contact, and the head links it and `llms.txt` as alternates. Under typed matches, "Copy prompt for ChatGPT or Claude" copies the student's words, their top matches and the directory's address for them to paste. It only copies, so nothing typed leaves the page or goes in a URL.
+Many students paste a link into ChatGPT or Claude rather than use the map. Those assistants fetch the page's HTML without running its JavaScript, so on the map they'd see only the words around it. The words on the right and the ⓘ card therefore link to `directory/`, a plain HTML page with every QCB faculty member's research area, topics, methods, lab size, active grants, co-authors and contact, and the head links it and `llms.txt` as alternates. Under typed matches, "Copy prompt for ChatGPT or Claude" copies the student's words, their top matches and the directory's address for them to paste. It only copies, so nothing typed leaves the page or goes in a URL.
 
 Agents get the same facts as JSON in `api/`, and `mcp/server.py` serves them as MCP tools. Its `search_faculty` is a port of the page's matcher, and `mcp/parity.py` checks it against 19 queries captured from the page (QCB and expanded), which must rank identically.
 
@@ -262,21 +266,21 @@ What the bulk files leave out: PhD students' names and papers (only a count per 
 
 t-SNE needs different settings in 3D. scikit-learn's defaults stall at a poor map with this few people (0.79 on the QCB map), so it uses the exact method at learning rate 25 and keeps the best of 5 runs by KL divergence. That method squares a precomputed distance matrix in place, so every run needs its own copy.
 
-The page draws 3D with the same SVG marks as the flat map: rotating and projecting just gives every person a new position, size and depth. That keeps clicks, student dots and your dot working, at 60 frames a second with 161 people, or about 26 on a CPU slowed 4x. The globe stops while someone is pointing at a mark, reading a panel or has a dot out, and people who ask their system for less motion start with it still. A dot sits at the front of the globe, so people on the far side count as further from it.
+The page keeps the same SVG marks in 3D as on the flat map: rotating and projecting just gives every person a new position, size and depth. That keeps clicks, names, student dots and your dot working. What you see in 3D is drawn under them on a canvas (`#grain`): each person is a ball of particles, and lines are dotted threads curved over the globe. The opening uses the same drawing, moving from globe to flat. It runs at 60 frames a second, with some dropped frames with all 161 people on a high-resolution screen. The globe stops while someone is pointing at a dot, reading a card or has a dot out, and people who ask their system for less motion start with it still. A dot sits at the front of the globe, so people on the far side count as further from it.
 
 ### Saved faculty
 
-The list is ids in `localStorage`, so it lasts in that browser and survives a rebuild of the data. Nothing is sent anywhere. If storage fails, as in a private window, it lasts until the page closes. Someone saved from the related fields makes the Saved panel load `map-data-extended.js`, and opening them switches the map on. Emails come from the rosters, which have them for 47 of the 48 QCB faculty and 82 of the 113 others.
+The list is ids in `localStorage`, so it lasts in that browser and survives a rebuild of the data. Nothing is sent anywhere. If storage fails, as in a private window, it lasts until the page closes. Someone saved from the related fields makes the Saved card load `map-data-extended.js`, and opening them switches the map on. Emails come from the rosters, which have them for 47 of the 48 QCB faculty and 82 of the 113 others.
 
 ### Lab sizes
 
-A mark's area shows lab size. QCB's own rosters place people in only 13 of the 48 labs, because students from other programs aren't listed, and not every lab has a website that can be read. So each size comes from the best source available:
+A dot's size shows lab size. QCB's own rosters place people in only 13 of the 48 labs, because students from other programs aren't listed, and not every lab has a website that can be read. So each size comes from the best source available:
 
 - **Lab website (25 labs):** everyone the lab's website lists as a current member, PI and undergraduates included, from `data/lab-sizes.json`. 21 of these were checked by hand. Labs differ in who they list and how often they update, so compare them loosely. A lab is never smaller than the people QCB places in it plus the PI, which adds one to Edge, MacLean and Sun. `CAVEATS` in `build_labs.py` adds a warning on the page for three counts: Thompson's and Nakano's are whole centers, and Chiang's is probably high.
 - **Estimate (18 labs):** USC co-authors on the person's senior-author papers since 2023 who appear on at least two of them or as first author on one, plus anyone QCB lists in the lab, plus the PI. People with three or more senior-author papers of their own are treated as collaborators. Across the 21 labs with both, the median estimate matches the website count, but 5 are off by more than a factor of two. Estimates run high for labs with turnover and low for new labs.
-- **Unknown (5 labs):** no website count and too few recent USC papers, so the mark stays at its smallest. That doesn't mean there's no lab.
+- **Unknown (5 labs):** no website count and too few recent USC papers, so the dot gets a typical size, a lab of 8 (`TYPICAL_LAB`). That doesn't mean there's no lab.
 
-Labs of up to three people share the smallest mark. Above that, area is proportional to size.
+On the flat map a dot's radius is a small base plus an amount that grows with the square root of the lab's size, so small labs stay easy to hit. `flatR`, `ballR` and `starR` in `index.html` set the sizes for flat, 3D and Constellation.
 
 ### PhD students and their papers
 
