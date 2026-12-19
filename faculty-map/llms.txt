@@ -2,7 +2,9 @@
 
 > An unofficial map of USC's Quantitative and Computational Biology (QCB) faculty (48 people) and 113 faculty in related USC departments, built by QBA (USC's Quantitative Biology student association) from their published papers in OpenAlex. It shows who works on what, which techniques each lab uses, lab sizes, grants and who publishes together. Students use it to find labs to contact.
 
-The interactive map at https://richardshizhang.github.io/QBA/faculty-map/ draws everything with JavaScript. If you can't run scripts, read the plain-text directory or the JSON below instead.
+[The map](https://qbausc.org/faculty-map/) is interactive, and the same page describes all 161 people in words below it, readable without JavaScript. The directory and JSON below say more about each person.
+
+Papers were downloaded from OpenAlex on October 23, 2026 (QCB) and November 5, 2026 (related fields), and grants were checked on November 20, 2026.
 
 ## Caveats
 
@@ -14,15 +16,15 @@ The interactive map at https://richardshizhang.github.io/QBA/faculty-map/ draws 
 
 ## Plain text
 
-- [Faculty directory](https://richardshizhang.github.io/QBA/faculty-map/directory/): every QCB faculty member with research area, topics, methods, lab size, active grants, co-authors and contact; one line each for the related departments.
-- One page per person: https://richardshizhang.github.io/QBA/faculty-map/directory/{id}.html, with recent papers, methods in detail and most similar colleagues. Person ids are listed in the JSON index.
+- [Faculty directory](https://qbausc.org/faculty-map/directory/): everyone, with research area, topics, methods, lab size, active grants (QCB only), co-authors and contact.
+- One page per person: https://qbausc.org/faculty-map/directory/{id}.html, with recent papers, methods in detail and most similar colleagues. Person ids are listed in the JSON index.
 
 ## JSON
 
-- [Index](https://richardshizhang.github.io/QBA/faculty-map/api/index.json): everyone, with research areas and top topics.
-- Person: https://richardshizhang.github.io/QBA/faculty-map/api/people/{id}.json
-- [Research clusters](https://richardshizhang.github.io/QBA/faculty-map/api/clusters.json) for each of the four maps.
-- [Methods](https://richardshizhang.github.io/QBA/faculty-map/api/methods.json): who does which of 37 quantitative and computational methods, at three levels (demonstrated, firsthand, potential).
+- [Index](https://qbausc.org/faculty-map/api/index.json): everyone in one file, with research areas, topics, key terms, methods by level, latest paper and links.
+- Person: https://qbausc.org/faculty-map/api/people/{id}.json
+- [Research clusters](https://qbausc.org/faculty-map/api/clusters.json) for each of the four maps.
+- [Methods](https://qbausc.org/faculty-map/api/methods.json): who does which of 37 quantitative and computational methods, at three levels (demonstrated, firsthand, potential).
 
 ## Research areas of the QCB faculty
 
@@ -35,7 +37,3 @@ The interactive map at https://richardshizhang.github.io/QBA/faculty-map/ draws 
 - Cells, development & imaging
 - Machine learning & optimization
 - Brain imaging & brain health
-
-## Agents
-
-An MCP server in the source repository (faculty-map/mcp/) searches these faculty by interests with the same matcher as the map, and looks people up. Papers are counted through 2026; grants were checked on 2026-11-20.

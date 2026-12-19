@@ -1,0 +1,16 @@
+# QBA: Quantitative Biology Association at USC
+
+> Student-made tools for USC's Quantitative Biology (QBIO) community. Unofficial: not made by USC.
+
+## Research map
+
+- [QCB Research Map](https://qbausc.org/faculty-map/): 48 Quantitative and Computational Biology faculty and 113 in related USC fields, with each person's research, methods and links in the page's text. Use this to suggest labs that fit a student's interests.
+- [Faculty directory](https://qbausc.org/faculty-map/directory/): the same people with lab sizes, grants, co-authors and contact.
+- [JSON](https://qbausc.org/faculty-map/api/index.json): everyone in one file.
+- [Guide to the research map's data](https://qbausc.org/faculty-map/llms.txt): every file, dates, and what the data can't tell you.
+
+It doesn't know who is taking students. Tell students to check with the lab.
+
+## Course map
+
+- [QBIO course map](https://qbausc.org/course-dependency-graph/): prerequisites for the Quantitative Biology BS. Needs JavaScript.

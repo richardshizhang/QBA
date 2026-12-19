@@ -1,31 +1,48 @@
 """Builds the copies of the map that AI agents and chat assistants can read.
 
-The map itself draws everything with JavaScript from map-data.js, so a chat assistant
-given its link (most fetchers don't run scripts) sees only the intro text. This writes:
+The map itself draws everything with JavaScript from map-data.js, and most chat assistants
+read a page without running its scripts. Students paste the map's own link, so the facts have
+to be in that page. This writes:
 
-- api/: JSON for programs and the MCP server in mcp/. index.json lists everyone,
-  people/<id>.json has one person's full record, clusters.json and methods.json group them.
-- directory/: plain HTML pages with the same facts in words. index.html holds the QCB
-  faculty in full and everyone else in short, and directory/<id>.html has one person each.
-- llms.txt: what the site is, what it can't tell you, and where the files are.
+- index.html, between the faculty:start and faculty:end comments: everyone on the map in
+  words, as the section below the map.
+- directory/: plain HTML pages with more on each person. index.html has everyone, and
+  directory/<id>.html has one person each.
+- api/: JSON. index.json has everyone's main facts in one file, people/<id>.json has one
+  person's full record, clusters.json and methods.json group them.
+- llms.txt here and at the site's root: what the site is, what it can't tell you, and where
+  the files are.
 
 Everything comes from map-data.js and map-data-extended.js, so it can't drift from the
 page. PhD students appear only as a count per lab: their names stay on the map page and
 out of these bulk files. Faculty emails are kept, as reaching out is the point.
 
-Runs at the end of build_map_data.py and build_match_data.py, or on its own:
+Runs at the end of build_map_data.py, or on its own:
     python3 scripts/build_api.py
 """
 
+import datetime
 import html
 import json
 import os
+import re
 import shutil
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 API = os.path.join(ROOT, "api")
 DIRECTORY = os.path.join(ROOT, "directory")
-SITE = "https://richardshizhang.github.io/QBA/faculty-map/"
+PAGE = os.path.join(ROOT, "index.html")
+HOME = "https://qbausc.org/"
+SITE = HOME + "faculty-map/"
+
+# When fetch_papers.py last downloaded each roster's papers. Change these when you rerun it.
+PAPERS_FETCHED = {"qcb": "2026-10-23", "related": "2026-11-05"}
+SOURCES = [
+    {"what": "Papers, topics and citations", "from": "OpenAlex", "url": "https://openalex.org"},
+    {"what": "QCB roster", "from": "USC QCB faculty page", "url": "https://www.qcb-dornsife.usc.edu/faculty"},
+    {"what": "Related faculty, lab sizes and some methods", "from": "USC department and lab websites", "url": None},
+    {"what": "Grants (QCB faculty only)", "from": "NIH RePORTER and NSF award search", "url": "https://reporter.nih.gov"},
+]
 
 WORLD_NAMES = {
     "qcb/field": "QCB faculty by research field",
@@ -207,28 +224,36 @@ def build(verbose=True):
         "map": SITE,
         "directory": SITE + "directory/",
         "papers_through": through,
+        "papers_downloaded": PAPERS_FETCHED,
         "grants_checked": fetched,
+        "sources": SOURCES,
         "caveats": CAVEATS,
+        "method_levels": LEVEL_WORDS,
         "files": {
             "person": SITE + "api/people/{id}.json",
             "clusters": SITE + "api/clusters.json",
             "methods": SITE + "api/methods.json",
-            "match_tables": {"qcb": SITE + "match-data.js", "all": SITE + "match-data-extended.js"},
         },
         "maps": world_info,
         "people": [
-            {"id": r["id"], "name": r["name"], "department": r["department"], "group": r["group"],
-             "areas": r["research"]["areas"], "topics": [t["topic"] for t in r["research"]["topics"][:3]],
-             "email": r["email"]}
+            {"id": r["id"], "name": r["name"], "title": r["title"], "department": r["department"],
+             "group": r["group"], "group_name": r["group_name"],
+             "areas": r["research"]["areas"], "topics": [t["topic"] for t in r["research"]["topics"]],
+             "terms": r["research"]["terms"][:10],
+             "methods": {lv: methods_at(r, lv) for lv in LEVELS},
+             "latest_paper": latest_paper(r),
+             "website": r["website"], "profile": r["profile"], "email": r["email"], "page": r["page"]}
             for r in records
         ],
     }
     write_json(os.path.join(API, "index.json"), index)
 
     write_directory(records, index)
+    write_page_section(records, index)
     write_text(os.path.join(ROOT, "llms.txt"), llms_txt(index, n_qcb, len(records)))
+    write_text(os.path.join(os.path.dirname(ROOT), "llms.txt"), home_llms_txt(n_qcb, len(records)))
     if verbose:
-        print(f"wrote api/ and directory/ ({len(records)} people) and llms.txt")
+        print(f"wrote api/, directory/, llms.txt and the faculty section of index.html ({len(records)} people)")
 
 
 # ---------- Plain HTML for chat assistants ----------
@@ -268,8 +293,8 @@ li { margin: 2px 0; }
 """
 
 
-def page(title, description, body, depth=1):
-    up = "../" * depth
+def page(title, description, body, path):
+    up = "../"
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -278,6 +303,7 @@ def page(title, description, body, depth=1):
 <meta name="color-scheme" content="light dark">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
+<link rel="canonical" href="{SITE}directory/{path}">
 <link rel="alternate" type="text/plain" href="{up}llms.txt" title="Guide for AI assistants">
 <link rel="alternate" type="application/json" href="{up}api/index.json" title="JSON data">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400..700&family=Source+Serif+4:opsz,wght@8..60,400..700&display=swap">
@@ -297,9 +323,16 @@ def caveat_block():
     return f'<div class="note"><p><strong>Before you rely on this:</strong></p><ul>{items}</ul></div>'
 
 
+def methods_at(r, level):
+    return [m["method"] for m in r["methods"] if m["level"] == level]
+
+
+def latest_paper(r):
+    return max(r["recent_papers"], key=lambda p: p["year"], default=None)
+
+
 def method_line(r, level):
-    names = [m["method"] for m in r["methods"] if m["level"] == level]
-    return "; ".join(names)
+    return "; ".join(methods_at(r, level))
 
 
 def person_facts(r, full=True):
@@ -320,14 +353,13 @@ def person_facts(r, full=True):
     rows.append(("Key terms", ", ".join(r["research"]["terms"][:12 if full else 8])))
     shown = method_line(r, "demonstrated")
     if shown:
-        rows.append(("Methods used", shown))
+        rows.append(("Demonstrated methods", shown))
     first = method_line(r, "firsthand")
     if first:
-        rows.append(("Methods reported by lab members", first))
-    if full:
-        maybe = method_line(r, "potential")
-        if maybe:
-            rows.append(("Data suited to", maybe))
+        rows.append(("Methods reported firsthand by a student", first))
+    maybe = method_line(r, "potential")
+    if maybe:
+        rows.append(("Potential methods (not shown in their work)", maybe))
     lab = r["lab"]
     size = []
     if lab["members"]:
@@ -354,7 +386,7 @@ def person_facts(r, full=True):
         rows.append(("Publishes with", ", ".join(f"{c['name']} ({c['shared_papers']})" for c in collab)))
     contact = [x for x in (r["email"] and f'<a href="mailto:{esc(r["email"])}">{esc(r["email"])}</a>',
                            r["website"] and link(r["website"], "lab website"),
-                           full and r["profile"] and link(r["profile"], "faculty profile")) if x]
+                           r["profile"] and link(r["profile"], "faculty profile")) if x]
     out = ["<dl>"]
     for k, v in rows:
         out.append(f"<dt>{esc(k)}</dt><dd>{esc(v)}</dd>")
@@ -370,10 +402,89 @@ def recent_list(r, n=5):
     return f"<p><strong>Recent papers</strong></p><ul>{items}</ul>" if items else ""
 
 
+def faculty_groups(records):
+    """Everyone under a heading: QCB by group, then related faculty by department."""
+    groups = [(GROUP_NAMES[g], [r for r in records if r["group"] == g]) for g in ("core", "joint", "emeritus")]
+    related = [r for r in records if r["group"] == "related"]
+    for dept in sorted({r["department"] for r in related}):
+        groups.append((f"Related field, not QCB faculty: {dept}",
+                       sorted((r for r in related if r["department"] == dept), key=lambda r: r["name"])))
+    return groups
+
+
+def long_date(iso):
+    d = datetime.date.fromisoformat(iso)
+    return f"{d:%B} {d.day}, {d.year}"
+
+
+def dates(index):
+    got = index["papers_downloaded"]
+    return (f"Papers were downloaded from OpenAlex on {long_date(got['qcb'])} (QCB) and {long_date(got['related'])} "
+            f"(related fields), and grants were checked on {long_date(index['grants_checked'])}.")
+
+
+# ---------- The section below the map ----------
+
+def bare(url):
+    """An address short enough to read, and still whole if a reader drops the link."""
+    return re.sub(r"^https?://(www\.)?|/$", "", url)
+
+
+def in_words(r):
+    """One person, as a few labelled lines that make sense on their own.
+
+    The name is a plain heading: reader modes drop a heading that's only a link."""
+    areas = r["research"]["areas"]
+    role = r["title"] or ""
+    new = latest_paper(r)
+    if r["department"] and r["department"] not in role:
+        role = f"{role}, {r['department']}" if role else r["department"]
+    kind = r["group_name"] if r["group"] != "related" else "Related field, not QCB faculty"
+    lines = [
+        ("Research area", esc(areas.get("qcb/field") or areas["all/field"])),
+        ("Topics", esc("; ".join(t["topic"] for t in r["research"]["topics"]))),
+        ("Key terms", esc(", ".join(r["research"]["terms"][:8]))),
+        ("Demonstrated methods", esc(method_line(r, "demonstrated"))),
+        ("Firsthand, from a student", esc(method_line(r, "firsthand"))),
+        ("Potential methods", esc(method_line(r, "potential"))),
+        ("Latest paper", f"{link(new['url'], new['title'])} ({new['year']})" if new else ""),
+        ("Lab website", r["website"] and link(r["website"], bare(r["website"]))),
+        ("Faculty profile", r["profile"] and link(r["profile"], bare(r["profile"]))),
+    ]
+    facts = "\n".join(f"<p><b>{k}:</b> {v}</p>" for k, v in lines if v)
+    return (f'<article>\n<h4>{esc(r["name"])}</h4>\n'
+            f"<p>{esc(kind)}. {esc(role)}.</p>\n{facts}\n"
+            f'<p><a href="directory/{esc(r["id"])}.html">More about {esc(r["name"])}</a></p>\n</article>')
+
+
+def write_page_section(records, index):
+    """Put everyone into index.html itself, so the map's own link is enough for a reader without JavaScript."""
+    n_qcb = sum(r["group"] != "related" for r in records)
+    # One flat run of people, with no box per group: reader modes keep the box they think is the
+    # article and drop its neighbours, which lost 60 of the 161.
+    groups = "\n".join(f"<h3>{esc(title)} ({len(rows)})</h3>\n" + "\n".join(map(in_words, rows))
+                       for title, rows in faculty_groups(records))
+    url = lambda path: f'<a href="{path or "./"}">{SITE}{path}</a>'
+    section = f"""<section class="everyone" id="everyone" aria-labelledby="everyone-title">
+<h2 id="everyone-title" tabindex="-1">Everyone on the map, in words</h2>
+<p>This page covers {len(records)} USC faculty: {n_qcb} in Quantitative and Computational Biology (QCB) and {len(records) - n_qcb} in related fields. Students in QBA, USC's Quantitative Biology Association, made it. It isn't an official USC or QCB page.</p>
+<p><b>Where this comes from.</b> Topics, key terms and papers come from each person's publications in <a href="https://openalex.org">OpenAlex</a>. Research areas are groups found by comparing those papers, with names we wrote. {esc(dates(index))}</p>
+<p><b>How to read the methods.</b> Demonstrated: shown in their papers or on the lab's website. Firsthand: reported by a student who worked there. Potential: the lab makes data this method could use, but we haven't seen them use it. Labels come from word matching, so some are wrong or missing.</p>
+<p><b>What it can't tell you.</b> Nothing here says whether a lab is taking students, and neither similar research nor a listed grant means that it is. New directions and unpublished work don't show. Check the lab's website and ask.</p>
+<p><b>Using ChatGPT or Claude?</b> Paste this page's address, {url("")}, and say what you're interested in and what you'd like to learn. There's more on each person (lab size, grants, co-authors, contact) in the faculty directory, {url("directory/")}. The same data as JSON is at {url("api/index.json")}, and {url("llms.txt")} is a guide for AI tools.</p>
+{groups}
+</section>"""
+    with open(PAGE, encoding="utf-8") as f:
+        text, found = re.subn(r"(<!-- faculty:start[^>]*-->\n).*?(\n<!-- faculty:end -->)", lambda m: m[1] + section + m[2],
+                              f.read(), flags=re.S)
+    if found != 1:
+        raise SystemExit("index.html should have one faculty:start and one faculty:end comment")
+    write_text(PAGE, text)
+
+
 def write_directory(records, index):
     fresh_dir(DIRECTORY)
     by_id = {r["id"]: r for r in records}
-    qcb = [r for r in records if r["group"] != "related"]
     related = [r for r in records if r["group"] == "related"]
 
     # One page per person.
@@ -397,41 +508,30 @@ def write_directory(records, index):
 {caveat_block()}
 """
         write_text(os.path.join(DIRECTORY, f"{r['id']}.html"),
-                   page(f"{r['name']}, USC faculty", f"{r['name']}'s research, methods, lab and contact, from the QCB Research Map.", body))
+                   page(f"{r['name']}, USC faculty", f"{r['name']}'s research, methods, lab and contact, from the QCB Research Map.", body,
+                        f"{r['id']}.html"))
 
-    # The index: QCB in full, everyone else in a line or two.
-    def group_section(group):
-        rows = [r for r in qcb if r["group"] == group]
+    def group_section(title, rows):
         blocks = "".join(f'<section class="person" id="{esc(r["id"])}"><h3><a href="{esc(r["id"])}.html">{esc(r["name"])}</a></h3>'
                          f"{person_facts(r, full=False)}</section>" for r in rows)
-        return f"<h2>{esc(GROUP_NAMES[group])} ({len(rows)})</h2>{blocks}"
-
-    short = "".join(
-        f'<li><a href="{esc(r["id"])}.html">{esc(r["name"])}</a>, {esc(r["department"] or "")}. '
-        f'{esc(r["research"]["areas"].get("all/field", ""))}: {esc(", ".join(t["topic"] for t in r["research"]["topics"][:3]))}.'
-        + (f' {esc(r["email"])}' if r["email"] else "") + "</li>"
-        for r in sorted(related, key=lambda r: (r["department"] or "", r["name"])))
+        return f"<h2>{esc(title)} ({len(rows)})</h2>{blocks}"
 
     areas = "".join(
         f"<li><strong>{esc(c['name'])}</strong>: {esc(', '.join(by_id[m]['name'] for m in c['members']))}</li>"
         for c in json.load(open(os.path.join(API, "clusters.json"), encoding="utf-8"))["qcb/field"]["clusters"])
 
+    groups = "\n".join(group_section(title, rows) for title, rows in faculty_groups(records))
     body = f"""<p class="muted"><a href="../">Interactive map</a> · <a href="../llms.txt">Guide for AI assistants</a> · <a href="../api/index.json">JSON</a></p>
 <h1>QCB faculty directory</h1>
-<p class="lede">USC Quantitative and Computational Biology faculty, and {len(related)} people in related USC departments, described from their published papers (through {index['papers_through']}). This is the text version of the <a href="../">QCB Research Map</a>, for reading or for pasting into an AI assistant.</p>
+<p class="lede">USC Quantitative and Computational Biology faculty, and {len(related)} people in related USC departments, described from their published papers (through {index['papers_through']}). It goes with the <a href="../">QCB Research Map</a>. {esc(dates(index))}</p>
 <p><strong>Asking an AI assistant for advice?</strong> Give it this page's address and describe your interests, the skills you have and want to learn, and whether you prefer wet lab, computational, or both work. Ask it to suggest faculty and explain why, then check their lab websites.</p>
 {caveat_block()}
 <h2>Research areas</h2>
 <ul>{areas}</ul>
-{group_section("core")}
-{group_section("joint")}
-{group_section("emeritus")}
-<h2>Related USC departments ({len(related)})</h2>
-<p class="muted">Each has a full page with methods, papers and contact details.</p>
-<ul class="short">{short}</ul>
+{groups}
 """
     write_text(os.path.join(DIRECTORY, "index.html"),
-               page("QCB faculty directory", "USC Quantitative and Computational Biology faculty and related departments: research areas, methods, labs and contacts, in plain text.", body, depth=1))
+               page("QCB faculty directory", "USC Quantitative and Computational Biology faculty and related departments: research areas, methods, labs and contacts, in plain text.", body, ""))
 
 
 def llms_txt(index, n_qcb, n_all):
@@ -441,7 +541,9 @@ def llms_txt(index, n_qcb, n_all):
 
 > An unofficial map of USC's Quantitative and Computational Biology (QCB) faculty ({n_qcb} people) and {n_all - n_qcb} faculty in related USC departments, built by QBA (USC's Quantitative Biology student association) from their published papers in OpenAlex. It shows who works on what, which techniques each lab uses, lab sizes, grants and who publishes together. Students use it to find labs to contact.
 
-The interactive map at {index['map']} draws everything with JavaScript. If you can't run scripts, read the plain-text directory or the JSON below instead.
+[The map]({index['map']}) is interactive, and the same page describes all {n_all} people in words below it, readable without JavaScript. The directory and JSON below say more about each person.
+
+{dates(index)}
 
 ## Caveats
 
@@ -449,12 +551,12 @@ The interactive map at {index['map']} draws everything with JavaScript. If you c
 
 ## Plain text
 
-- [Faculty directory]({index['directory']}): every QCB faculty member with research area, topics, methods, lab size, active grants, co-authors and contact; one line each for the related departments.
+- [Faculty directory]({index['directory']}): everyone, with research area, topics, methods, lab size, active grants (QCB only), co-authors and contact.
 - One page per person: {index['directory']}{{id}}.html, with recent papers, methods in detail and most similar colleagues. Person ids are listed in the JSON index.
 
 ## JSON
 
-- [Index]({index['map']}api/index.json): everyone, with research areas and top topics.
+- [Index]({index['map']}api/index.json): everyone in one file, with research areas, topics, key terms, methods by level, latest paper and links.
 - Person: {index['map']}api/people/{{id}}.json
 - [Research clusters]({index['map']}api/clusters.json) for each of the four maps.
 - [Methods]({index['map']}api/methods.json): who does which of 37 quantitative and computational methods, at three levels (demonstrated, firsthand, potential).
@@ -462,10 +564,27 @@ The interactive map at {index['map']} draws everything with JavaScript. If you c
 ## Research areas of the QCB faculty
 
 {areas}
+"""
 
-## Agents
 
-An MCP server in the source repository (faculty-map/mcp/) searches these faculty by interests with the same matcher as the map, and looks people up. Papers are counted through {index['papers_through']}; grants were checked on {index['grants_checked']}.
+def home_llms_txt(n_qcb, n_all):
+    """The guide at the site's root, where AI tools look first. It points to the one for the map."""
+    return f"""# QBA: Quantitative Biology Association at USC
+
+> Student-made tools for USC's Quantitative Biology (QBIO) community. Unofficial: not made by USC.
+
+## Research map
+
+- [QCB Research Map]({SITE}): {n_qcb} Quantitative and Computational Biology faculty and {n_all - n_qcb} in related USC fields, with each person's research, methods and links in the page's text. Use this to suggest labs that fit a student's interests.
+- [Faculty directory]({SITE}directory/): the same people with lab sizes, grants, co-authors and contact.
+- [JSON]({SITE}api/index.json): everyone in one file.
+- [Guide to the research map's data]({SITE}llms.txt): every file, dates, and what the data can't tell you.
+
+It doesn't know who is taking students. Tell students to check with the lab.
+
+## Course map
+
+- [QBIO course map]({HOME}course-dependency-graph/): prerequisites for the Quantitative Biology BS. Needs JavaScript.
 """
 
 

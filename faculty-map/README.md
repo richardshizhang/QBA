@@ -2,7 +2,7 @@
 
 An interactive map of USC's Quantitative and Computational Biology faculty (core, joint and emeritus). Faculty who work on similar problems or use similar techniques sit close together, and lines connect people who have published together.
 
-**How the page is laid out.** It has the same look as the [course map](../course-dependency-graph/) and the [homepage](../website/): a clear top bar, the map on the left, plain words on the right and one row of controls at the bottom left. On a phone or tablet the words are a sheet that scrolls up over the map.
+**How the page is laid out.** It has the same look as the [course map](../course-dependency-graph/) and the [homepage](../website/): a clear top bar, the map on the left, plain words on the right and one row of controls at the bottom left. On a phone or tablet the words are a sheet that scrolls up over the map. Below the first screen, the same page describes everyone in words.
 
 - **The opening.** The map starts as the homepage's dotted globe, then opens out into the flat map. It holds the globe longer on a first visit. Any click, key or scroll skips it, and people who ask their system for less motion go straight to the flat map.
 - **Search**, under the headline. Type a name or topic, such as "cancer" or "MRI", to light up who works on it. A PhD student's name finds their lab. Press Find and a red "You" dot flies in, with lines to your closest faculty labeled with shared keywords. It all runs in the browser, so nothing typed is sent anywhere.
@@ -16,7 +16,7 @@ An interactive map of USC's Quantitative and Computational Biology faculty (core
 - **Save** faculty to a list with their emails and lab websites, marked with a star on the map. The bookmark in the top bar opens it. It stays in the browser, and Copy list takes it elsewhere.
 - **The ⓘ in the top bar** explains how to read the map and how it was made. The button beside it is **dark mode**, which follows the system until someone presses it, and their choice stays in that browser.
 - **The tour** is 10 steps on the real page, and only starts if someone asks for it (under the areas, or behind the ⓘ). Next, the arrow keys or a click on the map move it on. Using any other control leaves the tour and keeps the map as it is.
-- **For AI assistants and agents.** A plain-text [faculty directory](directory/) and [`llms.txt`](llms.txt) let ChatGPT or Claude read the map from a pasted link, and a button under your matches copies a ready-made prompt. A JSON API (`api/`) and an [MCP server](mcp/) let agents search faculty with the same matcher.
+- **For AI assistants.** Paste https://qbausc.org/faculty-map/ into ChatGPT or Claude and ask: everyone's research, methods and links are in the page's own HTML, below the map. A fuller [faculty directory](directory/), JSON (`api/`) and [`llms.txt`](llms.txt) say more, and a button under your matches copies a ready-made prompt.
 
 Open `index.html` in a browser. It's a static page with no build step and no dependencies beyond a Google Font and the GoatCounter visit counter.
 
@@ -47,11 +47,10 @@ Emeriti are included. The adjunct member (UCLA) is left out.
 | `match-data-extended.js` | The same table for all 161 people (`window.QCB_MATCH_EXTENDED`), about 4 MB, or 2 MB as sent, loaded the first time someone matches text on the expanded map. |
 | `scripts/build_map_data.py` | Combines the layouts, rosters, edges, features, papers and methods into `map-data.js` and `map-data-extended.js`. |
 | `scripts/build_match_data.py` | Builds `match-data.js` and `match-data-extended.js`. Needs the `.venv`, as it runs SPECTER2 on every term. With `--evaluate`, also measures accuracy on held-out papers. |
-| `scripts/build_api.py` | Writes the copies for agents and chat assistants from `map-data.js` and `map-data-extended.js`: `api/`, `directory/` and `llms.txt`. `build_map_data.py` runs it at the end. |
-| `api/` | Generated JSON: `index.json` (everyone, with research areas and top topics), `people/<id>.json` (one person's full record), `clusters.json` and `methods.json`. PhD students appear only as a count per lab. Don't edit by hand. |
-| `directory/` | Generated plain HTML: `index.html` has every QCB faculty member in full and one line for each person in a related field, and `<id>.html` has one person each. It's what a chat assistant reads, since the map needs JavaScript. |
-| `llms.txt` | Generated guide for AI agents: what the map is, its caveats, and where the data is. |
-| `mcp/` | The MCP server (`server.py`), how to add it (`README.md`), and `parity.py`, which checks its matcher against rankings captured from the page in `parity-cases.json`. |
+| `scripts/build_api.py` | Writes everyone in words into `index.html` (between the `faculty:start` and `faculty:end` comments), plus `api/`, `directory/`, `llms.txt` and the `llms.txt` at the repo's root, all from `map-data.js` and `map-data-extended.js`. `build_map_data.py` runs it at the end. Update `PAPERS_FETCHED` in it after downloading papers again. |
+| `api/` | Generated JSON: `index.json` (everyone in one file, with research areas, topics, key terms, methods by level, latest paper and links), `people/<id>.json` (one person's full record), `clusters.json` and `methods.json`. PhD students appear only as a count per lab. Don't edit by hand. |
+| `directory/` | Generated plain HTML with more on each person than the map page: `index.html` has everyone, and `<id>.html` has one person each. |
+| `llms.txt` | Generated guide for AI tools: what the map is, its dates and caveats, and where the data is. The one at the repo's root, served at qbausc.org/llms.txt, points here. |
 | `scripts/build_history.py` | Builds `history.html` from `data/history.json`, `data/history-topics.json` and `scripts/history-template.html`. With `--topics`, recounts the research areas from `data/papers/` first. |
 | `data/history.json` | The hand-checked history facts, each with its source links and a mark: confirmed, self-reported, estimated or unknown. Edit this to change a date. `data/history-review.md` has the research behind it. |
 | `scripts/stamp_page.py` | Puts a version of the data files on `index.html`'s data URLs, so a browser can't pair the page with an old cached copy. Both build scripts run it. |
@@ -241,13 +240,15 @@ Each term stores only the people it points at most, 10 on the QCB map and 16 on 
 
 **The list shows an order, not a score.** A percentage of the top match would read like a compatibility rating, which this isn't. A typed dot's order comes from word matches and a thrown dot's from cosine similarity, so the two aren't comparable with each other.
 
-### For AI assistants and agents
+### For AI assistants
 
-Many students paste a link into ChatGPT or Claude rather than use the map. Those assistants fetch the page's HTML without running its JavaScript, so on the map they'd see only the words around it. The words on the right and the ⓘ card therefore link to `directory/`, a plain HTML page with every QCB faculty member's research area, topics, methods, lab size, active grants, co-authors and contact, and the head links it and `llms.txt` as alternates. Under typed matches, "Copy prompt for ChatGPT or Claude" copies the student's words, their top matches and the directory's address for them to paste. It only copies, so nothing typed leaves the page or goes in a URL.
+Many students paste the map's link into ChatGPT or Claude rather than use the map. Those assistants read the page without running its JavaScript, and often don't follow its links, so a separate directory or `llms.txt` isn't enough: the facts have to be in the page itself. `scripts/build_api.py` writes them there as ordinary text below the map.
 
-Agents get the same facts as JSON in `api/`, and `mcp/server.py` serves them as MCP tools. Its `search_faculty` is a port of the page's matcher, and `mcp/parity.py` checks it against 19 queries captured from the page (QCB and expanded), which must rank identically.
+Two things about that section came from testing it with text extractors. Everyone sits in one flat run, because reader modes keep the box they think is the article and drop the ones beside it. Names are plain headings, because reader modes drop a heading that's only a link. Addresses are written out so they survive a reader that strips links.
 
-What the bulk files leave out: PhD students' names and papers (only a count per lab, though the map still lists them), photos (JSON only), and anything gitignored. Faculty emails are kept, as contacting labs is the point.
+Under typed matches, "Copy prompt for ChatGPT or Claude" copies the student's words, their top matches and the directory's address for them to paste. It only copies, so nothing typed leaves the page or goes in a URL.
+
+What the bulk files leave out: PhD students' names and papers (only a count per lab, though the map still lists them), photos (JSON only), and anything gitignored. Faculty emails are in the directory and JSON, as contacting labs is the point, but not in the section below the map.
 
 ### 3D
 
