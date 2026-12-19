@@ -1,0 +1,408 @@
+{
+ "counted": "2026-10-23",
+ "periods": [
+  [
+   1982,
+   1986
+  ],
+  [
+   1987,
+   1991
+  ],
+  [
+   1992,
+   1996
+  ],
+  [
+   1997,
+   2001
+  ],
+  [
+   2002,
+   2006
+  ],
+  [
+   2007,
+   2011
+  ],
+  [
+   2012,
+   2016
+  ],
+  [
+   2017,
+   2021
+  ],
+  [
+   2022,
+   2026
+  ]
+ ],
+ "active": [
+  2,
+  3,
+  4,
+  5,
+  8,
+  14,
+  26,
+  34,
+  46
+ ],
+ "topics": [
+  {
+   "name": "Genomics & statistical genetics",
+   "color": "green",
+   "hollow": false,
+   "people": [
+    [
+     "michael-waterman"
+    ],
+    [
+     "michael-waterman"
+    ],
+    [
+     "michael-waterman",
+     "simon-tavare"
+    ],
+    [
+     "michael-waterman",
+     "simon-tavare",
+     "fengzhu-sun"
+    ],
+    [
+     "michael-waterman",
+     "simon-tavare",
+     "fengzhu-sun",
+     "peter-calabrese"
+    ],
+    [
+     "michael-waterman",
+     "simon-tavare",
+     "fengzhu-sun",
+     "paul-thomas",
+     "liang-chen",
+     "andrew-smith",
+     "peter-calabrese"
+    ],
+    [
+     "fengzhu-sun",
+     "paul-thomas",
+     "liang-chen",
+     "andrew-smith",
+     "peter-calabrese"
+    ],
+    [
+     "michael-waterman",
+     "fengzhu-sun",
+     "paul-thomas",
+     "mark-chaisson",
+     "charleston-chiang",
+     "nicholas-mancuso",
+     "michael-edge",
+     "liang-chen",
+     "andrew-smith",
+     "peter-calabrese"
+    ],
+    [
+     "fengzhu-sun",
+     "paul-thomas",
+     "mark-chaisson",
+     "charleston-chiang",
+     "nicholas-mancuso",
+     "michael-edge",
+     "steven-gazal",
+     "jazlyn-mooney",
+     "arun-durvasula",
+     "chang-shu",
+     "liang-chen",
+     "andrew-smith",
+     "peter-calabrese"
+    ]
+   ]
+  },
+  {
+   "name": "Cancer & cell systems",
+   "color": "violet",
+   "hollow": false,
+   "people": [
+    [],
+    [],
+    [],
+    [],
+    [
+     "peter-calabrese"
+    ],
+    [],
+    [
+     "simon-tavare",
+     "paul-newton",
+     "stacey-finley"
+    ],
+    [
+     "paul-newton",
+     "stacey-finley",
+     "jerry-s-h-lee",
+     "adam-maclean",
+     "bodour-salhia"
+    ],
+    [
+     "paul-newton",
+     "fengzhu-sun",
+     "steve-kay",
+     "stacey-finley",
+     "jerry-s-h-lee",
+     "adam-maclean",
+     "peter-yingxiao-wang",
+     "ruishan-liu",
+     "liang-chen",
+     "bodour-salhia"
+    ]
+   ]
+  },
+  {
+   "name": "Physical modeling & simulation",
+   "color": "blue",
+   "hollow": false,
+   "people": [
+    [
+     "arieh-warshel"
+    ],
+    [
+     "arieh-warshel"
+    ],
+    [
+     "arieh-warshel",
+     "paul-newton"
+    ],
+    [
+     "arieh-warshel",
+     "paul-newton"
+    ],
+    [
+     "arieh-warshel",
+     "paul-newton",
+     "aiichiro-nakano"
+    ],
+    [
+     "arieh-warshel",
+     "paul-newton",
+     "aiichiro-nakano",
+     "eva-kanso"
+    ],
+    [
+     "arieh-warshel",
+     "paul-newton",
+     "aiichiro-nakano",
+     "eva-kanso",
+     "christoph-haselwandter",
+     "rosa-di-felice"
+    ],
+    [
+     "arieh-warshel",
+     "aiichiro-nakano",
+     "eva-kanso",
+     "christoph-haselwandter",
+     "rosa-di-felice"
+    ],
+    [
+     "arieh-warshel",
+     "aiichiro-nakano",
+     "eva-kanso",
+     "christoph-haselwandter",
+     "rosa-di-felice",
+     "krishna-garikipati"
+    ]
+   ]
+  },
+  {
+   "name": "Cells, development & imaging",
+   "color": "yellow",
+   "hollow": false,
+   "people": [
+    [],
+    [],
+    [],
+    [],
+    [
+     "don-b-arnold"
+    ],
+    [
+     "simon-tavare",
+     "don-b-arnold"
+    ],
+    [
+     "simon-tavare",
+     "don-b-arnold",
+     "steve-kay",
+     "andrew-mcmahon",
+     "scott-fraser"
+    ],
+    [
+     "don-b-arnold",
+     "steve-kay",
+     "andrew-mcmahon",
+     "scott-fraser",
+     "liang-chen"
+    ],
+    [
+     "don-b-arnold",
+     "steve-kay",
+     "andrew-mcmahon",
+     "scott-fraser",
+     "peter-yingxiao-wang"
+    ]
+   ]
+  },
+  {
+   "name": "Brain imaging & brain health",
+   "color": "aqua",
+   "hollow": false,
+   "people": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     "arthur-toga",
+     "paul-thompson",
+     "andrei-irimia"
+    ],
+    [
+     "arthur-toga",
+     "paul-thompson",
+     "andrei-irimia"
+    ],
+    [
+     "don-b-arnold",
+     "arthur-toga",
+     "paul-thompson",
+     "andrei-irimia",
+     "chang-shu"
+    ]
+   ]
+  },
+  {
+   "name": "Gene regulation & genome structure",
+   "color": "magenta",
+   "hollow": false,
+   "people": [
+    [],
+    [
+     "michael-waterman"
+    ],
+    [],
+    [
+     "michael-waterman"
+    ],
+    [],
+    [],
+    [
+     "simon-tavare",
+     "remo-rohs",
+     "andrew-smith"
+    ],
+    [
+     "remo-rohs",
+     "rosa-di-felice"
+    ],
+    [
+     "remo-rohs",
+     "geoffrey-fudenberg",
+     "tsu-pei-chiu",
+     "judith-kribelbauer"
+    ]
+   ]
+  },
+  {
+   "name": "Ocean & microbial ecology",
+   "color": "orange",
+   "hollow": false,
+   "people": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     "fengzhu-sun",
+     "naomi-levine"
+    ],
+    [
+     "fengzhu-sun",
+     "naomi-levine"
+    ],
+    [
+     "fengzhu-sun",
+     "eva-kanso",
+     "naomi-levine",
+     "julia-schwartzman"
+    ]
+   ]
+  },
+  {
+   "name": "Machine learning & optimization",
+   "color": "red",
+   "hollow": false,
+   "people": [
+    [
+     "michael-waterman"
+    ],
+    [],
+    [
+     "simon-tavare"
+    ],
+    [],
+    [],
+    [
+     "yan-liu"
+    ],
+    [
+     "yan-liu"
+    ],
+    [
+     "yan-liu",
+     "meisam-razaviyayn"
+    ],
+    [
+     "yan-liu",
+     "meisam-razaviyayn",
+     "krishna-garikipati",
+     "ruishan-liu"
+    ]
+   ]
+  },
+  {
+   "name": "Protein structure & drug design",
+   "color": "magenta",
+   "hollow": true,
+   "people": [
+    [],
+    [],
+    [
+     "arieh-warshel"
+    ],
+    [],
+    [],
+    [],
+    [
+     "steve-kay",
+     "vsevolod-katritch"
+    ],
+    [
+     "arieh-warshel",
+     "paul-thomas",
+     "vsevolod-katritch"
+    ],
+    [
+     "arieh-warshel",
+     "vsevolod-katritch",
+     "helen-berman"
+    ]
+   ]
+  }
+ ]
+}

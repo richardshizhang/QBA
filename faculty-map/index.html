@@ -666,7 +666,7 @@ dialog form { text-align: right; margin-top: 12px; }
   <span class="vsep" aria-hidden="true"></span>
   <div class="brand">
     <h1>Who works on what in QCB</h1>
-    <p title="USC Quantitative and Computational Biology faculty, placed by what their papers are about. Made by students in QBA, not by USC, from OpenAlex papers as of fall 2026.">QCB faculty by what their papers are about · by students in QBA, not by USC · OpenAlex, fall 2026 · <a href="directory/">Text version</a></p>
+    <p title="USC Quantitative and Computational Biology faculty, placed by what their papers are about. Made by students in QBA, not by USC, from OpenAlex papers as of fall 2026.">QCB faculty by what their papers are about · by students in QBA, not by USC · OpenAlex, fall 2026 · <a href="history.html">History</a> · <a href="directory/">Text version</a></p>
   </div>
   <div class="toolbar" id="toolbar">
     <fieldset class="seg" id="lens-seg">
@@ -761,7 +761,7 @@ dialog form { text-align: right; margin-top: 12px; }
       <p class="key"><span class="pick"></span>The red ring is your pick. <span class="dbl"></span>A dark line joins it to people they've published with.</p>
       <p class="key" id="saved-key" hidden>★ marks faculty you've saved.</p>
       <p class="key sizes"><svg viewBox="0 0 76 34" width="76" height="34" aria-hidden="true"><circle cx="7" cy="17" r="5.4"/><circle cx="26" cy="17" r="10.7"/><circle cx="59" cy="17" r="15.2"/></svg><span>Bigger marks are bigger labs: about 5, 20 and 40 people. Many sizes are rough estimates, and labs we couldn't size get a typical mark.</span></p>
-      <p class="foot">Unofficial, made by QBA, USC's Quantitative Biology Association. Papers from <a href="https://openalex.org">OpenAlex</a>, roster and photos from the <a href="https://www.qcb-dornsife.usc.edu/faculty">QCB website</a> and department websites, as of fall 2026. A <a href="directory/">plain-text faculty directory</a> has the same facts for reading or for pasting into ChatGPT or Claude, and <a href="llms.txt">llms.txt</a> describes the data for AI agents.</p>
+      <p class="foot">Unofficial, made by QBA, USC's Quantitative Biology Association. Papers from <a href="https://openalex.org">OpenAlex</a>, roster and photos from the <a href="https://www.qcb-dornsife.usc.edu/faculty">QCB website</a> and department websites, as of fall 2026. <a href="history.html">How QCB grew</a> traces who joined since 1982, who left and how the research spread. A <a href="directory/">plain-text faculty directory</a> has the same facts for reading or for pasting into ChatGPT or Claude, and <a href="llms.txt">llms.txt</a> describes the data for AI agents.</p>
     </section>
   </aside>
   <section class="drawer" id="more" aria-labelledby="more-title">
@@ -1795,6 +1795,7 @@ function introPanel() {
       ? "Each mark is a faculty member. People who sit close together use similar quantitative and computational methods, whatever they study."
       : "Each mark is a faculty member. People who sit close together publish on similar things, whatever department they're in."),
     el("p", { class: "sub" }, `${WORLD.n} faculty · ${WORLD.papers.toLocaleString("en-US")} papers · ${WORLD.edges} collaborations`),
+    el("p", { class: "sub" }, el("a", { href: "history.html" }, "How QCB grew since 1982")),
     returning && saved.size
       ? el("p", { class: "welcome" }, `Welcome back. You've saved ${plural(saved.size, "faculty member").replace("faculty members", "faculty")}. `,
         el("button", { type: "button", class: "link", onclick: () => select({ kind: "saved" }, true) }, "Open your list"))

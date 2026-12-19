@@ -40,6 +40,7 @@ Emeriti are included. The adjunct member (UCLA) is left out.
 | Path | What it is |
 | --- | --- |
 | `index.html` | The whole page: layout, drawing and interaction. |
+| `history.html` | Generated page: how QCB grew, with a sourced timeline, faculty per research area over time, when each person joined and who left. Don't edit by hand. |
 | `map-data.js` | Generated data (`window.QCB_MAP`): the QCB faculty, arranged by field and by technique. Don't edit by hand. |
 | `map-data-extended.js` | Generated data (`window.QCB_MAP_EXTENDED`), about 930 KB: everyone else on the expanded map, loaded when someone turns on "Expand into related fields". |
 | `match-data.js` | Generated table for matching typed text (`window.QCB_MATCH`), about 3 MB, or 1.4 MB as sent. The page loads it only when someone clicks into the text box. |
@@ -51,6 +52,8 @@ Emeriti are included. The adjunct member (UCLA) is left out.
 | `directory/` | Generated plain HTML: `index.html` has every QCB faculty member in full and one line for each person in a related field, and `<id>.html` has one person each. It's what a chat assistant reads, since the map needs JavaScript. |
 | `llms.txt` | Generated guide for AI agents: what the map is, its caveats, and where the data is. |
 | `mcp/` | The MCP server (`server.py`), how to add it (`README.md`), and `parity.py`, which checks its matcher against rankings captured from the page in `parity-cases.json`. |
+| `scripts/build_history.py` | Builds `history.html` from `data/history.json`, `data/history-topics.json` and `scripts/history-template.html`. With `--topics`, recounts the research areas from `data/papers/` first. |
+| `data/history.json` | The hand-checked history facts, each with its source links and a mark: confirmed, self-reported, estimated or unknown. Edit this to change a date. `data/history-review.md` has the research behind it. |
 | `scripts/stamp_page.py` | Puts a version of the data files on `index.html`'s data URLs, so a browser can't pair the page with an old cached copy. Both build scripts run it. |
 | `scripts/fetch_keywords.py` | Downloads OpenAlex's 30,000 most used keywords into `data/raw/openalex-keywords.json`, for `build_match_data.py`. |
 | `scripts/build_layouts_3d.py` | Works out a 3D twin of every flat layout into `data/layouts-3d.json`, with the same method and settings. |
@@ -131,6 +134,8 @@ Then run `analysis.ipynb` to export `data/layout.json`, and build the page's dat
 python3 scripts/build_map_data.py
 .venv/bin/python scripts/build_match_data.py
 ```
+
+The history page is separate. Run `python3 scripts/build_history.py` after editing `data/history.json`, and with `--topics` after new papers, new faculty or a change to the clusters. It stops if someone on the roster has no entry.
 
 If you change the number of clusters, `build_map_data.py` lists any groups that still need an entry in `data/cluster-names.json`.
 

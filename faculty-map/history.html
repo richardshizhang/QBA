@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- history.html is generated: edit scripts/history-template.html or data/history.json, then run scripts/build_history.py -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<script>
+// Here in the head so a saved theme never flashes the wrong one. The map and this page share the choice.
+try {
+  const theme = localStorage.getItem("qcb-map-theme");
+  if (theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelector('meta[name="color-scheme"]').content = theme;
+  }
+} catch { /* the page follows the system */ }
+</script>
+<title>How QCB grew · QCB Research Map</title>
+<meta name="description" content="A sourced history of computational biology at USC, from Michael Waterman's arrival in 1982 to today's department: who joined, who left and how the research spread. Unofficial, made by QBA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cstyle%3E.r%7Bstroke%3A%23990000%7D%40media(prefers-color-scheme%3Adark)%7B.r%7Bstroke%3A%23E8565A%7D%7D%3C%2Fstyle%3E%3Cpath%20class%3D%22r%22%20d%3D%22M75.7%2053.76L67.99%2077.51H28.01L15.66%2039.49L48%2016L68.2%2030.67M67.99%2077.51L86.9%2092.3%22%20fill%3D%22none%22%20stroke-width%3D%2213%22%2F%3E%3Ccircle%20cx%3D%2280.34%22%20cy%3D%2239.49%22%20r%3D%229%22%20fill%3D%22%23FFCC00%22%2F%3E%3C%2Fsvg%3E">
+<!-- Cookie-free visit counts: https://richardshizhang.goatcounter.com -->
+<script data-goatcounter="https://richardshizhang.goatcounter.com/count" async fetchpriority="low" src="https://gc.zgo.at/count.js"></script>
+<style>
+:root {
+  /* The map's "Ribose" look and cluster colors, kept in step with index.html */
+  --bg: #f6f6f7; --surface: #ffffff; --sunk: #f0f0f2; --ink: #18181b; --muted: #5f5f67; --line: #e4e4e7; --edge: #d4d4d8; --wire: #c4c4cb;
+  --you: #990000; --you-tint: #f9e6e6; --focus: #18181b; --shadow-float: 0 4px 16px rgb(24 24 27 / .08);
+  --s-blue: #3b6db3; --s-orange: #b5468f; --s-aqua: #23857a; --s-yellow: #4f7f33;
+  --s-magenta: #85488a; --s-green: #66778a; --s-violet: #6e56b0; --s-red: #44489c;
+  --font-ui: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111113; --surface: #1a1a1d; --sunk: #232327; --ink: #ededef; --muted: #a1a1aa; --line: #2e2e33; --edge: #3f3f46; --wire: #4a4a52;
+    --you: #e8565a; --you-tint: #3a1d1f; --focus: #ededef; --shadow-float: 0 4px 16px rgb(0 0 0 / .4);
+    --s-blue: #6f9be0; --s-orange: #d26aae; --s-aqua: #3fb0a2; --s-yellow: #8db45c;
+    --s-magenta: #b877c4; --s-green: #98a6b6; --s-violet: #9a84dc; --s-red: #8a8ee0;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #111113; --surface: #1a1a1d; --sunk: #232327; --ink: #ededef; --muted: #a1a1aa; --line: #2e2e33; --edge: #3f3f46; --wire: #4a4a52;
+  --you: #e8565a; --you-tint: #3a1d1f; --focus: #ededef; --shadow-float: 0 4px 16px rgb(0 0 0 / .4);
+  --s-blue: #6f9be0; --s-orange: #d26aae; --s-aqua: #3fb0a2; --s-yellow: #8db45c;
+  --s-magenta: #b877c4; --s-green: #98a6b6; --s-violet: #9a84dc; --s-red: #8a8ee0;
+  color-scheme: dark;
+}
+.h-blue { --hue: var(--s-blue); } .h-orange { --hue: var(--s-orange); } .h-aqua { --hue: var(--s-aqua); }
+.h-yellow { --hue: var(--s-yellow); } .h-magenta { --hue: var(--s-magenta); } .h-green { --hue: var(--s-green); }
+.h-violet { --hue: var(--s-violet); } .h-red { --hue: var(--s-red); }
+
+*, ::before, ::after { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 var(--font-ui); font-variant-numeric: tabular-nums; }
+h1, h2, h3, p, ul, ol { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+a { color: inherit; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); text-underline-offset: 3px; }
+a:hover { text-decoration-color: currentColor; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 4px; }
+::selection { background: var(--you-tint); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: 8px; top: -48px; z-index: 5; background: var(--surface); padding: 8px 12px; border-radius: 8px; }
+.skip:focus { top: 8px; }
+
+/* Top bar, as on the map */
+.banner {
+  display: flex; align-items: center; gap: 16px; height: 56px; padding: 0 max(16px, env(safe-area-inset-right, 0px)) 0 max(20px, env(safe-area-inset-left, 0px));
+  background: var(--surface); border-bottom: 1px solid var(--line); font-size: 14px; white-space: nowrap;
+}
+.banner a { text-decoration: none; }
+.home { display: flex; align-items: center; min-height: 44px; color: var(--you); font-weight: 700; font-size: 20px; letter-spacing: -0.03em; }
+.banner nav { display: flex; gap: 4px; align-self: stretch; }
+.banner nav a { display: flex; align-items: center; padding: 0 8px; margin-bottom: -1px; border-bottom: 2px solid transparent; color: var(--muted); font-weight: 500; }
+.banner nav a:hover { color: var(--ink); }
+.banner nav a[aria-current] { border-bottom-color: var(--you); color: var(--ink); font-weight: 600; }
+.ib { display: inline-flex; align-items: center; justify-content: center; min-width: 40px; height: 40px; margin-left: auto; border-radius: 9px; cursor: pointer; }
+.ib:hover { background: var(--sunk); }
+.ib svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.ib:has(input:focus-visible) { outline: 2px solid var(--focus); outline-offset: 2px; }
+.ib .sun, .ib:has(input:checked) .moon { display: none; }
+.ib:has(input:checked) .sun { display: block; }
+
+main { max-width: 1000px; margin: 0 auto; padding: 28px 24px 72px; }
+.back { display: inline-flex; align-items: center; min-height: 32px; color: var(--muted); font-size: 14px; }
+h1 { margin-top: 10px; font-size: clamp(30px, 5vw, 42px); line-height: 1.1; font-weight: 650; letter-spacing: -0.025em; }
+.lede { max-width: 62ch; margin-top: 14px; font-size: 18px; line-height: 1.5; }
+.jump { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 14px; font-size: 14.5px; }
+.jump a { display: inline-flex; align-items: center; min-height: 32px; }
+section { margin-top: 64px; scroll-margin-top: 20px; }
+section:focus { outline: none; }
+h2 { font-size: 25px; line-height: 1.2; font-weight: 650; letter-spacing: -0.018em; text-wrap: balance; }
+h2 + p { margin-top: 10px; }
+.text { max-width: 68ch; }
+.text + .text { margin-top: 12px; }
+.quiet { color: var(--muted); font-size: 14.5px; }
+
+/* Research-area dots, the same colors as the map's */
+.dot { display: inline-block; flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--hue); }
+.dot.hollow { background: none; border: 2.5px solid var(--hue); }
+.key { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 14px; color: var(--muted); font-size: 13.5px; }
+.key li { display: inline-flex; align-items: center; gap: 7px; }
+
+/* Timeline: years on the left, a line down the middle */
+.line { margin-top: 26px; }
+.line > li { position: relative; display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 0 44px; padding-bottom: 20px; }
+.line > li::before { content: ""; position: absolute; left: 73px; top: 0; bottom: 0; width: 2px; background: var(--line); }
+.line > li:first-child::before { top: 12px; }
+.line > li:last-child::before { bottom: auto; height: 12px; }
+.when { color: var(--muted); font-size: 15px; line-height: 24px; text-align: right; }
+.big .when, .before .when { color: var(--ink); font-weight: 650; }
+.when::after { content: ""; position: absolute; left: 70px; top: 8px; width: 8px; height: 8px; border-radius: 50%; background: var(--wire); box-shadow: 0 0 0 4px var(--bg); }
+.big .when::after, .before .when::after { left: 67px; top: 5px; width: 14px; height: 14px; background: var(--ink); }
+.before .when::after { background: var(--bg); border: 3px solid var(--ink); }
+.big, .before { padding-top: 4px; }
+.line > :is(.big, .before) { padding-bottom: 26px; }
+.line h3 { font-size: 18px; line-height: 24px; font-weight: 650; letter-spacing: -0.01em; }
+.line h3 + p { max-width: 64ch; margin-top: 3px; }
+.src { margin-top: 4px; color: var(--muted); font-size: 13.5px; }
+.joined { display: flex; flex-wrap: wrap; gap: 2px 18px; }
+.line p + .joined { margin-top: 10px; }
+.joined li { display: inline-flex; align-items: center; gap: 7px; min-height: 24px; }
+.joined a { text-decoration-color: transparent; }
+.joined a:hover { text-decoration-color: currentColor; }
+.mark { color: var(--muted); font-size: 12.5px; }
+.gap .when::after { display: none; }
+.line > .gap::before { top: 0; bottom: 20px; background: var(--bg); }
+.gap p { max-width: 64ch; color: var(--muted); font-size: 14.5px; }
+
+/* Topic chart: one row per research area, one circle per period, sized by how many people */
+.wrap { container-type: inline-size; margin-top: 20px; }
+table { width: 100%; border-collapse: collapse; }
+caption { text-align: left; }
+#chart { font-size: 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; border-collapse: separate; border-spacing: 0; }
+#chart th, #chart td { padding: 0; text-align: center; font-weight: 400; }
+#chart thead th { padding: 14px 0 6px; color: var(--muted); font-size: 12.5px; }
+#chart tbody th, #chart tfoot th { width: 25%; padding: 0 8px 0 18px; text-align: left; line-height: 1.3; }
+#chart tbody :is(th, td) { border-top: 1px solid var(--line); }
+#chart tfoot :is(th, td) { height: 42px; border-top: 1px solid var(--edge); color: var(--muted); font-size: 13px; }
+#chart .short { display: none; }
+#chart button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; width: 100%; height: 58px; padding: 0; background: none; border: 0; border-radius: 8px; }
+#chart button:hover { background: var(--sunk); }
+#chart button:focus-visible { outline-offset: -2px; }
+#chart button[aria-pressed="true"] { background: var(--sunk); box-shadow: inset 0 0 0 2px var(--ink); }
+.ball { display: grid; place-items: center; height: 32px; }
+.ball::before { content: ""; width: calc(32px * var(--s)); height: calc(32px * var(--s)); border-radius: 50%; background: var(--hue); }
+.hollow .ball::before { background: none; border: 3px solid var(--hue); }
+.n { font-size: 12.5px; line-height: 14px; }
+.none { color: var(--muted); font-size: 12.5px; }
+/* Stays on screen while the chart is, so a circle near the top still shows its names */
+#who {
+  position: sticky; bottom: 12px; z-index: 2; margin: 12px 0; padding: 11px 16px; background: var(--surface); border: 1px solid var(--edge);
+  border-radius: 12px; box-shadow: var(--shadow-float); font-size: 15px; line-height: 1.45;
+}
+#who b { font-weight: 650; }
+
+/* Tables of dates */
+.facts { font-size: 14.5px; line-height: 1.45; }
+.facts :is(th, td) { padding: 9px 16px 9px 0; border-top: 1px solid var(--line); text-align: left; vertical-align: top; }
+.facts thead th { border-top: 0; color: var(--muted); font-size: 13px; font-weight: 500; }
+.facts tbody th { width: 25%; font-weight: 600; }
+.facts tbody th .dot { margin-right: 8px; }
+.facts .year { width: 13%; white-space: nowrap; }
+#people .facts td:last-child { width: 22%; }
+.facts .note { color: var(--muted); }
+.facts tbody tr { scroll-margin-top: 40px; }
+.facts tr:target { background: var(--you-tint); }
+.facts tr:target th { box-shadow: -10px 0 0 var(--you-tint), inset 3px 0 0 var(--you); padding-left: 12px; }
+.plain { margin-top: 10px; padding-left: 18px; list-style: disc; }
+.plain li { margin-top: 3px; }
+h2 ~ h3 { margin-top: 24px; font-size: 16.5px; font-weight: 650; }
+h3 + p.text { margin-top: 4px; }
+footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+
+@container (width < 700px) {
+  #chart :is(thead, tbody, tfoot) { display: block; }
+  #chart tr { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); }
+  #chart .corner { position: absolute; }
+  #chart thead { position: sticky; top: 0; z-index: 1; border-radius: 14px 14px 0 0; background: var(--surface); border-bottom: 1px solid var(--line); }
+  #chart thead th { padding: 10px 0 8px; }
+  #chart .full { display: none; }
+  #chart .short { display: inline; }
+  #chart :is(tbody, tfoot) th { grid-column: 1 / -1; width: auto; padding: 12px 12px 0; font-weight: 600; }
+  #chart tbody tr + tr th { border-top: 1px solid var(--line); }
+  #chart tbody th, #chart tbody td { border-top: 0; }
+  #chart td { display: grid; place-items: center; min-height: 54px; }
+  #chart td button { height: 54px; }
+  #chart tfoot :is(th, td) { height: auto; min-height: 0; border-top: 0; }
+  #chart tfoot tr { padding-bottom: 12px; border-top: 1px solid var(--edge); }
+  .ball { height: 30px; }
+  .facts, .facts tbody { display: block; }
+  .facts thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .facts tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; padding: 12px 0; border-top: 1px solid var(--line); }
+  .facts tbody :is(th, td) { width: auto !important; padding: 0; border: 0; }
+  .facts td:not(.year) { grid-column: 1 / -1; }
+  .facts .year { font-weight: 600; }
+  .facts [data-label]::before { content: attr(data-label) ": "; color: var(--muted); }
+  .facts tr:target { margin: 0 -10px; padding-inline: 10px; box-shadow: inset 3px 0 0 var(--you); }
+  .facts tr:target th { box-shadow: none; padding-left: 0; }
+}
+@media (max-width: 560px) {
+  body { font-size: 15.5px; }
+  main { padding: 18px 16px 56px; }
+  .lede { font-size: 17px; }
+  section { margin-top: 52px; }
+  .banner { gap: 10px; padding-left: 16px; }
+  .line > li { grid-template-columns: 38px minmax(0, 1fr); gap: 0 34px; }
+  .line > li::before { left: 54px; }
+  .when { font-size: 14px; }
+  .when::after { left: 51px; }
+  .big .when::after, .before .when::after { left: 48px; }
+  .joined { gap: 2px 14px; }
+  .joined a { display: inline-flex; align-items: center; min-height: 30px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  #chart button { transition: background .15s ease; }
+}
+@media (forced-colors: active) {
+  .dot, .ball::before, .when::after, .line > li::before { forced-color-adjust: none; }
+  #chart button[aria-pressed="true"] { outline: 2px solid Highlight; outline-offset: -2px; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#timeline">Skip to the timeline</a>
+<header class="banner">
+  <a class="home" href="https://richardshizhang.github.io/QBA/" aria-label="QBA home"><svg width="30" height="30" viewBox="0 0 100 100" aria-hidden="true"><path d="M76.32 51.85L67.99 77.51H28.01L15.66 39.49L48 16L69.82 31.85M67.99 77.51L86.9 92.3" fill="none" stroke="currentColor" stroke-width="9.5"/><circle cx="80.34" cy="39.49" r="6.5" fill="none" stroke="#ffcc00" stroke-width="5.5"/></svg><span aria-hidden="true">BA</span></a>
+  <nav aria-label="QBA tools">
+    <a href="https://richardshizhang.github.io/QBA/course-dependency-graph/">Courses</a>
+    <a href="./" aria-current="true">Research</a>
+  </nav>
+  <label class="ib" title="Dark mode"><input type="checkbox" id="dark" role="switch" class="sr"><span class="sr">Dark mode</span><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg></label>
+</header>
+<main>
+  <a class="back" href="./">← Back to the map</a>
+  <h1>How QCB grew</h1>
+  <p class="lede">USC's computational biology group dates to 1982, when Michael Waterman arrived. Today 48 faculty are listed with the Department of Quantitative and Computational Biology. This is who joined, who left and how the research spread.</p>
+  <nav class="jump" aria-label="On this page">
+    <a href="#timeline">Timeline</a>
+    <a href="#areas">Research areas</a>
+    <a href="#people">When each person joined</a>
+    <a href="#left">People who left</a>
+    <a href="#how">How we know</a>
+  </nav>
+
+  <section id="timeline" tabindex="-1" aria-labelledby="timeline-h">
+    <h2 id="timeline-h">Timeline</h2>
+    <p class="text">The names are today's QCB faculty, under the year each joined the USC faculty. Many joined QCB later, or hold their main post in another department. Pick a name for its source.</p>
+    <ul class="key" aria-label="Dot colors, by research area on the map"><li><span class="dot h-green" aria-hidden="true"></span>Genomics &amp; statistical genetics</li><li><span class="dot h-violet" aria-hidden="true"></span>Cancer &amp; cell systems</li><li><span class="dot h-blue" aria-hidden="true"></span>Physical modeling &amp; simulation</li><li><span class="dot h-yellow" aria-hidden="true"></span>Cells, development &amp; imaging</li><li><span class="dot h-aqua" aria-hidden="true"></span>Brain imaging &amp; brain health</li><li><span class="dot h-magenta" aria-hidden="true"></span>Gene regulation &amp; genome structure</li><li><span class="dot h-orange" aria-hidden="true"></span>Ocean &amp; microbial ecology</li><li><span class="dot h-red" aria-hidden="true"></span>Machine learning &amp; optimization</li><li><span class="dot h-magenta hollow" aria-hidden="true"></span>Protein structure &amp; drug design</li></ul>
+    <ol class="line">
+<li class="small"><span class="when">1976</span><div><ul class="joined" aria-label="Joined the USC faculty in 1976"><li><span class="dot h-blue" aria-hidden="true"></span><a href="#arieh-warshel">Arieh Warshel</a></li></ul></div></li>
+<li class="before"><span class="when">1981</span><div><h3>The Smith–Waterman algorithm is published</h3><p>It finds the most similar stretches of two DNA or protein sequences. It wasn&#x27;t done at USC: the paper places Michael Waterman at Los Alamos and Temple Smith at Northern Michigan University.</p><p class="src"><a href="https://courses.cs.duke.edu/courses/fall20/compsci260/resources/AlignmentPapers/1981.smith.waterman.pdf">The 1981 paper, last page</a></p></div></li>
+<li class="big"><span class="when">1982</span><div><h3>Waterman comes to USC</h3><p>Waterman arrives from Los Alamos and Idaho State, and a computational biology group starts in the Department of Mathematics. The department describes its PhD training as one of the first in the world.</p><p class="src"><a href="https://www.qcb-dornsife.usc.edu/history">QCB history page</a> · <a href="https://dornsife.usc.edu/msw/">Waterman&#x27;s USC page</a></p><ul class="joined" aria-label="Joined the USC faculty in 1982"><li><span class="dot h-green" aria-hidden="true"></span><a href="#michael-waterman">Michael Waterman</a></li></ul></div></li>
+<li class="big"><span class="when">1988</span><div><h3>The Lander–Waterman paper</h3><p>Eric Lander and Waterman, now at USC, work out the statistics of mapping a genome from random pieces of DNA.</p><p class="src"><a href="https://doi.org/10.1016/0888-7543(88)90007-9">The 1988 paper</a></p></div></li>
+<li class="big"><span class="when">1989</span><div><h3>Simon Tavaré joins</h3><p>The group later calls Waterman and Tavaré its founding fathers.</p><p class="src"><a href="https://dornsife.usc.edu/profile/simon-tavare/">USC profile</a> · <a href="https://web.archive.org/web/20161126200417/https://dornsife.usc.edu/cbb/history/">Group history, archived 2016</a></p><ul class="joined" aria-label="Joined the USC faculty in 1989"><li><span class="dot h-green" aria-hidden="true"></span><a href="#simon-tavare">Simon Tavaré</a></li></ul></div></li>
+<li class="small"><span class="when">1993</span><div><ul class="joined" aria-label="Joined the USC faculty in 1993"><li><span class="dot h-blue" aria-hidden="true"></span><a href="#paul-newton">Paul Newton</a></li></ul></div></li>
+<li class="big"><span class="when">1997</span><div><h3>RECOMB begins</h3><p>Waterman, Sorin Istrail and Pavel Pevzner start this international conference on computational biology.</p><p class="src"><a href="https://dornsife.usc.edu/msw/">Waterman&#x27;s USC page</a></p></div></li>
+<li class="gap"><span class="when" aria-hidden="true"></span><div><p>We found no faculty list from before 2003. People who came and went in these years are probably missing.</p></div></li>
+<li class="small"><span class="when">1999</span><div><ul class="joined" aria-label="Joined the USC faculty in 1999"><li><span class="dot h-yellow" aria-hidden="true"></span><a href="#don-b-arnold">Don B. Arnold</a></li></ul></div></li>
+<li class="big"><span class="when">2000</span><div><h3>A move toward biology</h3><p>The group becomes Computational Biology and Bioinformatics and joins the molecular biologists in Biological Sciences. The department&#x27;s history says 2000; the group&#x27;s own 2014 page says 2003.</p><p class="src"><a href="https://www.qcb-dornsife.usc.edu/history">QCB history page</a> · <a href="https://web.archive.org/web/20141024084444/http://dornsife.usc.edu:80/cbb/about-cbb/">Group page, archived 2014</a></p><ul class="joined" aria-label="Joined the USC faculty in 2000"><li><span class="dot h-green" aria-hidden="true"></span><a href="#fengzhu-sun">Fengzhu Sun</a></li></ul></div></li>
+<li class="small"><span class="when">2002</span><div><ul class="joined" aria-label="Joined the USC faculty in 2002"><li><span class="dot h-blue" aria-hidden="true"></span><a href="#aiichiro-nakano">Aiichiro Nakano</a></li></ul></div></li>
+<li class="big"><span class="when">2003</span><div><h3>A PhD of its own, and a genomics center</h3><p>The PhD in Computational Biology and Bioinformatics starts in the fall. Students can still take an applied math or computer science PhD with a computational biology emphasis. NIH also funds a Center of Excellence in Genomic Science, later led by Tavaré.</p><p class="src"><a href="https://web.archive.org/web/20030922224420/http://www.cmb.usc.edu:80/compbiophd/index.html">PhD page, archived 2003</a> · <a href="https://www.genome.gov/27533945">NIH on the center</a></p></div></li>
+<li class="small"><span class="when">2005</span><div><ul class="joined" aria-label="Joined the USC faculty in 2005"><li><span class="dot h-blue" aria-hidden="true"></span><a href="#eva-kanso">Eva Kanso</a></li></ul></div></li>
+<li class="gap"><span class="when" aria-hidden="true"></span><div><p>We found no full faculty list between 2004 and 2015 either.</p></div></li>
+<li class="small"><span class="when">2008</span><div><ul class="joined" aria-label="Joined the USC faculty in 2008"><li><span class="dot h-green" aria-hidden="true"></span><a href="#liang-chen">Liang Chen</a> <span class="mark">estimated</span></li><li><span class="dot h-green" aria-hidden="true"></span><a href="#andrew-smith">Andrew Smith</a> <span class="mark">estimated</span></li></ul></div></li>
+<li class="small"><span class="when">2010</span><div><ul class="joined" aria-label="Joined the USC faculty in 2010"><li><span class="dot h-red" aria-hidden="true"></span><a href="#yan-liu">Yan Liu</a></li><li><span class="dot h-magenta" aria-hidden="true"></span><a href="#remo-rohs">Remo Rohs</a></li><li><span class="dot h-green" aria-hidden="true"></span><a href="#paul-thomas">Paul Thomas</a> <span class="mark">self-reported</span></li></ul></div></li>
+<li class="small"><span class="when">2012</span><div><ul class="joined" aria-label="Joined the USC faculty in 2012"><li><span class="dot h-yellow" aria-hidden="true"></span><a href="#scott-fraser">Scott Fraser</a></li><li><span class="dot h-blue" aria-hidden="true"></span><a href="#christoph-haselwandter">Christoph Haselwandter</a></li><li><span class="dot h-yellow" aria-hidden="true"></span><a href="#steve-kay">Steve Kay</a></li><li><span class="dot h-yellow" aria-hidden="true"></span><a href="#andrew-mcmahon">Andrew McMahon</a></li></ul></div></li>
+<li class="small"><span class="when">2013</span><div><ul class="joined" aria-label="Joined the USC faculty in 2013"><li><span class="dot h-blue" aria-hidden="true"></span><a href="#rosa-di-felice">Rosa Di Felice</a></li><li><span class="dot h-violet" aria-hidden="true"></span><a href="#stacey-finley">Stacey Finley</a></li><li><span class="dot h-orange" aria-hidden="true"></span><a href="#naomi-levine">Naomi Levine</a></li><li><span class="dot h-aqua" aria-hidden="true"></span><a href="#paul-thompson">Paul Thompson</a></li><li><span class="dot h-aqua" aria-hidden="true"></span><a href="#arthur-toga">Arthur Toga</a></li><li><span class="dot h-aqua" aria-hidden="true"></span><a href="#andrei-irimia">Andrei Irimia</a> <span class="mark">self-reported</span></li></ul></div></li>
+<li class="small"><span class="when">2015</span><div><ul class="joined" aria-label="Joined the USC faculty in 2015"><li><span class="dot h-magenta hollow" aria-hidden="true"></span><a href="#vsevolod-katritch">Vsevolod &quot;Seva&quot; Katritch</a></li></ul></div></li>
+<li class="small"><span class="when">2016</span><div><ul class="joined" aria-label="Joined the USC faculty in 2016"><li><span class="dot h-red" aria-hidden="true"></span><a href="#meisam-razaviyayn">Meisam Razaviyayn</a></li></ul></div></li>
+<li class="big"><span class="when">2017</span><div><h3>The QBIO major starts</h3><p>USC launches its undergraduate major in Quantitative Biology.</p><p class="src"><a href="https://www.qcb-dornsife.usc.edu/history">QCB history page</a></p><ul class="joined" aria-label="Joined the USC faculty in 2017"><li><span class="dot h-green" aria-hidden="true"></span><a href="#mark-chaisson">Mark Chaisson</a></li><li><span class="dot h-green" aria-hidden="true"></span><a href="#charleston-chiang">Charleston Chiang</a> <span class="mark">self-reported</span></li><li><span class="dot h-violet" aria-hidden="true"></span><a href="#bodour-salhia">Bodour Salhia</a> <span class="mark">estimated</span></li></ul></div></li>
+<li class="big"><span class="when">2018</span><div><h3>The name becomes QCB</h3><p>The group becomes the Quantitative and Computational Biology section of Biological Sciences, headed by Remo Rohs.</p><p class="src"><a href="https://www.qcb-dornsife.usc.edu/history">QCB history page</a> · <a href="https://dornsife.usc.edu/profile/remo-rohs/">Rohs&#x27;s USC profile</a></p><ul class="joined" aria-label="Joined the USC faculty in 2018"><li><span class="dot h-violet" aria-hidden="true"></span><a href="#jerry-s-h-lee">Jerry S.H. Lee</a> <span class="mark">self-reported</span></li></ul></div></li>
+<li class="small"><span class="when">2019</span><div><ul class="joined" aria-label="Joined the USC faculty in 2019"><li><span class="dot h-violet" aria-hidden="true"></span><a href="#adam-maclean">Adam MacLean</a></li><li><span class="dot h-green" aria-hidden="true"></span><a href="#nicholas-mancuso">Nicholas Mancuso</a> <span class="mark">self-reported</span></li></ul></div></li>
+<li class="small"><span class="when">2020</span><div><ul class="joined" aria-label="Joined the USC faculty in 2020"><li><span class="dot h-green" aria-hidden="true"></span><a href="#michael-edge">Michael &quot;Doc&quot; Edge</a></li><li><span class="dot h-green" aria-hidden="true"></span><a href="#steven-gazal">Steven Gazal</a> <span class="mark">self-reported</span></li></ul></div></li>
+<li class="big"><span class="when">2021</span><div><h3>QCB becomes a department</h3><p>Rohs is the founding chair.</p><p class="src"><a href="https://www.qcb-dornsife.usc.edu/history">QCB history page</a> · <a href="https://dornsife.usc.edu/profile/remo-rohs/">Rohs&#x27;s USC profile</a></p><ul class="joined" aria-label="Joined the USC faculty in 2021"><li><span class="dot h-magenta" aria-hidden="true"></span><a href="#geoffrey-fudenberg">Geoffrey Fudenberg</a></li></ul></div></li>
+<li class="small"><span class="when">2022</span><div><ul class="joined" aria-label="Joined the USC faculty in 2022"><li><span class="dot h-green" aria-hidden="true"></span><a href="#jazlyn-mooney">Jazlyn Mooney</a></li></ul></div></li>
+<li class="small"><span class="when">2023</span><div><ul class="joined" aria-label="Joined the USC faculty in 2023"><li><span class="dot h-magenta hollow" aria-hidden="true"></span><a href="#helen-berman">Helen Berman</a></li><li><span class="dot h-green" aria-hidden="true"></span><a href="#arun-durvasula">Arun Durvasula</a></li><li><span class="dot h-blue" aria-hidden="true"></span><a href="#peter-foster">Peter Foster</a></li><li><span class="dot h-orange" aria-hidden="true"></span><a href="#julia-schwartzman">Julia Schwartzman</a></li><li><span class="dot h-aqua" aria-hidden="true"></span><a href="#chang-shu">Chang (April) Shu</a></li><li><span class="dot h-yellow" aria-hidden="true"></span><a href="#peter-yingxiao-wang">Peter Yingxiao Wang</a></li></ul></div></li>
+<li class="small"><span class="when">2024</span><div><ul class="joined" aria-label="Joined the USC faculty in 2024"><li><span class="dot h-magenta" aria-hidden="true"></span><a href="#tsu-pei-chiu">Tsu-Pei Chiu</a></li><li><span class="dot h-blue" aria-hidden="true"></span><a href="#krishna-garikipati">Krishna Garikipati</a></li><li><span class="dot h-red" aria-hidden="true"></span><a href="#ruishan-liu">Ruishan Liu</a></li><li><span class="dot h-green" aria-hidden="true"></span><a href="#sheng-li">Sheng Li</a> <span class="mark">self-reported</span></li></ul></div></li>
+<li class="small"><span class="when">2025</span><div><ul class="joined" aria-label="Joined the USC faculty in 2025"><li><span class="dot h-magenta" aria-hidden="true"></span><a href="#judith-kribelbauer">Judith Kribelbauer</a> <span class="mark">self-reported</span></li></ul></div></li>
+<li class="small"><span class="when">?</span><div><p>We couldn't find when Peter Calabrese and Rory Spence joined the faculty.</p></div></li>
+    </ol>
+  </section>
+
+  <section id="areas" tabindex="-1" aria-labelledby="areas-h">
+    <h2 id="areas-h">From three or four research areas to nine</h2>
+    <p class="text">Up to 2011, today's faculty worked in three or four of the map's nine research areas at a time. Since 2012 they've covered all nine, as the number publishing from USC grew from 2 in 1982–86 to 46 in 2022–26.</p>
+    <p class="text quiet">This counts only people on today's faculty list. Colleagues who left aren't in it, so the early years look emptier than they were.</p>
+    <div class="wrap">
+      <table id="chart" role="grid" aria-describedby="chart-d">
+        <caption class="sr">Number of today's faculty working in each research area, in five-year periods</caption>
+        <thead role="rowgroup"><tr role="row"><th role="columnheader" class="corner"><span class="sr">Research area</span></th><th role="columnheader" scope="col" aria-label="1982–86"><span class="full">1982–86</span><span class="short">’82</span></th><th role="columnheader" scope="col" aria-label="1987–91"><span class="full">1987–91</span><span class="short">’87</span></th><th role="columnheader" scope="col" aria-label="1992–96"><span class="full">1992–96</span><span class="short">’92</span></th><th role="columnheader" scope="col" aria-label="1997–01"><span class="full">1997–01</span><span class="short">’97</span></th><th role="columnheader" scope="col" aria-label="2002–06"><span class="full">2002–06</span><span class="short">’02</span></th><th role="columnheader" scope="col" aria-label="2007–11"><span class="full">2007–11</span><span class="short">’07</span></th><th role="columnheader" scope="col" aria-label="2012–16"><span class="full">2012–16</span><span class="short">’12</span></th><th role="columnheader" scope="col" aria-label="2017–21"><span class="full">2017–21</span><span class="short">’17</span></th><th role="columnheader" scope="col" aria-label="2022–26"><span class="full">2022–26</span><span class="short">’22</span></th></tr></thead><tbody role="rowgroup"><tr role="row" class="h-green"><th role="rowheader" scope="row">Genomics &amp; statistical genetics</th><td role="gridcell"><button type="button" data-r="0" data-k="0" aria-pressed="false" aria-label="1 in Genomics &amp; statistical genetics, 1982–86"><span class="ball" style="--s:0.277"></span><span class="n">1</span></button></td><td role="gridcell"><button type="button" data-r="0" data-k="1" aria-pressed="false" aria-label="1 in Genomics &amp; statistical genetics, 1987–91"><span class="ball" style="--s:0.277"></span><span class="n">1</span></button></td><td role="gridcell"><button type="button" data-r="0" data-k="2" aria-pressed="false" aria-label="2 in Genomics &amp; statistical genetics, 1992–96"><span class="ball" style="--s:0.392"></span><span class="n">2</span></button></td><td role="gridcell"><button type="button" data-r="0" data-k="3" aria-pressed="false" aria-label="3 in Genomics &amp; statistical genetics, 1997–01"><span class="ball" style="--s:0.480"></span><span class="n">3</span></button></td><td role="gridcell"><button type="button" data-r="0" data-k="4" aria-pressed="false" aria-label="4 in Genomics &amp; statistical genetics, 2002–06"><span class="ball" style="--s:0.555"></span><span class="n">4</span></button></td><td role="gridcell"><button type="button" data-r="0" data-k="5" aria-pressed="false" aria-label="7 in Genomics &amp; statistical genetics, 2007–11"><span class="ball" style="--s:0.734"></span><span class="n">7</span></button></td><td role="gridcell"><button type="button" data-r="0" data-k="6" aria-pressed="false" aria-label="5 in Genomics &amp; statistical genetics, 2012–16"><span class="ball" style="--s:0.620"></span><span class="n">5</span></button></td><td role="gridcell"><button type="button" data-r="0" data-k="7" aria-pressed="false" aria-label="10 in Genomics &amp; statistical genetics, 2017–21"><span class="ball" style="--s:0.877"></span><span class="n">10</span></button></td><td role="gridcell"><button type="button" data-r="0" data-k="8" aria-pressed="false" aria-label="13 in Genomics &amp; statistical genetics, 2022–26"><span class="ball" style="--s:1.000"></span><span class="n">13</span></button></td></tr><tr role="row" class="h-violet"><th role="rowheader" scope="row">Cancer &amp; cell systems</th><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><button type="button" data-r="1" data-k="4" aria-pressed="false" aria-label="1 in Cancer &amp; cell systems, 2002–06"><span class="ball" style="--s:0.277"></span><span class="n">1</span></button></td><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><button type="button" data-r="1" data-k="6" aria-pressed="false" aria-label="3 in Cancer &amp; cell systems, 2012–16"><span class="ball" style="--s:0.480"></span><span class="n">3</span></button></td><td role="gridcell"><button type="button" data-r="1" data-k="7" aria-pressed="false" aria-label="5 in Cancer &amp; cell systems, 2017–21"><span class="ball" style="--s:0.620"></span><span class="n">5</span></button></td><td role="gridcell"><button type="button" data-r="1" data-k="8" aria-pressed="false" aria-label="10 in Cancer &amp; cell systems, 2022–26"><span class="ball" style="--s:0.877"></span><span class="n">10</span></button></td></tr><tr role="row" class="h-blue"><th role="rowheader" scope="row">Physical modeling &amp; simulation</th><td role="gridcell"><button type="button" data-r="2" data-k="0" aria-pressed="false" aria-label="1 in Physical modeling &amp; simulation, 1982–86"><span class="ball" style="--s:0.277"></span><span class="n">1</span></button></td><td role="gridcell"><button type="button" data-r="2" data-k="1" aria-pressed="false" aria-label="1 in Physical modeling &amp; simulation, 1987–91"><span class="ball" style="--s:0.277"></span><span class="n">1</span></button></td><td role="gridcell"><button type="button" data-r="2" data-k="2" aria-pressed="false" aria-label="2 in Physical modeling &amp; simulation, 1992–96"><span class="ball" style="--s:0.392"></span><span class="n">2</span></button></td><td role="gridcell"><button type="button" data-r="2" data-k="3" aria-pressed="false" aria-label="2 in Physical modeling &amp; simulation, 1997–01"><span class="ball" style="--s:0.392"></span><span class="n">2</span></button></td><td role="gridcell"><button type="button" data-r="2" data-k="4" aria-pressed="false" aria-label="3 in Physical modeling &amp; simulation, 2002–06"><span class="ball" style="--s:0.480"></span><span class="n">3</span></button></td><td role="gridcell"><button type="button" data-r="2" data-k="5" aria-pressed="false" aria-label="4 in Physical modeling &amp; simulation, 2007–11"><span class="ball" style="--s:0.555"></span><span class="n">4</span></button></td><td role="gridcell"><button type="button" data-r="2" data-k="6" aria-pressed="false" aria-label="6 in Physical modeling &amp; simulation, 2012–16"><span class="ball" style="--s:0.679"></span><span class="n">6</span></button></td><td role="gridcell"><button type="button" data-r="2" data-k="7" aria-pressed="false" aria-label="5 in Physical modeling &amp; simulation, 2017–21"><span class="ball" style="--s:0.620"></span><span class="n">5</span></button></td><td role="gridcell"><button type="button" data-r="2" data-k="8" aria-pressed="false" aria-label="6 in Physical modeling &amp; simulation, 2022–26"><span class="ball" style="--s:0.679"></span><span class="n">6</span></button></td></tr><tr role="row" class="h-yellow"><th role="rowheader" scope="row">Cells, development &amp; imaging</th><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><button type="button" data-r="3" data-k="4" aria-pressed="false" aria-label="1 in Cells, development &amp; imaging, 2002–06"><span class="ball" style="--s:0.277"></span><span class="n">1</span></button></td><td role="gridcell"><button type="button" data-r="3" data-k="5" aria-pressed="false" aria-label="2 in Cells, development &amp; imaging, 2007–11"><span class="ball" style="--s:0.392"></span><span class="n">2</span></button></td><td role="gridcell"><button type="button" data-r="3" data-k="6" aria-pressed="false" aria-label="5 in Cells, development &amp; imaging, 2012–16"><span class="ball" style="--s:0.620"></span><span class="n">5</span></button></td><td role="gridcell"><button type="button" data-r="3" data-k="7" aria-pressed="false" aria-label="5 in Cells, development &amp; imaging, 2017–21"><span class="ball" style="--s:0.620"></span><span class="n">5</span></button></td><td role="gridcell"><button type="button" data-r="3" data-k="8" aria-pressed="false" aria-label="5 in Cells, development &amp; imaging, 2022–26"><span class="ball" style="--s:0.620"></span><span class="n">5</span></button></td></tr><tr role="row" class="h-aqua"><th role="rowheader" scope="row">Brain imaging &amp; brain health</th><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><button type="button" data-r="4" data-k="6" aria-pressed="false" aria-label="3 in Brain imaging &amp; brain health, 2012–16"><span class="ball" style="--s:0.480"></span><span class="n">3</span></button></td><td role="gridcell"><button type="button" data-r="4" data-k="7" aria-pressed="false" aria-label="3 in Brain imaging &amp; brain health, 2017–21"><span class="ball" style="--s:0.480"></span><span class="n">3</span></button></td><td role="gridcell"><button type="button" data-r="4" data-k="8" aria-pressed="false" aria-label="5 in Brain imaging &amp; brain health, 2022–26"><span class="ball" style="--s:0.620"></span><span class="n">5</span></button></td></tr><tr role="row" class="h-magenta"><th role="rowheader" scope="row">Gene regulation &amp; genome structure</th><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><button type="button" data-r="5" data-k="1" aria-pressed="false" aria-label="1 in Gene regulation &amp; genome structure, 1987–91"><span class="ball" style="--s:0.277"></span><span class="n">1</span></button></td><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><button type="button" data-r="5" data-k="3" aria-pressed="false" aria-label="1 in Gene regulation &amp; genome structure, 1997–01"><span class="ball" style="--s:0.277"></span><span class="n">1</span></button></td><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><button type="button" data-r="5" data-k="6" aria-pressed="false" aria-label="3 in Gene regulation &amp; genome structure, 2012–16"><span class="ball" style="--s:0.480"></span><span class="n">3</span></button></td><td role="gridcell"><button type="button" data-r="5" data-k="7" aria-pressed="false" aria-label="2 in Gene regulation &amp; genome structure, 2017–21"><span class="ball" style="--s:0.392"></span><span class="n">2</span></button></td><td role="gridcell"><button type="button" data-r="5" data-k="8" aria-pressed="false" aria-label="4 in Gene regulation &amp; genome structure, 2022–26"><span class="ball" style="--s:0.555"></span><span class="n">4</span></button></td></tr><tr role="row" class="h-orange"><th role="rowheader" scope="row">Ocean &amp; microbial ecology</th><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><button type="button" data-r="6" data-k="6" aria-pressed="false" aria-label="2 in Ocean &amp; microbial ecology, 2012–16"><span class="ball" style="--s:0.392"></span><span class="n">2</span></button></td><td role="gridcell"><button type="button" data-r="6" data-k="7" aria-pressed="false" aria-label="2 in Ocean &amp; microbial ecology, 2017–21"><span class="ball" style="--s:0.392"></span><span class="n">2</span></button></td><td role="gridcell"><button type="button" data-r="6" data-k="8" aria-pressed="false" aria-label="4 in Ocean &amp; microbial ecology, 2022–26"><span class="ball" style="--s:0.555"></span><span class="n">4</span></button></td></tr><tr role="row" class="h-red"><th role="rowheader" scope="row">Machine learning &amp; optimization</th><td role="gridcell"><button type="button" data-r="7" data-k="0" aria-pressed="false" aria-label="1 in Machine learning &amp; optimization, 1982–86"><span class="ball" style="--s:0.277"></span><span class="n">1</span></button></td><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><button type="button" data-r="7" data-k="2" aria-pressed="false" aria-label="1 in Machine learning &amp; optimization, 1992–96"><span class="ball" style="--s:0.277"></span><span class="n">1</span></button></td><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><button type="button" data-r="7" data-k="5" aria-pressed="false" aria-label="1 in Machine learning &amp; optimization, 2007–11"><span class="ball" style="--s:0.277"></span><span class="n">1</span></button></td><td role="gridcell"><button type="button" data-r="7" data-k="6" aria-pressed="false" aria-label="1 in Machine learning &amp; optimization, 2012–16"><span class="ball" style="--s:0.277"></span><span class="n">1</span></button></td><td role="gridcell"><button type="button" data-r="7" data-k="7" aria-pressed="false" aria-label="2 in Machine learning &amp; optimization, 2017–21"><span class="ball" style="--s:0.392"></span><span class="n">2</span></button></td><td role="gridcell"><button type="button" data-r="7" data-k="8" aria-pressed="false" aria-label="4 in Machine learning &amp; optimization, 2022–26"><span class="ball" style="--s:0.555"></span><span class="n">4</span></button></td></tr><tr role="row" class="h-magenta hollow"><th role="rowheader" scope="row">Protein structure &amp; drug design</th><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><button type="button" data-r="8" data-k="2" aria-pressed="false" aria-label="1 in Protein structure &amp; drug design, 1992–96"><span class="ball" style="--s:0.277"></span><span class="n">1</span></button></td><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><span class="none">0</span></td><td role="gridcell"><button type="button" data-r="8" data-k="6" aria-pressed="false" aria-label="2 in Protein structure &amp; drug design, 2012–16"><span class="ball" style="--s:0.392"></span><span class="n">2</span></button></td><td role="gridcell"><button type="button" data-r="8" data-k="7" aria-pressed="false" aria-label="3 in Protein structure &amp; drug design, 2017–21"><span class="ball" style="--s:0.480"></span><span class="n">3</span></button></td><td role="gridcell"><button type="button" data-r="8" data-k="8" aria-pressed="false" aria-label="3 in Protein structure &amp; drug design, 2022–26"><span class="ball" style="--s:0.480"></span><span class="n">3</span></button></td></tr></tbody><tfoot role="rowgroup"><tr role="row"><th role="rowheader" scope="row">Faculty with papers then</th><td role="gridcell">2</td><td role="gridcell">3</td><td role="gridcell">4</td><td role="gridcell">5</td><td role="gridcell">8</td><td role="gridcell">14</td><td role="gridcell">26</td><td role="gridcell">34</td><td role="gridcell">46</td></tr></tfoot>
+      </table>
+    </div>
+    <p id="who" role="status">Pick a circle to see who it counts.</p>
+    <p class="text quiet" id="chart-d">Someone counts in an area when at least three of their USC papers in those years, and a fifth of them, are closest to it. People can count in more than one area, and new arrivals with few papers may not count yet. Arrow keys move between circles.</p>
+  </section>
+
+  <section id="people" tabindex="-1" aria-labelledby="people-h">
+    <h2 id="people-h">When each person joined</h2>
+    <p class="text">Of 48 people, 35 have a year confirmed by a USC page, a news story, an employer or a CV. For 8 the only source is their own ORCID record, 3 are estimates, and 2 we couldn't find.</p>
+    <p class="text quiet">The years are for faculty posts, so time here as a student or postdoc is in the notes. The last column is about QCB or the groups before it. “On the 2015 list” means the person had joined by then, not that they joined that year.</p>
+    <div class="wrap">
+      <table class="facts" role="table">
+        <caption class="sr">When each of today's faculty joined the USC faculty and QCB, with sources</caption>
+        <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Name</th><th role="columnheader" scope="col">Joined faculty</th><th role="columnheader" scope="col">How we know</th><th role="columnheader" scope="col">With QCB</th></tr></thead>
+        <tbody role="rowgroup">
+<tr role="row" id="arieh-warshel"><th role="rowheader" scope="row"><span class="dot h-blue" aria-hidden="true"></span>Arieh Warshel</th><td role="cell" class="year">1976</td><td role="cell">Confirmed: <a href="https://dornsife.usc.edu/news/stories/a-nobel-victory/">USC news</a>. <span class="note">In chemistry, before the computational biology group existed.</span></td><td role="cell" data-label="With QCB">On the <a href="https://web.archive.org/web/20151228152406/http://dornsife.usc.edu/cbb/people/">2015 list</a></td></tr>
+<tr role="row" id="michael-waterman"><th role="rowheader" scope="row"><span class="dot h-green" aria-hidden="true"></span>Michael Waterman</th><td role="cell" class="year">1982</td><td role="cell">Confirmed: <a href="https://dornsife.usc.edu/msw/">USC page</a></td><td role="cell" data-label="With QCB">Founder, now emeritus</td></tr>
+<tr role="row" id="simon-tavare"><th role="rowheader" scope="row"><span class="dot h-green" aria-hidden="true"></span>Simon Tavaré</th><td role="cell" class="year">1989</td><td role="cell">Confirmed: <a href="https://dornsife.usc.edu/profile/simon-tavare/">USC profile</a></td><td role="cell" data-label="With QCB">Early member, now emeritus</td></tr>
+<tr role="row" id="paul-newton"><th role="rowheader" scope="row"><span class="dot h-blue" aria-hidden="true"></span>Paul Newton</th><td role="cell" class="year">1993</td><td role="cell">Confirmed: <a href="https://viterbi.usc.edu/directory/faculty/Newton/Paul">USC profile</a></td><td role="cell" data-label="With QCB">On the <a href="https://web.archive.org/web/20230326100316/https://www.qcb-dornsife.usc.edu/faculty">2023 list</a></td></tr>
+<tr role="row" id="don-b-arnold"><th role="rowheader" scope="row"><span class="dot h-yellow" aria-hidden="true"></span>Don B. Arnold</th><td role="cell" class="year">1999</td><td role="cell">Confirmed: <a href="https://dornsife.usc.edu/profile/donald-arnold/">USC profile</a></td><td role="cell" data-label="With QCB">2025, <a href="https://www.qcb-dornsife.usc.edu/post/dornsife-faculty-have-recently-joined-the-qcb-department">QCB news</a></td></tr>
+<tr role="row" id="fengzhu-sun"><th role="rowheader" scope="row"><span class="dot h-green" aria-hidden="true"></span>Fengzhu Sun</th><td role="cell" class="year">2000</td><td role="cell">Confirmed: <a href="https://dornsife.usc.edu/profile/fengzhu-sun/">USC profile</a>. <span class="note">Also a PhD student and postdoc here until 1995.</span></td><td role="cell" data-label="With QCB">2001, <a href="https://dornsife.usc.edu/profile/fengzhu-sun/">USC profile</a></td></tr>
+<tr role="row" id="aiichiro-nakano"><th role="rowheader" scope="row"><span class="dot h-blue" aria-hidden="true"></span>Aiichiro Nakano</th><td role="cell" class="year">2002</td><td role="cell">Confirmed: <a href="https://viterbischool.usc.edu/news/2002/10/node-news-is-good-news-at-hpcc-linux-supercomputer-expands/">USC news, 2002</a></td><td role="cell" data-label="With QCB">On the <a href="https://web.archive.org/web/20151228152406/http://dornsife.usc.edu/cbb/people/">2015 list</a></td></tr>
+<tr role="row" id="eva-kanso"><th role="rowheader" scope="row"><span class="dot h-blue" aria-hidden="true"></span>Eva Kanso</th><td role="cell" class="year">2005</td><td role="cell">Confirmed: <a href="https://viterbi.usc.edu/directory/faculty/Kanso/Eva">USC profile</a></td><td role="cell" data-label="With QCB">On the <a href="https://web.archive.org/web/20260809203139/https://www.qcb-dornsife.usc.edu/faculty">2026 list</a></td></tr>
+<tr role="row" id="liang-chen"><th role="rowheader" scope="row"><span class="dot h-green" aria-hidden="true"></span>Liang Chen</th><td role="cell" class="year">about 2008</td><td role="cell">Estimated. <span class="note">From the first USC papers.</span></td><td role="cell" data-label="With QCB">On the <a href="https://web.archive.org/web/20151228152406/http://dornsife.usc.edu/cbb/people/">2015 list</a></td></tr>
+<tr role="row" id="andrew-smith"><th role="rowheader" scope="row"><span class="dot h-green" aria-hidden="true"></span>Andrew Smith</th><td role="cell" class="year">2008–09</td><td role="cell">Estimated: <a href="https://dornsife.usc.edu/profile/andrew-smith/">USC profile</a>. <span class="note">A postdoc elsewhere ended in August 2008, and the first USC papers are from 2009.</span></td><td role="cell" data-label="With QCB">On the <a href="https://web.archive.org/web/20151228152406/http://dornsife.usc.edu/cbb/people/">2015 list</a></td></tr>
+<tr role="row" id="yan-liu"><th role="rowheader" scope="row"><span class="dot h-red" aria-hidden="true"></span>Yan Liu</th><td role="cell" class="year">2010</td><td role="cell">Confirmed: <a href="https://viterbi.usc.edu/directory/faculty/Liu/Yan">USC profile</a></td><td role="cell" data-label="With QCB">On the <a href="https://web.archive.org/web/20181021082840/https://dornsife.usc.edu/qcb/people/">2018 list</a></td></tr>
+<tr role="row" id="remo-rohs"><th role="rowheader" scope="row"><span class="dot h-magenta" aria-hidden="true"></span>Remo Rohs</th><td role="cell" class="year">2010</td><td role="cell">Confirmed: <a href="https://dornsife.usc.edu/profile/remo-rohs/">USC profile</a></td><td role="cell" data-label="With QCB">On the <a href="https://web.archive.org/web/20151228152406/http://dornsife.usc.edu/cbb/people/">2015 list</a></td></tr>
+<tr role="row" id="paul-thomas"><th role="rowheader" scope="row"><span class="dot h-green" aria-hidden="true"></span>Paul Thomas</th><td role="cell" class="year">2010</td><td role="cell">Self-reported: <a href="https://orcid.org/0000-0002-9074-3507">ORCID</a></td><td role="cell" data-label="With QCB">On the <a href="https://web.archive.org/web/20151228152406/http://dornsife.usc.edu/cbb/people/">2015 list</a></td></tr>
+<tr role="row" id="scott-fraser"><th role="rowheader" scope="row"><span class="dot h-yellow" aria-hidden="true"></span>Scott Fraser</th><td role="cell" class="year">2012</td><td role="cell">Confirmed: <a href="https://dornsife.usc.edu/news/?p=10010">USC news</a>, <a href="https://orcid.org/0000-0002-5377-0223">ORCID</a></td><td role="cell" data-label="With QCB">On the <a href="https://web.archive.org/web/20230326100316/https://www.qcb-dornsife.usc.edu/faculty">2023 list</a></td></tr>
+<tr role="row" id="christoph-haselwandter"><th role="rowheader" scope="row"><span class="dot h-blue" aria-hidden="true"></span>Christoph Haselwandter</th><td role="cell" class="year">2012</td><td role="cell">Confirmed: <a href="https://dornsife.usc.edu/news/stories/haselwandter-dickman-earn-sloan-fellowships/">USC news</a></td><td role="cell" data-label="With QCB">On the <a href="https://web.archive.org/web/20151228152406/http://dornsife.usc.edu/cbb/people/">2015 list</a></td></tr>
+<tr role="row" id="steve-kay"><th role="rowheader" scope="row"><span class="dot h-yellow" aria-hidden="true"></span>Steve Kay</th><td role="cell" class="year">2012</td><td role="cell">Confirmed: <a href="https://dornsife.usc.edu/news/?p=10508">USC news</a>, <a href="https://today.usc.edu/steve-kay-returns-to-lead-usc-michelson-center-for-convergent-bioscience/">USC Today, 2016</a>. <span class="note">Came as dean, left for Scripps in 2015 and returned in 2016.</span></td><td role="cell" data-label="With QCB">by 2019, <a href="https://www.qcb-dornsife.usc.edu/post/welcome-steve-kay-to-qcb-faculty">QCB news</a></td></tr>
+<tr role="row" id="andrew-mcmahon"><th role="rowheader" scope="row"><span class="dot h-yellow" aria-hidden="true"></span>Andrew McMahon</th><td role="cell" class="year">2012</td><td role="cell">Confirmed: <a href="https://dornsife.usc.edu/news/?p=10718">USC news</a></td><td role="cell" data-label="With QCB">On the <a href="https://web.archive.org/web/20230928220640/https://www.qcb-dornsife.usc.edu/faculty">2023 list</a></td></tr>
+<tr role="row" id="rosa-di-felice"><th role="rowheader" scope="row"><span class="dot h-blue" aria-hidden="true"></span>Rosa Di Felice</th><td role="cell" class="year">2013</td><td role="cell">Confirmed: <a href="https://dornsife.usc.edu/profile/rosa-di-felice/">USC profile</a>. <span class="note">Research faculty first, then a regular post from 2018.</span></td><td role="cell" data-label="With QCB">2018, <a href="https://dornsife.usc.edu/profile/rosa-di-felice/">USC profile</a></td></tr>
+<tr role="row" id="stacey-finley"><th role="rowheader" scope="row"><span class="dot h-violet" aria-hidden="true"></span>Stacey Finley</th><td role="cell" class="year">2013</td><td role="cell">Confirmed: <a href="https://bme.usc.edu/directory/faculty/profile/?lname=Finley&amp;fname=Stacey">USC profile</a></td><td role="cell" data-label="With QCB">On the <a href="https://web.archive.org/web/20181021082840/https://dornsife.usc.edu/qcb/people/">2018 list</a></td></tr>
+<tr role="row" id="andrei-irimia"><th role="rowheader" scope="row"><span class="dot h-aqua" aria-hidden="true"></span>Andrei Irimia</th><td role="cell" class="year">2013</td><td role="cell">Self-reported: <a href="https://orcid.org/0000-0002-9254-9388">ORCID</a></td><td role="cell" data-label="With QCB">On the <a href="https://web.archive.org/web/20230326100316/https://www.qcb-dornsife.usc.edu/faculty">2023 list</a></td></tr>
+<tr role="row" id="naomi-levine"><th role="rowheader" scope="row"><span class="dot h-orange" aria-hidden="true"></span>Naomi Levine</th><td role="cell" class="year">2013</td><td role="cell">Confirmed: <a href="https://www.qcb-dornsife.usc.edu/post/welcome-naomi-levine-to-qcb-faculty">QCB news</a></td><td role="cell" data-label="With QCB">by 2019, <a href="https://www.qcb-dornsife.usc.edu/post/welcome-naomi-levine-to-qcb-faculty">QCB news</a></td></tr>
+<tr role="row" id="paul-thompson"><th role="rowheader" scope="row"><span class="dot h-aqua" aria-hidden="true"></span>Paul Thompson</th><td role="cell" class="year">2013</td><td role="cell">Confirmed: <a href="https://www.ourweekly.com/2013/05/10/usc-poaches-two-prominent-neuroscientists-from/">Our Weekly, 2013</a>, <a href="https://orcid.org/0000-0002-4720-8867">ORCID</a></td><td role="cell" data-label="With QCB">On the <a href="https://web.archive.org/web/20151228152406/http://dornsife.usc.edu/cbb/people/">2015 list</a></td></tr>
+<tr role="row" id="arthur-toga"><th role="rowheader" scope="row"><span class="dot h-aqua" aria-hidden="true"></span>Arthur Toga</th><td role="cell" class="year">2013</td><td role="cell">Confirmed: <a href="https://www.ourweekly.com/2013/05/10/usc-poaches-two-prominent-neuroscientists-from/">Our Weekly, 2013</a>, <a href="https://orcid.org/0000-0001-7902-3755">ORCID</a></td><td role="cell" data-label="With QCB">On the <a href="https://web.archive.org/web/20151228152406/http://dornsife.usc.edu/cbb/people/">2015 list</a></td></tr>
+<tr role="row" id="vsevolod-katritch"><th role="rowheader" scope="row"><span class="dot h-magenta hollow" aria-hidden="true"></span>Vsevolod &quot;Seva&quot; Katritch</th><td role="cell" class="year">2015</td><td role="cell">Confirmed: <a href="https://dornsife.usc.edu/news/?p=7766">USC news, 2014</a>, <a href="https://today.usc.edu/usc-transformative-hires-make-an-impact/">USC Today, 2015</a>. <span class="note">Recruited in 2014; the group arrived in January 2015.</span></td><td role="cell" data-label="With QCB">On the <a href="https://web.archive.org/web/20151228152406/http://dornsife.usc.edu/cbb/people/">2015 list</a></td></tr>
+<tr role="row" id="meisam-razaviyayn"><th role="rowheader" scope="row"><span class="dot h-red" aria-hidden="true"></span>Meisam Razaviyayn</th><td role="cell" class="year">2016</td><td role="cell">Confirmed: <a href="https://viterbischool.usc.edu/news/2021/12/meisam-razaviyayn-awarded-young-investigator-grant-by-air-force-office-of-scientific-research/">USC news</a></td><td role="cell" data-label="With QCB">On the <a href="https://web.archive.org/web/20230326100316/https://www.qcb-dornsife.usc.edu/faculty">2023 list</a></td></tr>
+<tr role="row" id="mark-chaisson"><th role="rowheader" scope="row"><span class="dot h-green" aria-hidden="true"></span>Mark Chaisson</th><td role="cell" class="year">2017</td><td role="cell">Confirmed: <a href="https://www.qcb-dornsife.usc.edu/post/welcome-mark-chaisson-to-qcb-faculty">QCB news</a></td><td role="cell" data-label="With QCB">Same time</td></tr>
+<tr role="row" id="charleston-chiang"><th role="rowheader" scope="row"><span class="dot h-green" aria-hidden="true"></span>Charleston Chiang</th><td role="cell" class="year">2017</td><td role="cell">Self-reported: <a href="https://orcid.org/0000-0002-0668-7865">ORCID</a>, <a href="https://chianglab.usc.edu/">lab page</a>. <span class="note">The lab&#x27;s own page says it was set up in 2018.</span></td><td role="cell" data-label="With QCB">On the <a href="https://web.archive.org/web/20220517115529/https://www.qcb-dornsife.usc.edu/faculty">2022 list</a></td></tr>
+<tr role="row" id="bodour-salhia"><th role="rowheader" scope="row"><span class="dot h-violet" aria-hidden="true"></span>Bodour Salhia</th><td role="cell" class="year">about 2017</td><td role="cell">Estimated. <span class="note">From the first USC papers.</span></td><td role="cell" data-label="With QCB">On the <a href="https://web.archive.org/web/20260809203139/https://www.qcb-dornsife.usc.edu/faculty">2026 list</a></td></tr>
+<tr role="row" id="jerry-s-h-lee"><th role="rowheader" scope="row"><span class="dot h-violet" aria-hidden="true"></span>Jerry S.H. Lee</th><td role="cell" class="year">2018</td><td role="cell">Self-reported: <a href="https://orcid.org/0000-0003-1515-0952">ORCID</a></td><td role="cell" data-label="With QCB">On the <a href="https://web.archive.org/web/20230326100316/https://www.qcb-dornsife.usc.edu/faculty">2023 list</a></td></tr>
+<tr role="row" id="adam-maclean"><th role="rowheader" scope="row"><span class="dot h-violet" aria-hidden="true"></span>Adam MacLean</th><td role="cell" class="year">2019</td><td role="cell">Confirmed: <a href="https://www.qcb-dornsife.usc.edu/post/welcome-adam-maclean-to-qcb-faculty">QCB news</a></td><td role="cell" data-label="With QCB">Same time</td></tr>
+<tr role="row" id="nicholas-mancuso"><th role="rowheader" scope="row"><span class="dot h-green" aria-hidden="true"></span>Nicholas Mancuso</th><td role="cell" class="year">2019</td><td role="cell">Self-reported: <a href="https://orcid.org/0000-0002-9352-5927">ORCID</a></td><td role="cell" data-label="With QCB">On the <a href="https://web.archive.org/web/20220517115529/https://www.qcb-dornsife.usc.edu/faculty">2022 list</a></td></tr>
+<tr role="row" id="michael-edge"><th role="rowheader" scope="row"><span class="dot h-green" aria-hidden="true"></span>Michael &quot;Doc&quot; Edge</th><td role="cell" class="year">2020</td><td role="cell">Confirmed: <a href="https://www.qcb-dornsife.usc.edu/post/welcome-michael-doc-edge-to-qcb-faculty">QCB news</a></td><td role="cell" data-label="With QCB">Same time</td></tr>
+<tr role="row" id="steven-gazal"><th role="rowheader" scope="row"><span class="dot h-green" aria-hidden="true"></span>Steven Gazal</th><td role="cell" class="year">2020</td><td role="cell">Self-reported: <a href="https://orcid.org/0000-0003-4510-5730">ORCID</a></td><td role="cell" data-label="With QCB">On the <a href="https://web.archive.org/web/20230326100316/https://www.qcb-dornsife.usc.edu/faculty">2023 list</a></td></tr>
+<tr role="row" id="geoffrey-fudenberg"><th role="rowheader" scope="row"><span class="dot h-magenta" aria-hidden="true"></span>Geoffrey Fudenberg</th><td role="cell" class="year">2021</td><td role="cell">Confirmed: <a href="https://www.qcb-dornsife.usc.edu/post/welcome-geoff-fudenberg-to-qcb-faculty">QCB news</a></td><td role="cell" data-label="With QCB">Same time</td></tr>
+<tr role="row" id="jazlyn-mooney"><th role="rowheader" scope="row"><span class="dot h-green" aria-hidden="true"></span>Jazlyn Mooney</th><td role="cell" class="year">2022</td><td role="cell">Confirmed: <a href="https://www.qcb-dornsife.usc.edu/post/welcome-jazlyn-mooney-to-qcb-faculty">QCB news</a></td><td role="cell" data-label="With QCB">Same time</td></tr>
+<tr role="row" id="helen-berman"><th role="rowheader" scope="row"><span class="dot h-magenta hollow" aria-hidden="true"></span>Helen Berman</th><td role="cell" class="year">2023</td><td role="cell">Confirmed: <a href="https://dornsife.usc.edu/news/stories/structural-biologist-helen-berman-elected-national-academy-of-sciences/">USC news</a></td><td role="cell" data-label="With QCB">by Mar 2025, <a href="https://www.qcb-dornsife.usc.edu/post/dr-helen-berman-has-been-appointed-as-distinguished-professor">QCB news</a></td></tr>
+<tr role="row" id="arun-durvasula"><th role="rowheader" scope="row"><span class="dot h-green" aria-hidden="true"></span>Arun Durvasula</th><td role="cell" class="year">2023</td><td role="cell">Confirmed: <a href="https://www.durvasula-lab.usc.edu/people/">lab page</a></td><td role="cell" data-label="With QCB">by Jan 2026, <a href="https://www.qcb-dornsife.usc.edu/post/welcome-our-new-qcb-joint-faculty">QCB news</a></td></tr>
+<tr role="row" id="peter-foster"><th role="rowheader" scope="row"><span class="dot h-blue" aria-hidden="true"></span>Peter Foster</th><td role="cell" class="year">2023</td><td role="cell">Confirmed: <a href="https://dornsife.usc.edu/news/stories/new-spring-2023-faculty/">USC news</a></td><td role="cell" data-label="With QCB">2025, <a href="https://www.qcb-dornsife.usc.edu/post/dornsife-faculty-have-recently-joined-the-qcb-department">QCB news</a></td></tr>
+<tr role="row" id="julia-schwartzman"><th role="rowheader" scope="row"><span class="dot h-orange" aria-hidden="true"></span>Julia Schwartzman</th><td role="cell" class="year">2023</td><td role="cell">Confirmed: <a href="https://dornsife.usc.edu/profile/julia-schwartzman/">USC profile</a></td><td role="cell" data-label="With QCB">2025, <a href="https://www.qcb-dornsife.usc.edu/post/dornsife-faculty-have-recently-joined-the-qcb-department">QCB news</a></td></tr>
+<tr role="row" id="chang-shu"><th role="rowheader" scope="row"><span class="dot h-aqua" aria-hidden="true"></span>Chang (April) Shu</th><td role="cell" class="year">2023</td><td role="cell">Confirmed: <a href="https://keck.usc.edu/news/new-faculty-april-shu-phd">USC news</a></td><td role="cell" data-label="With QCB">by Jan 2026, <a href="https://www.qcb-dornsife.usc.edu/post/welcome-our-new-qcb-joint-faculty">QCB news</a></td></tr>
+<tr role="row" id="peter-yingxiao-wang"><th role="rowheader" scope="row"><span class="dot h-yellow" aria-hidden="true"></span>Peter Yingxiao Wang</th><td role="cell" class="year">2023</td><td role="cell">Confirmed: <a href="https://viterbi.usc.edu/directory/faculty/Wang/Yingxiao">USC profile</a></td><td role="cell" data-label="With QCB">On the <a href="https://web.archive.org/web/20230928220640/https://www.qcb-dornsife.usc.edu/faculty">2023 list</a></td></tr>
+<tr role="row" id="tsu-pei-chiu"><th role="rowheader" scope="row"><span class="dot h-magenta" aria-hidden="true"></span>Tsu-Pei Chiu</th><td role="cell" class="year">2024</td><td role="cell">Confirmed: <a href="https://www.qcb-dornsife.usc.edu/post/dr-tsu-pei-chiu-was-promoted-to-visiting-assistant-professor">QCB news</a>, <a href="https://web.archive.org/web/20180815095232/https://rohslab.usc.edu/People.html">lab page, archived 2018</a>, <a href="https://www.qcb-dornsife.usc.edu/post/august-2023-qcb-newsletter">QCB newsletter, 2023</a>. <span class="note">First a PhD student here, defending in 2018, then a postdoc.</span></td><td role="cell" data-label="With QCB">Same time</td></tr>
+<tr role="row" id="krishna-garikipati"><th role="rowheader" scope="row"><span class="dot h-blue" aria-hidden="true"></span>Krishna Garikipati</th><td role="cell" class="year">2024</td><td role="cell">Confirmed: <a href="https://viterbi.usc.edu/directory/faculty/Garikipati/Krishna">USC profile</a></td><td role="cell" data-label="With QCB">On the <a href="https://web.archive.org/web/20260809203139/https://www.qcb-dornsife.usc.edu/faculty">2026 list</a></td></tr>
+<tr role="row" id="sheng-li"><th role="rowheader" scope="row"><span class="dot h-green" aria-hidden="true"></span>Sheng Li</th><td role="cell" class="year">2024</td><td role="cell">Self-reported: <a href="https://orcid.org/0000-0002-9543-6274">ORCID</a></td><td role="cell" data-label="With QCB">by Jan 2026, <a href="https://www.qcb-dornsife.usc.edu/post/welcome-our-new-qcb-joint-faculty">QCB news</a></td></tr>
+<tr role="row" id="ruishan-liu"><th role="rowheader" scope="row"><span class="dot h-red" aria-hidden="true"></span>Ruishan Liu</th><td role="cell" class="year">2024</td><td role="cell">Confirmed: <a href="https://viterbischool.usc.edu/?p=59287">USC news</a></td><td role="cell" data-label="With QCB">by Jan 2026, <a href="https://www.qcb-dornsife.usc.edu/post/welcome-our-new-qcb-joint-faculty">QCB news</a></td></tr>
+<tr role="row" id="judith-kribelbauer"><th role="rowheader" scope="row"><span class="dot h-magenta" aria-hidden="true"></span>Judith Kribelbauer</th><td role="cell" class="year">2025</td><td role="cell">Self-reported: <a href="https://orcid.org/0000-0002-8072-7773">ORCID</a></td><td role="cell" data-label="With QCB">2025, <a href="https://www.qcb-dornsife.usc.edu/post/dornsife-faculty-have-recently-joined-the-qcb-department">QCB news</a></td></tr>
+<tr role="row" id="peter-calabrese"><th role="rowheader" scope="row"><span class="dot h-green" aria-hidden="true"></span>Peter Calabrese</th><td role="cell" class="year">unknown</td><td role="cell">Not found: <a href="https://dornsife.usc.edu/profile/peter-calabrese/">USC profile</a>, <a href="https://web.archive.org/web/20151228152406/http://dornsife.usc.edu/cbb/people/">2015 list</a>. <span class="note">A postdoc here from 2001 to 2003, and on the faculty by 2015.</span></td><td role="cell" data-label="With QCB">On the <a href="https://web.archive.org/web/20151228152406/http://dornsife.usc.edu/cbb/people/">2015 list</a></td></tr>
+<tr role="row" id="rory-spence"><th role="rowheader" scope="row"><span class="dot h-aqua" aria-hidden="true"></span>Rory Spence</th><td role="cell" class="year">unknown</td><td role="cell">Not found</td><td role="cell" data-label="With QCB">On the <a href="https://web.archive.org/web/20220517115529/https://www.qcb-dornsife.usc.edu/faculty">2022 list</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="left" tabindex="-1" aria-labelledby="left-h">
+    <h2 id="left-h">People who left</h2>
+    <p class="text">No full list of former faculty exists, so this one comes from old department pages. Some people were based in other USC departments.</p>
+    <div class="wrap">
+      <table class="facts" role="table">
+        <caption class="sr">Former faculty, their years at USC and where they went</caption>
+        <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Name</th><th role="columnheader" scope="col">At USC</th><th role="columnheader" scope="col">Then</th><th role="columnheader" scope="col">Source</th></tr></thead>
+        <tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row">Pavel Pevzner</th><td role="cell" data-label="At USC">1995–2000</td><td role="cell" data-label="Then">UC San Diego since 2000. Also a postdoc here, 1990–92.</td><td role="cell" data-label="Source"><a href="https://jacobsschool.ucsd.edu/faculty/profile?id=119">UC San Diego profile</a></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Ting Chen</th><td role="cell" data-label="At USC">2000–2016</td><td role="cell" data-label="Then">Tsinghua University, Beijing</td><td role="cell" data-label="Source"><a href="https://www.cs.tsinghua.edu.cn/csen/info/1312/4385.htm">Tsinghua profile</a></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Lei Li</th><td role="cell" data-label="At USC">2002–2010</td><td role="cell" data-label="Then">Chinese Academy of Sciences, Beijing</td><td role="cell" data-label="Source"><a href="https://people.ucas.ac.cn/~amsslilei">Academy profile, in Chinese</a></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Xianghong Jasmine Zhou</th><td role="cell" data-label="At USC">2003–2016</td><td role="cell" data-label="Then">UCLA</td><td role="cell" data-label="Source"><a href="https://labs.dgsom.ucla.edu/zhou/files/view/docs/Zhou-CV.pdf">CV</a></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Jeffrey Wall</th><td role="cell" data-label="At USC">Three years, to 2007</td><td role="cell" data-label="Then">UCSF, from 2007</td><td role="cell" data-label="Source"><a href="https://bms.ucsf.edu/node/105891">UCSF profile</a></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Magnus Nordborg</th><td role="cell" data-label="At USC">On the 2003 list</td><td role="cell" data-label="Then">Gregor Mendel Institute, Vienna, from 2009</td><td role="cell" data-label="Source"><a href="https://cell-symposia.com/sustainable-agriculture-2025/bio-norborg.html">Conference biography</a>, <a href="https://web.archive.org/web/20031010165006/http://www.cmb.usc.edu:80/People/ShowList.phtml?catID=1">2003 list</a></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Fei Sha</th><td role="cell" data-label="At USC">From 2008</td><td role="cell" data-label="Then">Later at Google Research, now at Meta</td><td role="cell" data-label="Source"><a href="https://viterbi.usc.edu/news/news/2008/eight-new-faculty.htm">USC news, 2008</a>, <a href="https://www.feisha.org/">home page</a></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Peter Ralph</th><td role="cell" data-label="At USC">2013–2016</td><td role="cell" data-label="Then">University of Oregon</td><td role="cell" data-label="Source"><a href="https://profile.uoregon.edu/sites/default/files/cv/cv-3044.pdf">CV</a></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Kai Wang</th><td role="cell" data-label="At USC">On the 2015 list</td><td role="cell" data-label="Then">Moved to Columbia University in 2016</td><td role="cell" data-label="Source"><a href="https://www.vagelos.columbia.edu/profile/kai-wang">Columbia profile</a>, <a href="https://web.archive.org/web/20151228152406/http://dornsife.usc.edu/cbb/people/">2015 list</a></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Matt Pennell</th><td role="cell" data-label="At USC">2022–2024</td><td role="cell" data-label="Then">Cornell University</td><td role="cell" data-label="Source"><a href="https://as.cornell.edu/news/new-faculty-matt-pennell">Cornell news</a></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Laura Melissa Guzman</th><td role="cell" data-label="At USC">On the 2023 list</td><td role="cell" data-label="Then">Cornell University, and adjunct at USC</td><td role="cell" data-label="Source"><a href="https://dornsife.usc.edu/meb/emeritus-associate-faculty/">USC marine biology page</a>, <a href="https://web.archive.org/web/20230928220640/https://www.qcb-dornsife.usc.edu/faculty">2023 list</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>No longer listed by QCB, but still with USC</h3>
+    <ul class="plain"><li>Leonard Adleman, on the <a href="https://web.archive.org/web/20031010165006/http://www.cmb.usc.edu:80/People/ShowList.phtml?catID=1">2003 list</a>, is <a href="https://viterbi.usc.edu/directory/faculty/Adleman/Leonard">a professor of computer science</a></li><li>Cornelius Gati, on the <a href="https://web.archive.org/web/20260306000839/https://www.qcb-dornsife.usc.edu/faculty">March 2026 list</a>, is <a href="https://dornsife.usc.edu/profile/cornelius-gati/">an associate professor of molecular biology, chemistry and pharmacology</a></li><li>Frank Alber, on the <a href="https://web.archive.org/web/20151228152406/http://dornsife.usc.edu/cbb/people/">2015 list</a>, is <a href="https://dornsife.usc.edu/profile/frank-alber/">an adjunct professor</a></li><li>Norman Arnheim, on the <a href="https://web.archive.org/web/20031010165006/http://www.cmb.usc.edu:80/People/ShowList.phtml?catID=1">2003 list</a>, is <a href="https://dornsife.usc.edu/profile/norman-arnheim/">emeritus</a></li><li>Richard Deonier, on the <a href="https://web.archive.org/web/20031010165006/http://www.cmb.usc.edu:80/People/ShowList.phtml?catID=1">2003 list</a>, is <a href="https://dornsife.usc.edu/profile/richard-deonier/">emeritus</a></li></ul>
+    <p class="text quiet" style="margin-top: 14px">Wenyuan Li, Chi Mak, Serghei Mangul, Paul Marjoram and Anton Valouev were on earlier lists too. We haven't confirmed where they are now.</p>
+  </section>
+
+  <section id="how" tabindex="-1" aria-labelledby="how-h">
+    <h2 id="how-h">How we know</h2>
+    <h3>Dates</h3>
+    <p class="text">Each was looked up by hand on USC pages, news stories, CVs, ORCID records and old department pages saved by the Wayback Machine. Estimates come from the first years someone published from USC. Tested on the confirmed dates, that method landed within a year for 28 of 34 people. It fails for anyone who trained here first.</p>
+    <h3>What's missing</h3>
+    <p class="text">We found full faculty lists for 2003, 2015, 2018 and 2022 onward. Anyone who came and went between those dates may be missing, most likely before 2003.</p>
+    <h3>Research areas</h3>
+    <p class="text">The areas are the map's nine clusters. Each paper goes to the closest one, using the same language model as the map, and only counts from the year its author joined the faculty. We count people rather than papers because two large brain-imaging labs wrote 42% of this group's USC papers from 2015 on. Early mathematics papers fall under machine learning and optimization, the nearest match today. With two to five people before 2002, read those columns as a list of who was here, not a trend.</p>
+  </section>
+
+  <footer>
+    <p>Unofficial, made by students in QBA, USC's Quantitative Biology Association, not by USC. Sources checked December 15, 2026. Visits are counted with <a href="https://www.goatcounter.com">GoatCounter</a>, without cookies.</p>
+  </footer>
+</main>
+<script type="application/json" id="names">{"periods": ["1982–86", "1987–91", "1992–96", "1997–01", "2002–06", "2007–11", "2012–16", "2017–21", "2022–26"], "active": [2, 3, 4, 5, 8, 14, 26, 34, 46], "topics": [{"t": "Genomics & statistical genetics", "p": [["Michael Waterman"], ["Michael Waterman"], ["Simon Tavaré", "Michael Waterman"], ["Fengzhu Sun", "Simon Tavaré", "Michael Waterman"], ["Peter Calabrese", "Fengzhu Sun", "Simon Tavaré", "Michael Waterman"], ["Peter Calabrese", "Liang Chen", "Andrew Smith", "Fengzhu Sun", "Simon Tavaré", "Paul Thomas", "Michael Waterman"], ["Peter Calabrese", "Liang Chen", "Andrew Smith", "Fengzhu Sun", "Paul Thomas"], ["Peter Calabrese", "Mark Chaisson", "Liang Chen", "Charleston Chiang", "Michael \"Doc\" Edge", "Nicholas Mancuso", "Andrew Smith", "Fengzhu Sun", "Paul Thomas", "Michael Waterman"], ["Peter Calabrese", "Mark Chaisson", "Liang Chen", "Charleston Chiang", "Arun Durvasula", "Michael \"Doc\" Edge", "Steven Gazal", "Nicholas Mancuso", "Jazlyn Mooney", "Chang (April) Shu", "Andrew Smith", "Fengzhu Sun", "Paul Thomas"]]}, {"t": "Cancer & cell systems", "p": [[], [], [], [], ["Peter Calabrese"], [], ["Stacey Finley", "Paul Newton", "Simon Tavaré"], ["Stacey Finley", "Jerry S.H. Lee", "Adam MacLean", "Paul Newton", "Bodour Salhia"], ["Liang Chen", "Stacey Finley", "Steve Kay", "Jerry S.H. Lee", "Ruishan Liu", "Adam MacLean", "Paul Newton", "Bodour Salhia", "Fengzhu Sun", "Peter Yingxiao Wang"]]}, {"t": "Physical modeling & simulation", "p": [["Arieh Warshel"], ["Arieh Warshel"], ["Paul Newton", "Arieh Warshel"], ["Paul Newton", "Arieh Warshel"], ["Aiichiro Nakano", "Paul Newton", "Arieh Warshel"], ["Eva Kanso", "Aiichiro Nakano", "Paul Newton", "Arieh Warshel"], ["Rosa Di Felice", "Christoph Haselwandter", "Eva Kanso", "Aiichiro Nakano", "Paul Newton", "Arieh Warshel"], ["Rosa Di Felice", "Christoph Haselwandter", "Eva Kanso", "Aiichiro Nakano", "Arieh Warshel"], ["Rosa Di Felice", "Krishna Garikipati", "Christoph Haselwandter", "Eva Kanso", "Aiichiro Nakano", "Arieh Warshel"]]}, {"t": "Cells, development & imaging", "p": [[], [], [], [], ["Don B. Arnold"], ["Don B. Arnold", "Simon Tavaré"], ["Don B. Arnold", "Scott Fraser", "Steve Kay", "Andrew McMahon", "Simon Tavaré"], ["Don B. Arnold", "Liang Chen", "Scott Fraser", "Steve Kay", "Andrew McMahon"], ["Don B. Arnold", "Scott Fraser", "Steve Kay", "Andrew McMahon", "Peter Yingxiao Wang"]]}, {"t": "Brain imaging & brain health", "p": [[], [], [], [], [], [], ["Andrei Irimia", "Paul Thompson", "Arthur Toga"], ["Andrei Irimia", "Paul Thompson", "Arthur Toga"], ["Don B. Arnold", "Andrei Irimia", "Chang (April) Shu", "Paul Thompson", "Arthur Toga"]]}, {"t": "Gene regulation & genome structure", "p": [[], ["Michael Waterman"], [], ["Michael Waterman"], [], [], ["Remo Rohs", "Andrew Smith", "Simon Tavaré"], ["Rosa Di Felice", "Remo Rohs"], ["Tsu-Pei Chiu", "Geoffrey Fudenberg", "Judith Kribelbauer", "Remo Rohs"]]}, {"t": "Ocean & microbial ecology", "p": [[], [], [], [], [], [], ["Naomi Levine", "Fengzhu Sun"], ["Naomi Levine", "Fengzhu Sun"], ["Eva Kanso", "Naomi Levine", "Julia Schwartzman", "Fengzhu Sun"]]}, {"t": "Machine learning & optimization", "p": [["Michael Waterman"], [], ["Simon Tavaré"], [], [], ["Yan Liu"], ["Yan Liu"], ["Yan Liu", "Meisam Razaviyayn"], ["Krishna Garikipati", "Yan Liu", "Ruishan Liu", "Meisam Razaviyayn"]]}, {"t": "Protein structure & drug design", "p": [[], [], ["Arieh Warshel"], [], [], [], ["Vsevolod \"Seva\" Katritch", "Steve Kay"], ["Vsevolod \"Seva\" Katritch", "Paul Thomas", "Arieh Warshel"], ["Helen Berman", "Vsevolod \"Seva\" Katritch", "Arieh Warshel"]]}]}</script>
+<script>
+const $ = (s) => document.querySelector(s);
+
+// Dark mode, the same as on the map: a choice that matches the system isn't saved.
+const THEME_KEY = "qcb-map-theme", darkBox = $("#dark"), systemDark = matchMedia("(prefers-color-scheme: dark)");
+function applyTheme(theme) {
+  if (theme) document.documentElement.dataset.theme = theme;
+  else delete document.documentElement.dataset.theme;
+  $('meta[name="color-scheme"]').content = theme || "light dark";
+  darkBox.checked = theme ? theme === "dark" : systemDark.matches;
+}
+darkBox.addEventListener("change", () => {
+  const theme = darkBox.checked === systemDark.matches ? null : darkBox.checked ? "dark" : "light";
+  applyTheme(theme);
+  try {
+    if (theme) localStorage.setItem(THEME_KEY, theme);
+    else localStorage.removeItem(THEME_KEY);
+  } catch { /* it lasts until the page closes */ }
+});
+systemDark.addEventListener("change", () => applyTheme(document.documentElement.dataset.theme));
+addEventListener("storage", (ev) => { if (ev.key === THEME_KEY) applyTheme(ev.newValue); });
+applyTheme(document.documentElement.dataset.theme);
+
+// The topic chart: a circle lists the people it counts. The chart is one tab stop, and the
+// arrow keys move between circles.
+const { periods, active, topics } = JSON.parse($("#names").textContent);
+const chart = $("#chart"), who = $("#who"), cells = [...chart.querySelectorAll("button")];
+const at = (b) => ({ r: +b.dataset.r, k: +b.dataset.k });
+let picked = null;
+function show(b) {
+  if (!b) { who.textContent = "Pick a circle to see who it counts."; return; }
+  const { r, k } = at(b), names = topics[r].p[k], title = document.createElement("b");
+  title.textContent = `${topics[r].t}, ${periods[k]}: `;
+  who.replaceChildren(title, `${names.length} of ${active[k]} faculty. ${names.join(", ")}.`);
+}
+function pick(b) {
+  picked = b === picked ? null : b;
+  for (const c of cells) c.setAttribute("aria-pressed", String(c === picked));
+  show(picked);
+}
+function stop(b) { for (const c of cells) c.tabIndex = c === b ? 0 : -1; }
+stop(cells[0]);
+chart.addEventListener("click", (ev) => {
+  const b = ev.target.closest("button");
+  if (b) { stop(b); pick(b); }
+});
+chart.addEventListener("pointerover", (ev) => {
+  const b = ev.target.closest("button");
+  if (b && ev.pointerType === "mouse") show(b);
+});
+chart.addEventListener("pointerleave", () => show(picked));
+chart.addEventListener("keydown", (ev) => {
+  const b = ev.target.closest("button");
+  if (!b || ev.metaKey || ev.ctrlKey || ev.altKey) return;
+  const { r, k } = at(b), row = cells.filter((c) => at(c).r === r), i = row.indexOf(b);
+  let to;
+  if (ev.key === "ArrowRight") to = row[i + 1];
+  else if (ev.key === "ArrowLeft") to = row[i - 1];
+  else if (ev.key === "Home") to = row[0];
+  else if (ev.key === "End") to = row.at(-1);
+  else if (ev.key === "ArrowDown") to = cells.find((c) => at(c).k === k && at(c).r > r);
+  else if (ev.key === "ArrowUp") to = cells.findLast((c) => at(c).k === k && at(c).r < r);
+  else return;
+  ev.preventDefault();
+  if (to) { stop(to); to.focus(); }
+});
+</script>
+</body>
+</html>
