@@ -4,11 +4,12 @@
 Reads data/faculty.json and, for every core, joint and emeritus faculty member:
 
 1. searches OpenAlex authors by name (plus nickname / middle-name variants), limited
-   to people who were ever affiliated with USC or one of its child institutions;
+   to people who were ever affiliated with the school (USC unless --school says
+   otherwise) or one of its child institutions;
 2. picks the most likely profile from name match, how well its topics fit the
-   person's departments, years at USC and publication count;
+   person's departments, years at the school and publication count;
 3. looks for "split" profiles: same-name authors with overlapping topics, which is
-   how OpenAlex often stores the pre-USC part of a career;
+   how OpenAlex often stores the part of a career before the school;
 4. pulls a few most-cited and most-recent papers so a person can check the match.
 
 Writes data/openalex-authors.json (the mapping later scripts use) and
@@ -33,6 +34,13 @@ data/openalex-authors-extended.json and data/id-review-extended.md, so the QCB m
 that the live map is built from doesn't change.
 
     python3 scripts/resolve_authors.py --extended
+
+The school's OpenAlex institution and department-to-field hints come from
+data/schools/<slug>/school.json (see scripts/school.py). With --school <slug> for a
+school other than USC, the roster is data/schools/<slug>/roster.json and the mapping
+and review are written next to it.
+
+    python3 scripts/resolve_authors.py --school <slug>
 """
 
 import argparse
@@ -46,8 +54,9 @@ import unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import openalex  # noqa: E402
+import school  # noqa: E402
 
-USC = "https://openalex.org/I1174212"
+SCHOOL = school.load()   # main() swaps in --school
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FACULTY = os.path.join(ROOT, "data", "faculty.json")
 MAPPING = os.path.join(ROOT, "data", "openalex-authors.json")
@@ -60,48 +69,6 @@ CACHE = os.path.join(ROOT, "data", "raw", "openalex")
 AUTHOR_FIELDS = ("id,display_name,display_name_alternatives,orcid,works_count,cited_by_count,"
                  "last_known_institutions,affiliations,topics,summary_stats")
 WORK_FIELDS = "id,title,publication_year,cited_by_count,primary_location"
-
-# OpenAlex fields (topic.field.display_name) we expect each department's research to
-# land in. Used only to break ties between same-name authors.
-BIO = "Biochemistry, Genetics and Molecular Biology"
-DEPT_FIELDS = {
-    "Quantitative and Computational Biology": [BIO, "Computer Science", "Mathematics", "Agricultural and Biological Sciences"],
-    "Aerospace and Mechanical Engineering": ["Engineering", "Physics and Astronomy", "Mathematics"],
-    "Biochemistry": [BIO, "Chemistry"],
-    "Biological Sciences": ["Agricultural and Biological Sciences", BIO, "Neuroscience", "Immunology and Microbiology", "Environmental Science"],
-    "Biomedical Engineering": ["Engineering", "Medicine", BIO, "Neuroscience"],
-    "Cancer Biology": ["Medicine", BIO],
-    "Chemical Engineering and Materials Science": ["Chemical Engineering", "Materials Science", "Engineering"],
-    "Chemistry": ["Chemistry", BIO],
-    "Computer Science": ["Computer Science"],
-    "Earth Sciences": ["Earth and Planetary Sciences", "Environmental Science"],
-    "Electrical and Computer Engineering": ["Engineering", "Computer Science"],
-    "Gerontology": ["Neuroscience", "Medicine", "Psychology"],
-    "Industrial and Systems Engineering": ["Decision Sciences", "Engineering", "Computer Science", "Mathematics"],
-    "Mathematics": ["Mathematics"],
-    "Medicine": ["Medicine"],
-    "Molecular Microbiology and Immunology": ["Immunology and Microbiology", BIO],
-    "Neurology": ["Neuroscience", "Medicine"],
-    "Ophthalmology": ["Medicine", "Neuroscience"],
-    "Pediatrics": ["Medicine"],
-    "Pharmacology and Pharmaceutical Sciences": ["Pharmacology, Toxicology and Pharmaceutics", "Chemistry", BIO],
-    "Physics and Astronomy": ["Physics and Astronomy"],
-    "Physiology and Biophysics": [BIO, "Physics and Astronomy"],
-    "Population and Public Health Sciences": ["Medicine", BIO],
-    "Psychiatry and Behavioral Sciences": ["Psychology", "Neuroscience", "Medicine"],
-    "Radiology": ["Medicine", "Neuroscience"],
-    "Stem Cell Biology and Regenerative Medicine": [BIO, "Medicine"],
-    "Molecular and Cellular Biosciences": [BIO, "Immunology and Microbiology", "Agricultural and Biological Sciences", "Neuroscience"],
-    "Marine and Environmental Biology": ["Environmental Science", "Agricultural and Biological Sciences", "Earth and Planetary Sciences", "Immunology and Microbiology", BIO],
-    "Neurobiology": ["Neuroscience", BIO],
-    "Neuroscience": ["Neuroscience", BIO, "Psychology"],
-    "Human and Evolutionary Biology": ["Neuroscience", "Agricultural and Biological Sciences", BIO],
-    "Biostatistics and Health Data Science": ["Medicine", BIO, "Mathematics", "Decision Sciences", "Computer Science"],
-    "Psychology": ["Psychology", "Neuroscience"],
-    "Brain and Creativity Institute": ["Psychology", "Neuroscience", "Medicine"],
-    "Pathology": ["Medicine", BIO, "Immunology and Microbiology"],
-    "Biochemistry and Molecular Medicine": [BIO, "Medicine"],
-}
 
 # Extra search strings for people who publish under a different form of their name.
 SEARCH_EXTRA = {}
@@ -183,22 +150,18 @@ def display_score(author, person):
     return name_score(author["display_name"], person)
 
 
-def is_usc(inst):
-    return USC in (inst.get("lineage") or [inst.get("id")])
-
-
-def usc_years(author):
+def school_years(author):
     years = set()
     for aff in author.get("affiliations") or []:
-        if is_usc(aff["institution"]):
+        if SCHOOL.at_school(aff["institution"]):
             years.update(aff["years"])
     return sorted(years)
 
 
 def topic_fit(author, person):
     expected = set()
-    for dept in person["departments"] or ["Quantitative and Computational Biology"]:
-        expected.update(DEPT_FIELDS.get(dept, []))
+    for dept in person["departments"] or [SCHOOL.default_department]:
+        expected.update(SCHOOL.department_fields.get(dept, []))
     topics = author.get("topics") or []
     total = sum(t["count"] for t in topics)
     if not total:
@@ -217,11 +180,11 @@ def topic_overlap(a, b):
 
 
 def score(author, person, ns):
-    years = usc_years(author)
-    last_usc = any(is_usc(i) for i in author.get("last_known_institutions") or [])
+    years = school_years(author)
+    last_here = SCHOOL.any_at_school(author.get("last_known_institutions"))
     return (3 * ns
             + 2 * topic_fit(author, person)
-            + (1.5 if last_usc else 0)
+            + (1.5 if last_here else 0)
             + 0.15 * min(len(years), 15)
             + math.log10(author["works_count"] + 1)
             + (0.3 if author.get("orcid") else 0))
@@ -240,7 +203,7 @@ def variants(person):
 
 
 def summarize(author, person=None, primary=None):
-    years = usc_years(author)
+    years = school_years(author)
     out = {
         "id": short(author["id"]),
         "display_name": author["display_name"],
@@ -248,7 +211,7 @@ def summarize(author, person=None, primary=None):
         "works_count": author["works_count"],
         "cited_by_count": author["cited_by_count"],
         "h_index": (author.get("summary_stats") or {}).get("h_index"),
-        "usc_years": [years[0], years[-1]] if years else None,
+        "usc_years": [years[0], years[-1]] if years else None,   # years at the school; key kept for readers
         "last_known": [i["display_name"] for i in author.get("last_known_institutions") or []],
         "institutions": sorted(
             ({"name": a["institution"]["display_name"], "years": [min(a["years"]), max(a["years"])]}
@@ -265,10 +228,10 @@ def summarize(author, person=None, primary=None):
 
 
 def resolve(person):
-    usc_filter = "affiliations.institution.lineage:" + short(USC)
+    school_filter = "affiliations.institution.lineage:" + SCHOOL.institution_filter
     found = {}
     for v in variants(person):
-        for a in search_authors(v, usc_filter):
+        for a in search_authors(v, school_filter):
             found.setdefault(a["id"], a)
     scored = []
     for a in found.values():
@@ -276,7 +239,7 @@ def resolve(person):
         if ns >= 0.6:
             scored.append((score(a, person, ns), a))
     fallback = False
-    if not scored:  # new hire whose USC papers OpenAlex hasn't linked yet
+    if not scored:  # new hire whose papers here OpenAlex hasn't linked yet
         fallback = True
         for v in variants(person):
             for a in search_authors(v, per_page=25):
@@ -291,7 +254,7 @@ def resolve(person):
     best_score, primary = scored[0]
     reasons = []
     if fallback:
-        reasons.append("no USC-affiliated match; picked from an unfiltered search")
+        reasons.append(f"no {SCHOOL.short_name}-affiliated match; picked from an unfiltered search")
     if best_name_score(primary, person) < 1:
         reasons.append("name matches by initial only")
     if primary["works_count"] < 10:
@@ -300,7 +263,7 @@ def resolve(person):
         reasons.append("topics fit the departments poorly")
 
     # Same-name authors that share topics with the primary profile are probably
-    # fragments of the same career; other USC namesakes are listed for context.
+    # fragments of the same career; other namesakes at the school are listed for context.
     top_topics = [short(t["id"]) for t in (primary.get("topics") or [])[:5]]
     pool = {a["id"]: a for _, a in scored[1:] if display_score(a, person) >= 0.6}
     if top_topics:
@@ -359,9 +322,10 @@ def author_link(a):
 
 
 def describe(a):
-    usc = f"USC {a['usc_years'][0]}–{a['usc_years'][1]}" if a["usc_years"] else "never at USC"
+    s = SCHOOL.short_name
+    here = f"{s} {a['usc_years'][0]}–{a['usc_years'][1]}" if a["usc_years"] else f"never at {s}"
     orcid = f" · ORCID [{a['orcid']}](https://orcid.org/{a['orcid']})" if a["orcid"] else ""
-    return f"{author_link(a)} **{md_escape(a['display_name'])}** · {a['works_count']} works · {usc}{orcid}"
+    return f"{author_link(a)} **{md_escape(a['display_name'])}** · {a['works_count']} works · {here}{orcid}"
 
 
 def write_review(entries, missing=()):
@@ -370,11 +334,11 @@ def write_review(entries, missing=()):
         "",
         "Generated by `scripts/resolve_authors.py`. For each faculty member, check that the",
         "chosen profile's papers are theirs, and whether any of the *possible extra profiles*",
-        "are the same person (often their pre-USC papers). Record decisions in",
+        f"are the same person (often their pre-{SCHOOL.short_name} papers). Record decisions in",
         "`data/openalex-authors.json`: put every correct ID in `openalex`, set `status` to",
         "`verified`, and the next run keeps them.",
         "",
-        "| | Faculty | Group | Profiles used | Works | At USC | Note |",
+        f"| | Faculty | Group | Profiles used | Works | At {SCHOOL.short_name} | Note |",
         "|---|---|---|---|---|---|---|",
     ]
     order = sorted(entries, key=lambda e: (e["status"] == "verified", e["confidence"] == "high",
@@ -440,7 +404,7 @@ def write_review(entries, missing=()):
             lines.append("")
         uses_namesake = any(s["id"] in e["openalex"] for s in e["namesakes"])
         if e["namesakes"] and (e["confidence"] != "high" or uses_namesake):
-            lines.append("Other same-name authors at USC (topics differ from the chosen profile):")
+            lines.append(f"Other same-name authors at {SCHOOL.short_name} (topics differ from the chosen profile):")
             lines.append("")
             for s in e["namesakes"]:
                 tag = ""
@@ -458,9 +422,15 @@ def main():
     ap.add_argument("--workers", type=int, default=2)
     ap.add_argument("--review-only", action="store_true", help="no API calls; rewrite the review")
     ap.add_argument("--extended", action="store_true", help="match the new people in the extended roster")
+    school.add_argument(ap)
     args = ap.parse_args()
 
-    global FACULTY, MAPPING, REVIEW, GROUPS
+    global FACULTY, MAPPING, REVIEW, GROUPS, SCHOOL
+    SCHOOL = school.load(args.school)
+    if args.extended and not SCHOOL.is_default:
+        sys.exit("--extended is USC's extended roster; it can't be combined with another --school")
+    if not SCHOOL.is_default:
+        FACULTY, MAPPING, REVIEW = SCHOOL.roster_path(), SCHOOL.path("openalex-authors.json"), SCHOOL.path("id-review.md")
     if args.extended:
         FACULTY, MAPPING, REVIEW = EXTENDED_FACULTY, EXTENDED_MAPPING, EXTENDED_REVIEW
         GROUPS = ("named", "department")

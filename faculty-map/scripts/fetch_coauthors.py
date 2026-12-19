@@ -11,22 +11,27 @@ Output goes to data/papers/coauthors.json (gitignored).
 
     python3 scripts/fetch_coauthors.py
 
+With --school <slug> (default usc), "USC" means that school (data/schools/<slug>/school.json),
+and a school other than USC reads and writes data/schools/<slug>/papers/ instead.
+
 A full run costs about 90 OpenAlex credits (one per 50 papers).
 Only the standard library is used.
 """
 
+import argparse
 import json
 import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import openalex  # noqa: E402
+import school  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAPERS = os.path.join(ROOT, "data", "papers", "papers.json")
 OUT = os.path.join(ROOT, "data", "papers", "coauthors.json")
 
-USC = "https://openalex.org/I1174212"
+SCHOOL = school.load()   # main() swaps in --school
 SINCE = 2018
 BATCH = 50
 
@@ -34,10 +39,16 @@ BATCH = 50
 def trim_authorship(a):
     insts = a.get("institutions") or []
     return [openalex.short(a["author"].get("id")), a["author"].get("display_name"), a.get("author_position"),
-            any(USC in (i.get("lineage") or [i.get("id")]) for i in insts), bool(a.get("is_corresponding"))]
+            SCHOOL.any_at_school(insts), bool(a.get("is_corresponding"))]
 
 
 def main():
+    global PAPERS, OUT, SCHOOL
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    school.add_argument(ap)
+    SCHOOL = school.load(ap.parse_args().school)
+    if not SCHOOL.is_default:
+        PAPERS, OUT = SCHOOL.path("papers", "papers.json"), SCHOOL.path("papers", "coauthors.json")
     with open(PAPERS, encoding="utf-8") as f:
         works = json.load(f)["works"]
     ids = sorted(w["id"] for w in works.values() if (w["year"] or 0) >= SINCE

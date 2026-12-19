@@ -18,6 +18,10 @@ data/papers/student-works.json (gitignored); raw responses are never written to 
                                                        # for people with none, to review
 
 A run costs about 60 OpenAlex credits, and --search adds 10 per person searched.
+
+"USC" means the school in data/schools/<slug>/school.json (--school, default usc), and a
+stored paper's "usc" flag means the person listed that school. Only USC has a student
+roster (scripts/scrape_students.py reads QCB's pages), so other schools are refused.
 Only the standard library is used.
 """
 
@@ -30,12 +34,12 @@ import unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import openalex  # noqa: E402
+import school  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 OUT = os.path.join(DATA, "papers", "student-works.json")
-USC = "https://openalex.org/I1174212"
-USC_ID = "I1174212"
+SCHOOL = school.load()   # main() swaps in --school
 FIELDS = "id,doi,title,publication_year,type,language,primary_location,authorships"
 SKIP_TYPES = {"dataset", "peer-review", "erratum", "paratext", "supplementary-materials", "reference-entry", "dissertation"}
 
@@ -84,7 +88,7 @@ def usc_works(author_id):
     cursor = "*"
     while cursor:
         data = openalex.get_json("/works", {
-            "filter": f"authorships.author.id:{author_id},authorships.institutions.lineage:{USC_ID}",
+            "filter": f"authorships.author.id:{author_id},authorships.institutions.lineage:{SCHOOL.institution_filter}",
             "per-page": 200, "select": FIELDS, "cursor": cursor})
         yield from data["results"]
         cursor = data["meta"].get("next_cursor")
@@ -97,7 +101,7 @@ def trim(work, author_id, faculty_by_author):
     mine = next((a for a in work["authorships"] if openalex.short(a["author"].get("id")) == author_id), None)
     if mine is None:
         return None
-    usc = any(USC in (i.get("lineage") or [i.get("id")]) for i in mine.get("institutions") or [])
+    usc = SCHOOL.any_at_school(mine.get("institutions"))   # at the configured school
     colleagues = sorted({faculty_by_author[k] for k in (openalex.short(a["author"].get("id")) for a in work["authorships"])
                          if k in faculty_by_author})
     if not usc and not colleagues:
@@ -112,7 +116,7 @@ def trim(work, author_id, faculty_by_author):
 def search(person):
     for name in dict.fromkeys(filter(None, [person["name"].split("(")[0].strip(),
                                             f"{person['nickname']} {person['last']}" if person["nickname"] else None])):
-        data = openalex.get_json("/authors", {"search": name, "filter": f"affiliations.institution.id:{USC_ID}", "per-page": 6,
+        data = openalex.get_json("/authors", {"search": name, "filter": f"affiliations.institution.id:{SCHOOL.institution_filter}", "per-page": 6,
                                               "select": "id,display_name,works_count,orcid,topics"})
         for a in data["results"]:
             if same_person(person, a["display_name"]):
@@ -123,7 +127,12 @@ def search(person):
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--search", action="store_true", help="print candidate profiles for people with none")
+    school.add_argument(ap)
     args = ap.parse_args()
+    global SCHOOL
+    SCHOOL = school.load(args.school)
+    if not SCHOOL.is_default:
+        sys.exit("Only USC has a student roster (scripts/scrape_students.py); nothing to do for " + SCHOOL.slug)
 
     roster = [p for p in load("raw", "students.json")["people"] if p["labs"]]
     profiles = load("openalex-authors.json")

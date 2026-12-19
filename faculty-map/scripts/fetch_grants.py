@@ -26,18 +26,30 @@ Traps this handles:
 - NSF shows a PI's current email even on old awards, so a USC email is strong evidence.
 
     python3 scripts/fetch_grants.py
+
+Which organization names count as the school (a grant there gets no "org") comes from
+"grant_orgs" in data/schools/<slug>/school.json (see scripts/school.py). With --school
+<slug> for a school other than USC, the roster is data/schools/<slug>/roster.json and
+grant-ids.json, grants.json and grants-review.md live next to it.
+
+    python3 scripts/fetch_grants.py --school <slug>
 """
 
+import argparse
 import collections
 import datetime as dt
 import hashlib
 import json
 import os
 import re
+import sys
 import time
 import unicodedata
 import urllib.parse
 import urllib.request
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import school  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -53,7 +65,7 @@ NSF_URL = "https://api.nsf.gov/services/v1/awards.json"
 NSF_FIELDS = ("id,title,awardeeName,pdPIName,piFirstName,piLastName,piEmail,piId,coPDPI,"
               "startDate,expDate,transType,dirAbbr,divAbbr")
 NSF_SURNAME_MAX = 300   # search by surname alone when it finds at most this many awards
-USC = "southern california"
+SCHOOL = school.load()   # main() swaps in --school
 
 
 def cached(key, fetch):
@@ -205,8 +217,8 @@ ORG_NAMES = {
 
 
 def org_name(name):
-    """Where a grant is now, or None at USC."""
-    if not name or USC in name.lower():
+    """Where a grant is now, or None at the school."""
+    if not name or SCHOOL.is_grant_org(name):
         return None
     key = " ".join(re.sub(r"[^a-z0-9]+", " ", name.lower()).split())
     if key in ORG_NAMES:
@@ -437,15 +449,19 @@ def review(people, found, ids):
         "|---|---|---|---|---|---|---|---|---|",
         *table, "", "## Details", "", *sections,
     ]
-    with open(os.path.join(DATA, "grants-review.md"), "w", encoding="utf-8") as fh:
+    with open(SCHOOL.path("grants-review.md"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(lines) + "\n")
     return tot
 
 
 def main():
-    with open(os.path.join(DATA, "faculty.json")) as f:
+    global SCHOOL
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    school.add_argument(ap)
+    SCHOOL = school.load(ap.parse_args().school)
+    with open(SCHOOL.roster_path()) as f:
         roster = [p for p in json.load(f)["faculty"] if p["group"] != "adjunct"]
-    with open(os.path.join(DATA, "grant-ids.json")) as f:
+    with open(SCHOOL.path("grant-ids.json")) as f:
         ids = json.load(f)
     people = [Person(p, ids) for p in roster]
 
@@ -481,9 +497,9 @@ def main():
         "sources": {"NIH": "https://reporter.nih.gov", "NSF": "https://www.nsf.gov/awardsearch/"},
         "people": {pid: f["grants"] for pid, f in found.items()},
     }
-    with open(os.path.join(DATA, "grants.json"), "w", encoding="utf-8") as f:
+    with open(SCHOOL.path("grants.json"), "w", encoding="utf-8") as f:
         json.dump(out, f, indent=1, ensure_ascii=False)
-    print(f"wrote data/grants.json and data/grants-review.md: {tot['any']} of {tot['people']} with grants, "
+    print(f"wrote {os.path.relpath(SCHOOL.path('grants.json'), ROOT)} and grants-review.md: {tot['any']} of {tot['people']} with grants, "
           f"{tot['any_act']} active")
 
 
