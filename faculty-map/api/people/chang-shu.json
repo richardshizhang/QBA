@@ -1,0 +1,387 @@
+{
+ "id": "chang-shu",
+ "name": "Chang (April) Shu",
+ "title": "Assistant Professor of Population and Public Health Sciences, Pediatrics, and Quantitative and Computational Biology",
+ "department": "Population and Public Health Sciences",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "april.shu@usc.edu",
+ "website": "https://www.aprilshulab.com/",
+ "profile": "https://profiles.sc-ctsi.org/chang.shu",
+ "photo": "https://static.wixstatic.com/media/be55f0_709da86b8a0a4b50886ae9a09313c118~mv2.jpeg/v1/fill/w_240,h_300,al_c,q_85/be55f0_709da86b8a0a4b50886ae9a09313c118~mv2.jpeg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/chang-shu.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Brain imaging & brain health",
+   "qcb/technique": "Genomics & statistical genetics",
+   "all/field": "Genomics & statistical genetics",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Epigenetics and DNA Methylation",
+    "share": 0.343
+   },
+   {
+    "topic": "Autism Spectrum Disorder Research",
+    "share": 0.082
+   },
+   {
+    "topic": "Urban Green Space and Health",
+    "share": 0.081
+   },
+   {
+    "topic": "Single-cell and spatial transcriptomics",
+    "share": 0.063
+   },
+   {
+    "topic": "Opioid Use Disorder Treatment",
+    "share": 0.054
+   }
+  ],
+  "terms": [
+   "epigenome-wide",
+   "dna methylation",
+   "epigenetic age",
+   "epigenetics",
+   "opioid",
+   "hiv",
+   "age acceleration",
+   "overdose",
+   "maternal",
+   "disorders mental",
+   "hiv infection",
+   "autism",
+   "cocaine",
+   "mental illness",
+   "flame",
+   "cohort",
+   "risk",
+   "exposure",
+   "intravenous",
+   "psychiatric disorders"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.424,
+   "papers": 16,
+   "of_papers": 41,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Epigenome-wide association analysis of Prenatal Organophosphate Ester Flame Retardants Exposure in Maternal Blood Implicate Maternal Immune and Neuronal Epigenetic Alterations",
+    "year": 2026,
+    "venue": "SSRN Electronic Journal",
+    "url": "https://doi.org/10.2139/ssrn.6048144"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.135,
+   "papers": 6,
+   "of_papers": 41,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A review of single-cell transcriptomics and epigenomics studies in maternal and child health",
+    "year": 2024,
+    "venue": "Epigenomics",
+    "url": "https://doi.org/10.1080/17501911.2024.2343276"
+   }
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.123,
+   "papers": 5,
+   "of_papers": 41,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A review of single-cell transcriptomics and epigenomics studies in maternal and child health",
+    "year": 2024,
+    "venue": "Epigenomics",
+    "url": "https://doi.org/10.1080/17501911.2024.2343276"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.113,
+   "papers": 3,
+   "of_papers": 41,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Benchmarking machine learning missing data imputation methods in large-scale mental health survey databases",
+    "year": 2024,
+    "venue": "Artificial Intelligence in Health",
+    "url": "https://doi.org/10.36922/aih.4406"
+   }
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.085,
+   "papers": 4,
+   "of_papers": 41,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "DNA methylation mediates the effect of cocaine use on HIV severity",
+    "year": 2020,
+    "venue": "Clinical Epigenetics",
+    "url": "https://doi.org/10.1186/s13148-020-00934-1"
+   }
+  },
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.348,
+   "papers": 11,
+   "of_papers": 41,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Epigenome-wide association analysis of prenatal organophosphate ester flame retardant exposure in maternal blood implicates maternal immune and neuronal epigenetic alterations",
+    "year": 2026,
+    "venue": "Environment International",
+    "url": "https://doi.org/10.1016/j.envint.2026.110393"
+   }
+  }
+ ],
+ "lab": {
+  "members": 5,
+  "members_source": "estimate",
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 41,
+  "h_index": 14,
+  "citations": 1125,
+  "first_paper_year": 2007,
+  "papers_per_year": {
+   "2017": 0,
+   "2018": 1,
+   "2019": 3,
+   "2020": 11,
+   "2021": 5,
+   "2022": 6,
+   "2023": 0,
+   "2024": 6,
+   "2025": 1,
+   "2026": 5
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Epigenome-wide association analysis of prenatal organophosphate ester flame retardant exposure in maternal blood implicates maternal immune and neuronal epigenetic alterations",
+   "year": 2026,
+   "venue": "Environment International",
+   "url": "https://doi.org/10.1016/j.envint.2026.110393"
+  },
+  {
+   "title": "Epigenome-wide association analysis of Prenatal Organophosphate Ester Flame Retardants Exposure in Maternal Blood Implicate Maternal Immune and Neuronal Epigenetic Alterations",
+   "year": 2026,
+   "venue": "SSRN Electronic Journal",
+   "url": "https://doi.org/10.2139/ssrn.6048144"
+  },
+  {
+   "title": "A review of single-cell transcriptomics and epigenomics studies in maternal and child health",
+   "year": 2024,
+   "venue": "Epigenomics",
+   "url": "https://doi.org/10.1080/17501911.2024.2343276"
+  },
+  {
+   "title": "Benchmarking machine learning missing data imputation methods in large-scale mental health survey databases",
+   "year": 2024,
+   "venue": "Artificial Intelligence in Health",
+   "url": "https://doi.org/10.36922/aih.4406"
+  },
+  {
+   "title": "Epigenome-wide association analyses of active injection drug use",
+   "year": 2022,
+   "venue": "Drug and Alcohol Dependence",
+   "url": "https://doi.org/10.1016/j.drugalcdep.2022.109431"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "R01",
+   "title": "Characterizing Autism Heterogeneity by Machine Learning Methods and Its Genetic and Environmental Drivers",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2026,
+   "end_date": "2031-04-30",
+   "url": "https://reporter.nih.gov/project-details/11342510",
+   "active": true
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "kelly-street",
+   "name": "Kelly N. Street",
+   "shared_papers": 2,
+   "strength": 0.45,
+   "years": [
+    2024,
+    2024
+   ]
+  },
+  {
+   "id": "huaiyu-mi",
+   "name": "Huaiyu Mi",
+   "shared_papers": 1,
+   "strength": 0.071,
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  {
+   "id": "juan-lewinger",
+   "name": "Juan Pablo Lewinger",
+   "shared_papers": 1,
+   "strength": 0.071,
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  {
+   "id": "kimberly-siegmund",
+   "name": "Kimberly Siegmund",
+   "shared_papers": 1,
+   "strength": 0.071,
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  {
+   "id": "nicholas-mancuso",
+   "name": "Nicholas Mancuso",
+   "shared_papers": 2,
+   "strength": 0.046,
+   "years": [
+    2024,
+    2026
+   ]
+  },
+  {
+   "id": "steven-gazal",
+   "name": "Steven Gazal",
+   "shared_papers": 1,
+   "strength": 0.01,
+   "years": [
+    2026,
+    2026
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "paul-thompson",
+    "name": "Paul Thompson"
+   },
+   {
+    "id": "liang-chen",
+    "name": "Liang Chen"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "liang-chen",
+    "name": "Liang Chen"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "kimberly-siegmund",
+    "name": "Kimberly Siegmund"
+   },
+   {
+    "id": "daniel-stram",
+    "name": "Daniel Oscar Stram"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "juan-lewinger",
+    "name": "Juan Pablo Lewinger"
+   },
+   {
+    "id": "william-gauderman",
+    "name": "William Gauderman"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "kimberly-siegmund",
+    "name": "Kimberly Siegmund"
+   },
+   {
+    "id": "william-gauderman",
+    "name": "William Gauderman"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "daniel-stram",
+    "name": "Daniel Oscar Stram"
+   },
+   {
+    "id": "juan-lewinger",
+    "name": "Juan Pablo Lewinger"
+   }
+  ]
+ }
+}

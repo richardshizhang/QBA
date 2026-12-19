@@ -1,0 +1,290 @@
+{
+ "id": "john-monterosso",
+ "name": "John Monterosso",
+ "title": "Professor of Psychology",
+ "department": "Psychology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "johnrmon@usc.edu",
+ "website": "https://dornsife.usc.edu/monterosso/",
+ "profile": "https://dornsife.usc.edu/profile/john-monterosso/",
+ "photo": null,
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/john-monterosso.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Neuroimaging analysis"
+  },
+  "topics": [
+   {
+    "topic": "Smoking Behavior and Cessation",
+    "share": 0.14
+   },
+   {
+    "topic": "Neural and Behavioral Psychology Studies",
+    "share": 0.118
+   },
+   {
+    "topic": "Decision-Making and Behavioral Economics",
+    "share": 0.108
+   },
+   {
+    "topic": "Substance Abuse Treatment and Outcomes",
+    "share": 0.103
+   },
+   {
+    "topic": "Regulation of Appetite and Obesity",
+    "share": 0.091
+   }
+  ],
+  "terms": [
+   "addiction",
+   "discounting",
+   "nicotine",
+   "consumer",
+   "self-control",
+   "smoking",
+   "task",
+   "substance",
+   "delay discounting",
+   "rewards",
+   "valuation",
+   "participants",
+   "delayed rewards",
+   "attribute",
+   "incentive",
+   "responsibility",
+   "brain",
+   "choice",
+   "decision-making",
+   "cigarette"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.169,
+   "papers": 28,
+   "of_papers": 142,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Sexual trauma history is associated with reduced orbitofrontal network strength in substance-dependent women",
+    "year": 2019,
+    "venue": "NeuroImage Clinical",
+    "url": "https://doi.org/10.1016/j.nicl.2019.101973"
+   }
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.041,
+   "papers": 5,
+   "of_papers": 142,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Non-caloric sweetener effects on brain appetite regulation in individuals across varying body weights",
+    "year": 2025,
+    "venue": "Nature Metabolism",
+    "url": "https://doi.org/10.1038/s42255-025-01227-8"
+   }
+  },
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "potential",
+   "share_of_papers": 0.105,
+   "papers": 14,
+   "of_papers": 142,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Sexual trauma history is associated with reduced orbitofrontal network strength in substance-dependent women",
+    "year": 2019,
+    "venue": "NeuroImage Clinical",
+    "url": "https://doi.org/10.1016/j.nicl.2019.101973"
+   }
+  }
+ ],
+ "lab": {
+  "members": 15,
+  "members_source": "website",
+  "members_page": "https://dornsife.usc.edu/monterosso/people/",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 142,
+  "h_index": 48,
+  "citations": 9824,
+  "first_paper_year": 1997,
+  "papers_per_year": {
+   "2017": 4,
+   "2018": 4,
+   "2019": 3,
+   "2020": 7,
+   "2021": 14,
+   "2022": 9,
+   "2023": 3,
+   "2024": 6,
+   "2025": 7,
+   "2026": 5
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "ONP and vape hypothetical purchase task study",
+   "year": 2026,
+   "venue": "OSF Preprints (OSF Preprints)",
+   "url": "https://openalex.org/W7167389050"
+  },
+  {
+   "title": "Views Among the General Public on New Anti‐Obesity Medications and on the Perception of Obesity as a Failure of Willpower",
+   "year": 2025,
+   "venue": "Obesity Science & Practice",
+   "url": "https://doi.org/10.1002/osp4.70041"
+  },
+  {
+   "title": "A Tale of Two Men: A Case Study Applying Social Homeostasis Theory in People who Inject Opioids",
+   "year": 2025,
+   "venue": "Drug and Alcohol Dependence",
+   "url": "https://doi.org/10.1016/j.drugalcdep.2024.112020"
+  },
+  {
+   "title": "Developing a Mock Retail Cannabis Shop for Research: A Description of The CANNEX",
+   "year": 2025,
+   "venue": "Cannabis",
+   "url": "https://doi.org/10.26828/cannabis/2025/000297"
+  },
+  {
+   "title": "Neuroscience and the Free Will Debate",
+   "year": 2025,
+   "venue": "CRC Press eBooks",
+   "url": "https://doi.org/10.1201/9781032717791-3"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "trevor-pickering",
+   "name": "Trevor Pickering",
+   "shared_papers": 4,
+   "strength": 0.49,
+   "years": [
+    2020,
+    2022
+   ]
+  },
+  {
+   "id": "paul-thompson",
+   "name": "Paul Thompson",
+   "shared_papers": 3,
+   "strength": 0.417,
+   "years": [
+    2005,
+    2021
+   ]
+  },
+  {
+   "id": "antoine-bechara",
+   "name": "Antoine Bechara",
+   "shared_papers": 2,
+   "strength": 0.341,
+   "years": [
+    2017,
+    2018
+   ]
+  },
+  {
+   "id": "jonas-kaplan",
+   "name": "Jonas Kaplan",
+   "shared_papers": 2,
+   "strength": 0.254,
+   "years": [
+    2020,
+    2026
+   ]
+  },
+  {
+   "id": "morteza-dehghani",
+   "name": "Morteza Dehghani",
+   "shared_papers": 1,
+   "strength": 0.167,
+   "years": [
+    2017,
+    2017
+   ]
+  },
+  {
+   "id": "sandrah-eckel",
+   "name": "Sandrah Proctor Eckel",
+   "shared_papers": 1,
+   "strength": 0.143,
+   "years": [
+    2020,
+    2020
+   ]
+  },
+  {
+   "id": "lisa-aziz-zadeh",
+   "name": "Lisa Aziz-Zadeh",
+   "shared_papers": 1,
+   "strength": 0.111,
+   "years": [
+    2026,
+    2026
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "antoine-bechara",
+    "name": "Antoine Bechara"
+   },
+   {
+    "id": "jonas-kaplan",
+    "name": "Jonas Kaplan"
+   },
+   {
+    "id": "antonio-damasio",
+    "name": "Antonio Damasio"
+   },
+   {
+    "id": "xiao-fei-yang",
+    "name": "Xiao-Fei Yang"
+   },
+   {
+    "id": "mary-immordino-yang",
+    "name": "Mary Helen Immordino-Yang"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "antoine-bechara",
+    "name": "Antoine Bechara"
+   },
+   {
+    "id": "mary-immordino-yang",
+    "name": "Mary Helen Immordino-Yang"
+   },
+   {
+    "id": "paul-thompson",
+    "name": "Paul Thompson"
+   },
+   {
+    "id": "jonas-kaplan",
+    "name": "Jonas Kaplan"
+   },
+   {
+    "id": "antonio-damasio",
+    "name": "Antonio Damasio"
+   }
+  ]
+ }
+}

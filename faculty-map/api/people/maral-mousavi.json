@@ -1,0 +1,228 @@
+{
+ "id": "maral-mousavi",
+ "name": "Maral Mousavi",
+ "title": "Edna Chow and Daniel Maneval Early Career Chair in Biomedical Engineering and Associate Professor of Biomedical Engineering, Psychiatry, Behavioral Sciences, Pharmacology, and Pharmaceutical Sciences",
+ "department": "Biomedical Engineering",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "mousavi.maral@usc.edu",
+ "website": "https://sites.usc.edu/mousavi",
+ "profile": "https://bme.usc.edu/directory/faculty/profile/?lname=Mousavi&fname=Maral",
+ "photo": "https://viterbi.usc.edu/directory/images/a3906fd855ff068f1f7c84645e73387e.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/maral-mousavi.html",
+ "research": {
+  "areas": {
+   "all/field": "Imaging & biophysics",
+   "all/technique": "Imaging physics & devices"
+  },
+  "topics": [
+   {
+    "topic": "Electrochemical sensors and biosensors",
+    "share": 0.368
+   },
+   {
+    "topic": "Analytical Chemistry and Sensors",
+    "share": 0.341
+   },
+   {
+    "topic": "Biosensors and Analytical Detection",
+    "share": 0.039
+   },
+   {
+    "topic": "Advanced Sensor and Energy Harvesting Materials",
+    "share": 0.028
+   },
+   {
+    "topic": "Electrochemical Analysis and Applications",
+    "share": 0.026
+   }
+  ],
+  "terms": [
+   "electrochemical",
+   "electrochemical sensor",
+   "milk",
+   "electrodes",
+   "electrode",
+   "sensors",
+   "potentiometric",
+   "laser-induced graphene",
+   "breast milk",
+   "point-of-care",
+   "sensing",
+   "low-cost",
+   "microfluidic channels",
+   "breastfeeding",
+   "ionic",
+   "saliva",
+   "wearable",
+   "on-site",
+   "reference electrode",
+   "lig"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Microfluidics, sensors and devices",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.639,
+   "papers": 31,
+   "of_papers": 61,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Smart lactation pad: A novel platform for noninvasive, burden-free analysis in breast milk",
+    "year": 2026,
+    "venue": "Device",
+    "url": "https://doi.org/10.1016/j.device.2026.101218"
+   }
+  }
+ ],
+ "lab": {
+  "members": 37,
+  "members_source": "website",
+  "members_page": "https://madlab.usc.edu/team",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 61,
+  "h_index": 23,
+  "citations": 2613,
+  "first_paper_year": 2013,
+  "papers_per_year": {
+   "2017": 0,
+   "2018": 8,
+   "2019": 3,
+   "2020": 1,
+   "2021": 1,
+   "2022": 1,
+   "2023": 10,
+   "2024": 7,
+   "2025": 11,
+   "2026": 9
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Smart lactation pad: A novel platform for noninvasive, burden-free analysis in breast milk",
+   "year": 2026,
+   "venue": "Device",
+   "url": "https://doi.org/10.1016/j.device.2026.101218"
+  },
+  {
+   "title": "LollyLab: A Lollipop-Inspired Platform for Noninvasive Salivary Uric Acid Detection and Gout Monitoring",
+   "year": 2026,
+   "venue": "ECS Sensors Plus",
+   "url": "https://doi.org/10.1149/2754-2726/ae9cc7"
+  },
+  {
+   "title": "Lollylab: A Lollipop-Inspired Device for Saliva Collection and Detection of Acetaminophen Toxicity in Pediatric Patients",
+   "year": 2026,
+   "venue": "ACS Sensors",
+   "url": "https://doi.org/10.1021/acssensors.6c00691"
+  },
+  {
+   "title": "Mom and Baby Wellness with a Smart Lactation Pad: A Wearable Sensor‐Embedded Lactation Pad for on‐Body Quantification of Glucose in Breast Milk",
+   "year": 2025,
+   "venue": "Advanced Functional Materials",
+   "url": "https://doi.org/10.1002/adfm.202420973"
+  },
+  {
+   "title": "Safer breastfeeding with a wearable sensor for monitoring maternal acetaminophen transfer through breast milk",
+   "year": 2025,
+   "venue": "Device",
+   "url": "https://doi.org/10.1016/j.device.2025.100774"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "eun-chung",
+   "name": "Eun Ji Chung",
+   "shared_papers": 1,
+   "strength": 0.143,
+   "years": [
+    2025,
+    2025
+   ]
+  },
+  {
+   "id": "meisam-razaviyayn",
+   "name": "Meisam Razaviyayn",
+   "shared_papers": 1,
+   "strength": 0.125,
+   "years": [
+    2023,
+    2023
+   ]
+  },
+  {
+   "id": "ellis-meng",
+   "name": "Ellis Fan-Chuin Meng",
+   "shared_papers": 1,
+   "strength": 0.111,
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  {
+   "id": "cristina-zavaleta",
+   "name": "Cristina Zavaleta",
+   "shared_papers": 1,
+   "strength": 0.091,
+   "years": [
+    2025,
+    2025
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "ellis-meng",
+    "name": "Ellis Fan-Chuin Meng"
+   },
+   {
+    "id": "moh-el-naggar",
+    "name": "Moh El-Naggar"
+   },
+   {
+    "id": "cristina-zavaleta",
+    "name": "Cristina Zavaleta"
+   },
+   {
+    "id": "qifa-zhou",
+    "name": "Qifa Zhou"
+   },
+   {
+    "id": "eun-chung",
+    "name": "Eun Ji Chung"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "peter-yingxiao-wang",
+    "name": "Peter Yingxiao Wang"
+   },
+   {
+    "id": "ellis-meng",
+    "name": "Ellis Fan-Chuin Meng"
+   },
+   {
+    "id": "keyue-shen",
+    "name": "Keyue Shen"
+   },
+   {
+    "id": "yaoheng-yang",
+    "name": "Yaoheng (Mack) Yang"
+   },
+   {
+    "id": "qifa-zhou",
+    "name": "Qifa Zhou"
+   }
+  ]
+ }
+}

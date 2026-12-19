@@ -1,0 +1,260 @@
+{
+ "id": "thai-truong",
+ "name": "Thai Truong",
+ "title": "Associate Professor (Research) of Molecular and Cellular Biosciences",
+ "department": "Molecular and Cellular Biosciences",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "tvtruong@usc.edu",
+ "website": "https://dornsife.usc.edu/dsig/",
+ "profile": "https://dornsife.usc.edu/profile/thai-truong/",
+ "photo": null,
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/thai-truong.html",
+ "research": {
+  "areas": {
+   "all/field": "Imaging & biophysics",
+   "all/technique": "Imaging physics & devices"
+  },
+  "topics": [
+   {
+    "topic": "Advanced Fluorescence Microscopy Techniques",
+    "share": 0.555
+   },
+   {
+    "topic": "Zebrafish Biomedical Research Applications",
+    "share": 0.111
+   },
+   {
+    "topic": "Cognitive and developmental aspects of mathematical skills",
+    "share": 0.076
+   },
+   {
+    "topic": "Cell Image Analysis Techniques",
+    "share": 0.039
+   },
+   {
+    "topic": "Digital Holography and Microscopy",
+    "share": 0.034
+   }
+  ],
+  "terms": [
+   "microscopy",
+   "imaging",
+   "light field",
+   "zebrafish",
+   "light sheet",
+   "light-sheet",
+   "live imaging",
+   "volumetric",
+   "two-photon",
+   "fourier",
+   "embryonic",
+   "zebrafish larvae",
+   "beating",
+   "beating heart",
+   "phototoxicity",
+   "zebrafish embryos",
+   "imaging speed",
+   "optimized",
+   "dynamics",
+   "embryo"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Software, databases and curation",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.111,
+   "papers": 3,
+   "of_papers": 40,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Multiscale Light Field Microscopy Platform for Multi-purpose Dynamic Volumetric Bioimaging",
+    "year": 2024,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.1101/2024.09.30.615205"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.059,
+   "papers": 4,
+   "of_papers": 40,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Toward high‐content/high‐throughput imaging and analysis of embryonic morphogenesis",
+    "year": 2011,
+    "venue": "genesis",
+    "url": "https://doi.org/10.1002/dvg.20760"
+   }
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.127,
+   "papers": 4,
+   "of_papers": 40,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Ordered developmental emergence of number-selective neurons in days-old zebrafish",
+    "year": 2024,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.1101/2024.08.30.610552"
+   }
+  }
+ ],
+ "lab": {
+  "members": 7,
+  "members_source": "website",
+  "members_page": "https://dornsife.usc.edu/dsig/members/",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 40,
+  "h_index": 15,
+  "citations": 1325,
+  "first_paper_year": 2010,
+  "papers_per_year": {
+   "2017": 3,
+   "2018": 0,
+   "2019": 0,
+   "2020": 3,
+   "2021": 0,
+   "2022": 5,
+   "2023": 4,
+   "2024": 4,
+   "2025": 1,
+   "2026": 0
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Ordered developmental emergence of number-selective neurons in days-old zebrafish",
+   "year": 2024,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.1101/2024.08.30.610552"
+  },
+  {
+   "title": "A versatile Fourier light field microscopy platform for multi-purpose bio-imaging",
+   "year": 2024,
+   "venue": null,
+   "url": "https://doi.org/10.1117/12.3002009"
+  },
+  {
+   "title": "Multiscale Light Field Microscopy Platform for Multi-purpose Dynamic Volumetric Bioimaging",
+   "year": 2024,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.1101/2024.09.30.615205"
+  },
+  {
+   "title": "VoDEx: a Python library for time annotation and management of volumetric functional imaging data",
+   "year": 2023,
+   "venue": "Bioinformatics",
+   "url": "https://doi.org/10.1093/bioinformatics/btad568"
+  },
+  {
+   "title": "Extended depth-of-field light-sheet microscopy improves imaging of large volumes at high numerical aperture",
+   "year": 2022,
+   "venue": "Applied Physics Letters",
+   "url": "https://doi.org/10.1063/5.0101426"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "scott-fraser",
+   "name": "Scott Fraser",
+   "shared_papers": 33,
+   "strength": 7.5,
+   "years": [
+    2010,
+    2025
+   ]
+  },
+  {
+   "id": "le-trinh",
+   "name": "Le Trinh",
+   "shared_papers": 7,
+   "strength": 1.338,
+   "years": [
+    2013,
+    2020
+   ]
+  },
+  {
+   "id": "francesco-cutrale",
+   "name": "Francesco Cutrale",
+   "shared_papers": 4,
+   "strength": 0.817,
+   "years": [
+    2014,
+    2023
+   ]
+  },
+  {
+   "id": "don-b-arnold",
+   "name": "Don B. Arnold",
+   "shared_papers": 2,
+   "strength": 0.283,
+   "years": [
+    2022,
+    2025
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   },
+   {
+    "id": "le-trinh",
+    "name": "Le Trinh"
+   },
+   {
+    "id": "francesco-cutrale",
+    "name": "Francesco Cutrale"
+   },
+   {
+    "id": "don-b-arnold",
+    "name": "Don B. Arnold"
+   },
+   {
+    "id": "judith-hirsch",
+    "name": "Judith Hirsch"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   },
+   {
+    "id": "fabien-pinaud",
+    "name": "Fabien Pinaud"
+   },
+   {
+    "id": "anand-joshi",
+    "name": "Anand Joshi"
+   },
+   {
+    "id": "le-trinh",
+    "name": "Le Trinh"
+   },
+   {
+    "id": "rory-spence",
+    "name": "Rory Spence"
+   }
+  ]
+ }
+}

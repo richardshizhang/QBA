@@ -1,0 +1,235 @@
+{
+ "id": "suzanne-edmands",
+ "name": "Suzanne Edmands",
+ "title": "Professor of Marine and Environmental Biology",
+ "department": "Marine and Environmental Biology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "sedmands@usc.edu",
+ "website": null,
+ "profile": "https://dornsife.usc.edu/profile/suzanne-edmands/",
+ "photo": "https://dornsife.usc.edu/meb/wp-content/uploads/sites/117/2023/04/image001-768x432.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/suzanne-edmands.html",
+ "research": {
+  "areas": {
+   "all/field": "Ocean & microbial ecology",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Genetic diversity and population structure",
+    "share": 0.234
+   },
+   {
+    "topic": "Evolution and Genetic Dynamics",
+    "share": 0.178
+   },
+   {
+    "topic": "Environmental Toxicology and Ecotoxicology",
+    "share": 0.142
+   },
+   {
+    "topic": "Genetics, Aging, and Longevity in Model Organisms",
+    "share": 0.09
+   },
+   {
+    "topic": "Physiological and biochemical adaptations",
+    "share": 0.081
+   }
+  ],
+  "terms": [
+   "copepods",
+   "copepod",
+   "sex",
+   "tolerance",
+   "mitochondrial",
+   "hybrids",
+   "outbreeding",
+   "crosses",
+   "marine",
+   "sex-specific",
+   "hybrid",
+   "mitonuclear",
+   "populations",
+   "fitness",
+   "sex chromosomes",
+   "mitochondrial dna",
+   "species",
+   "copper",
+   "hybridization",
+   "oxidative"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Population genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.157,
+   "papers": 13,
+   "of_papers": 60,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Heat exposure improves acute copper tolerance in the intertidal copepod Tigriopus californicus",
+    "year": 2026,
+    "venue": "Environmental Science and Pollution Research",
+    "url": "https://doi.org/10.1007/s11356-026-37621-2"
+   }
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.107,
+   "papers": 8,
+   "of_papers": 60,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Inbreeding and Outbreeding Depression in the Wild",
+    "year": 2026,
+    "venue": "Annual Review of Ecology Evolution and Systematics",
+    "url": "https://doi.org/10.1146/annurev-ecolsys-102924-013320"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.085,
+   "papers": 4,
+   "of_papers": 60,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Phylogeny predicts sensitivity in aquatic animals for only a minority of chemicals",
+    "year": 2024,
+    "venue": "Ecotoxicology",
+    "url": "https://doi.org/10.1007/s10646-024-02791-7"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.083,
+   "papers": 3,
+   "of_papers": 60,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Heat exposure improves acute copper tolerance in the intertidal copepod Tigriopus californicus",
+    "year": 2026,
+    "venue": "Environmental Science and Pollution Research",
+    "url": "https://doi.org/10.1007/s11356-026-37621-2"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 60,
+  "h_index": 28,
+  "citations": 4029,
+  "first_paper_year": 1996,
+  "papers_per_year": {
+   "2017": 2,
+   "2018": 1,
+   "2019": 2,
+   "2020": 1,
+   "2021": 3,
+   "2022": 4,
+   "2023": 1,
+   "2024": 5,
+   "2025": 2,
+   "2026": 2
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Heat exposure improves acute copper tolerance in the intertidal copepod Tigriopus californicus",
+   "year": 2026,
+   "venue": "Environmental Science and Pollution Research",
+   "url": "https://doi.org/10.1007/s11356-026-37621-2"
+  },
+  {
+   "title": "Inbreeding and Outbreeding Depression in the Wild",
+   "year": 2026,
+   "venue": "Annual Review of Ecology Evolution and Systematics",
+   "url": "https://doi.org/10.1146/annurev-ecolsys-102924-013320"
+  },
+  {
+   "title": "Increased brain size of the dwarf Channel Island fox (Urocyon littoralis) challenges “Island Syndrome” and suggests little evidence of domestication",
+   "year": 2025,
+   "venue": "PLoS ONE",
+   "url": "https://doi.org/10.1371/journal.pone.0328893"
+  },
+  {
+   "title": "Molecular consequences of mitochondrial replacement may be masked from organismal traits in Tigriopus californicus",
+   "year": 2025,
+   "venue": "PLoS ONE",
+   "url": "https://doi.org/10.1371/journal.pone.0335181"
+  },
+  {
+   "title": "The role of mitochondria in sex- and age-specific gene expression in a species without sex chromosomes",
+   "year": 2024,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.2321267121"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "sergey-nuzhdin",
+    "name": "Sergey Nuzhdin"
+   },
+   {
+    "id": "carly-kenkel",
+    "name": "Carly Kenkel"
+   },
+   {
+    "id": "andrew-gracey",
+    "name": "Andrew Gracey"
+   },
+   {
+    "id": "donal-manahan",
+    "name": "Donal Manahan"
+   },
+   {
+    "id": "david-caron",
+    "name": "David Caron"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "carly-kenkel",
+    "name": "Carly Kenkel"
+   },
+   {
+    "id": "sergey-nuzhdin",
+    "name": "Sergey Nuzhdin"
+   },
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   }
+  ]
+ }
+}

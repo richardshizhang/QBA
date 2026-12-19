@@ -1,0 +1,228 @@
+{
+ "id": "francesco-cutrale",
+ "name": "Francesco Cutrale",
+ "title": "Research Associate Professor of Biomedical Engineering",
+ "department": "Biomedical Engineering",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "cutrale@usc.edu",
+ "website": null,
+ "profile": "https://bme.usc.edu/directory/faculty/profile/?lname=Cutrale&fname=Francesco",
+ "photo": "https://viterbi.usc.edu/directory/images/b119eacdb171d4ae7eea93cbe2af561e.jpeg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/francesco-cutrale.html",
+ "research": {
+  "areas": {
+   "all/field": "Imaging & biophysics",
+   "all/technique": "Imaging physics & devices"
+  },
+  "topics": [
+   {
+    "topic": "Advanced Fluorescence Microscopy Techniques",
+    "share": 0.535
+   },
+   {
+    "topic": "Optical Imaging and Spectroscopy Techniques",
+    "share": 0.24
+   },
+   {
+    "topic": "Reproductive Biology and Fertility",
+    "share": 0.049
+   },
+   {
+    "topic": "Spectroscopy Techniques in Biomedical and Chemical Research",
+    "share": 0.049
+   },
+   {
+    "topic": "Zebrafish Biomedical Research Applications",
+    "share": 0.031
+   }
+  ],
+  "terms": [
+   "imaging",
+   "hyperspectral",
+   "multicolor",
+   "phasor",
+   "fluorescence",
+   "spectral",
+   "multiplexed",
+   "imaging intrinsic",
+   "microscopy",
+   "imaging modalities",
+   "zebrafish",
+   "fluorescent",
+   "color",
+   "extrinsic",
+   "dynamic imaging",
+   "health lung",
+   "unmixing",
+   "optical",
+   "convenient",
+   "live-cell imaging"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.109,
+   "papers": 3,
+   "of_papers": 30,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Rapid diffused optical imaging for accurate 3D estimation of subcutaneous tissue features",
+    "year": 2025,
+    "venue": "iScience",
+    "url": "https://doi.org/10.1016/j.isci.2025.111818"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 30,
+  "h_index": 11,
+  "citations": 515,
+  "first_paper_year": 2009,
+  "papers_per_year": {
+   "2017": 5,
+   "2018": 1,
+   "2019": 2,
+   "2020": 1,
+   "2021": 1,
+   "2022": 4,
+   "2023": 4,
+   "2024": 1,
+   "2025": 2,
+   "2026": 0
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Rapid diffused optical imaging for accurate 3D estimation of subcutaneous tissue features",
+   "year": 2025,
+   "venue": "iScience",
+   "url": "https://doi.org/10.1016/j.isci.2025.111818"
+  },
+  {
+   "title": "Transforming hyperspectral data into insight: the DREAM approach for pathology",
+   "year": 2025,
+   "venue": "Biomedical Optics Express",
+   "url": "https://doi.org/10.1364/boe.569761"
+  },
+  {
+   "title": "HyU: Hybrid Unmixing for longitudinal in vivo imaging of low signal-to-noise fluorescence",
+   "year": 2023,
+   "venue": "Nature Methods",
+   "url": "https://doi.org/10.1038/s41592-022-01751-5"
+  },
+  {
+   "title": "A single-shot hyperspectral phasor camera for fast, multi-color fluorescence microscopy",
+   "year": 2023,
+   "venue": "Cell Reports Methods",
+   "url": "https://doi.org/10.1016/j.crmeth.2023.100441"
+  },
+  {
+   "title": "Contact-free and sub-surface 3D imaging of tissues",
+   "year": 2022,
+   "venue": null,
+   "url": "https://doi.org/10.1117/12.2626333"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "scott-fraser",
+   "name": "Scott Fraser",
+   "shared_papers": 23,
+   "strength": 5.11,
+   "years": [
+    2014,
+    2025
+   ]
+  },
+  {
+   "id": "le-trinh",
+   "name": "Le Trinh",
+   "shared_papers": 10,
+   "strength": 2.05,
+   "years": [
+    2014,
+    2023
+   ]
+  },
+  {
+   "id": "thai-truong",
+   "name": "Thai Truong",
+   "shared_papers": 4,
+   "strength": 0.817,
+   "years": [
+    2014,
+    2023
+   ]
+  },
+  {
+   "id": "cristina-zavaleta",
+   "name": "Cristina Zavaleta",
+   "shared_papers": 1,
+   "strength": 0.125,
+   "years": [
+    2023,
+    2023
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   },
+   {
+    "id": "thai-truong",
+    "name": "Thai Truong"
+   },
+   {
+    "id": "le-trinh",
+    "name": "Le Trinh"
+   },
+   {
+    "id": "cristina-zavaleta",
+    "name": "Cristina Zavaleta"
+   },
+   {
+    "id": "fabien-pinaud",
+    "name": "Fabien Pinaud"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   },
+   {
+    "id": "fabien-pinaud",
+    "name": "Fabien Pinaud"
+   },
+   {
+    "id": "le-trinh",
+    "name": "Le Trinh"
+   },
+   {
+    "id": "thai-truong",
+    "name": "Thai Truong"
+   },
+   {
+    "id": "susan-forsburg",
+    "name": "Susan L Forsburg"
+   }
+  ]
+ }
+}

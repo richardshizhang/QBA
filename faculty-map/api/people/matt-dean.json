@@ -1,0 +1,304 @@
+{
+ "id": "matt-dean",
+ "name": "Matt Dean",
+ "title": "Associate Professor of Molecular and Cellular Biosciences",
+ "department": "Molecular and Cellular Biosciences",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "matthew.dean@usc.edu",
+ "website": "https://dornsife.usc.edu/dean-lab/",
+ "profile": "https://dornsife.usc.edu/profile/matt-dean/",
+ "photo": "https://dornsife.usc.edu/wp-content/uploads/2023/04/photo_1027430-500x700.jpg?v=1793917776",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/matt-dean.html",
+ "research": {
+  "areas": {
+   "all/field": "Genomics & statistical genetics",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Animal Behavior and Reproduction",
+    "share": 0.295
+   },
+   {
+    "topic": "Morphological variations and asymmetry",
+    "share": 0.106
+   },
+   {
+    "topic": "Sperm and Testicular Function",
+    "share": 0.104
+   },
+   {
+    "topic": "Genetic and Clinical Aspects of Sex Determination and Chromosomal Abnormalities",
+    "share": 0.07
+   },
+   {
+    "topic": "Evolution and Genetic Dynamics",
+    "share": 0.054
+   }
+  ],
+  "terms": [
+   "copulatory",
+   "plug",
+   "penis",
+   "reproductive",
+   "mice",
+   "males",
+   "sperm",
+   "species",
+   "male",
+   "fertilization",
+   "sexual",
+   "mus",
+   "house",
+   "female",
+   "mating",
+   "females",
+   "seminal",
+   "reproductive tract",
+   "musculus",
+   "evolutionary"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.176,
+   "papers": 7,
+   "of_papers": 46,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Insertion–Deletion Events Are Depleted in Protein Regions with Predicted Secondary Structure",
+    "year": 2024,
+    "venue": "Genome Biology and Evolution",
+    "url": "https://doi.org/10.1093/gbe/evae093"
+   }
+  },
+  {
+   "method": "Population genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.114,
+   "papers": 5,
+   "of_papers": 46,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Insertion–Deletion Events Are Depleted in Protein Regions with Predicted Secondary Structure",
+    "year": 2024,
+    "venue": "Genome Biology and Evolution",
+    "url": "https://doi.org/10.1093/gbe/evae093"
+   }
+  },
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.05,
+   "papers": 3,
+   "of_papers": 46,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "DNA Methylation Divergence and Tissue Specialization in the Developing Mouse Placenta",
+    "year": 2017,
+    "venue": "Molecular Biology and Evolution",
+    "url": "https://doi.org/10.1093/molbev/msx112"
+   }
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.132,
+   "papers": 6,
+   "of_papers": 46,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Testing for Functional Adaptation in a Genital Bone: Baculum Size, Shape, and Microstructure Show Little Plastic Response to Mating Across Five Rodent Species",
+    "year": 2026,
+    "venue": "Integrative Organismal Biology",
+    "url": "https://doi.org/10.1093/iob/obag043"
+   }
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.047,
+   "papers": 1,
+   "of_papers": 46,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Genetic disruption of the baculum compromises the ability of male mice to copulate",
+    "year": 2025,
+    "venue": "PLoS Genetics",
+    "url": "https://doi.org/10.1371/journal.pgen.1011787"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.027,
+   "papers": 1,
+   "of_papers": 46,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Understanding Osteogenesis Through Penis Bone Evolution",
+    "year": 2017,
+    "venue": "The FASEB Journal",
+    "url": "https://doi.org/10.1096/fasebj.31.1_supplement.899.1"
+   }
+  },
+  {
+   "method": "Proteomics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.018,
+   "papers": 1,
+   "of_papers": 46,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Identification of ejaculated proteins in the house mouse (Mus domesticus) via isotopic labeling",
+    "year": 2011,
+    "venue": "BMC Genomics",
+    "url": "https://doi.org/10.1186/1471-2164-12-306"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 46,
+  "h_index": 27,
+  "citations": 2060,
+  "first_paper_year": 2003,
+  "papers_per_year": {
+   "2017": 9,
+   "2018": 2,
+   "2019": 0,
+   "2020": 1,
+   "2021": 1,
+   "2022": 1,
+   "2023": 0,
+   "2024": 2,
+   "2025": 2,
+   "2026": 1
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Testing for Functional Adaptation in a Genital Bone: Baculum Size, Shape, and Microstructure Show Little Plastic Response to Mating Across Five Rodent Species",
+   "year": 2026,
+   "venue": "Integrative Organismal Biology",
+   "url": "https://doi.org/10.1093/iob/obag043"
+  },
+  {
+   "title": "Genetic disruption of the baculum compromises the ability of male mice to copulate",
+   "year": 2025,
+   "venue": "PLoS Genetics",
+   "url": "https://doi.org/10.1371/journal.pgen.1011787"
+  },
+  {
+   "title": "Sexual Size Dimorphism Correlates With the Number of Androgen Response Elements in Mammals, But Only in Small-Bodied Species",
+   "year": 2025,
+   "venue": "Genome Biology and Evolution",
+   "url": "https://doi.org/10.1093/gbe/evaf068"
+  },
+  {
+   "title": "Insertion–Deletion Events Are Depleted in Protein Regions with Predicted Secondary Structure",
+   "year": 2024,
+   "venue": "Genome Biology and Evolution",
+   "url": "https://doi.org/10.1093/gbe/evae093"
+  },
+  {
+   "title": "The lifespan of corpora lutea in nonpregnant females is positively correlated with gestation length",
+   "year": 2024,
+   "venue": "Journal of Mammalogy",
+   "url": "https://doi.org/10.1093/jmammal/gyae114"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "andrew-smith",
+   "name": "Andrew Smith",
+   "shared_papers": 5,
+   "strength": 0.926,
+   "years": [
+    2012,
+    2017
+   ]
+  },
+  {
+   "id": "ian-ehrenreich",
+   "name": "Ian Ehrenreich",
+   "shared_papers": 1,
+   "strength": 0.143,
+   "years": [
+    2022,
+    2022
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "jazlyn-mooney",
+    "name": "Jazlyn Mooney"
+   },
+   {
+    "id": "sergey-nuzhdin",
+    "name": "Sergey Nuzhdin"
+   },
+   {
+    "id": "peter-calabrese",
+    "name": "Peter Calabrese"
+   },
+   {
+    "id": "michael-edge",
+    "name": "Michael \"Doc\" Edge"
+   },
+   {
+    "id": "ian-ehrenreich",
+    "name": "Ian Ehrenreich"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "carolyn-phillips",
+    "name": "Carolyn Phillips"
+   },
+   {
+    "id": "mark-chaisson",
+    "name": "Mark Chaisson"
+   },
+   {
+    "id": "james-hicks",
+    "name": "James Hicks"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "michael-waterman",
+    "name": "Michael Waterman"
+   }
+  ]
+ }
+}

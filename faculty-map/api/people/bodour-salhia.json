@@ -1,0 +1,543 @@
+{
+ "id": "bodour-salhia",
+ "name": "Bodour Salhia",
+ "title": "Royce and Mary Trotter Chair and Professor of Cancer Biology and Quantitative and Computational Biology",
+ "department": "Cancer Biology",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "salhia@usc.edu",
+ "website": "https://uscnorriscancer.usc.edu/bodour-salhia-phd/",
+ "profile": "https://keck.usc.edu/faculty-search/bodour-salhia/",
+ "photo": "https://static.wixstatic.com/media/be55f0_8560d2bf9c364bf692d91d70d649c1f5~mv2.jpeg/v1/fill/w_240,h_300,al_c,q_85/be55f0_8560d2bf9c364bf692d91d70d649c1f5~mv2.jpeg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/bodour-salhia.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Cancer & cell systems",
+   "qcb/technique": "Genomics & statistical genetics",
+   "all/field": "Cancer & clinical research",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Epigenetics and DNA Methylation",
+    "share": 0.112
+   },
+   {
+    "topic": "Brain Metastases and Treatment",
+    "share": 0.095
+   },
+   {
+    "topic": "Ovarian cancer diagnosis and treatment",
+    "share": 0.094
+   },
+   {
+    "topic": "Cancer Genomics and Diagnostics",
+    "share": 0.072
+   },
+   {
+    "topic": "Genetic factors in colorectal cancer",
+    "share": 0.057
+   }
+  ],
+  "terms": [
+   "cancer",
+   "tumor",
+   "methylation",
+   "breast",
+   "dna methylation",
+   "liquid biopsy",
+   "cell-free dna",
+   "patients",
+   "tumors",
+   "ovarian",
+   "cfdna",
+   "metastasis",
+   "serous",
+   "survival",
+   "cell",
+   "colorectal",
+   "metastatic",
+   "expression",
+   "high-grade",
+   "recurrence"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.166,
+   "papers": 31,
+   "of_papers": 213,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Single cell and spatial sequencing analysis of cancer associated fibroblasts in the brain metastasis tumor microenvironment",
+    "year": 2026,
+    "venue": "Communications Biology",
+    "url": "https://doi.org/10.1038/s42003-026-09915-1"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.078,
+   "papers": 12,
+   "of_papers": 213,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract P4-05-26: MamaTrace - A cell-free DNA methylation plasma only assay for minimal residual disease detection in breast cancer",
+    "year": 2025,
+    "venue": "Clinical Cancer Research",
+    "url": "https://doi.org/10.1158/1557-3265.sabcs24-p4-05-26"
+   }
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.076,
+   "papers": 9,
+   "of_papers": 213,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Single cell and spatial sequencing analysis of cancer associated fibroblasts in the brain metastasis tumor microenvironment",
+    "year": 2026,
+    "venue": "Communications Biology",
+    "url": "https://doi.org/10.1038/s42003-026-09915-1"
+   }
+  },
+  {
+   "method": "Metagenomics and microbiome analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.065,
+   "papers": 12,
+   "of_papers": 213,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract PR02: Epigenetic biomarkers in cell-free DNA for early detection of high-grade serous ovarian carcinoma",
+    "year": 2020,
+    "venue": "Clinical Cancer Research",
+    "url": "https://doi.org/10.1158/1557-3265.liqbiop20-pr02"
+   }
+  },
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.061,
+   "papers": 13,
+   "of_papers": 213,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Transcorneal electrical stimulation restores DNA methylation changes in retinal degeneration",
+    "year": 2024,
+    "venue": "Frontiers in Molecular Neuroscience",
+    "url": "https://doi.org/10.3389/fnmol.2024.1484964"
+   }
+  },
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.055,
+   "papers": 12,
+   "of_papers": 213,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Interaction of genetic and lifestyle risk scores on colorectal cancer risk across 5 racial and ethnic populations",
+    "year": 2026,
+    "venue": "JNCI Journal of the National Cancer Institute",
+    "url": "https://doi.org/10.1093/jnci/djag045"
+   }
+  },
+  {
+   "method": "Software, databases and curation",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.052,
+   "papers": 9,
+   "of_papers": 213,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A Review of Cancer Genetics and Genomics Studies in Africa",
+    "year": 2021,
+    "venue": "Frontiers in Oncology",
+    "url": "https://doi.org/10.3389/fonc.2020.606400"
+   }
+  },
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.044,
+   "papers": 6,
+   "of_papers": 213,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Single cell and spatial sequencing analysis of cancer associated fibroblasts in the brain metastasis tumor microenvironment",
+    "year": 2026,
+    "venue": "Communications Biology",
+    "url": "https://doi.org/10.1038/s42003-026-09915-1"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.128,
+   "papers": 28,
+   "of_papers": 213,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract 5284: Epigenetic clusters identified in Hispanic/LatinX colorectal cancers reveal novel molecular subtypes",
+    "year": 2026,
+    "venue": "Cancer Research",
+    "url": "https://doi.org/10.1158/1538-7445.am2026-5284"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.096,
+   "papers": 18,
+   "of_papers": 213,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract 2589: Prospective verification of OvaPrint and multi-omic profiling for precise adnexal mass classification",
+    "year": 2026,
+    "venue": "Cancer Research",
+    "url": "https://doi.org/10.1158/1538-7445.am2026-2589"
+   }
+  }
+ ],
+ "lab": {
+  "members": 19,
+  "members_source": "estimate",
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 213,
+  "h_index": 34,
+  "citations": 5277,
+  "first_paper_year": 1998,
+  "papers_per_year": {
+   "2017": 6,
+   "2018": 8,
+   "2019": 12,
+   "2020": 9,
+   "2021": 14,
+   "2022": 3,
+   "2023": 9,
+   "2024": 26,
+   "2025": 29,
+   "2026": 33
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Single cell and spatial sequencing analysis of cancer associated fibroblasts in the brain metastasis tumor microenvironment",
+   "year": 2026,
+   "venue": "Communications Biology",
+   "url": "https://doi.org/10.1038/s42003-026-09915-1"
+  },
+  {
+   "title": "OvaPrint, a liquid biopsy for adnexal mass evaluation, shows superior specificity for benign tumors and selective detection of high-grade serous ovarian cancer",
+   "year": 2026,
+   "venue": "Gynecologic Oncology",
+   "url": "https://doi.org/10.1016/j.ygyno.2026.01.677"
+  },
+  {
+   "title": "MammaTrace – a tumor naïve cell-free DNA methylation test for minimal residual disease in breast cancer",
+   "year": 2026,
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.21349211"
+  },
+  {
+   "title": "MammaTrace – a cell-free DNA methylation plasma only assay for minimal residual disease detection in breast cancer patients",
+   "year": 2025,
+   "venue": "medRxiv",
+   "url": "https://doi.org/10.1101/2025.05.20.25328012"
+  },
+  {
+   "title": "Transcorneal electrical stimulation restores DNA methylation changes in retinal degeneration",
+   "year": 2024,
+   "venue": "Frontiers in Molecular Neuroscience",
+   "url": "https://doi.org/10.3389/fnmol.2024.1484964"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NCI",
+   "kind": "U54",
+   "title": "Tissue Modeling and Drug Development Core (TMDDC) Shared Resource",
+   "role": "center project",
+   "institution": "USC",
+   "start_year": 2018,
+   "end_date": "2028-08-31",
+   "url": "https://reporter.nih.gov/project-details/11403990",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "OD",
+   "kind": "S10",
+   "title": "NovaSeq X Plus Sequencing System",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2026,
+   "end_date": "2027-09-17",
+   "url": "https://reporter.nih.gov/project-details/11339465",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NCI",
+   "kind": "U2C",
+   "title": "Genome Characterization Unit",
+   "role": "center project",
+   "institution": "USC",
+   "start_year": 2021,
+   "end_date": "2027-08-31",
+   "url": "https://reporter.nih.gov/project-details/11192766",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NCI",
+   "kind": "P30",
+   "title": "Genomic and Epigenomic Regulation",
+   "role": "center project",
+   "institution": "USC",
+   "start_year": 1996,
+   "end_date": "2026-11-30",
+   "url": "https://reporter.nih.gov/project-details/11238020",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "OD",
+   "kind": "S15",
+   "title": "KGP Hamilton NGS STAR",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2025,
+   "end_date": "2026-08-14",
+   "url": "https://reporter.nih.gov/project-details/11198920",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "EFMA",
+   "kind": null,
+   "title": "EFRI CEE: Engineered Retinal Epigenomics",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2019,
+   "end_date": "2024-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1933394",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCI",
+   "kind": "R01",
+   "title": "Circulating DNA methylation biomarkers in micrometastatic breast cancer",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2017,
+   "end_date": "2023-08-31",
+   "url": "https://reporter.nih.gov/project-details/10224828",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "joshua-millstein",
+   "name": "Joshua Millstein",
+   "shared_papers": 11,
+   "strength": 0.666,
+   "years": [
+    2019,
+    2026
+   ]
+  },
+  {
+   "id": "juan-lewinger",
+   "name": "Juan Pablo Lewinger",
+   "shared_papers": 6,
+   "strength": 0.516,
+   "years": [
+    2023,
+    2026
+   ]
+  },
+  {
+   "id": "kimberly-siegmund",
+   "name": "Kimberly Siegmund",
+   "shared_papers": 4,
+   "strength": 0.484,
+   "years": [
+    2019,
+    2026
+   ]
+  },
+  {
+   "id": "paul-newton",
+   "name": "Paul Newton",
+   "shared_papers": 3,
+   "strength": 0.197,
+   "years": [
+    2021,
+    2024
+   ]
+  },
+  {
+   "id": "arthur-toga",
+   "name": "Arthur Toga",
+   "shared_papers": 2,
+   "strength": 0.13,
+   "years": [
+    2021,
+    2022
+   ]
+  },
+  {
+   "id": "daniel-stram",
+   "name": "Daniel Oscar Stram",
+   "shared_papers": 1,
+   "strength": 0.056,
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  {
+   "id": "james-hicks",
+   "name": "James Hicks",
+   "shared_papers": 1,
+   "strength": 0.038,
+   "years": [
+    2019,
+    2019
+   ]
+  },
+  {
+   "id": "todd-alonzo",
+   "name": "Todd A. Alonzo",
+   "shared_papers": 1,
+   "strength": 0.036,
+   "years": [
+    2017,
+    2017
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "jerry-s-h-lee",
+    "name": "Jerry S.H. Lee"
+   },
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "adam-maclean",
+    "name": "Adam MacLean"
+   },
+   {
+    "id": "simon-tavare",
+    "name": "Simon Tavaré"
+   },
+   {
+    "id": "stacey-finley",
+    "name": "Stacey Finley"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "andrew-smith",
+    "name": "Andrew Smith"
+   },
+   {
+    "id": "jerry-s-h-lee",
+    "name": "Jerry S.H. Lee"
+   },
+   {
+    "id": "chang-shu",
+    "name": "Chang (April) Shu"
+   },
+   {
+    "id": "fengzhu-sun",
+    "name": "Fengzhu Sun"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "joshua-millstein",
+    "name": "Joshua Millstein"
+   },
+   {
+    "id": "james-hicks",
+    "name": "James Hicks"
+   },
+   {
+    "id": "jerry-s-h-lee",
+    "name": "Jerry S.H. Lee"
+   },
+   {
+    "id": "peter-kuhn",
+    "name": "Peter Kuhn"
+   },
+   {
+    "id": "donald-barkauskas",
+    "name": "Donald A. Barkauskas"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "berenice-benayoun",
+    "name": "Berenice Benayoun"
+   },
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "jonathan-buckley",
+    "name": "Jonathan David Buckley"
+   },
+   {
+    "id": "james-hicks",
+    "name": "James Hicks"
+   },
+   {
+    "id": "andrew-smith",
+    "name": "Andrew Smith"
+   }
+  ]
+ }
+}

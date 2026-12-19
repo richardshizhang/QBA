@@ -1,0 +1,198 @@
+{
+ "id": "jesse-yen",
+ "name": "Jesse Tong-Pin Yen",
+ "title": "Associate Professor of Biomedical Engineering",
+ "department": "Biomedical Engineering",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "jesse.yen@usc.edu",
+ "website": null,
+ "profile": "https://bme.usc.edu/directory/faculty/profile/?lname=Yen&fname=Jesse",
+ "photo": "https://viterbi.usc.edu/directory/images/fdad2069cbec8945fa06534e9b1ab4c0.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/jesse-yen.html",
+ "research": {
+  "areas": {
+   "all/field": "Imaging & biophysics",
+   "all/technique": "Imaging physics & devices"
+  },
+  "topics": [
+   {
+    "topic": "Ultrasound Imaging and Elastography",
+    "share": 0.58
+   },
+   {
+    "topic": "Ultrasonics and Acoustic Wave Propagation",
+    "share": 0.203
+   },
+   {
+    "topic": "Photoacoustic and Ultrasonic Imaging",
+    "share": 0.062
+   },
+   {
+    "topic": "Ultrasound and Hyperthermia Applications",
+    "share": 0.058
+   },
+   {
+    "topic": "Medical Image Segmentation Techniques",
+    "share": 0.028
+   }
+  ],
+  "terms": [
+   "beamforming",
+   "ultrasound",
+   "clutter",
+   "transducer",
+   "imaging",
+   "apodization",
+   "contrast-to-noise",
+   "contrast-to-noise ratio",
+   "array",
+   "mhz",
+   "transducers",
+   "ultrasonography",
+   "phase aberration",
+   "clutter suppression",
+   "cnr",
+   "ultrasonic",
+   "image contrast",
+   "arrays",
+   "cross-correlation",
+   "sidelobe"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Imaging physics and reconstruction",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.591,
+   "papers": 52,
+   "of_papers": 103,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "2D Arrays",
+    "year": 2023,
+    "venue": "CRC Press eBooks",
+    "url": "https://doi.org/10.1201/9781003299462-2"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 103,
+  "h_index": 21,
+  "citations": 1538,
+  "first_paper_year": 2000,
+  "papers_per_year": {
+   "2017": 4,
+   "2018": 3,
+   "2019": 0,
+   "2020": 5,
+   "2021": 3,
+   "2022": 1,
+   "2023": 2,
+   "2024": 1,
+   "2025": 2,
+   "2026": 0
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "2D Arrays",
+   "year": 2023,
+   "venue": "CRC Press eBooks",
+   "url": "https://doi.org/10.1201/9781003299462-2"
+  },
+  {
+   "title": "Selective release of CO2-loaded nanoparticles for vesicoureteral reflux imaging",
+   "year": 2023,
+   "venue": "IEEE International Ultrasonics Symposium",
+   "url": "https://doi.org/10.1109/ius51837.2023.10308227"
+  },
+  {
+   "title": "Ultrasound Imaging Using the Coherence of Estimated Channel Data",
+   "year": 2022,
+   "venue": "IEEE Transactions on Ultrasonics Ferroelectrics and Frequency Control",
+   "url": "https://doi.org/10.1109/tuffc.2022.3177612"
+  },
+  {
+   "title": "Gated Transmit and Fresnel-Based Receive Beamforming With a Phased Array for Low-Cost Ultrasound Imaging",
+   "year": 2021,
+   "venue": "IEEE Transactions on Ultrasonics Ferroelectrics and Frequency Control",
+   "url": "https://doi.org/10.1109/tuffc.2021.3062850"
+  },
+  {
+   "title": "Boundary Array Transducer Combined with Coherence Estimation of Channel Data",
+   "year": 2021,
+   "venue": "IEEE International Ultrasonics Symposium",
+   "url": "https://doi.org/10.1109/ius52206.2021.9593809"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "qifa-zhou",
+   "name": "Qifa Zhou",
+   "shared_papers": 5,
+   "strength": 0.729,
+   "years": [
+    2006,
+    2025
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "zhengchang-kou",
+    "name": "Zhengchang Kou"
+   },
+   {
+    "id": "qifa-zhou",
+    "name": "Qifa Zhou"
+   },
+   {
+    "id": "yaoheng-yang",
+    "name": "Yaoheng (Mack) Yang"
+   },
+   {
+    "id": "justin-haldar",
+    "name": "Justin Haldar"
+   },
+   {
+    "id": "ellis-meng",
+    "name": "Ellis Fan-Chuin Meng"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "zhengchang-kou",
+    "name": "Zhengchang Kou"
+   },
+   {
+    "id": "yaoheng-yang",
+    "name": "Yaoheng (Mack) Yang"
+   },
+   {
+    "id": "fabien-pinaud",
+    "name": "Fabien Pinaud"
+   },
+   {
+    "id": "qifa-zhou",
+    "name": "Qifa Zhou"
+   },
+   {
+    "id": "justin-haldar",
+    "name": "Justin Haldar"
+   }
+  ]
+ }
+}

@@ -1,0 +1,529 @@
+{
+ "id": "andrew-mcmahon",
+ "name": "Andrew McMahon",
+ "title": "University Professor Emeritus of Stem Cell Biology and Regenerative Medicine, and Quantitative and Computational Biology",
+ "department": "Quantitative and Computational Biology",
+ "group": "emeritus",
+ "group_name": "Emeritus QCB faculty",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": "https://mcmahonlab.usc.edu/",
+ "profile": "https://dornsife.usc.edu/profile/andrew-mcmahon/",
+ "photo": "https://static.wixstatic.com/media/be55f0_0674b54bb02347b7aae4cb5390a05c1e~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_0674b54bb02347b7aae4cb5390a05c1e~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/andrew-mcmahon.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Cells, development & imaging",
+   "qcb/technique": "Systems biology & single cells",
+   "all/field": "Development, stem cells & aging",
+   "all/technique": "Single-cell analysis"
+  },
+  "topics": [
+   {
+    "topic": "Renal and related cancers",
+    "share": 0.278
+   },
+   {
+    "topic": "Hedgehog Signaling Pathway Studies",
+    "share": 0.158
+   },
+   {
+    "topic": "Acute Kidney Injury Research",
+    "share": 0.124
+   },
+   {
+    "topic": "Developmental Biology and Gene Regulation",
+    "share": 0.096
+   },
+   {
+    "topic": "Wnt/β-catenin signaling in development and cancer",
+    "share": 0.047
+   }
+  ],
+  "terms": [
+   "kidney",
+   "kidney development",
+   "nephron",
+   "hedgehog",
+   "signaling",
+   "mouse",
+   "sonic",
+   "cell",
+   "renal",
+   "cells",
+   "progenitor",
+   "patterning",
+   "kidney disease",
+   "ureteric",
+   "wnt",
+   "gene",
+   "kidney injury",
+   "expression",
+   "mammalian kidney",
+   "tubule"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.14,
+   "papers": 29,
+   "of_papers": 437,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Spatial Transcriptomics of the Cyst Microenvironment in an Autosomal Dominant Polycystic Kidney Disease Model",
+    "year": 2026,
+    "venue": "Journal of the American Society of Nephrology",
+    "url": "https://doi.org/10.1681/asn.0000001050"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.115,
+   "papers": 22,
+   "of_papers": 437,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Spatial Transcriptomics of the Cyst Microenvironment in an Autosomal Dominant Polycystic Kidney Disease Model",
+    "year": 2026,
+    "venue": "Journal of the American Society of Nephrology",
+    "url": "https://doi.org/10.1681/asn.0000001050"
+   }
+  },
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.043,
+   "papers": 15,
+   "of_papers": 437,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Sex differences in proximal tubule metabolism influence hemodynamics and salt reabsorption to mediate dimorphic susceptibility to kidney diseases",
+    "year": 2023,
+    "venue": "Physiology",
+    "url": "https://doi.org/10.1152/physiol.2023.38.s1.5731763"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.037,
+   "papers": 9,
+   "of_papers": 437,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Enhanced Expression of the Female-Biased Gene Gsta2 in Male Proximal Tubule Cells Improves Renal Resilience to Ischemia-Reperfusion Injury",
+    "year": 2025,
+    "venue": "Journal of the American Society of Nephrology",
+    "url": "https://doi.org/10.1681/asn.0000000840"
+   }
+  }
+ ],
+ "lab": {
+  "members": 13,
+  "members_source": "estimate",
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 437,
+  "h_index": 176,
+  "citations": 102599,
+  "first_paper_year": 1984,
+  "papers_per_year": {
+   "2017": 11,
+   "2018": 13,
+   "2019": 7,
+   "2020": 7,
+   "2021": 8,
+   "2022": 8,
+   "2023": 13,
+   "2024": 11,
+   "2025": 8,
+   "2026": 3
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Spatial Transcriptomics of the Cyst Microenvironment in an Autosomal Dominant Polycystic Kidney Disease Model",
+   "year": 2026,
+   "venue": "Journal of the American Society of Nephrology",
+   "url": "https://doi.org/10.1681/asn.0000001050"
+  },
+  {
+   "title": "Developmental Programming of Human Kidney Function",
+   "year": 2026,
+   "venue": "Annual Review of Cell and Developmental Biology",
+   "url": "https://doi.org/10.1146/annurev-cellbio-112122-024610"
+  },
+  {
+   "title": "Nfkb1 Removal from Proximal Tubule Cells Improves Renal Tubular Outcomes Following Ischemia Reperfusion Injury",
+   "year": 2025,
+   "venue": "Kidney360",
+   "url": "https://doi.org/10.34067/kid.0000000868"
+  },
+  {
+   "title": "Dmrt2 and Hmx2 direct intercalated cell diversity in the mammalian kidney through antagonistic and supporting regulatory processes",
+   "year": 2025,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.2418471122"
+  },
+  {
+   "title": "Enhanced Expression of the Female-Biased Gene Gsta2 in Male Proximal Tubule Cells Improves Renal Resilience to Ischemia-Reperfusion Injury",
+   "year": 2025,
+   "venue": "Journal of the American Society of Nephrology",
+   "url": "https://doi.org/10.1681/asn.0000000840"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NIDDK",
+   "kind": "R01",
+   "title": "Sexual dimorphism in the mammalian kidney",
+   "role": "PI",
+   "institution": "Caltech",
+   "start_year": 2020,
+   "end_date": "2026-05-31",
+   "url": "https://reporter.nih.gov/project-details/11319695",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIDDK",
+   "kind": "R01",
+   "title": "Mapping protein communication between organs in homeostasis and disease",
+   "role": "multi-PI",
+   "institution": "Harvard Medical School",
+   "start_year": 2018,
+   "end_date": "2025-06-30",
+   "url": "https://reporter.nih.gov/project-details/10434875",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIDDK",
+   "kind": "UC2",
+   "title": "Single-cell analysis to promote kidney repair",
+   "role": "multi-PI",
+   "institution": "Washington University",
+   "start_year": 2020,
+   "end_date": "2025-05-31",
+   "url": "https://reporter.nih.gov/project-details/10850592",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIDCD",
+   "kind": "R01",
+   "title": "Epigenetic mechanisms underlying the failure of hair cell regeneration in mammals",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2018,
+   "end_date": "2024-06-30",
+   "url": "https://reporter.nih.gov/project-details/10440356",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIDDK",
+   "kind": "R01",
+   "title": "Cell Interactions in Development of the Mammalian Kidney",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 1998,
+   "end_date": "2023-12-31",
+   "url": "https://reporter.nih.gov/project-details/10322368",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIDCD",
+   "kind": "R01",
+   "title": "Lineage reprogramming for hearing loss: development of drug screening and gene therapy approaches",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2016,
+   "end_date": "2022-06-30",
+   "url": "https://reporter.nih.gov/project-details/9954016",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIBIB",
+   "kind": "R21",
+   "title": "Establishing Mechanisms of Human Proximal Tubule Regeneration in an Engineered Organ on Chip Platform",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2017,
+   "end_date": "2021-07-31",
+   "url": "https://reporter.nih.gov/project-details/9569686",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIDDK",
+   "kind": "U01",
+   "title": "Four-dimensional Modeling of Mouse and Human Nephrogenesis.",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2016,
+   "end_date": "2021-05-31",
+   "url": "https://reporter.nih.gov/project-details/9944644",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIDDK",
+   "kind": "U01",
+   "title": "The USC (Re)Building the Kidney Coordinating Center",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2015,
+   "end_date": "2020-08-31",
+   "url": "https://reporter.nih.gov/project-details/9564672",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIDDK",
+   "kind": "R37",
+   "title": "Cell Interactions in Development of the Mammalian Kidney",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 1998,
+   "end_date": "2019-01-14",
+   "url": "https://reporter.nih.gov/project-details/9319257",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NINDS",
+   "kind": "R01",
+   "title": "Regulation of polarity by Sonic hedgehog morphogen signaling",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 1994,
+   "end_date": "2018-07-31",
+   "url": "https://reporter.nih.gov/project-details/9121625",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIDDK",
+   "kind": "U01",
+   "title": "GUDMAP2 - Production of Mouse Strains for Gene Anatomy of the Lower Urinary Tract",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2011,
+   "end_date": "2017-03-31",
+   "url": "https://reporter.nih.gov/project-details/9142420",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIDDK",
+   "kind": "P01",
+   "title": "Developmental Regulation of Bone Morphogenesis",
+   "role": "multi-PI",
+   "institution": "Harvard Medical School",
+   "start_year": 1999,
+   "end_date": "2016-05-31",
+   "url": "https://reporter.nih.gov/project-details/8846589",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NINDS",
+   "kind": "R37",
+   "title": "Regulation of CNS and Limb Polarity by Sonic Hedgehog",
+   "role": "PI",
+   "institution": "Harvard University",
+   "start_year": 1994,
+   "end_date": "2012-09-14",
+   "url": "https://reporter.nih.gov/project-details/7992375",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIDDK",
+   "kind": "U01",
+   "title": "Kidney molecular atlas project",
+   "role": "PI",
+   "institution": "Harvard University",
+   "start_year": 2004,
+   "end_date": "2012-07-31",
+   "url": "https://reporter.nih.gov/project-details/8151604",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NICHD",
+   "kind": "R01",
+   "title": "Pattern regulation in the vertebrate CNS",
+   "role": "PI",
+   "institution": "Harvard University",
+   "start_year": 1993,
+   "end_date": "2003-11-30",
+   "url": "https://reporter.nih.gov/project-details/6476779",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NICHD",
+   "kind": "R13",
+   "title": "Conference on vertebrate development",
+   "role": "PI",
+   "institution": "Keystone Symposia",
+   "start_year": 1998,
+   "end_date": "1999-02-28",
+   "url": "https://reporter.nih.gov/project-details/2549915",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NINDS",
+   "kind": "R01",
+   "title": "Activation of a patterning signal in the CNS",
+   "role": "PI",
+   "institution": "Harvard University",
+   "start_year": 1994,
+   "end_date": "1998-03-31",
+   "url": "https://reporter.nih.gov/project-details/2379694",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "adam-maclean",
+   "name": "Adam MacLean",
+   "shared_papers": 3,
+   "strength": 0.674,
+   "years": [
+    2023,
+    2023
+   ]
+  },
+  {
+   "id": "andrew-smith",
+   "name": "Andrew Smith",
+   "shared_papers": 6,
+   "strength": 0.407,
+   "years": [
+    2017,
+    2020
+   ]
+  },
+  {
+   "id": "francesca-mariani",
+   "name": "Francesca Mariani",
+   "shared_papers": 1,
+   "strength": 0.091,
+   "years": [
+    2015,
+    2015
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   },
+   {
+    "id": "adam-maclean",
+    "name": "Adam MacLean"
+   },
+   {
+    "id": "rory-spence",
+    "name": "Rory Spence"
+   },
+   {
+    "id": "don-b-arnold",
+    "name": "Don B. Arnold"
+   },
+   {
+    "id": "peter-yingxiao-wang",
+    "name": "Peter Yingxiao Wang"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "adam-maclean",
+    "name": "Adam MacLean"
+   },
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "liang-chen",
+    "name": "Liang Chen"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "francesca-mariani",
+    "name": "Francesca Mariani"
+   },
+   {
+    "id": "le-trinh",
+    "name": "Le Trinh"
+   },
+   {
+    "id": "rong-lu",
+    "name": "Rong Lu"
+   },
+   {
+    "id": "kelly-street",
+    "name": "Kelly N. Street"
+   },
+   {
+    "id": "adam-maclean",
+    "name": "Adam MacLean"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "kelly-street",
+    "name": "Kelly N. Street"
+   },
+   {
+    "id": "rong-lu",
+    "name": "Rong Lu"
+   },
+   {
+    "id": "adam-maclean",
+    "name": "Adam MacLean"
+   },
+   {
+    "id": "jeffrey-moore",
+    "name": "Jeffrey Moore"
+   },
+   {
+    "id": "james-hicks",
+    "name": "James Hicks"
+   }
+  ]
+ }
+}

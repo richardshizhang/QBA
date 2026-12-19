@@ -1,0 +1,203 @@
+{
+ "id": "dion-dickman",
+ "name": "Dion Dickman",
+ "title": "Professor of Neurobiology and Molecular and Cellular Biosciences",
+ "department": "Neurobiology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "dickman@usc.edu",
+ "website": "https://dornsife.usc.edu/dickmanlab/",
+ "profile": "https://dornsife.usc.edu/profile/dion-dickman/",
+ "photo": "https://dornsife.usc.edu/neurobiology/wp-content/uploads/sites/171/2023/04/Dion-2023-cropped-200-x-240.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/dion-dickman.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Neural data & computation"
+  },
+  "topics": [
+   {
+    "topic": "Neuroscience and Neuropharmacology Research",
+    "share": 0.655
+   },
+   {
+    "topic": "Cellular transport and secretion",
+    "share": 0.092
+   },
+   {
+    "topic": "Neurobiology and Insect Physiology Research",
+    "share": 0.053
+   },
+   {
+    "topic": "RNA and protein synthesis mechanisms",
+    "share": 0.051
+   },
+   {
+    "topic": "Advanced Fluorescence Microscopy Techniques",
+    "share": 0.041
+   }
+  ],
+  "terms": [
+   "synaptic",
+   "neuromuscular junction",
+   "drosophila",
+   "presynaptic",
+   "active zone",
+   "homeostatic",
+   "neurotransmitter release",
+   "postsynaptic",
+   "plasticity",
+   "synaptic homeostasis",
+   "glutamate",
+   "synapses",
+   "php",
+   "vesicle",
+   "glutamate receptors",
+   "synaptic strength",
+   "synaptic transmission",
+   "ribosome profiling",
+   "retrograde",
+   "calcium"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Neural data analysis",
+   "family": "Neural data",
+   "level": "potential",
+   "share_of_papers": 0.187,
+   "papers": 13,
+   "of_papers": 70,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Resolving synaptic events using subsynaptically targeted GCaMP8 variants",
+    "year": 2025,
+    "venue": "eLife",
+    "url": "https://doi.org/10.7554/elife.107939"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.121,
+   "papers": 8,
+   "of_papers": 70,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "An unexpected specialization of the active zone scaffold RIM at high release synapses",
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.03.20.713218"
+   }
+  }
+ ],
+ "lab": {
+  "members": 13,
+  "members_source": "website",
+  "members_page": "https://dornsife.usc.edu/dickmanlab/people/",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 70,
+  "h_index": 35,
+  "citations": 3101,
+  "first_paper_year": 2002,
+  "papers_per_year": {
+   "2017": 11,
+   "2018": 3,
+   "2019": 9,
+   "2020": 3,
+   "2021": 6,
+   "2022": 4,
+   "2023": 2,
+   "2024": 2,
+   "2025": 7,
+   "2026": 6
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "A comprehensive CRISPR screen of the Drosophila glutamate receptome reveals Ekar as a selective regulator of presynaptic homeostatic plasticity",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.03.20.713276"
+  },
+  {
+   "title": "An unexpected specialization of the active zone scaffold RIM at high release synapses",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.03.20.713218"
+  },
+  {
+   "title": "Building and modifying diverse synaptic properties: Insights from Drosophila",
+   "year": 2025,
+   "venue": "Current Opinion in Neurobiology",
+   "url": "https://doi.org/10.1016/j.conb.2025.102995"
+  },
+  {
+   "title": "Distinct input-specific mechanisms enable presynaptic homeostatic plasticity",
+   "year": 2025,
+   "venue": "Science Advances",
+   "url": "https://doi.org/10.1126/sciadv.adr0262"
+  },
+  {
+   "title": "Nonionic signaling rapidly remodels postsynaptic DLG to induce retrograde homeostatic plasticity",
+   "year": 2025,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.2502997122"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "don-b-arnold",
+    "name": "Don B. Arnold"
+   },
+   {
+    "id": "bruce-herring",
+    "name": "Bruce Herring"
+   },
+   {
+    "id": "lauren-mcelvain",
+    "name": "Lauren McElvain"
+   },
+   {
+    "id": "michael-quick",
+    "name": "Michael Quick"
+   },
+   {
+    "id": "jean-bouteiller",
+    "name": "Jean Marie Charles Bouteiller"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "s-hires",
+    "name": "S. Andrew Hires"
+   },
+   {
+    "id": "don-b-arnold",
+    "name": "Don B. Arnold"
+   },
+   {
+    "id": "bruce-herring",
+    "name": "Bruce Herring"
+   },
+   {
+    "id": "michael-quick",
+    "name": "Michael Quick"
+   },
+   {
+    "id": "jeffrey-moore",
+    "name": "Jeffrey Moore"
+   }
+  ]
+ }
+}

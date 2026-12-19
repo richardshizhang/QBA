@@ -1,0 +1,479 @@
+{
+ "id": "andrew-smith",
+ "name": "Andrew Smith",
+ "title": "Professor of Quantitative and Computational Biology",
+ "department": "Quantitative and Computational Biology",
+ "group": "core",
+ "group_name": "Core QCB faculty",
+ "institution": "University of Southern California",
+ "email": "andrewds@usc.edu",
+ "website": "http://smithlabresearch.org/",
+ "profile": "https://dornsife.usc.edu/profile/andrew-smith/",
+ "photo": "https://static.wixstatic.com/media/be55f0_155a33e8a0964a8480e6d684dd3bd38f~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_155a33e8a0964a8480e6d684dd3bd38f~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/andrew-smith.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Genomics & statistical genetics",
+   "qcb/technique": "Genomics & statistical genetics",
+   "all/field": "Genomics & statistical genetics",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Epigenetics and DNA Methylation",
+    "share": 0.273
+   },
+   {
+    "topic": "Genomics and Phylogenetic Studies",
+    "share": 0.188
+   },
+   {
+    "topic": "Genomics and Chromatin Dynamics",
+    "share": 0.078
+   },
+   {
+    "topic": "RNA and protein synthesis mechanisms",
+    "share": 0.065
+   },
+   {
+    "topic": "RNA Research and Splicing",
+    "share": 0.043
+   }
+  ],
+  "terms": [
+   "methylation",
+   "dna methylation",
+   "sequencing",
+   "sperm",
+   "genome",
+   "bisulfite",
+   "human",
+   "gene",
+   "expression",
+   "genome-wide",
+   "cell",
+   "cells",
+   "epigenetic",
+   "genes",
+   "mouse",
+   "cpg",
+   "methylome",
+   "male",
+   "profiling",
+   "long-read"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.271,
+   "papers": 32,
+   "of_papers": 114,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Global effects of identity and aging on the human sperm methylome",
+    "year": 2023,
+    "venue": "Clinical Epigenetics",
+    "url": "https://doi.org/10.1186/s13148-023-01541-6"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.161,
+   "papers": 15,
+   "of_papers": 114,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Falco: high-speed FastQC emulation for quality control of sequencing data",
+    "year": 2021,
+    "venue": "F1000Research",
+    "url": "https://doi.org/10.12688/f1000research.21142.2"
+   }
+  },
+  {
+   "method": "Software, databases and curation",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.108,
+   "papers": 9,
+   "of_papers": 114,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Falco: high-speed FastQC emulation for quality control of sequencing data",
+    "year": 2021,
+    "venue": "F1000Research",
+    "url": "https://doi.org/10.12688/f1000research.21142.2"
+   }
+  },
+  {
+   "method": "Metagenomics and microbiome analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.057,
+   "papers": 6,
+   "of_papers": 114,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "What's the value in more moments?",
+    "year": 2016,
+    "venue": "arXiv (Cornell University)",
+    "url": "https://openalex.org/W2372605541"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.05,
+   "papers": 8,
+   "of_papers": 114,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Spatial Transcriptional Mapping of the Human Nephrogenic Program",
+    "year": 2020,
+    "venue": "Developmental Cell",
+    "url": "https://doi.org/10.1016/j.devcel.2021.07.017"
+   }
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.042,
+   "papers": 4,
+   "of_papers": 114,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Better lower bounds for missing species: improved non-parametric moment-based estimation for large experiments",
+    "year": 2016,
+    "venue": "arXiv (Cornell University)",
+    "url": "https://doi.org/10.48550/arxiv.1605.03294"
+   }
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.044,
+   "papers": 5,
+   "of_papers": 114,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "PrimalScheme: open-source community resources for low-cost viral genome sequencing",
+    "year": 2024,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.1101/2024.12.20.629611"
+   }
+  }
+ ],
+ "lab": {
+  "members": 3,
+  "members_source": "estimate",
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 114,
+  "h_index": 56,
+  "citations": 11456,
+  "first_paper_year": 2003,
+  "papers_per_year": {
+   "2017": 7,
+   "2018": 8,
+   "2019": 9,
+   "2020": 7,
+   "2021": 1,
+   "2022": 2,
+   "2023": 3,
+   "2024": 3,
+   "2025": 1,
+   "2026": 1
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Global effects of identity and aging on the human sperm methylome",
+   "year": 2023,
+   "venue": "Clinical Epigenetics",
+   "url": "https://doi.org/10.1186/s13148-023-01541-6"
+  },
+  {
+   "title": "Counting Distinguishable RNA Secondary Structures",
+   "year": 2023,
+   "venue": "Journal of Computational Biology",
+   "url": "https://doi.org/10.1089/cmb.2022.0501"
+  },
+  {
+   "title": "Falco: high-speed FastQC emulation for quality control of sequencing data",
+   "year": 2021,
+   "venue": "F1000Research",
+   "url": "https://doi.org/10.12688/f1000research.21142.2"
+  },
+  {
+   "title": "Fast and memory-efficient mapping of short bisulfite sequencing reads using a two-letter alphabet",
+   "year": 2021,
+   "venue": "NAR Genomics and Bioinformatics",
+   "url": "https://doi.org/10.1093/nargab/lqab115"
+  },
+  {
+   "title": "Characterization of universal features of partially methylated domains across tissues and species",
+   "year": 2020,
+   "venue": "Epigenetics & Chromatin",
+   "url": "https://doi.org/10.1186/s13072-020-00363-7"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NCI",
+   "kind": "R21",
+   "title": "Early tumorigenesis in vivo imaging, scRNA-seq to functional assays",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2021,
+   "end_date": "2023-11-30",
+   "url": "https://reporter.nih.gov/project-details/10540327",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NHGRI",
+   "kind": "R01",
+   "title": "A computational framework for global analysis of translation regulation",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2011,
+   "end_date": "2020-07-31",
+   "url": "https://reporter.nih.gov/project-details/9322620",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NHGRI",
+   "kind": "R01",
+   "title": "Methods to predict molecular complexity in sequencing experiments",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2014,
+   "end_date": "2018-11-30",
+   "url": "https://reporter.nih.gov/project-details/9185858",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NHGRI",
+   "kind": "R01",
+   "title": "Analytic tools to examine high-resolution and genome-scale DNA methylation data",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2010,
+   "end_date": "2015-06-30",
+   "url": "https://reporter.nih.gov/project-details/8513385",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "matt-dean",
+   "name": "Matt Dean",
+   "shared_papers": 5,
+   "strength": 0.926,
+   "years": [
+    2012,
+    2017
+   ]
+  },
+  {
+   "id": "james-hicks",
+   "name": "James Hicks",
+   "shared_papers": 4,
+   "strength": 0.625,
+   "years": [
+    2009,
+    2019
+   ]
+  },
+  {
+   "id": "michael-waterman",
+   "name": "Michael Waterman",
+   "shared_papers": 1,
+   "strength": 0.5,
+   "years": [
+    2013,
+    2013
+   ]
+  },
+  {
+   "id": "peter-calabrese",
+   "name": "Peter Calabrese",
+   "shared_papers": 2,
+   "strength": 0.5,
+   "years": [
+    2016,
+    2019
+   ]
+  },
+  {
+   "id": "andrew-mcmahon",
+   "name": "Andrew McMahon",
+   "shared_papers": 6,
+   "strength": 0.407,
+   "years": [
+    2017,
+    2020
+   ]
+  },
+  {
+   "id": "david-hutchins",
+   "name": "David Hutchins",
+   "shared_papers": 2,
+   "strength": 0.333,
+   "years": [
+    2017,
+    2020
+   ]
+  },
+  {
+   "id": "eric-webb",
+   "name": "Eric Webb",
+   "shared_papers": 2,
+   "strength": 0.333,
+   "years": [
+    2017,
+    2020
+   ]
+  },
+  {
+   "id": "sergey-nuzhdin",
+   "name": "Sergey Nuzhdin",
+   "shared_papers": 1,
+   "strength": 0.333,
+   "years": [
+    2013,
+    2013
+   ]
+  },
+  {
+   "id": "emily-liman",
+   "name": "Emily Liman",
+   "shared_papers": 1,
+   "strength": 0.111,
+   "years": [
+    2018,
+    2018
+   ]
+  },
+  {
+   "id": "berenice-benayoun",
+   "name": "Berenice Benayoun",
+   "shared_papers": 1,
+   "strength": 0.05,
+   "years": [
+    2024,
+    2024
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "mark-chaisson",
+    "name": "Mark Chaisson"
+   },
+   {
+    "id": "simon-tavare",
+    "name": "Simon Tavaré"
+   },
+   {
+    "id": "judith-kribelbauer",
+    "name": "Judith Kribelbauer"
+   },
+   {
+    "id": "fengzhu-sun",
+    "name": "Fengzhu Sun"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "michael-waterman",
+    "name": "Michael Waterman"
+   },
+   {
+    "id": "paul-thomas",
+    "name": "Paul Thomas"
+   },
+   {
+    "id": "mark-chaisson",
+    "name": "Mark Chaisson"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "mark-chaisson",
+    "name": "Mark Chaisson"
+   },
+   {
+    "id": "simon-tavare",
+    "name": "Simon Tavaré"
+   },
+   {
+    "id": "kimberly-siegmund",
+    "name": "Kimberly Siegmund"
+   },
+   {
+    "id": "judith-kribelbauer",
+    "name": "Judith Kribelbauer"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "berenice-benayoun",
+    "name": "Berenice Benayoun"
+   },
+   {
+    "id": "michael-waterman",
+    "name": "Michael Waterman"
+   },
+   {
+    "id": "kimberly-siegmund",
+    "name": "Kimberly Siegmund"
+   }
+  ]
+ }
+}

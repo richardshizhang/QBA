@@ -1,0 +1,219 @@
+{
+ "id": "s-hires",
+ "name": "S. Andrew Hires",
+ "title": "Associate Professor of Neurobiology",
+ "department": "Neurobiology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": "https://www.hireslab.org/",
+ "profile": null,
+ "photo": "https://dornsife.usc.edu/neurobiology/wp-content/uploads/sites/171/2023/01/S.-Andrew-Hires.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/s-hires.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Neural data & computation"
+  },
+  "topics": [
+   {
+    "topic": "Tactile and Sensory Interactions",
+    "share": 0.507
+   },
+   {
+    "topic": "Neural dynamics and brain function",
+    "share": 0.175
+   },
+   {
+    "topic": "Advanced Fluorescence Microscopy Techniques",
+    "share": 0.154
+   },
+   {
+    "topic": "Neuroscience and Neuropharmacology Research",
+    "share": 0.068
+   },
+   {
+    "topic": "Motor Control and Adaptation",
+    "share": 0.029
+   }
+  ],
+  "terms": [
+   "whisker",
+   "tactile",
+   "touch",
+   "cortex",
+   "barrel cortex",
+   "somatosensory cortex",
+   "neurons",
+   "inhibitory neurons",
+   "primary somatosensory",
+   "perception",
+   "sensory",
+   "active touch",
+   "whiskers",
+   "cortical",
+   "reward",
+   "vip",
+   "rewards",
+   "anticipation",
+   "object",
+   "neuropeptides"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Neural data analysis",
+   "family": "Neural data",
+   "level": "demonstrated",
+   "share_of_papers": 0.164,
+   "papers": 5,
+   "of_papers": 38,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Cell-type specialization of layer 5 excitatory neurons in tactile behavior",
+    "year": 2024,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.1101/2024.03.15.585205"
+   }
+  },
+  {
+   "method": "Structure determination",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.02,
+   "papers": 2,
+   "of_papers": 38,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Crystal structures of the GCaMP calcium sensor protein reveal the mechanism of fluorescence signal change and aid rational design",
+    "year": 2009,
+    "venue": "The FASEB Journal",
+    "url": "https://doi.org/10.1096/fasebj.23.1_supplement.517.1"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.013,
+   "papers": 1,
+   "of_papers": 38,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Automated Tracking of Whiskers in Videos of Head Fixed Rodents",
+    "year": 2012,
+    "venue": "PLoS Computational Biology",
+    "url": "https://doi.org/10.1371/journal.pcbi.1002591"
+   }
+  }
+ ],
+ "lab": {
+  "members": 9,
+  "members_source": "website",
+  "members_page": "https://www.hireslab.org/lab-members",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 38,
+  "h_index": 23,
+  "citations": 7583,
+  "first_paper_year": 2006,
+  "papers_per_year": {
+   "2017": 1,
+   "2018": 1,
+   "2019": 2,
+   "2020": 5,
+   "2021": 1,
+   "2022": 0,
+   "2023": 1,
+   "2024": 1,
+   "2025": 1,
+   "2026": 0
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "WhACC: Whisker Automatic Contact Classifier with Expert Human-Level Performance",
+   "year": 2025,
+   "venue": "Neurons Behavior Data analysis and Theory",
+   "url": "https://doi.org/10.51628/001c.130789"
+  },
+  {
+   "title": "Goal-directed motor actions drive acetylcholine dynamics in sensory cortex",
+   "year": 2024,
+   "venue": "eLife",
+   "url": "https://doi.org/10.7554/elife.96931.1"
+  },
+  {
+   "title": "Cell-type specialization of layer 5 excitatory neurons in tactile behavior",
+   "year": 2024,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.1101/2024.03.15.585205"
+  },
+  {
+   "title": "Inhibitory neurons: VIP neurons expect rewards",
+   "year": 2023,
+   "venue": "Current Biology",
+   "url": "https://doi.org/10.1016/j.cub.2023.07.059"
+  },
+  {
+   "title": "Behavioral and Neural Bases of Tactile Shape Discrimination Learning in Head-Fixed Mice",
+   "year": 2020,
+   "venue": "Neuron",
+   "url": "https://doi.org/10.1016/j.neuron.2020.09.012"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "jeffrey-moore",
+    "name": "Jeffrey Moore"
+   },
+   {
+    "id": "judith-hirsch",
+    "name": "Judith Hirsch"
+   },
+   {
+    "id": "bartlett-mel",
+    "name": "Bartlett W. Mel"
+   },
+   {
+    "id": "gerald-loeb",
+    "name": "Gerald E. Loeb"
+   },
+   {
+    "id": "vasileios-christopoulos",
+    "name": "Vasileios N. Christopoulos"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "dion-dickman",
+    "name": "Dion Dickman"
+   },
+   {
+    "id": "david-mckemy",
+    "name": "David McKemy"
+   },
+   {
+    "id": "don-b-arnold",
+    "name": "Don B. Arnold"
+   },
+   {
+    "id": "moh-el-naggar",
+    "name": "Moh El-Naggar"
+   },
+   {
+    "id": "judith-hirsch",
+    "name": "Judith Hirsch"
+   }
+  ]
+ }
+}

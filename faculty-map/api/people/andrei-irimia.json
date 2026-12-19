@@ -1,0 +1,424 @@
+{
+ "id": "andrei-irimia",
+ "name": "Andrei Irimia",
+ "title": "Associate Professor of Gerontology, Biomedical Engineering, and Quantitative and Computational Biology",
+ "department": "Gerontology",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "irimia@usc.edu",
+ "website": "https://gero.usc.edu/labs/irimialab/",
+ "profile": "https://gero.usc.edu/faculty/andrei-irimia-ph-d/",
+ "photo": "https://static.wixstatic.com/media/be55f0_ca163ce3332f4c3e8845a7a8ce52ab8f~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_ca163ce3332f4c3e8845a7a8ce52ab8f~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/andrei-irimia.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Brain imaging & brain health",
+   "qcb/technique": "Neuroimaging analysis",
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Neuroimaging analysis"
+  },
+  "topics": [
+   {
+    "topic": "Traumatic Brain Injury Research",
+    "share": 0.331
+   },
+   {
+    "topic": "Dementia and Cognitive Impairment Research",
+    "share": 0.197
+   },
+   {
+    "topic": "Advanced Neuroimaging Techniques and Applications",
+    "share": 0.089
+   },
+   {
+    "topic": "Functional Brain Connectivity Studies",
+    "share": 0.051
+   },
+   {
+    "topic": "Medical Image Segmentation Techniques",
+    "share": 0.05
+   }
+  ],
+  "terms": [
+   "traumatic brain",
+   "brain injury",
+   "white matter",
+   "cognitive",
+   "neuroimaging",
+   "mild traumatic",
+   "brain aging",
+   "mri",
+   "age",
+   "mtbi",
+   "tbi",
+   "imaging",
+   "alzheimer",
+   "alzheimer disease",
+   "cognitive impairment",
+   "cerebral",
+   "magnetic resonance",
+   "adults",
+   "microbleeds",
+   "cortical"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.594,
+   "papers": 110,
+   "of_papers": 183,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Women’s reproductive factors predict local brain aging profiles mapped using deep neural networks",
+    "year": 2026,
+    "venue": "GeroScience",
+    "url": "https://doi.org/10.1007/s11357-026-02180-4"
+   }
+  },
+  {
+   "method": "Deep learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.151,
+   "papers": 23,
+   "of_papers": 183,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Women’s reproductive factors predict local brain aging profiles mapped using deep neural networks",
+    "year": 2026,
+    "venue": "GeroScience",
+    "url": "https://doi.org/10.1007/s11357-026-02180-4"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.099,
+   "papers": 21,
+   "of_papers": 183,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Segmentation and morphometry of intracranial internal carotid artery calcification in relation to brain atrophy",
+    "year": 2026,
+    "venue": "Neuroradiology",
+    "url": "https://doi.org/10.1007/s00234-026-03918-9"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.076,
+   "papers": 12,
+   "of_papers": 183,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Deep survival modeling to predict future cognitive impairment in unimpaired adults",
+    "year": 2026,
+    "venue": "The Journals of Gerontology Series A",
+    "url": "https://doi.org/10.1093/gerona/glag076"
+   }
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.057,
+   "papers": 6,
+   "of_papers": 183,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Genome-wide analysis of subcortical aging identifies a spatially structured pattern of genetic associations",
+    "year": 2026,
+    "venue": "GeroScience",
+    "url": "https://doi.org/10.1007/s11357-026-02453-y"
+   }
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.042,
+   "papers": 9,
+   "of_papers": 183,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Physical activity mediates age differences in cognition among Tsimane forager-horticulturalists",
+    "year": 2025,
+    "venue": "The Journals of Gerontology Series A",
+    "url": "https://doi.org/10.1093/gerona/glaf163"
+   }
+  },
+  {
+   "method": "Bayesian modeling",
+   "family": "Statistics",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 183,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": 19,
+  "members_source": "website",
+  "members_page": "https://gero.usc.edu/labs/irimialab/people/",
+  "note": null,
+  "qcb_phd_students": 1
+ },
+ "stats": {
+  "papers": 183,
+  "h_index": 36,
+  "citations": 4123,
+  "first_paper_year": 2007,
+  "papers_per_year": {
+   "2017": 8,
+   "2018": 9,
+   "2019": 11,
+   "2020": 11,
+   "2021": 16,
+   "2022": 17,
+   "2023": 15,
+   "2024": 17,
+   "2025": 14,
+   "2026": 19
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Women’s reproductive factors predict local brain aging profiles mapped using deep neural networks",
+   "year": 2026,
+   "venue": "GeroScience",
+   "url": "https://doi.org/10.1007/s11357-026-02180-4"
+  },
+  {
+   "title": "Segmentation and morphometry of intracranial internal carotid artery calcification in relation to brain atrophy",
+   "year": 2026,
+   "venue": "Neuroradiology",
+   "url": "https://doi.org/10.1007/s00234-026-03918-9"
+  },
+  {
+   "title": "Deep survival modeling to predict future cognitive impairment in unimpaired adults",
+   "year": 2026,
+   "venue": "The Journals of Gerontology Series A",
+   "url": "https://doi.org/10.1093/gerona/glag076"
+  },
+  {
+   "title": "Synthesizing Brain Magnetic Resonance Images for Myelin Assessment",
+   "year": 2026,
+   "venue": "IEEE International Symposium on Biomedical Imaging (ISBI)",
+   "url": "https://doi.org/10.1109/isbi61048.2026.11515693"
+  },
+  {
+   "title": "Cognitive performance modulates regional brain age differences in clinical anxiety and depression",
+   "year": 2026,
+   "venue": "Journal of Affective Disorders",
+   "url": "https://doi.org/10.1016/j.jad.2026.122237"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "R01",
+   "title": "Deep neural networks to map the pace of brain aging before Alzheimer's disease",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2026,
+   "end_date": "2031-06-30",
+   "url": "https://reporter.nih.gov/project-details/11447949",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "R01",
+   "title": "Interpretable machine learning to synergize brain age estimation and neuroimaging genetics",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2023,
+   "end_date": "2028-01-31",
+   "url": "https://reporter.nih.gov/project-details/11295406",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "RF1",
+   "title": "Neurovascular calcification, Alzheimer’s disease and related dementias in two Native South American populations",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2023,
+   "end_date": "2027-05-31",
+   "url": "https://reporter.nih.gov/project-details/10662151",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NINDS",
+   "kind": "R01",
+   "title": "Effects of blood-brain barrier disruption upon white matter connectivity subsequent to traumatic brain injury",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2017,
+   "end_date": "2023-02-28",
+   "url": "https://reporter.nih.gov/project-details/10128505",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "paul-thompson",
+   "name": "Paul Thompson",
+   "shared_papers": 23,
+   "strength": 0.866,
+   "years": [
+    2020,
+    2026
+   ]
+  },
+  {
+   "id": "wendy-mack",
+   "name": "Wendy Jean Mack",
+   "shared_papers": 14,
+   "strength": 0.836,
+   "years": [
+    2019,
+    2026
+   ]
+  },
+  {
+   "id": "arthur-toga",
+   "name": "Arthur Toga",
+   "shared_papers": 10,
+   "strength": 0.652,
+   "years": [
+    2011,
+    2026
+   ]
+  },
+  {
+   "id": "anand-joshi",
+   "name": "Anand Joshi",
+   "shared_papers": 3,
+   "strength": 0.575,
+   "years": [
+    2021,
+    2024
+   ]
+  },
+  {
+   "id": "qifa-zhou",
+   "name": "Qifa Zhou",
+   "shared_papers": 1,
+   "strength": 0.059,
+   "years": [
+    2023,
+    2023
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "arthur-toga",
+    "name": "Arthur Toga"
+   },
+   {
+    "id": "paul-thompson",
+    "name": "Paul Thompson"
+   },
+   {
+    "id": "rory-spence",
+    "name": "Rory Spence"
+   },
+   {
+    "id": "chang-shu",
+    "name": "Chang (April) Shu"
+   },
+   {
+    "id": "don-b-arnold",
+    "name": "Don B. Arnold"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "paul-thompson",
+    "name": "Paul Thompson"
+   },
+   {
+    "id": "arthur-toga",
+    "name": "Arthur Toga"
+   },
+   {
+    "id": "rory-spence",
+    "name": "Rory Spence"
+   },
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   },
+   {
+    "id": "yan-liu",
+    "name": "Yan Liu"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "arthur-toga",
+    "name": "Arthur Toga"
+   },
+   {
+    "id": "paul-thompson",
+    "name": "Paul Thompson"
+   },
+   {
+    "id": "anand-joshi",
+    "name": "Anand Joshi"
+   },
+   {
+    "id": "hanna-damasio",
+    "name": "Hanna Damasio"
+   },
+   {
+    "id": "justin-haldar",
+    "name": "Justin Haldar"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "paul-thompson",
+    "name": "Paul Thompson"
+   },
+   {
+    "id": "anand-joshi",
+    "name": "Anand Joshi"
+   },
+   {
+    "id": "arthur-toga",
+    "name": "Arthur Toga"
+   },
+   {
+    "id": "larry-swanson",
+    "name": "Larry Swanson"
+   },
+   {
+    "id": "hanna-damasio",
+    "name": "Hanna Damasio"
+   }
+  ]
+ }
+}

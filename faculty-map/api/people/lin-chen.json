@@ -1,0 +1,302 @@
+{
+ "id": "lin-chen",
+ "name": "Lin Chen",
+ "title": "Professor of Molecular and Cellular Biosciences and Chemistry",
+ "department": "Molecular and Cellular Biosciences",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "linchen@usc.edu",
+ "website": "https://scholar.google.com/citations?user=LGp68QwAAAAJ&hl=en",
+ "profile": "https://dornsife.usc.edu/profile/lin-chen/",
+ "photo": "https://dornsife.usc.edu/wp-content/uploads/2023/04/photo_1012405-500x700.jpg?v=1793917770",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/lin-chen.html",
+ "research": {
+  "areas": {
+   "all/field": "DNA, chromatin & protein structure",
+   "all/technique": "Structure & molecular simulation"
+  },
+  "topics": [
+   {
+    "topic": "Genomics and Chromatin Dynamics",
+    "share": 0.137
+   },
+   {
+    "topic": "Nicotinic Acetylcholine Receptors Study",
+    "share": 0.081
+   },
+   {
+    "topic": "Protein Structure and Dynamics",
+    "share": 0.071
+   },
+   {
+    "topic": "Histone Deacetylase Inhibitors Research",
+    "share": 0.046
+   },
+   {
+    "topic": "Cancer-related Molecular Pathways",
+    "share": 0.045
+   }
+  ],
+  "terms": [
+   "mef2",
+   "crystal structure",
+   "mef2b",
+   "binding",
+   "protein-dna",
+   "dna",
+   "acetylcholine",
+   "neurogenic",
+   "nicotinic",
+   "domain",
+   "cell",
+   "p53",
+   "protein",
+   "transcription",
+   "protein-dna complex",
+   "myasthenia",
+   "myasthenia gravis",
+   "stem",
+   "conformation",
+   "transcriptional"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Structure determination",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.336,
+   "papers": 32,
+   "of_papers": 94,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A Histogram-based Outlier Profile for Atomic Structures Derived from Cryo-Electron Microscopy",
+    "year": 2019,
+    "venue": "ACM International Conference on Bioinformatics, Computational Biology, and Health Informatics (ACM-BCB)",
+    "url": "https://doi.org/10.1145/3307339.3343865"
+   }
+  },
+  {
+   "method": "Structural bioinformatics",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.11,
+   "papers": 11,
+   "of_papers": 94,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A Histogram-based Outlier Profile for Atomic Structures Derived from Cryo-Electron Microscopy",
+    "year": 2019,
+    "venue": "ACM International Conference on Bioinformatics, Computational Biology, and Health Informatics (ACM-BCB)",
+    "url": "https://doi.org/10.1145/3307339.3343865"
+   }
+  },
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.092,
+   "papers": 8,
+   "of_papers": 94,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Cryomilling Tethered Chromatin Conformation Capture reveal new insights into inter-chromosomal interactions",
+    "year": 2022,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.1101/2022.02.03.478915"
+   }
+  },
+  {
+   "method": "Docking and computational drug design",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.075,
+   "papers": 6,
+   "of_papers": 94,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Cordycepin enhances anti-tumor immunity in breast cancer by enhanceing ALB expression",
+    "year": 2024,
+    "venue": "Heliyon",
+    "url": "https://doi.org/10.1016/j.heliyon.2024.e29903"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.068,
+   "papers": 4,
+   "of_papers": 94,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "OPAM, an Open source, 3D printed Low-cost Micro-Manipulator for Single Cell Manipulation",
+    "year": 2021,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.1101/2021.08.09.455588"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 94,
+  "h_index": 35,
+  "citations": 7632,
+  "first_paper_year": 1997,
+  "papers_per_year": {
+   "2017": 6,
+   "2018": 4,
+   "2019": 5,
+   "2020": 9,
+   "2021": 4,
+   "2022": 3,
+   "2023": 3,
+   "2024": 5,
+   "2025": 4,
+   "2026": 1
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Cordycepin enhances anti-tumor immunity in breast cancer by enhanceing ALB expression",
+   "year": 2024,
+   "venue": "Heliyon",
+   "url": "https://doi.org/10.1016/j.heliyon.2024.e29903"
+  },
+  {
+   "title": "Cryomilling Tethered Chromatin Conformation Capture reveal new insights into inter-chromosomal interactions",
+   "year": 2022,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.1101/2022.02.03.478915"
+  },
+  {
+   "title": "OPAM, an Open source, 3D printed Low-cost Micro-Manipulator for Single Cell Manipulation",
+   "year": 2021,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.1101/2021.08.09.455588"
+  },
+  {
+   "title": "Successful removal of cranial migrated intravitreal perfluorocarbon through a lumbar puncture",
+   "year": 2020,
+   "venue": "Journal of Emergency and Critical Care Medicine",
+   "url": "https://doi.org/10.21037/jeccm.2020.03.01"
+  },
+  {
+   "title": "A Histogram-based Outlier Profile for Atomic Structures Derived from Cryo-Electron Microscopy",
+   "year": 2019,
+   "venue": "ACM International Conference on Bioinformatics, Computational Biology, and Health Informatics (ACM-BCB)",
+   "url": "https://doi.org/10.1145/3307339.3343865"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "remo-rohs",
+   "name": "Remo Rohs",
+   "shared_papers": 6,
+   "strength": 0.823,
+   "years": [
+    2012,
+    2020
+   ]
+  },
+  {
+   "id": "oscar-aparicio",
+   "name": "Oscar Aparicio",
+   "shared_papers": 2,
+   "strength": 0.286,
+   "years": [
+    2013,
+    2017
+   ]
+  },
+  {
+   "id": "rosa-di-felice",
+   "name": "Rosa Di Felice",
+   "shared_papers": 1,
+   "strength": 0.2,
+   "years": [
+    2020,
+    2020
+   ]
+  },
+  {
+   "id": "simon-tavare",
+   "name": "Simon Tavaré",
+   "shared_papers": 1,
+   "strength": 0.143,
+   "years": [
+    2013,
+    2013
+   ]
+  },
+  {
+   "id": "berenice-benayoun",
+   "name": "Berenice Benayoun",
+   "shared_papers": 1,
+   "strength": 0.033,
+   "years": [
+    2024,
+    2024
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "xiaojiang-chen",
+    "name": "Xiaojiang Chen"
+   },
+   {
+    "id": "cornelius-gati",
+    "name": "Cornelius Gati"
+   },
+   {
+    "id": "vsevolod-katritch",
+    "name": "Vsevolod \"Seva\" Katritch"
+   },
+   {
+    "id": "michael-lieber",
+    "name": "Michael Lieber"
+   },
+   {
+    "id": "peter-yingxiao-wang",
+    "name": "Peter Yingxiao Wang"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "xiaojiang-chen",
+    "name": "Xiaojiang Chen"
+   },
+   {
+    "id": "helen-berman",
+    "name": "Helen Berman"
+   },
+   {
+    "id": "vsevolod-katritch",
+    "name": "Vsevolod \"Seva\" Katritch"
+   },
+   {
+    "id": "myron-goodman",
+    "name": "Myron Goodman"
+   },
+   {
+    "id": "remo-rohs",
+    "name": "Remo Rohs"
+   }
+  ]
+ }
+}

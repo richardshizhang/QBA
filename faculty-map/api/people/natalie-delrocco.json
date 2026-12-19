@@ -1,0 +1,221 @@
+{
+ "id": "natalie-delrocco",
+ "name": "Natalie Delrocco",
+ "title": null,
+ "department": "Biostatistics and Health Data Science",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": null,
+ "profile": "https://keck.usc.edu/faculty-search/natalie-delrocco/",
+ "photo": "https://researcherprofiles.org/profile/Modules/CustomViewPersonGeneralInfo/PhotoHandler.ashx?NodeID=424685930&cachekey=d86d9314-577a-4e6f-98c5-accdcbc0f2aa",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/natalie-delrocco.html",
+ "research": {
+  "areas": {
+   "all/field": "Cancer & clinical research",
+   "all/technique": "Clinical trials & biostatistics"
+  },
+  "topics": [
+   {
+    "topic": "Sarcoma Diagnosis and Treatment",
+    "share": 0.529
+   },
+   {
+    "topic": "Acute Lymphoblastic Leukemia research",
+    "share": 0.163
+   },
+   {
+    "topic": "Statistical Methods in Clinical Trials",
+    "share": 0.112
+   },
+   {
+    "topic": "Meta-analysis and systematic reviews",
+    "share": 0.037
+   },
+   {
+    "topic": "Cancer Treatment and Pharmacology",
+    "share": 0.034
+   }
+  ],
+  "terms": [
+   "ewing sarcoma",
+   "children oncology",
+   "oncology group",
+   "osteosarcoma",
+   "clinical",
+   "risk",
+   "cog",
+   "patients",
+   "trial",
+   "outcomes",
+   "childhood cancer",
+   "trials",
+   "enrolled",
+   "confidence intervals",
+   "therapy",
+   "attrition",
+   "treatment",
+   "prognostic",
+   "relapse",
+   "relative risk"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.451,
+   "papers": 11,
+   "of_papers": 24,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Enhanced Risk Stratification for Children and Young Adults with B-Cell Acute Lymphoblastic Leukemia: A Children’s Oncology Group Report",
+    "year": 2024,
+    "venue": "Leukemia",
+    "url": "https://doi.org/10.1038/s41375-024-02166-1"
+   }
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "potential",
+   "share_of_papers": 0.12,
+   "papers": 3,
+   "of_papers": 24,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Sociodemographics and Attrition in Children With Osteosarcoma Enrolled in the AOST0331 Clinical Trial",
+    "year": 2026,
+    "venue": "JAMA Network Open",
+    "url": "https://doi.org/10.1001/jamanetworkopen.2026.3666"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 24,
+  "h_index": 6,
+  "citations": 123,
+  "first_paper_year": 2020,
+  "papers_per_year": {
+   "2020": 1,
+   "2021": 1,
+   "2022": 1,
+   "2023": 2,
+   "2024": 4,
+   "2025": 9,
+   "2026": 6
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Enhanced Risk Stratification for Children and Young Adults with B-Cell Acute Lymphoblastic Leukemia: A Children’s Oncology Group Report",
+   "year": 2024,
+   "venue": "Leukemia",
+   "url": "https://doi.org/10.1038/s41375-024-02166-1"
+  },
+  {
+   "title": "New Confidence Intervals for Relative Risk of Two Correlated Proportions",
+   "year": 2022,
+   "venue": "Statistics in Biosciences",
+   "url": "https://doi.org/10.1007/s12561-022-09345-7"
+  },
+  {
+   "title": "An international framework for clinical translation of molecular classifiers in osteosarcoma",
+   "year": 2026,
+   "venue": "npj Precision Oncology",
+   "url": "https://doi.org/10.1038/s41698-026-01456-4"
+  },
+  {
+   "title": "Sociodemographics and Attrition in Children With Osteosarcoma Enrolled in the AOST0331 Clinical Trial",
+   "year": 2026,
+   "venue": "JAMA Network Open",
+   "url": "https://doi.org/10.1001/jamanetworkopen.2026.3666"
+  },
+  {
+   "title": "Role of diffusion-weighted MRI in assessing Ewing sarcoma treatment response: Findings from a COG phase III trial",
+   "year": 2026,
+   "venue": "Magnetic Resonance Imaging",
+   "url": "https://doi.org/10.1016/j.mri.2026.110706"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "lindsay-renfro",
+   "name": "Lindsay Anne Renfro",
+   "shared_papers": 1,
+   "strength": 0.059,
+   "years": [
+    2025,
+    2025
+   ]
+  },
+  {
+   "id": "michelle-nuno",
+   "name": "Michelle Nuno",
+   "shared_papers": 1,
+   "strength": 0.059,
+   "years": [
+    2025,
+    2025
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "lingyun-ji",
+    "name": "Lingyun Ji"
+   },
+   {
+    "id": "lindsay-renfro",
+    "name": "Lindsay Anne Renfro"
+   },
+   {
+    "id": "donald-barkauskas",
+    "name": "Donald A. Barkauskas"
+   },
+   {
+    "id": "jin-piao",
+    "name": "Jin Piao"
+   },
+   {
+    "id": "todd-alonzo",
+    "name": "Todd A. Alonzo"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "michelle-nuno",
+    "name": "Michelle Nuno"
+   },
+   {
+    "id": "jin-piao",
+    "name": "Jin Piao"
+   },
+   {
+    "id": "lingyun-ji",
+    "name": "Lingyun Ji"
+   },
+   {
+    "id": "todd-alonzo",
+    "name": "Todd A. Alonzo"
+   },
+   {
+    "id": "lindsay-renfro",
+    "name": "Lindsay Anne Renfro"
+   }
+  ]
+ }
+}

@@ -1,0 +1,327 @@
+{
+ "id": "julia-schwartzman",
+ "name": "Julia Schwartzman",
+ "title": "Gabilan Assistant Professor of Biological Sciences and Quantitative and Computational Biology",
+ "department": "Biological Sciences",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "julias21@usc.edu",
+ "website": "https://schwartzmanlab.org/",
+ "profile": "https://dornsife.usc.edu/profile/julia-schwartzman/",
+ "photo": "https://static.wixstatic.com/media/be55f0_b8e01d84874a429bb4602ac909878d90~mv2.jpeg/v1/fill/w_240,h_300,al_c,q_85/be55f0_b8e01d84874a429bb4602ac909878d90~mv2.jpeg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/julia-schwartzman.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Ocean & microbial ecology",
+   "qcb/technique": "Systems biology & single cells",
+   "all/field": "Ocean & microbial ecology",
+   "all/technique": "Microbiome & marine omics"
+  },
+  "topics": [
+   {
+    "topic": "Microbial Community Ecology and Physiology",
+    "share": 0.346
+   },
+   {
+    "topic": "Bacterial biofilms and quorum sensing",
+    "share": 0.174
+   },
+   {
+    "topic": "Bacterial Genetics and Biotechnology",
+    "share": 0.11
+   },
+   {
+    "topic": "Microbial Fuel Cells and Bioremediation",
+    "share": 0.06
+   },
+   {
+    "topic": "Evolution and Genetic Dynamics",
+    "share": 0.043
+   }
+  ],
+  "terms": [
+   "microbial",
+   "bacteria",
+   "enterococcus",
+   "marine",
+   "bacterial",
+   "vibrio",
+   "microbial communities",
+   "microbes",
+   "toxin",
+   "commensal",
+   "fischeri",
+   "metagenome-assembled genomes",
+   "organic matter",
+   "colonize",
+   "particulate organic",
+   "carbon",
+   "multicellular",
+   "colonization",
+   "microbial community",
+   "degradation"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Metagenomics and microbiome analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.24,
+   "papers": 9,
+   "of_papers": 43,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Global diversity of enterococci and description of 18 previously unknown species",
+    "year": 2024,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "url": "https://doi.org/10.1073/pnas.2310852121"
+   }
+  },
+  {
+   "method": "Stochastic and agent-based modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.147,
+   "papers": 4,
+   "of_papers": 43,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Physical encounters impose a consistency–amount trade-off on bacterial group formation in marine environments",
+    "year": 2026,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "url": "https://doi.org/10.1073/pnas.2521542123"
+   }
+  },
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.065,
+   "papers": 4,
+   "of_papers": 43,
+   "lab_website_says_so": false,
+   "firsthand_note": "A QBIO student did computer vision and systems biology work in this lab.",
+   "example_paper": {
+    "title": "Polysaccharide breakdown products drive degradation-dispersal cycles of foraging bacteria through changes in metabolism and motility",
+    "year": 2024,
+    "venue": "eLife",
+    "url": "https://doi.org/10.7554/elife.93855.3"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "firsthand",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 43,
+   "lab_website_says_so": false,
+   "firsthand_note": "A QBIO student did computer vision and systems biology work in this lab.",
+   "example_paper": null
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.246,
+   "papers": 8,
+   "of_papers": 43,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Physical encounters impose a consistency–amount trade-off on bacterial group formation in marine environments",
+    "year": 2026,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "url": "https://doi.org/10.1073/pnas.2521542123"
+   }
+  },
+  {
+   "method": "Population genetics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 43,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": 5,
+  "members_source": "website",
+  "members_page": "https://schwartzmanlab.org/people/",
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 43,
+  "h_index": 23,
+  "citations": 1891,
+  "first_paper_year": 2006,
+  "papers_per_year": {
+   "2017": 1,
+   "2018": 3,
+   "2019": 6,
+   "2020": 1,
+   "2021": 6,
+   "2022": 5,
+   "2023": 5,
+   "2024": 3,
+   "2025": 3,
+   "2026": 2
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Physical encounters impose a consistency–amount trade-off on bacterial group formation in marine environments",
+   "year": 2026,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.2521542123"
+  },
+  {
+   "title": "Multicellular group formation as a resource competition strategy for marine bacteria",
+   "year": 2025,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.1101/2025.08.01.668187"
+  },
+  {
+   "title": "Global diversity of enterococci and description of 18 previously unknown species",
+   "year": 2024,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.2310852121"
+  },
+  {
+   "title": "Metagenome-assembled genomes of Macrocystis -associated bacteria",
+   "year": 2024,
+   "venue": "Microbiology Resource Announcements",
+   "url": "https://doi.org/10.1128/mra.00715-24"
+  },
+  {
+   "title": "Global diversity of enterococci and description of 18 novel species",
+   "year": 2023,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.1101/2023.05.18.540996"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "F32",
+   "title": "Natural and Experimental Evolution of Symbiotic Enterococcus",
+   "role": "fellowship",
+   "institution": "Massachusetts Eye and Ear",
+   "start_year": 2017,
+   "end_date": "2017-08-31",
+   "url": "https://reporter.nih.gov/project-details/9327468",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "naomi-levine",
+   "name": "Naomi Levine",
+   "shared_papers": 1,
+   "strength": 0.091,
+   "years": [
+    2022,
+    2022
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "naomi-levine",
+    "name": "Naomi Levine"
+   },
+   {
+    "id": "eva-kanso",
+    "name": "Eva Kanso"
+   },
+   {
+    "id": "fengzhu-sun",
+    "name": "Fengzhu Sun"
+   },
+   {
+    "id": "christoph-haselwandter",
+    "name": "Christoph Haselwandter"
+   },
+   {
+    "id": "arieh-warshel",
+    "name": "Arieh Warshel"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "fengzhu-sun",
+    "name": "Fengzhu Sun"
+   },
+   {
+    "id": "andrew-mcmahon",
+    "name": "Andrew McMahon"
+   },
+   {
+    "id": "simon-tavare",
+    "name": "Simon Tavaré"
+   },
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   },
+   {
+    "id": "adam-maclean",
+    "name": "Adam MacLean"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "cameron-thrash",
+    "name": "Cameron Thrash"
+   },
+   {
+    "id": "jed-fuhrman",
+    "name": "Jed Fuhrman"
+   },
+   {
+    "id": "andrew-steen",
+    "name": "Andrew Steen"
+   },
+   {
+    "id": "john-heidelberg",
+    "name": "John Heidelberg"
+   },
+   {
+    "id": "noelle-held",
+    "name": "Noelle Held"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "david-caron",
+    "name": "David Caron"
+   },
+   {
+    "id": "steven-finkel",
+    "name": "Steven Finkel"
+   },
+   {
+    "id": "moh-el-naggar",
+    "name": "Moh El-Naggar"
+   },
+   {
+    "id": "karen-lloyd",
+    "name": "Karen Lloyd"
+   },
+   {
+    "id": "jed-fuhrman",
+    "name": "Jed Fuhrman"
+   }
+  ]
+ }
+}

@@ -1,0 +1,406 @@
+{
+ "id": "joshua-millstein",
+ "name": "Joshua Millstein",
+ "title": null,
+ "department": "Biostatistics and Health Data Science",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": null,
+ "profile": "https://keck.usc.edu/faculty-search/joshua-millstein/",
+ "photo": "https://researcherprofiles.org/profile/Modules/CustomViewPersonGeneralInfo/PhotoHandler.ashx?NodeID=190740&cachekey=a7ca1eb8-8bee-426b-89a7-1eadb38db2d8",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/joshua-millstein.html",
+ "research": {
+  "areas": {
+   "all/field": "Cancer & clinical research",
+   "all/technique": "Clinical trials & biostatistics"
+  },
+  "topics": [
+   {
+    "topic": "Colorectal Cancer Treatments and Studies",
+    "share": 0.355
+   },
+   {
+    "topic": "Air Quality and Health Impacts",
+    "share": 0.115
+   },
+   {
+    "topic": "Cancer Immunotherapy and Biomarkers",
+    "share": 0.036
+   },
+   {
+    "topic": "Ovarian cancer diagnosis and treatment",
+    "share": 0.034
+   },
+   {
+    "topic": "Genetic factors in colorectal cancer",
+    "share": 0.029
+   }
+  ],
+  "terms": [
+   "colorectal cancer",
+   "metastatic colorectal",
+   "cetuximab",
+   "bevacizumab",
+   "mcrc",
+   "folfiri",
+   "survival",
+   "overall survival",
+   "crc",
+   "fire-3",
+   "tumor",
+   "pfs",
+   "progression-free",
+   "bev",
+   "expression",
+   "pts",
+   "prognostic",
+   "air pollution",
+   "patients",
+   "cet"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.24,
+   "papers": 45,
+   "of_papers": 205,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Upstream regulation of neurotransmitter signaling genes in metastatic colorectal cancer (mCRC) patients: Data from CALGB/SWOG 80405 trial (Alliance) and MONSTAR-SCREEN-2.",
+    "year": 2024,
+    "venue": "Journal of Clinical Oncology",
+    "url": "https://doi.org/10.1200/jco.2024.42.16_suppl.3523"
+   }
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.162,
+   "papers": 33,
+   "of_papers": 205,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "DNA methylation: a potential mediator between air pollution exposures and asthma control",
+    "year": 2025,
+    "venue": "Clinical Epigenetics",
+    "url": "https://doi.org/10.1186/s13148-025-01979-w"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.097,
+   "papers": 19,
+   "of_papers": 205,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Targeting MAO B: A novel gut–brain axis link in colorectal cancer progression.",
+    "year": 2026,
+    "venue": "Journal of Clinical Oncology",
+    "url": "https://doi.org/10.1200/jco.2026.44.2_suppl.231"
+   }
+  },
+  {
+   "method": "High-dimensional statistics",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.076,
+   "papers": 9,
+   "of_papers": 205,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Super Partition: fast, flexible, and interpretable large-scale data reduction in R",
+    "year": 2025,
+    "venue": "PeerJ",
+    "url": "https://doi.org/10.7717/peerj.18580"
+   }
+  },
+  {
+   "method": "Spatial statistics and geospatial data",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.074,
+   "papers": 16,
+   "of_papers": 205,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "How Low Should We Go to Prevent Brain Aging Associated with Exposure to Ambient Fine Particles?",
+    "year": 2024,
+    "venue": "Alzheimer s & Dementia",
+    "url": "https://doi.org/10.1002/alz.095433"
+   }
+  },
+  {
+   "method": "Health informatics",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.057,
+   "papers": 10,
+   "of_papers": 205,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Targeting MAO B: A novel gut–brain axis link in colorectal cancer progression.",
+    "year": 2026,
+    "venue": "Journal of Clinical Oncology",
+    "url": "https://doi.org/10.1200/jco.2026.44.2_suppl.231"
+   }
+  },
+  {
+   "method": "Software, databases and curation",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.054,
+   "papers": 7,
+   "of_papers": 205,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Super Partition: fast, flexible, and interpretable large-scale data reduction in R",
+    "year": 2025,
+    "venue": "PeerJ",
+    "url": "https://doi.org/10.7717/peerj.18580"
+   }
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.047,
+   "papers": 10,
+   "of_papers": 205,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "DNA methylation: a potential mediator between air pollution exposures and asthma control",
+    "year": 2025,
+    "venue": "Clinical Epigenetics",
+    "url": "https://doi.org/10.1186/s13148-025-01979-w"
+   }
+  },
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.05,
+   "papers": 11,
+   "of_papers": 205,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "DNA methylation: a potential mediator between air pollution exposures and asthma control",
+    "year": 2025,
+    "venue": "Clinical Epigenetics",
+    "url": "https://doi.org/10.1186/s13148-025-01979-w"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 205,
+  "h_index": 30,
+  "citations": 4052,
+  "first_paper_year": 2001,
+  "papers_per_year": {
+   "2017": 3,
+   "2018": 17,
+   "2019": 15,
+   "2020": 16,
+   "2021": 28,
+   "2022": 20,
+   "2023": 17,
+   "2024": 21,
+   "2025": 22,
+   "2026": 20
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Development and Validation of a Novel Prediction Model for Hearing Loss From Cisplatin Chemotherapy",
+   "year": 2025,
+   "venue": "Journal of Clinical Oncology",
+   "url": "https://doi.org/10.1200/jco-24-01861"
+  },
+  {
+   "title": "DNA methylation: a potential mediator between air pollution exposures and asthma control",
+   "year": 2025,
+   "venue": "Clinical Epigenetics",
+   "url": "https://doi.org/10.1186/s13148-025-01979-w"
+  },
+  {
+   "title": "Super Partition: fast, flexible, and interpretable large-scale data reduction in R",
+   "year": 2025,
+   "venue": "PeerJ",
+   "url": "https://doi.org/10.7717/peerj.18580"
+  },
+  {
+   "title": "CausNet-partial: ‘Partial Generational Orderings’ based search for optimal sparse Bayesian networks via dynamic programming with parent set constraints",
+   "year": 2025,
+   "venue": "PLoS ONE",
+   "url": "https://doi.org/10.1371/journal.pone.0324622"
+  },
+  {
+   "title": "CausNet: generational orderings based search for optimal Bayesian networks via dynamic programming with parent set constraints",
+   "year": 2023,
+   "venue": "BMC Bioinformatics",
+   "url": "https://doi.org/10.1186/s12859-023-05159-6"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "kimberly-siegmund",
+   "name": "Kimberly Siegmund",
+   "shared_papers": 7,
+   "strength": 1.516,
+   "years": [
+    2005,
+    2018
+   ]
+  },
+  {
+   "id": "william-gauderman",
+   "name": "William Gauderman",
+   "shared_papers": 9,
+   "strength": 1.481,
+   "years": [
+    2004,
+    2018
+   ]
+  },
+  {
+   "id": "bodour-salhia",
+   "name": "Bodour Salhia",
+   "shared_papers": 11,
+   "strength": 0.666,
+   "years": [
+    2019,
+    2026
+   ]
+  },
+  {
+   "id": "paul-thompson",
+   "name": "Paul Thompson",
+   "shared_papers": 7,
+   "strength": 0.468,
+   "years": [
+    2022,
+    2026
+   ]
+  },
+  {
+   "id": "cristina-zavaleta",
+   "name": "Cristina Zavaleta",
+   "shared_papers": 1,
+   "strength": 0.25,
+   "years": [
+    2025,
+    2025
+   ]
+  },
+  {
+   "id": "huaiyu-mi",
+   "name": "Huaiyu Mi",
+   "shared_papers": 1,
+   "strength": 0.143,
+   "years": [
+    2018,
+    2018
+   ]
+  },
+  {
+   "id": "stacey-finley",
+   "name": "Stacey Finley",
+   "shared_papers": 2,
+   "strength": 0.115,
+   "years": [
+    2025,
+    2025
+   ]
+  },
+  {
+   "id": "wendy-mack",
+   "name": "Wendy Jean Mack",
+   "shared_papers": 1,
+   "strength": 0.1,
+   "years": [
+    2016,
+    2016
+   ]
+  },
+  {
+   "id": "steve-kay",
+   "name": "Steve Kay",
+   "shared_papers": 2,
+   "strength": 0.093,
+   "years": [
+    2024,
+    2026
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "juan-lewinger",
+    "name": "Juan Pablo Lewinger"
+   },
+   {
+    "id": "kimberly-siegmund",
+    "name": "Kimberly Siegmund"
+   },
+   {
+    "id": "daniel-stram",
+    "name": "Daniel Oscar Stram"
+   },
+   {
+    "id": "lindsay-renfro",
+    "name": "Lindsay Anne Renfro"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "eric-kawaguchi",
+    "name": "Eric Kawaguchi"
+   },
+   {
+    "id": "daniel-stram",
+    "name": "Daniel Oscar Stram"
+   },
+   {
+    "id": "wendy-mack",
+    "name": "Wendy Jean Mack"
+   },
+   {
+    "id": "todd-alonzo",
+    "name": "Todd A. Alonzo"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   }
+  ]
+ }
+}

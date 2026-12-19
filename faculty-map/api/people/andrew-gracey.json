@@ -1,0 +1,256 @@
+{
+ "id": "andrew-gracey",
+ "name": "Andrew Gracey",
+ "title": "Associate Professor of Marine and Environmental Biology",
+ "department": "Marine and Environmental Biology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "gracey@usc.edu",
+ "website": "http://college.usc.edu/labs/gracey/",
+ "profile": "https://dornsife.usc.edu/profile/andrew-gracey/",
+ "photo": null,
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/andrew-gracey.html",
+ "research": {
+  "areas": {
+   "all/field": "Ocean & microbial ecology",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Physiological and biochemical adaptations",
+    "share": 0.381
+   },
+   {
+    "topic": "Ocean Acidification Effects and Responses",
+    "share": 0.179
+   },
+   {
+    "topic": "Environmental Toxicology and Ecotoxicology",
+    "share": 0.086
+   },
+   {
+    "topic": "Marine Bivalve and Aquaculture Studies",
+    "share": 0.065
+   },
+   {
+    "topic": "Marine and coastal plant biology",
+    "share": 0.047
+   }
+  ],
+  "terms": [
+   "mytilus californianus",
+   "intertidal",
+   "gene",
+   "gene expression",
+   "mussels",
+   "acclimation",
+   "stress",
+   "oyster",
+   "cold acclimation",
+   "tidal",
+   "fish",
+   "bivalve",
+   "ocean acidification",
+   "environmental stress",
+   "hypoxia",
+   "oysters",
+   "gigas",
+   "crassostrea",
+   "genes",
+   "cycles"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.361,
+   "papers": 15,
+   "of_papers": 57,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Differential transcriptomic and circadian regulation across giant kelp blades based on relative tissue age",
+    "year": 2026,
+    "venue": "Journal of Phycology",
+    "url": "https://doi.org/10.1111/jpy.70137"
+   }
+  },
+  {
+   "method": "Software, databases and curation",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.052,
+   "papers": 4,
+   "of_papers": 57,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Interpreting physiological responses to environmental change through gene expression profiling",
+    "year": 2007,
+    "venue": "Journal of Experimental Biology",
+    "url": "https://doi.org/10.1242/jeb.004333"
+   }
+  },
+  {
+   "method": "Metagenomics and microbiome analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.05,
+   "papers": 3,
+   "of_papers": 57,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Assessing the effects of ocean acidification on larval Mediterranean mussels (Mytilus galloprovincialis) and California mussels (Mytilus californianus): growth, survival, and microbiome community composition",
+    "year": 2025,
+    "venue": "Discover Oceans",
+    "url": "https://doi.org/10.1007/s44289-025-00112-2"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.049,
+   "papers": 4,
+   "of_papers": 57,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Variable gene transcription underlies phenotypic convergence of hypoxia tolerance in sculpins",
+    "year": 2018,
+    "venue": "BMC Evolutionary Biology",
+    "url": "https://doi.org/10.1186/s12862-018-1275-1"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 57,
+  "h_index": 28,
+  "citations": 3933,
+  "first_paper_year": 1996,
+  "papers_per_year": {
+   "2017": 0,
+   "2018": 1,
+   "2019": 0,
+   "2020": 2,
+   "2021": 1,
+   "2022": 0,
+   "2023": 1,
+   "2024": 0,
+   "2025": 2,
+   "2026": 3
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Differential transcriptomic and circadian regulation across giant kelp blades based on relative tissue age",
+   "year": 2026,
+   "venue": "Journal of Phycology",
+   "url": "https://doi.org/10.1111/jpy.70137"
+  },
+  {
+   "title": "Extreme Sensitivity of Early Life Stage Dungeness Crabs to Combined Ocean Acidification and Hypoxia",
+   "year": 2026,
+   "venue": "ACS ES&T Water",
+   "url": "https://doi.org/10.1021/acsestwater.6c00044"
+  },
+  {
+   "title": "Single‐Larva RNA Sequencing Reveals That Red Sea Urchin Larvae Are Vulnerable to Co‐Occurring Ocean Acidification and Hypoxia",
+   "year": 2025,
+   "venue": "Molecular Ecology",
+   "url": "https://doi.org/10.1111/mec.17658"
+  },
+  {
+   "title": "Single-Larva RNA Sequencing Identifies Markers of Copper Toxicity and Exposure in Early Mytilus californianus Larvae",
+   "year": 2021,
+   "venue": "Frontiers in Physiology",
+   "url": "https://doi.org/10.3389/fphys.2021.647482"
+  },
+  {
+   "title": "Cycles of heat and aerial-exposure induce changes in the transcriptome related to cell regulation and metabolism in Mytilus californianus",
+   "year": 2020,
+   "venue": "Marine Biology",
+   "url": "https://doi.org/10.1007/s00227-020-03750-6"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "sergey-nuzhdin",
+   "name": "Sergey Nuzhdin",
+   "shared_papers": 2,
+   "strength": 0.667,
+   "years": [
+    2025,
+    2026
+   ]
+  },
+  {
+   "id": "james-moffett",
+   "name": "James Moffett",
+   "shared_papers": 1,
+   "strength": 0.5,
+   "years": [
+    2020,
+    2020
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "donal-manahan",
+    "name": "Donal Manahan"
+   },
+   {
+    "id": "carly-kenkel",
+    "name": "Carly Kenkel"
+   },
+   {
+    "id": "david-hutchins",
+    "name": "David Hutchins"
+   },
+   {
+    "id": "david-caron",
+    "name": "David Caron"
+   },
+   {
+    "id": "suzanne-edmands",
+    "name": "Suzanne Edmands"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "david-caron",
+    "name": "David Caron"
+   },
+   {
+    "id": "carly-kenkel",
+    "name": "Carly Kenkel"
+   },
+   {
+    "id": "steven-finkel",
+    "name": "Steven Finkel"
+   },
+   {
+    "id": "berenice-benayoun",
+    "name": "Berenice Benayoun"
+   },
+   {
+    "id": "john-tower",
+    "name": "John Tower"
+   }
+  ]
+ }
+}

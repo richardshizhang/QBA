@@ -1,0 +1,547 @@
+{
+ "id": "simon-tavare",
+ "name": "Simon Tavaré",
+ "title": "Professor Emeritus of Quantitative and Computational Biology",
+ "department": "Quantitative and Computational Biology",
+ "group": "emeritus",
+ "group_name": "Emeritus QCB faculty",
+ "institution": "University of Southern California",
+ "email": "stavare@usc.edu",
+ "website": "https://cancerdynamics.columbia.edu/content/simon-tavare-frs-fmedsci",
+ "profile": "https://dornsife.usc.edu/profile/simon-tavare/",
+ "photo": "https://static.wixstatic.com/media/be55f0_a7f8511322444758aac83603664972dd~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_a7f8511322444758aac83603664972dd~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/simon-tavare.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Genomics & statistical genetics",
+   "qcb/technique": "Genomics & statistical genetics",
+   "all/field": "Genomics & statistical genetics",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Cancer Genomics and Diagnostics",
+    "share": 0.15
+   },
+   {
+    "topic": "Esophageal Cancer Research and Treatment",
+    "share": 0.061
+   },
+   {
+    "topic": "Stochastic processes and statistical mechanics",
+    "share": 0.059
+   },
+   {
+    "topic": "Gene expression and cancer classification",
+    "share": 0.058
+   },
+   {
+    "topic": "Probability and Statistical Research",
+    "share": 0.052
+   }
+  ],
+  "terms": [
+   "cancer",
+   "population genetics",
+   "dna",
+   "ewens",
+   "copy number",
+   "esophageal adenocarcinoma",
+   "coalescent",
+   "sampling",
+   "permutations",
+   "random",
+   "tumor",
+   "cell",
+   "formula",
+   "neoplasms",
+   "inference",
+   "approximate bayesian",
+   "bayesian computation",
+   "derangements",
+   "methylation",
+   "mutations"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Population genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.161,
+   "papers": 71,
+   "of_papers": 349,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Birth and death processes in phylogenetics and population genetics",
+    "year": 2025,
+    "venue": "Philosophical Transactions of the Royal Society B Biological Sciences",
+    "url": "https://doi.org/10.1098/rstb.2023.0300"
+   }
+  },
+  {
+   "method": "Bayesian modeling",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.121,
+   "papers": 26,
+   "of_papers": 349,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Birth and death processes in phylogenetics and population genetics",
+    "year": 2025,
+    "venue": "Philosophical Transactions of the Royal Society B Biological Sciences",
+    "url": "https://doi.org/10.1098/rstb.2023.0300"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.12,
+   "papers": 38,
+   "of_papers": 349,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Birth and death processes in phylogenetics and population genetics",
+    "year": 2025,
+    "venue": "Philosophical Transactions of the Royal Society B Biological Sciences",
+    "url": "https://doi.org/10.1098/rstb.2023.0300"
+   }
+  },
+  {
+   "method": "Stochastic and agent-based modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.084,
+   "papers": 22,
+   "of_papers": 349,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Birth and death processes in phylogenetics and population genetics",
+    "year": 2025,
+    "venue": "Philosophical Transactions of the Royal Society B Biological Sciences",
+    "url": "https://doi.org/10.1098/rstb.2023.0300"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.056,
+   "papers": 21,
+   "of_papers": 349,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Flexible analysis of RNA-seq data using mixed effects models",
+    "year": 2013,
+    "venue": "Bioinformatics",
+    "url": "https://doi.org/10.1093/bioinformatics/btt624"
+   }
+  },
+  {
+   "method": "Software, databases and curation",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.041,
+   "papers": 9,
+   "of_papers": 349,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Quality Control and Low-Level Statistical Analysis of Illumina BeadArray",
+    "year": 2022,
+    "venue": "DOAJ (DOAJ: Directory of Open Access Journals)",
+    "url": "https://doi.org/10.57805/revstat.v4i1.24"
+   }
+  },
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.08,
+   "papers": 27,
+   "of_papers": 349,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Using Methylation Patterns for Reconstructing Cell Division Dynamics",
+    "year": 2016,
+    "venue": "Elsevier eBooks",
+    "url": "https://doi.org/10.1016/b978-0-12-804203-8.00001-8"
+   }
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.05,
+   "papers": 17,
+   "of_papers": 349,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "PCR Duplicate Proportion Estimation and Consequences for DNA Copy Number Calculations",
+    "year": 2022,
+    "venue": "Springer proceedings in mathematics & statistics",
+    "url": "https://doi.org/10.1007/978-3-031-12766-3_18"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 349,
+  "h_index": 96,
+  "citations": 54301,
+  "first_paper_year": 1976,
+  "papers_per_year": {
+   "2017": 7,
+   "2018": 9,
+   "2019": 7,
+   "2020": 34,
+   "2021": 7,
+   "2022": 7,
+   "2023": 3,
+   "2024": 3,
+   "2025": 6,
+   "2026": 4
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "CINner: Modeling and simulation of chromosomal instability in cancer at single-cell resolution",
+   "year": 2025,
+   "venue": "PLoS Computational Biology",
+   "url": "https://doi.org/10.1371/journal.pcbi.1012902"
+  },
+  {
+   "title": "Approximate Bayesian computation sequential Monte Carlo via random forests",
+   "year": 2025,
+   "venue": "Statistics and Computing",
+   "url": "https://doi.org/10.1007/s11222-025-10748-x"
+  },
+  {
+   "title": "Birth and death processes in phylogenetics and population genetics",
+   "year": 2025,
+   "venue": "Philosophical Transactions of the Royal Society B Biological Sciences",
+   "url": "https://doi.org/10.1098/rstb.2023.0300"
+  },
+  {
+   "title": "Another view of sequential sampling in the birth process with immigration",
+   "year": 2024,
+   "venue": "Journal of Mathematical Biology",
+   "url": "https://doi.org/10.1007/s00285-023-02041-0"
+  },
+  {
+   "title": "Fisher’s measure of variability in repeated samples",
+   "year": 2023,
+   "venue": "Bernoulli",
+   "url": "https://doi.org/10.3150/22-bej1494"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NSF",
+   "funder": "DMS",
+   "kind": null,
+   "title": "RAPID: Collaborative Research: Mathematical tools for analysis of genomic diversity of SARS-CoV-2 virus in the context of its co-evolution with host populations",
+   "role": "PI",
+   "institution": "Columbia University",
+   "start_year": 2020,
+   "end_date": "2022-05-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2030562",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NHGRI",
+   "kind": "P50",
+   "title": "Genomic Analysis of the genotype-phenotype map",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2003,
+   "end_date": "2015-08-31",
+   "url": "https://reporter.nih.gov/project-details/8544485",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMS",
+   "kind": null,
+   "title": "Making the Complex Comprehensible: Approximate Bayesian Computation and Behavioural Dynamics",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2011,
+   "end_date": "2015-07-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1101060",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R01",
+   "title": "Computational Methods for Functional Genomics",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2002,
+   "end_date": "2007-06-30",
+   "url": "https://reporter.nih.gov/project-details/6906407",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": null,
+   "title": "Statistical and Computational Problems in Genetics and Molecular Biology",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 1995,
+   "end_date": "2002-07-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9504393",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMS",
+   "kind": null,
+   "title": "Mathematical Sciences: Random Access Approximations in Combinatorics and Number Theory",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 1996,
+   "end_date": "1998-06-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9626412",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMS",
+   "kind": null,
+   "title": "Mathematical Sciences: Group Project in Probability, Statistics and Computational Molecular Biology",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 1990,
+   "end_date": "1996-06-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9005833",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMS",
+   "kind": null,
+   "title": "Mathematical Sciences: International Conference on Random Mapping, Partitions and Permutations; Los Angeles, California; January 1992",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 1992,
+   "end_date": "1992-12-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9116083",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMS",
+   "kind": null,
+   "title": "Mathematical Sciences: Stochastic Models in Population Genetics and Molecular Evolution",
+   "role": "PI",
+   "institution": "University of Utah",
+   "start_year": 1988,
+   "end_date": "1990-12-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=8803284",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMS",
+   "kind": null,
+   "title": "Mathematical Sciences: Stochastic Models in Population Genetics",
+   "role": "PI",
+   "institution": "University of Utah",
+   "start_year": 1986,
+   "end_date": "1988-12-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=8608857",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "john-tower",
+   "name": "John Tower",
+   "shared_papers": 11,
+   "strength": 2.765,
+   "years": [
+    2004,
+    2012
+   ]
+  },
+  {
+   "id": "kimberly-siegmund",
+   "name": "Kimberly Siegmund",
+   "shared_papers": 7,
+   "strength": 1.926,
+   "years": [
+    2005,
+    2011
+   ]
+  },
+  {
+   "id": "oscar-aparicio",
+   "name": "Oscar Aparicio",
+   "shared_papers": 8,
+   "strength": 1.743,
+   "years": [
+    2006,
+    2014
+   ]
+  },
+  {
+   "id": "peter-calabrese",
+   "name": "Peter Calabrese",
+   "shared_papers": 4,
+   "strength": 1.158,
+   "years": [
+    2004,
+    2005
+   ]
+  },
+  {
+   "id": "michael-waterman",
+   "name": "Michael Waterman",
+   "shared_papers": 2,
+   "strength": 0.833,
+   "years": [
+    1991,
+    2005
+   ]
+  },
+  {
+   "id": "steven-finkel",
+   "name": "Steven Finkel",
+   "shared_papers": 1,
+   "strength": 0.25,
+   "years": [
+    2007,
+    2007
+   ]
+  },
+  {
+   "id": "lin-chen",
+   "name": "Lin Chen",
+   "shared_papers": 1,
+   "strength": 0.143,
+   "years": [
+    2013,
+    2013
+   ]
+  },
+  {
+   "id": "sergey-nuzhdin",
+   "name": "Sergey Nuzhdin",
+   "shared_papers": 1,
+   "strength": 0.143,
+   "years": [
+    2012,
+    2012
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "peter-calabrese",
+    "name": "Peter Calabrese"
+   },
+   {
+    "id": "andrew-smith",
+    "name": "Andrew Smith"
+   },
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "jazlyn-mooney",
+    "name": "Jazlyn Mooney"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "michael-waterman",
+    "name": "Michael Waterman"
+   },
+   {
+    "id": "peter-calabrese",
+    "name": "Peter Calabrese"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "andrew-smith",
+    "name": "Andrew Smith"
+   },
+   {
+    "id": "peter-calabrese",
+    "name": "Peter Calabrese"
+   },
+   {
+    "id": "kimberly-siegmund",
+    "name": "Kimberly Siegmund"
+   },
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "james-hicks",
+    "name": "James Hicks"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "sergey-nuzhdin",
+    "name": "Sergey Nuzhdin"
+   },
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "michael-waterman",
+    "name": "Michael Waterman"
+   },
+   {
+    "id": "carly-kenkel",
+    "name": "Carly Kenkel"
+   },
+   {
+    "id": "peter-calabrese",
+    "name": "Peter Calabrese"
+   }
+  ]
+ }
+}

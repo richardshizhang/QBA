@@ -1,0 +1,280 @@
+{
+ "id": "john-tower",
+ "name": "John Tower",
+ "title": "Professor of Molecular and Cellular Biosciences and Gerontology",
+ "department": "Molecular and Cellular Biosciences",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "jtower@usc.edu",
+ "website": "http://dornsife.usc.edu/towerlab",
+ "profile": "https://dornsife.usc.edu/profile/john-tower/",
+ "photo": "https://dornsife.usc.edu/wp-content/uploads/2023/04/photo_1003772-500x700.jpg?v=1793917801",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/john-tower.html",
+ "research": {
+  "areas": {
+   "all/field": "Development, stem cells & aging",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Genetics, Aging, and Longevity in Model Organisms",
+    "share": 0.612
+   },
+   {
+    "topic": "Neurobiology and Insect Physiology Research",
+    "share": 0.049
+   },
+   {
+    "topic": "Evolution and Genetic Dynamics",
+    "share": 0.045
+   },
+   {
+    "topic": "Heat shock proteins research",
+    "share": 0.038
+   },
+   {
+    "topic": "Origins and Evolution of Life",
+    "share": 0.029
+   }
+  ],
+  "terms": [
+   "drosophila",
+   "aging",
+   "melanogaster",
+   "lifespan",
+   "mifepristone",
+   "life span",
+   "oxidative stress",
+   "flies",
+   "replicator",
+   "longevity",
+   "sex",
+   "mitochondrial",
+   "ru486",
+   "hydrogen peroxide",
+   "proteasome",
+   "midgut",
+   "gene",
+   "female drosophila",
+   "antagonistic pleiotropy",
+   "mating"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Metabolomics and metabolic modeling",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.053,
+   "papers": 3,
+   "of_papers": 111,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Dhr96[1] mutation and maternal tudor[1] mutation increase life span and reduce the beneficial effects of mifepristone in mated female Drosophila",
+    "year": 2023,
+    "venue": "PLoS ONE",
+    "url": "https://doi.org/10.1371/journal.pone.0292820"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.045,
+   "papers": 4,
+   "of_papers": 111,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Mifepristone Increases Life Span of Virgin Female Drosophila on Regular and High-fat Diet Without Reducing Food Intake",
+    "year": 2021,
+    "venue": "Frontiers in Genetics",
+    "url": "https://doi.org/10.3389/fgene.2021.751647"
+   }
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.033,
+   "papers": 3,
+   "of_papers": 111,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Drosophila Flies in the Face of Aging",
+    "year": 2019,
+    "venue": "The Journals of Gerontology Series A",
+    "url": "https://doi.org/10.1093/gerona/glz159"
+   }
+  }
+ ],
+ "lab": {
+  "members": 9,
+  "members_source": "website",
+  "members_page": "https://dornsife.usc.edu/towerlab/people/",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 111,
+  "h_index": 45,
+  "citations": 7260,
+  "first_paper_year": 1990,
+  "papers_per_year": {
+   "2017": 8,
+   "2018": 1,
+   "2019": 3,
+   "2020": 5,
+   "2021": 2,
+   "2022": 2,
+   "2023": 2,
+   "2024": 3,
+   "2025": 2,
+   "2026": 5
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Analysis of Fall and Jump Behaviors in Freely Moving Drosophila melanogaster Using 58 fps Video",
+   "year": 2026,
+   "venue": "Insects",
+   "url": "https://doi.org/10.3390/insects17060624"
+  },
+  {
+   "title": "SAI reproducibility archive",
+   "year": 2026,
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.22179056"
+  },
+  {
+   "title": "Selectively Advantageous Instability and Information Theory in Sex-specific Aging",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.09.02.748817"
+  },
+  {
+   "title": "Tissue-Specific Fluorescent Protein Turnover in Free-Moving Flies",
+   "year": 2025,
+   "venue": "Insects",
+   "url": "https://doi.org/10.3390/insects16060583"
+  },
+  {
+   "title": "Machine Learning Scoring Reveals Increased Frequency of Falls Proximal to Death in Drosophila melanogaster",
+   "year": 2025,
+   "venue": "The Journals of Gerontology Series A",
+   "url": "https://doi.org/10.1093/gerona/glaf029"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "simon-tavare",
+   "name": "Simon Tavaré",
+   "shared_papers": 11,
+   "strength": 2.765,
+   "years": [
+    2004,
+    2012
+   ]
+  },
+  {
+   "id": "steven-finkel",
+   "name": "Steven Finkel",
+   "shared_papers": 2,
+   "strength": 0.833,
+   "years": [
+    2007,
+    2008
+   ]
+  },
+  {
+   "id": "sergey-nuzhdin",
+   "name": "Sergey Nuzhdin",
+   "shared_papers": 4,
+   "strength": 0.577,
+   "years": [
+    2012,
+    2016
+   ]
+  },
+  {
+   "id": "myron-goodman",
+   "name": "Myron Goodman",
+   "shared_papers": 1,
+   "strength": 0.5,
+   "years": [
+    1998,
+    1998
+   ]
+  },
+  {
+   "id": "peter-calabrese",
+   "name": "Peter Calabrese",
+   "shared_papers": 1,
+   "strength": 0.333,
+   "years": [
+    2020,
+    2020
+   ]
+  },
+  {
+   "id": "berenice-benayoun",
+   "name": "Berenice Benayoun",
+   "shared_papers": 1,
+   "strength": 0.083,
+   "years": [
+    2026,
+    2026
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "berenice-benayoun",
+    "name": "Berenice Benayoun"
+   },
+   {
+    "id": "steve-kay",
+    "name": "Steve Kay"
+   },
+   {
+    "id": "carolyn-phillips",
+    "name": "Carolyn Phillips"
+   },
+   {
+    "id": "sergey-nuzhdin",
+    "name": "Sergey Nuzhdin"
+   },
+   {
+    "id": "matthew-michael",
+    "name": "Matt Michael"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "sergey-nuzhdin",
+    "name": "Sergey Nuzhdin"
+   },
+   {
+    "id": "fengzhu-sun",
+    "name": "Fengzhu Sun"
+   },
+   {
+    "id": "berenice-benayoun",
+    "name": "Berenice Benayoun"
+   },
+   {
+    "id": "richard-watanabe",
+    "name": "Richard M. Watanabe"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   }
+  ]
+ }
+}

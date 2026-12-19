@@ -1,0 +1,946 @@
+{
+ "id": "paul-thompson",
+ "name": "Paul Thompson",
+ "title": "Popovich Chair in Neurodegenerative Diseases and Professor of Neurology, Ophtalmology, Psychiatry and Behavioral Sciences, Radiology, Biomedical Engineering, and Quantitative and Computational Biology",
+ "department": "Neurology",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "pthomp@usc.edu",
+ "website": "https://igc.ini.usc.edu/people#faculty",
+ "profile": "https://keck.usc.edu/faculty-search/paul-m-thompson/",
+ "photo": "https://static.wixstatic.com/media/be55f0_42af593fca6e4c168c96261853740994~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_42af593fca6e4c168c96261853740994~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/paul-thompson.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Brain imaging & brain health",
+   "qcb/technique": "Neuroimaging analysis",
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Neuroimaging analysis"
+  },
+  "topics": [
+   {
+    "topic": "Dementia and Cognitive Impairment Research",
+    "share": 0.235
+   },
+   {
+    "topic": "Advanced Neuroimaging Techniques and Applications",
+    "share": 0.172
+   },
+   {
+    "topic": "Functional Brain Connectivity Studies",
+    "share": 0.085
+   },
+   {
+    "topic": "Genetic Associations and Epidemiology",
+    "share": 0.06
+   },
+   {
+    "topic": "Medical Image Segmentation Techniques",
+    "share": 0.052
+   }
+  ],
+  "terms": [
+   "brain",
+   "neuroimaging",
+   "white matter",
+   "mri",
+   "alzheimer disease",
+   "cognitive",
+   "cortical",
+   "disorder",
+   "brain structure",
+   "imaging",
+   "enigma",
+   "cognitive impairment",
+   "morphometry",
+   "subcortical",
+   "diffusion",
+   "volume",
+   "hippocampal",
+   "mild cognitive",
+   "cortical thickness",
+   "connectivity"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.626,
+   "papers": 1535,
+   "of_papers": 2572,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Evaluating Sample-Size Efficiency and Sensitivity of Tractometry in Alzheimer's Disease",
+    "year": 2026,
+    "venue": "IEEE International Symposium on Biomedical Imaging (ISBI)",
+    "url": "https://doi.org/10.1109/isbi61048.2026.11515697"
+   }
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.119,
+   "papers": 308,
+   "of_papers": 2572,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Mapping Focal and Generalized Effects of Common Genetic Variants on Human Brain Structure",
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.07.15.738539"
+   }
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.108,
+   "papers": 275,
+   "of_papers": 2572,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Structural Brain Correlates of Bulimia Nervosa Diagnosis and Symptom Severity",
+    "year": 2026,
+    "venue": "JAMA Psychiatry",
+    "url": "https://doi.org/10.1001/jamapsychiatry.2026.2842"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.107,
+   "papers": 208,
+   "of_papers": 2572,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Deep learning to predict future cognitive decline: a multimodal approach using brain MRI and clinical data",
+    "year": 2026,
+    "venue": "Frontiers in Neuroimaging",
+    "url": "https://doi.org/10.3389/fnimg.2026.1726037"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.089,
+   "papers": 251,
+   "of_papers": 2572,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Deep learning to predict future cognitive decline: a multimodal approach using brain MRI and clinical data",
+    "year": 2026,
+    "venue": "Frontiers in Neuroimaging",
+    "url": "https://doi.org/10.3389/fnimg.2026.1726037"
+   }
+  },
+  {
+   "method": "Deep learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.077,
+   "papers": 117,
+   "of_papers": 2572,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Deep learning to predict future cognitive decline: a multimodal approach using brain MRI and clinical data",
+    "year": 2026,
+    "venue": "Frontiers in Neuroimaging",
+    "url": "https://doi.org/10.3389/fnimg.2026.1726037"
+   }
+  },
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "potential",
+   "share_of_papers": 0.024,
+   "papers": 66,
+   "of_papers": 2572,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Deep learning to predict future cognitive decline: a multimodal approach using brain MRI and clinical data",
+    "year": 2026,
+    "venue": "Frontiers in Neuroimaging",
+    "url": "https://doi.org/10.3389/fnimg.2026.1726037"
+   }
+  },
+  {
+   "method": "Stochastic and agent-based modeling",
+   "family": "Mathematical modeling",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 2572,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": 40,
+  "members_source": "website",
+  "members_page": "https://igc.ini.usc.edu/people",
+  "note": "This is the whole Imaging Genetics Center, which includes other faculty.",
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 2572,
+  "h_index": 190,
+  "citations": 160896,
+  "first_paper_year": 1996,
+  "papers_per_year": {
+   "2017": 127,
+   "2018": 92,
+   "2019": 121,
+   "2020": 118,
+   "2021": 119,
+   "2022": 136,
+   "2023": 137,
+   "2024": 134,
+   "2025": 163,
+   "2026": 159
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Lifespan normative modeling of brain microstructure",
+   "year": 2026,
+   "venue": "Nature Communications",
+   "url": "https://doi.org/10.1038/s41467-026-72875-x"
+  },
+  {
+   "title": "Deep learning to predict future cognitive decline: a multimodal approach using brain MRI and clinical data",
+   "year": 2026,
+   "venue": "Frontiers in Neuroimaging",
+   "url": "https://doi.org/10.3389/fnimg.2026.1726037"
+  },
+  {
+   "title": "Streamline Density Normalization: A Robust Approach to Mitigate Bundle Variability in Multi-site Diffusion MRI",
+   "year": 2026,
+   "venue": "Lecture notes in computer science",
+   "url": "https://doi.org/10.1007/978-3-032-12837-9_5"
+  },
+  {
+   "title": "MAVeRiC-AD: mixture-of-experts agentic vision-language ensemble for robust MRI classification of Alzheimer's disease",
+   "year": 2026,
+   "venue": "SPIE Medical Imaging: Computer-Aided Diagnosis",
+   "url": "https://doi.org/10.1117/12.3086039"
+  },
+  {
+   "title": "CALM-VLM: Calibration and Selective Prediction in Vision-Language Models for Reliable Brain MRI Classification",
+   "year": 2026,
+   "venue": "IEEE International Symposium on Biomedical Imaging (ISBI)",
+   "url": "https://doi.org/10.1109/isbi61048.2026.11515735"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "R01",
+   "title": "Global Initiative for Harmonized Functional MRI in Psychiatry",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2026,
+   "end_date": "2031-07-31",
+   "url": "https://reporter.nih.gov/project-details/11603614",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "U01",
+   "title": "Ultrascale Machine Learning to Empower Discovery in Alzheimer’s Disease Biobanks",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2020,
+   "end_date": "2031-01-31",
+   "url": "https://reporter.nih.gov/project-details/11200168",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "R01",
+   "title": "CentileBrain: A Normative Modeling Framework for Brain Health and Disease",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2025,
+   "end_date": "2030-06-30",
+   "url": "https://reporter.nih.gov/project-details/11403889",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "R01",
+   "title": "MEGA-OCD: A Global Data-Driven Initiative to Discover Biosignatures of OCD",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2024,
+   "end_date": "2029-10-31",
+   "url": "https://reporter.nih.gov/project-details/11481349",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "RF1",
+   "title": "Federated Deep Learning to Accelerate Alzheimer's Disease Research",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2024,
+   "end_date": "2029-08-31",
+   "url": "https://reporter.nih.gov/project-details/11194974",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "U01",
+   "title": "The ENIGMA - Eating Disorders Initiative: A Global Neuroimaging Study of Anorexia and Factors Affecting Clinical Outcomes",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2024,
+   "end_date": "2029-01-31",
+   "url": "https://reporter.nih.gov/project-details/11510576",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "R21",
+   "title": "Generative AI and Counterfactual Image Generation for Interpretable Alzheimer’s Disease Detection",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2026,
+   "end_date": "2028-08-31",
+   "url": "https://reporter.nih.gov/project-details/11231067",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "R01",
+   "title": "Understanding Rare Genetic Variation and Disease Risk: A Global Neurogenetics Initiative",
+   "role": "multi-PI",
+   "institution": "Sainte-Justine University Hospital Center",
+   "start_year": 2023,
+   "end_date": "2028-04-30",
+   "url": "https://reporter.nih.gov/project-details/11555337",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "R01",
+   "title": "Global Deep Learning Initiative to Understand Outcomes in Major Depression",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2023,
+   "end_date": "2028-03-31",
+   "url": "https://reporter.nih.gov/project-details/11519980",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NINDS",
+   "kind": "R01",
+   "title": "ENIGMA Parkinson’s Initiative: A Global Initiative for Parkinson’s Disease",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2021,
+   "end_date": "2027-08-31",
+   "url": "https://reporter.nih.gov/project-details/11177817",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "R01",
+   "title": "FiberNET: Deep learning to evaluate brain tract integrity worldwide and in AD",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2020,
+   "end_date": "2027-08-31",
+   "url": "https://reporter.nih.gov/project-details/10875744",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NINDS",
+   "kind": "RF1",
+   "title": "Worldwide Tractometry Initiative to Investigate Brain Microstructure, Cognitive Impairment & Dementia in Parkinsons Disease",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2024,
+   "end_date": "2027-05-31",
+   "url": "https://reporter.nih.gov/project-details/10872052",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NINDS",
+   "kind": "U54",
+   "title": "CARE4Kids: Imaging Biomarker Core",
+   "role": "center project",
+   "institution": "UCLA",
+   "start_year": 2021,
+   "end_date": "2027-03-31",
+   "url": "https://reporter.nih.gov/project-details/11379464",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "R01",
+   "title": "ENIGMA Bipolar Initiative: A Global Study of Imaging Genomics & Clinical Outcomes",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2022,
+   "end_date": "2027-01-31",
+   "url": "https://reporter.nih.gov/project-details/11381689",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "R01",
+   "title": "ENIGMA World Aging Center",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2021,
+   "end_date": "2026-12-31",
+   "url": "https://reporter.nih.gov/project-details/11053489",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NINDS",
+   "kind": "R01",
+   "title": "Identifying brain networks to predict treatment resistance and post-surgical outcome: An ENIGMA-Epilepsy initiative",
+   "role": "multi-PI",
+   "institution": "UC San Diego",
+   "start_year": 2021,
+   "end_date": "2026-08-31",
+   "url": "https://reporter.nih.gov/project-details/11111313",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "R01",
+   "title": "India ENIGMA Initiative for Global Aging & Mental Health",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2019,
+   "end_date": "2026-05-31",
+   "url": "https://reporter.nih.gov/project-details/10885068",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "R01",
+   "title": "Federated Deep Learning to Accelerate Alzheimer's Disease Research",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2024,
+   "end_date": "2025-08-31",
+   "url": "https://reporter.nih.gov/project-details/10827337",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "P01",
+   "title": "Neuroimaging Core",
+   "role": "center project",
+   "institution": "USC",
+   "start_year": 2018,
+   "end_date": "2025-06-30",
+   "url": "https://reporter.nih.gov/project-details/10456750",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "RF1",
+   "title": "FiberNET: Deep learning to evaluate brain tract integrity worldwide and in AD",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2020,
+   "end_date": "2024-08-31",
+   "url": "https://reporter.nih.gov/project-details/10814696",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "RF1",
+   "title": "Redefine Trans-Neuropsychiatric Disorder Brain Patterns through Big-Data and Machine Learning",
+   "role": "multi-PI",
+   "institution": "University of Maryland, Baltimore",
+   "start_year": 2021,
+   "end_date": "2024-03-31",
+   "url": "https://reporter.nih.gov/project-details/10186960",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "R01",
+   "title": "ENIGMA-SD: Understanding Sex Differences in Global Mental Health through ENIGMA",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2018,
+   "end_date": "2024-02-29",
+   "url": "https://reporter.nih.gov/project-details/10111572",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIBIB",
+   "kind": "P41",
+   "title": "Laboratory of Neuro Imaging Resource (LONIR)",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 1998,
+   "end_date": "2024-02-29",
+   "url": "https://reporter.nih.gov/project-details/10427161",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIDDK",
+   "kind": "R21",
+   "title": "Human Newborn Energy Homeostasis Brain Networks And Infant Adiposity",
+   "role": "multi-PI",
+   "institution": "UC Irvine",
+   "start_year": 2019,
+   "end_date": "2023-06-30",
+   "url": "https://reporter.nih.gov/project-details/9959421",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "R01",
+   "title": "Trauma and Genomics Modulate Brain Structure across Common Psychiatric Disorders",
+   "role": "multi-PI",
+   "institution": "Duke University",
+   "start_year": 2017,
+   "end_date": "2022-07-31",
+   "url": "https://reporter.nih.gov/project-details/9974588",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "RF1",
+   "title": "Multi-Source Sparse Learning to Identify MCI and Predict Decline",
+   "role": "multi-PI",
+   "institution": "University of Michigan",
+   "start_year": 2016,
+   "end_date": "2021-08-31",
+   "url": "https://reporter.nih.gov/project-details/9008380",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "R21",
+   "title": "Highly-sensitive imaging markers for early detection of Alzheimer's Disease using multi-view connectomics",
+   "role": "multi-PI",
+   "institution": "University of Illinois Chicago",
+   "start_year": 2017,
+   "end_date": "2020-12-31",
+   "url": "https://reporter.nih.gov/project-details/9523334",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIBIB",
+   "kind": "U54",
+   "title": "ENIGMA Center for Worldwide Medicine, Imaging & Genomics",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2014,
+   "end_date": "2020-09-30",
+   "url": "https://reporter.nih.gov/project-details/9517044",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "R56",
+   "title": "ENIGMA World Aging Center",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2018,
+   "end_date": "2020-08-31",
+   "url": "https://reporter.nih.gov/project-details/9786264",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMS",
+   "kind": null,
+   "title": "Data Science Innovation Lab Travel Stipend Support",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2018,
+   "end_date": "2020-05-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1830890",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "RF1",
+   "title": "Growth factors, neuroinflammation, exercise, and brain integrity",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2014,
+   "end_date": "2019-06-30",
+   "url": "https://reporter.nih.gov/project-details/8696676",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "R01",
+   "title": "Alzheimer's disease risk analyzed using population imaging genomics",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2011,
+   "end_date": "2018-05-31",
+   "url": "https://reporter.nih.gov/project-details/9084438",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NINDS",
+   "kind": "R01",
+   "title": "Predicting Brain Changes in HIV/AIDS",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2012,
+   "end_date": "2017-07-31",
+   "url": "https://reporter.nih.gov/project-details/8889732",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "R01",
+   "title": "Empowering Personalized Medicine: Integrating Imaging, Genetics, and Biomarkers",
+   "role": "multi-PI",
+   "institution": "UCLA",
+   "start_year": 2012,
+   "end_date": "2016-04-30",
+   "url": "https://reporter.nih.gov/project-details/8659510",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIBIB",
+   "kind": "R01",
+   "title": "HARDI Mapping of Disease Effects on the Brain",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 2009,
+   "end_date": "2016-02-29",
+   "url": "https://reporter.nih.gov/project-details/8323086",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIBIB",
+   "kind": "R01",
+   "title": "A Multidimensional Alzheimer's Disease Brain Atlas",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 2007,
+   "end_date": "2013-07-31",
+   "url": "https://reporter.nih.gov/project-details/7898559",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIBIB",
+   "kind": "R01",
+   "title": "Computational Modeling of High-Field MR Images",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 2007,
+   "end_date": "2013-04-30",
+   "url": "https://reporter.nih.gov/project-details/7841733",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCRR",
+   "kind": "P41",
+   "title": "Hardi mapping of disease effects on the brain",
+   "role": "center project",
+   "institution": "University of Minnesota",
+   "start_year": 2009,
+   "end_date": "2012-05-31",
+   "url": "https://reporter.nih.gov/project-details/8362853",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "P50",
+   "title": "4D brain mapping in AD and those at risk",
+   "role": "center project",
+   "institution": "UCLA",
+   "start_year": 2004,
+   "end_date": "2009-03-31",
+   "url": "https://reporter.nih.gov/project-details/7591617",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIBIB",
+   "kind": "R21",
+   "title": "Algorithms to Map Disease & Genetic Effects on the Brain",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 2003,
+   "end_date": "2007-02-28",
+   "url": "https://reporter.nih.gov/project-details/6879950",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCRR",
+   "kind": "R21",
+   "title": "Novel PDEs for Cortical Mapping and Analysis in Disease",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 2003,
+   "end_date": "2006-09-30",
+   "url": "https://reporter.nih.gov/project-details/6801908",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCRR",
+   "kind": "P41",
+   "title": "Neuroimaging modeling resource: multidimensional modeling",
+   "role": "center project",
+   "institution": "UCLA",
+   "start_year": 1998,
+   "end_date": "1999-07-31",
+   "url": "https://reporter.nih.gov/project-details/6283204",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "arthur-toga",
+   "name": "Arthur Toga",
+   "shared_papers": 683,
+   "strength": 100.92,
+   "years": [
+    1996,
+    2026
+   ]
+  },
+  {
+   "id": "anand-joshi",
+   "name": "Anand Joshi",
+   "shared_papers": 29,
+   "strength": 5.123,
+   "years": [
+    2005,
+    2023
+   ]
+  },
+  {
+   "id": "andrei-irimia",
+   "name": "Andrei Irimia",
+   "shared_papers": 23,
+   "strength": 0.866,
+   "years": [
+    2020,
+    2026
+   ]
+  },
+  {
+   "id": "joshua-millstein",
+   "name": "Joshua Millstein",
+   "shared_papers": 7,
+   "strength": 0.468,
+   "years": [
+    2022,
+    2026
+   ]
+  },
+  {
+   "id": "john-monterosso",
+   "name": "John Monterosso",
+   "shared_papers": 3,
+   "strength": 0.417,
+   "years": [
+    2005,
+    2021
+   ]
+  },
+  {
+   "id": "wendy-mack",
+   "name": "Wendy Jean Mack",
+   "shared_papers": 3,
+   "strength": 0.411,
+   "years": [
+    2020,
+    2023
+   ]
+  },
+  {
+   "id": "hanna-damasio",
+   "name": "Hanna Damasio",
+   "shared_papers": 2,
+   "strength": 0.254,
+   "years": [
+    2012,
+    2013
+   ]
+  },
+  {
+   "id": "trevor-pickering",
+   "name": "Trevor Pickering",
+   "shared_papers": 1,
+   "strength": 0.125,
+   "years": [
+    2023,
+    2023
+   ]
+  },
+  {
+   "id": "morteza-dehghani",
+   "name": "Morteza Dehghani",
+   "shared_papers": 1,
+   "strength": 0.111,
+   "years": [
+    2016,
+    2016
+   ]
+  },
+  {
+   "id": "lisa-aziz-zadeh",
+   "name": "Lisa Aziz-Zadeh",
+   "shared_papers": 2,
+   "strength": 0.069,
+   "years": [
+    2017,
+    2018
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "arthur-toga",
+    "name": "Arthur Toga"
+   },
+   {
+    "id": "andrei-irimia",
+    "name": "Andrei Irimia"
+   },
+   {
+    "id": "chang-shu",
+    "name": "Chang (April) Shu"
+   },
+   {
+    "id": "rory-spence",
+    "name": "Rory Spence"
+   },
+   {
+    "id": "don-b-arnold",
+    "name": "Don B. Arnold"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "andrei-irimia",
+    "name": "Andrei Irimia"
+   },
+   {
+    "id": "arthur-toga",
+    "name": "Arthur Toga"
+   },
+   {
+    "id": "rory-spence",
+    "name": "Rory Spence"
+   },
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "arthur-toga",
+    "name": "Arthur Toga"
+   },
+   {
+    "id": "andrei-irimia",
+    "name": "Andrei Irimia"
+   },
+   {
+    "id": "anand-joshi",
+    "name": "Anand Joshi"
+   },
+   {
+    "id": "hanna-damasio",
+    "name": "Hanna Damasio"
+   },
+   {
+    "id": "justin-haldar",
+    "name": "Justin Haldar"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "andrei-irimia",
+    "name": "Andrei Irimia"
+   },
+   {
+    "id": "arthur-toga",
+    "name": "Arthur Toga"
+   },
+   {
+    "id": "anand-joshi",
+    "name": "Anand Joshi"
+   },
+   {
+    "id": "antoine-bechara",
+    "name": "Antoine Bechara"
+   },
+   {
+    "id": "hanna-damasio",
+    "name": "Hanna Damasio"
+   }
+  ]
+ }
+}

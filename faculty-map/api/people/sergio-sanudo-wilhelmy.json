@@ -1,0 +1,248 @@
+{
+ "id": "sergio-sanudo-wilhelmy",
+ "name": "Sergio Sanudo-Wilhelmy",
+ "title": "Professor of Marine and Environmental Biology",
+ "department": "Marine and Environmental Biology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "sanudo@usc.edu",
+ "website": null,
+ "profile": "https://dornsife.usc.edu/profile/sergio-sanudo-wilhelmy/",
+ "photo": null,
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/sergio-sanudo-wilhelmy.html",
+ "research": {
+  "areas": {
+   "all/field": "Ocean & microbial ecology",
+   "all/technique": "Microbiome & marine omics"
+  },
+  "topics": [
+   {
+    "topic": "Marine Plankton and Biogeochemistry",
+    "share": 0.569
+   },
+   {
+    "topic": "Heavy metals in environment",
+    "share": 0.101
+   },
+   {
+    "topic": "Microbial Community Ecology and Physiology",
+    "share": 0.051
+   },
+   {
+    "topic": "Photoreceptor and optogenetics research",
+    "share": 0.045
+   },
+   {
+    "topic": "Microbial Fuel Cells and Bioremediation",
+    "share": 0.023
+   }
+  ],
+  "terms": [
+   "dissolved",
+   "ocean",
+   "marine",
+   "trace metals",
+   "coastal",
+   "metal",
+   "vitamin",
+   "phytoplankton",
+   "b12",
+   "iron",
+   "atlantic",
+   "waters",
+   "microbial",
+   "organic",
+   "long island",
+   "speciation",
+   "molybdenum",
+   "biogeochemistry",
+   "sediment",
+   "north atlantic"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Metagenomics and microbiome analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.07,
+   "papers": 6,
+   "of_papers": 152,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Unexpected microbial rhodopsin dynamics in sync with phytoplankton blooms",
+    "year": 2025,
+    "venue": "Nature Communications",
+    "url": "https://doi.org/10.1038/s41467-025-67474-1"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 152,
+  "h_index": 58,
+  "citations": 9955,
+  "first_paper_year": 1984,
+  "papers_per_year": {
+   "2017": 3,
+   "2018": 7,
+   "2019": 1,
+   "2020": 1,
+   "2021": 2,
+   "2022": 0,
+   "2023": 1,
+   "2024": 1,
+   "2025": 2,
+   "2026": 1
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Distribution and Transformations of Cobalamins in Mesoscale Eddies in the Eastern Subtropical North Atlantic",
+   "year": 2026,
+   "venue": "DIGITAL.CSIC (Spanish National Research Council (CSIC))",
+   "url": "https://openalex.org/W7202237310"
+  },
+  {
+   "title": "Unexpected microbial rhodopsin dynamics in sync with phytoplankton blooms",
+   "year": 2025,
+   "venue": "Nature Communications",
+   "url": "https://doi.org/10.1038/s41467-025-67474-1"
+  },
+  {
+   "title": "Temporal variation in vitamin B12 concentration and their impact on phytoplankton composition of surface waters of a coastal ocean off Japan (Ariake Sea)",
+   "year": 2024,
+   "venue": "Journal of Oceanography",
+   "url": "https://doi.org/10.1007/s10872-023-00711-7"
+  },
+  {
+   "title": "Global variability of high-nutrient low-chlorophyll regions using neural networks and wavelet coherence analysis",
+   "year": 2023,
+   "venue": "Ocean science",
+   "url": "https://doi.org/10.5194/os-19-973-2023"
+  },
+  {
+   "title": "The Enzymology of Ocean Global Change",
+   "year": 2021,
+   "venue": "Annual Review of Marine Science",
+   "url": "https://doi.org/10.1146/annurev-marine-032221-084230"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "david-hutchins",
+   "name": "David Hutchins",
+   "shared_papers": 19,
+   "strength": 4.015,
+   "years": [
+    1997,
+    2021
+   ]
+  },
+  {
+   "id": "douglas-capone",
+   "name": "Douglas Capone",
+   "shared_papers": 11,
+   "strength": 2.13,
+   "years": [
+    2001,
+    2013
+   ]
+  },
+  {
+   "id": "eric-webb",
+   "name": "Eric Webb",
+   "shared_papers": 6,
+   "strength": 1.233,
+   "years": [
+    2010,
+    2018
+   ]
+  },
+  {
+   "id": "jed-fuhrman",
+   "name": "Jed Fuhrman",
+   "shared_papers": 6,
+   "strength": 0.855,
+   "years": [
+    2012,
+    2019
+   ]
+  },
+  {
+   "id": "naomi-levine",
+   "name": "Naomi Levine",
+   "shared_papers": 3,
+   "strength": 0.347,
+   "years": [
+    2017,
+    2019
+   ]
+  },
+  {
+   "id": "cameron-thrash",
+   "name": "Cameron Thrash",
+   "shared_papers": 1,
+   "strength": 0.125,
+   "years": [
+    2014,
+    2014
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "james-moffett",
+    "name": "James Moffett"
+   },
+   {
+    "id": "david-hutchins",
+    "name": "David Hutchins"
+   },
+   {
+    "id": "douglas-capone",
+    "name": "Douglas Capone"
+   },
+   {
+    "id": "david-caron",
+    "name": "David Caron"
+   },
+   {
+    "id": "noelle-held",
+    "name": "Noelle Held"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "karen-lloyd",
+    "name": "Karen Lloyd"
+   },
+   {
+    "id": "john-heidelberg",
+    "name": "John Heidelberg"
+   },
+   {
+    "id": "cameron-thrash",
+    "name": "Cameron Thrash"
+   },
+   {
+    "id": "eric-webb",
+    "name": "Eric Webb"
+   },
+   {
+    "id": "noelle-held",
+    "name": "Noelle Held"
+   }
+  ]
+ }
+}

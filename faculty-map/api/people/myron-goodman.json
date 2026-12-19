@@ -1,0 +1,294 @@
+{
+ "id": "myron-goodman",
+ "name": "Myron Goodman",
+ "title": "Professor of Molecular and Cellular Biosciences, Chemistry and Gerontology",
+ "department": "Molecular and Cellular Biosciences",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "mgoodman@usc.edu",
+ "website": null,
+ "profile": "https://dornsife.usc.edu/profile/myron-goodman/",
+ "photo": "https://dornsife.usc.edu/wp-content/uploads/2023/04/photo_1003294-500x700.jpg?v=1793917783",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/myron-goodman.html",
+ "research": {
+  "areas": {
+   "all/field": "DNA, chromatin & protein structure",
+   "all/technique": "Structure & molecular simulation"
+  },
+  "topics": [
+   {
+    "topic": "DNA Repair Mechanisms",
+    "share": 0.523
+   },
+   {
+    "topic": "DNA and Nucleic Acid Chemistry",
+    "share": 0.156
+   },
+   {
+    "topic": "Bacterial Genetics and Biotechnology",
+    "share": 0.06
+   },
+   {
+    "topic": "HIV Research and Treatment",
+    "share": 0.04
+   },
+   {
+    "topic": "Chemical Reaction Mechanisms",
+    "share": 0.039
+   }
+  ],
+  "terms": [
+   "dna",
+   "dna polymerase",
+   "pol",
+   "coli",
+   "reca",
+   "escherichia",
+   "replication",
+   "deaminase",
+   "single-stranded dna",
+   "sos",
+   "translesion",
+   "somatic hypermutation",
+   "mutagenesis",
+   "polymerases",
+   "deamination",
+   "activation-induced",
+   "apobec3g",
+   "career",
+   "translesion synthesis",
+   "fidelity"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Structure determination",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.08,
+   "papers": 24,
+   "of_papers": 331,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Activation-induced deoxycytidine deaminase: Structural basis for favoring WRC hot motif specificities unique among APOBEC family members",
+    "year": 2017,
+    "venue": "DNA repair",
+    "url": "https://doi.org/10.1016/j.dnarep.2017.03.007"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.058,
+   "papers": 13,
+   "of_papers": 331,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Conformational regulation of Escherichia coli DNA polymerase V by RecA and ATP",
+    "year": 2019,
+    "venue": "PLoS Genetics",
+    "url": "https://doi.org/10.1371/journal.pgen.1007956"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 331,
+  "h_index": 84,
+  "citations": 25452,
+  "first_paper_year": 1971,
+  "papers_per_year": {
+   "2017": 5,
+   "2018": 4,
+   "2019": 7,
+   "2020": 3,
+   "2021": 3,
+   "2022": 2,
+   "2023": 3,
+   "2024": 3,
+   "2025": 0,
+   "2026": 2
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Acinetobacter baumannii encodes multiple mutagenically and biochemically active DNA polymerase V variants",
+   "year": 2026,
+   "venue": "Nucleic Acids Research",
+   "url": "https://doi.org/10.1093/nar/gkag300"
+  },
+  {
+   "title": "Controlling genome topology with sequences that trigger post-replication gap formation during replisome passage: the E. coli RRS elements",
+   "year": 2024,
+   "venue": "Nucleic Acids Research",
+   "url": "https://doi.org/10.1093/nar/gkae320"
+  },
+  {
+   "title": "Pathogen-encoded Rum DNA polymerase drives rapid bacterial drug resistance",
+   "year": 2024,
+   "venue": "Nucleic Acids Research",
+   "url": "https://doi.org/10.1093/nar/gkae899"
+  },
+  {
+   "title": "RecA and SSB genome-wide distribution in ssDNA gaps and ends in Escherichia coli",
+   "year": 2023,
+   "venue": "Nucleic Acids Research",
+   "url": "https://doi.org/10.1093/nar/gkad263"
+  },
+  {
+   "title": "Host cell RecA activates a mobile element-encoded mutagenic DNA polymerase",
+   "year": 2022,
+   "venue": "Nucleic Acids Research",
+   "url": "https://doi.org/10.1093/nar/gkac515"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "phuong-pham",
+   "name": "Phuong Pham",
+   "shared_papers": 50,
+   "strength": 13.346,
+   "years": [
+    2000,
+    2026
+   ]
+  },
+  {
+   "id": "arieh-warshel",
+   "name": "Arieh Warshel",
+   "shared_papers": 14,
+   "strength": 4.767,
+   "years": [
+    1995,
+    2012
+   ]
+  },
+  {
+   "id": "peter-calabrese",
+   "name": "Peter Calabrese",
+   "shared_papers": 5,
+   "strength": 1.367,
+   "years": [
+    2004,
+    2019
+   ]
+  },
+  {
+   "id": "steven-finkel",
+   "name": "Steven Finkel",
+   "shared_papers": 4,
+   "strength": 1.283,
+   "years": [
+    2002,
+    2013
+   ]
+  },
+  {
+   "id": "xiaojiang-chen",
+   "name": "Xiaojiang Chen",
+   "shared_papers": 5,
+   "strength": 1.208,
+   "years": [
+    2006,
+    2012
+   ]
+  },
+  {
+   "id": "michael-lieber",
+   "name": "Michael Lieber",
+   "shared_papers": 4,
+   "strength": 0.668,
+   "years": [
+    2004,
+    2022
+   ]
+  },
+  {
+   "id": "john-tower",
+   "name": "John Tower",
+   "shared_papers": 1,
+   "strength": 0.5,
+   "years": [
+    1998,
+    1998
+   ]
+  },
+  {
+   "id": "fabien-pinaud",
+   "name": "Fabien Pinaud",
+   "shared_papers": 2,
+   "strength": 0.211,
+   "years": [
+    2019,
+    2022
+   ]
+  },
+  {
+   "id": "david-mckemy",
+   "name": "David McKemy",
+   "shared_papers": 1,
+   "strength": 0.143,
+   "years": [
+    2022,
+    2022
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "phuong-pham",
+    "name": "Phuong Pham"
+   },
+   {
+    "id": "michael-lieber",
+    "name": "Michael Lieber"
+   },
+   {
+    "id": "xiaojiang-chen",
+    "name": "Xiaojiang Chen"
+   },
+   {
+    "id": "susan-forsburg",
+    "name": "Susan L Forsburg"
+   },
+   {
+    "id": "remo-rohs",
+    "name": "Remo Rohs"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "phuong-pham",
+    "name": "Phuong Pham"
+   },
+   {
+    "id": "xiaojiang-chen",
+    "name": "Xiaojiang Chen"
+   },
+   {
+    "id": "lin-chen",
+    "name": "Lin Chen"
+   },
+   {
+    "id": "cornelius-gati",
+    "name": "Cornelius Gati"
+   },
+   {
+    "id": "helen-berman",
+    "name": "Helen Berman"
+   }
+  ]
+ }
+}

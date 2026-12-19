@@ -1,0 +1,453 @@
+{
+ "id": "don-b-arnold",
+ "name": "Don B. Arnold",
+ "title": "Professor of Biological Sciences, Biomedical Engineering, and Quantitative and Computational Biology",
+ "department": "Biological Sciences",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "darnold@usc.edu",
+ "website": "https://dornsife.usc.edu/arnold/",
+ "profile": "https://dornsife.usc.edu/profile/donald-arnold/",
+ "photo": "https://static.wixstatic.com/media/be55f0_49c7bc1c51584270a8584370f85cf006~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_49c7bc1c51584270a8584370f85cf006~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/don-b-arnold.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Cells, development & imaging",
+   "qcb/technique": "Systems biology & single cells",
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Neural data & computation"
+  },
+  "topics": [
+   {
+    "topic": "Neuroscience and Neuropharmacology Research",
+    "share": 0.335
+   },
+   {
+    "topic": "Cellular transport and secretion",
+    "share": 0.086
+   },
+   {
+    "topic": "Zebrafish Biomedical Research Applications",
+    "share": 0.061
+   },
+   {
+    "topic": "Memory and Neural Mechanisms",
+    "share": 0.06
+   },
+   {
+    "topic": "Visual perception and processing mechanisms",
+    "share": 0.055
+   }
+  ],
+  "terms": [
+   "synaptic",
+   "synapses",
+   "neurons",
+   "inhibitory synapses",
+   "excitatory",
+   "axon",
+   "trafficking",
+   "synapse",
+   "dendritic",
+   "proteins",
+   "protein",
+   "myosin",
+   "interneurons",
+   "axonal",
+   "dendrites",
+   "neuronal",
+   "ligase",
+   "kv1",
+   "ubiquitin ligase",
+   "actin"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Neural data analysis",
+   "family": "Neural data",
+   "level": "potential",
+   "share_of_papers": 0.206,
+   "papers": 6,
+   "of_papers": 41,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A toolbox for ablating excitatory and inhibitory synapses",
+    "year": 2025,
+    "venue": "eLife",
+    "url": "https://doi.org/10.7554/elife.103757.3"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.201,
+   "papers": 8,
+   "of_papers": 41,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Negative-Valence Neurons in the Larval Zebrafish Pallium",
+    "year": 2025,
+    "venue": "eLife",
+    "url": "https://doi.org/10.1101/2025.11.21.689820"
+   }
+  }
+ ],
+ "lab": {
+  "members": 7,
+  "members_source": "website",
+  "members_page": "https://dornsife.usc.edu/arnold/people/",
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 41,
+  "h_index": 25,
+  "citations": 2333,
+  "first_paper_year": 2003,
+  "papers_per_year": {
+   "2017": 2,
+   "2018": 3,
+   "2019": 2,
+   "2020": 1,
+   "2021": 1,
+   "2022": 1,
+   "2023": 2,
+   "2024": 2,
+   "2025": 4,
+   "2026": 3
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "ATLAS: a rationally designed anterograde transsynaptic tracer",
+   "year": 2025,
+   "venue": "Nature Methods",
+   "url": "https://doi.org/10.1038/s41592-025-02670-x"
+  },
+  {
+   "title": "A toolbox for ablating excitatory and inhibitory synapses",
+   "year": 2025,
+   "venue": "eLife",
+   "url": "https://doi.org/10.7554/elife.103757.3"
+  },
+  {
+   "title": "Negative-Valence Neurons in the Larval Zebrafish Pallium",
+   "year": 2025,
+   "venue": "eLife",
+   "url": "https://doi.org/10.1101/2025.11.21.689820"
+  },
+  {
+   "title": "Regional synapse gain and loss accompany memory formation in larval zebrafish",
+   "year": 2022,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.2107661119"
+  },
+  {
+   "title": "Structure and Function of an Actin-Based Filter in the Proximal Axon",
+   "year": 2017,
+   "venue": "Cell Reports",
+   "url": "https://doi.org/10.1016/j.celrep.2017.11.046"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "R01",
+   "title": "Methods for anterograde tracing of active circuits",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2025,
+   "end_date": "2030-02-28",
+   "url": "https://reporter.nih.gov/project-details/11312740",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NINDS",
+   "kind": "UF1",
+   "title": "Circuits underlying threat and safety",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2021,
+   "end_date": "2025-03-31",
+   "url": "https://reporter.nih.gov/project-details/10218722",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NINDS",
+   "kind": "R01",
+   "title": "Photoactivatable systems for controlling transcription and ablating synapses.",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2020,
+   "end_date": "2024-08-31",
+   "url": "https://reporter.nih.gov/project-details/9927247",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "RF1",
+   "title": "A method for anterograde trans-synaptic tracing",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2018,
+   "end_date": "2022-08-23",
+   "url": "https://reporter.nih.gov/project-details/9583942",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "R01",
+   "title": "Dynamic mapping of the complete synaptome using recombinant probes",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2014,
+   "end_date": "2020-07-31",
+   "url": "https://reporter.nih.gov/project-details/9529385",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NINDS",
+   "kind": "R01",
+   "title": "Recombinant antibodies for cytoplasmic, nuclear and transmembrane proteins",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2014,
+   "end_date": "2019-07-31",
+   "url": "https://reporter.nih.gov/project-details/9293372",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NINDS",
+   "kind": "R01",
+   "title": "Molecular probes to visualize endogenous synaptic proteins in vivo",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2013,
+   "end_date": "2019-04-30",
+   "url": "https://reporter.nih.gov/project-details/9248440",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NINDS",
+   "kind": "R01",
+   "title": "Subcellular Localization of Neuronal Ion Channels",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2001,
+   "end_date": "2015-06-30",
+   "url": "https://reporter.nih.gov/project-details/8490453",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "R01",
+   "title": "Subcellular targeting of light-responsive opsins for mapping and manipulating neu",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2009,
+   "end_date": "2014-05-31",
+   "url": "https://reporter.nih.gov/project-details/8471775",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R01",
+   "title": "Genetically encoded probes for visualizing neuronal structure and function",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2008,
+   "end_date": "2013-05-31",
+   "url": "https://reporter.nih.gov/project-details/8078128",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "K02",
+   "title": "Subcellular Localization of Neuronal Ion Channels",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2004,
+   "end_date": "2009-08-31",
+   "url": "https://reporter.nih.gov/project-details/7491220",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "xiaojiang-chen",
+   "name": "Xiaojiang Chen",
+   "shared_papers": 1,
+   "strength": 0.5,
+   "years": [
+    2019,
+    2019
+   ]
+  },
+  {
+   "id": "scott-fraser",
+   "name": "Scott Fraser",
+   "shared_papers": 4,
+   "strength": 0.499,
+   "years": [
+    2016,
+    2025
+   ]
+  },
+  {
+   "id": "emily-liman",
+   "name": "Emily Liman",
+   "shared_papers": 2,
+   "strength": 0.341,
+   "years": [
+    2003,
+    2013
+   ]
+  },
+  {
+   "id": "le-trinh",
+   "name": "Le Trinh",
+   "shared_papers": 2,
+   "strength": 0.291,
+   "years": [
+    2016,
+    2017
+   ]
+  },
+  {
+   "id": "thai-truong",
+   "name": "Thai Truong",
+   "shared_papers": 2,
+   "strength": 0.283,
+   "years": [
+    2022,
+    2025
+   ]
+  },
+  {
+   "id": "michael-quick",
+   "name": "Michael Quick",
+   "shared_papers": 1,
+   "strength": 0.25,
+   "years": [
+    2003,
+    2003
+   ]
+  },
+  {
+   "id": "bruce-herring",
+   "name": "Bruce Herring",
+   "shared_papers": 1,
+   "strength": 0.059,
+   "years": [
+    2025,
+    2025
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   },
+   {
+    "id": "rory-spence",
+    "name": "Rory Spence"
+   },
+   {
+    "id": "peter-yingxiao-wang",
+    "name": "Peter Yingxiao Wang"
+   },
+   {
+    "id": "andrew-mcmahon",
+    "name": "Andrew McMahon"
+   },
+   {
+    "id": "peter-foster",
+    "name": "Peter Foster"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   },
+   {
+    "id": "andrew-mcmahon",
+    "name": "Andrew McMahon"
+   },
+   {
+    "id": "arthur-toga",
+    "name": "Arthur Toga"
+   },
+   {
+    "id": "julia-schwartzman",
+    "name": "Julia Schwartzman"
+   },
+   {
+    "id": "adam-maclean",
+    "name": "Adam MacLean"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "dion-dickman",
+    "name": "Dion Dickman"
+   },
+   {
+    "id": "bruce-herring",
+    "name": "Bruce Herring"
+   },
+   {
+    "id": "michael-quick",
+    "name": "Michael Quick"
+   },
+   {
+    "id": "lauren-mcelvain",
+    "name": "Lauren McElvain"
+   },
+   {
+    "id": "s-hires",
+    "name": "S. Andrew Hires"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "judith-hirsch",
+    "name": "Judith Hirsch"
+   },
+   {
+    "id": "lauren-mcelvain",
+    "name": "Lauren McElvain"
+   },
+   {
+    "id": "sarah-bottjer",
+    "name": "Sarah Bottjer"
+   },
+   {
+    "id": "jeffrey-moore",
+    "name": "Jeffrey Moore"
+   },
+   {
+    "id": "dion-dickman",
+    "name": "Dion Dickman"
+   }
+  ]
+ }
+}

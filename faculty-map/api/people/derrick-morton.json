@@ -1,0 +1,198 @@
+{
+ "id": "derrick-morton",
+ "name": "Derrick Morton",
+ "title": "Assistant Professor of Molecular and Cellular Biosciences and Gerontology",
+ "department": "Molecular and Cellular Biosciences",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "mortond@usc.edu",
+ "website": "https://themortonlab.com/",
+ "profile": "https://dornsife.usc.edu/profile/derrick-morton/",
+ "photo": "https://dornsife.usc.edu/wp-content/uploads/2023/04/photo_1105224-1-500x700.jpg?v=1793917792",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/derrick-morton.html",
+ "research": {
+  "areas": {
+   "all/field": "Development, stem cells & aging",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "RNA Research and Splicing",
+    "share": 0.481
+   },
+   {
+    "topic": "Career Development and Diversity",
+    "share": 0.194
+   },
+   {
+    "topic": "Mentoring and Academic Development",
+    "share": 0.115
+   },
+   {
+    "topic": "Doctoral Education Challenges and Solutions",
+    "share": 0.037
+   },
+   {
+    "topic": "Genetics, Aging, and Longevity in Model Organisms",
+    "share": 0.035
+   }
+  ],
+  "terms": [
+   "rna exosome",
+   "mentoring",
+   "students",
+   "workshop",
+   "rna degradation",
+   "school",
+   "cerebellar",
+   "writing",
+   "minority",
+   "underrepresented",
+   "graduate school",
+   "science",
+   "career",
+   "surveillance",
+   "faculty",
+   "neuronal",
+   "junior",
+   "cerebellar development",
+   "careers",
+   "transcriptome"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.093,
+   "papers": 2,
+   "of_papers": 23,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A Drosophila model of Pontocerebellar Hypoplasia reveals a critical role for the RNA exosome in neurons",
+    "year": 2020,
+    "venue": "PLoS Genetics",
+    "url": "https://doi.org/10.1371/journal.pgen.1008901"
+   }
+  },
+  {
+   "method": "Metabolomics and metabolic modeling",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 23,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": 14,
+  "members_source": "website",
+  "members_page": "https://themortonlab.com/",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 23,
+  "h_index": 13,
+  "citations": 472,
+  "first_paper_year": 2017,
+  "papers_per_year": {
+   "2017": 1,
+   "2018": 0,
+   "2019": 1,
+   "2020": 3,
+   "2021": 0,
+   "2022": 7,
+   "2023": 5,
+   "2024": 3,
+   "2025": 1,
+   "2026": 2
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "RNA Exosome-Mediated RNA Surveillance Governs Developmental Timing in the Human Cerebellum",
+   "year": 2026,
+   "venue": "SSRN Electronic Journal",
+   "url": "https://doi.org/10.2139/ssrn.6921929"
+  },
+  {
+   "title": "Tissue-specific consequences of impaired RNA surveillance converge on mitochondrial homeostasis",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.07.08.737379"
+  },
+  {
+   "title": "A Drosophila model of Pontocerebellar Hypoplasia reveals a critical role for the RNA exosome in neurons",
+   "year": 2020,
+   "venue": "PLoS Genetics",
+   "url": "https://doi.org/10.1371/journal.pgen.1008901"
+  },
+  {
+   "title": "Modeling Pathogenic Variants in the RNA Exosome.",
+   "year": 2020,
+   "venue": "PubMed",
+   "url": "https://doi.org/10.14800/rd.1166"
+  },
+  {
+   "title": "The RNA exosome and RNA exosome-linked disease",
+   "year": 2017,
+   "venue": "RNA",
+   "url": "https://doi.org/10.1261/rna.064626.117"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "carolyn-phillips",
+    "name": "Carolyn Phillips"
+   },
+   {
+    "id": "berenice-benayoun",
+    "name": "Berenice Benayoun"
+   },
+   {
+    "id": "liang-chen",
+    "name": "Liang Chen"
+   },
+   {
+    "id": "andrew-mcmahon",
+    "name": "Andrew McMahon"
+   },
+   {
+    "id": "irene-chiolo",
+    "name": "Irene Chiolo"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "andrew-gracey",
+    "name": "Andrew Gracey"
+   },
+   {
+    "id": "john-tower",
+    "name": "John Tower"
+   },
+   {
+    "id": "berenice-benayoun",
+    "name": "Berenice Benayoun"
+   },
+   {
+    "id": "steve-kay",
+    "name": "Steve Kay"
+   },
+   {
+    "id": "juan-lewinger",
+    "name": "Juan Pablo Lewinger"
+   }
+  ]
+ }
+}

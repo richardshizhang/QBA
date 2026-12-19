@@ -1,0 +1,230 @@
+{
+ "id": "willem-collier",
+ "name": "Willem H. Collier",
+ "title": null,
+ "department": "Biostatistics and Health Data Science",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": null,
+ "profile": "https://keck.usc.edu/faculty-search/willem-h-collier/",
+ "photo": "https://researcherprofiles.org/profile/Modules/CustomViewPersonGeneralInfo/PhotoHandler.ashx?NodeID=320664636&cachekey=0c6eb952-ebb5-40b9-9318-4c1e6b49e571",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/willem-collier.html",
+ "research": {
+  "areas": {
+   "all/field": "Cancer & clinical research",
+   "all/technique": "Clinical trials & biostatistics"
+  },
+  "topics": [
+   {
+    "topic": "Statistical Methods in Clinical Trials",
+    "share": 0.41
+   },
+   {
+    "topic": "Chronic Kidney Disease and Diabetes",
+    "share": 0.255
+   },
+   {
+    "topic": "Hematopoietic Stem Cell Transplantation",
+    "share": 0.127
+   },
+   {
+    "topic": "Chemotherapy-induced cardiotoxicity and mitigation",
+    "share": 0.076
+   },
+   {
+    "topic": "Hearing, Cochlea, Tinnitus, Genetics",
+    "share": 0.033
+   }
+  ],
+  "terms": [
+   "surrogate endpoints",
+   "meta-regression",
+   "ckd",
+   "gfr",
+   "chronic kidney",
+   "kidney failure",
+   "surrogate endpoint",
+   "kidney disease",
+   "albuminuria",
+   "trials",
+   "slope",
+   "renal failure",
+   "serum creatinine",
+   "treatment clinical",
+   "trial-level",
+   "trial",
+   "haploidentical",
+   "childhood cancer",
+   "thiotepa",
+   "surrogate end"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Bayesian modeling",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.457,
+   "papers": 8,
+   "of_papers": 20,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Meta-regression model choice and the interpretation of trial-level surrogacy",
+    "year": 2026,
+    "venue": "BMC Medical Research Methodology",
+    "url": "https://doi.org/10.1186/s12874-026-02996-w"
+   }
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.373,
+   "papers": 7,
+   "of_papers": 20,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Meta-regression model choice and the interpretation of trial-level surrogacy",
+    "year": 2026,
+    "venue": "BMC Medical Research Methodology",
+    "url": "https://doi.org/10.1186/s12874-026-02996-w"
+   }
+  },
+  {
+   "method": "Pharmacokinetic modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.127,
+   "papers": 3,
+   "of_papers": 20,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Optimal Thiotepa Exposure Is Associated with Improved Rejection and Non-Relapse Mortality in Pediatric Patients Undergoing Alpha-Beta-T-cell/CD19-Depleted Haploidentical HCT for Hematologic Malignancy",
+    "year": 2026,
+    "venue": "Transplantation and Cellular Therapy",
+    "url": "https://doi.org/10.1016/j.jtct.2025.12.859"
+   }
+  },
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "potential",
+   "share_of_papers": 0.742,
+   "papers": 14,
+   "of_papers": 20,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "On Hierarchical Composite Endpoints in Pediatric Cancer Supportive Care: Illustrative Examples From Two Multi‐Center Phase‐III Randomized Clinical Trials",
+    "year": 2026,
+    "venue": "Pediatric Blood & Cancer",
+    "url": "https://doi.org/10.1002/1545-5017.70593"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 20,
+  "h_index": 8,
+  "citations": 367,
+  "first_paper_year": 2022,
+  "papers_per_year": {
+   "2022": 2,
+   "2023": 5,
+   "2024": 5,
+   "2025": 3,
+   "2026": 5
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "On Hierarchical Composite Endpoints in Pediatric Cancer Supportive Care: Illustrative Examples From Two Multi‐Center Phase‐III Randomized Clinical Trials",
+   "year": 2026,
+   "venue": "Pediatric Blood & Cancer",
+   "url": "https://doi.org/10.1002/1545-5017.70593"
+  },
+  {
+   "title": "Meta-regression model choice and the interpretation of trial-level surrogacy",
+   "year": 2026,
+   "venue": "BMC Medical Research Methodology",
+   "url": "https://doi.org/10.1186/s12874-026-02996-w"
+  },
+  {
+   "title": "Comparing Bayesian hierarchical meta-regression methods and evaluating the influence of priors for evaluations of surrogate endpoints on heterogeneous collections of clinical trials",
+   "year": 2024,
+   "venue": "BMC Medical Research Methodology",
+   "url": "https://doi.org/10.1186/s12874-024-02170-0"
+  },
+  {
+   "title": "Evaluation of Variation in the Performance of GFR Slope as a Surrogate End Point for Kidney Failure in Clinical Trials that Differ by Severity of CKD",
+   "year": 2023,
+   "venue": "Clinical Journal of the American Society of Nephrology",
+   "url": "https://doi.org/10.2215/cjn.0000000000000050"
+  },
+  {
+   "title": "Handling missing within‐study correlations in the evaluation of surrogate endpoints",
+   "year": 2023,
+   "venue": "Statistics in Medicine",
+   "url": "https://doi.org/10.1002/sim.9886"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "lindsay-renfro",
+    "name": "Lindsay Anne Renfro"
+   },
+   {
+    "id": "michelle-nuno",
+    "name": "Michelle Nuno"
+   },
+   {
+    "id": "eric-kawaguchi",
+    "name": "Eric Kawaguchi"
+   },
+   {
+    "id": "lingyun-ji",
+    "name": "Lingyun Ji"
+   },
+   {
+    "id": "david-d-argenio",
+    "name": "David Z D'Argenio"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "jin-piao",
+    "name": "Jin Piao"
+   },
+   {
+    "id": "lindsay-renfro",
+    "name": "Lindsay Anne Renfro"
+   },
+   {
+    "id": "trevor-pickering",
+    "name": "Trevor Pickering"
+   },
+   {
+    "id": "wendy-mack",
+    "name": "Wendy Jean Mack"
+   },
+   {
+    "id": "michelle-nuno",
+    "name": "Michelle Nuno"
+   }
+  ]
+ }
+}

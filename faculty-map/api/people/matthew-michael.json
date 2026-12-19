@@ -1,0 +1,170 @@
+{
+ "id": "matthew-michael",
+ "name": "Matt Michael",
+ "title": "Professor of Molecular and Cellular Biosciences",
+ "department": "Molecular and Cellular Biosciences",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "mattm@usc.edu",
+ "website": null,
+ "profile": "https://dornsife.usc.edu/profile/matthew-michael/",
+ "photo": "https://dornsife.usc.edu/wp-content/uploads/2023/04/photo_1032678-500x700.jpg?v=1793917791",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/matthew-michael.html",
+ "research": {
+  "areas": {
+   "all/field": "DNA, chromatin & protein structure",
+   "all/technique": "Structure & molecular simulation"
+  },
+  "topics": [
+   {
+    "topic": "DNA Repair Mechanisms",
+    "share": 0.564
+   },
+   {
+    "topic": "Genomics and Chromatin Dynamics",
+    "share": 0.255
+   },
+   {
+    "topic": "Developmental Biology and Gene Regulation",
+    "share": 0.065
+   },
+   {
+    "topic": "Epigenetics and DNA Methylation",
+    "share": 0.035
+   },
+   {
+    "topic": "Nuclear Structure and Function",
+    "share": 0.022
+   }
+  ],
+  "terms": [
+   "elegans",
+   "condensin",
+   "atr",
+   "topoisomerase",
+   "dna",
+   "brct",
+   "dna damage",
+   "caenorhabditis elegans",
+   "damage response",
+   "brct domain",
+   "egg extracts",
+   "checkpoint",
+   "xenopus egg",
+   "replication",
+   "embryos",
+   "germline",
+   "checkpoint signaling",
+   "silencing",
+   "replication stress",
+   "protein"
+  ]
+ },
+ "methods": [],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 44,
+  "h_index": 21,
+  "citations": 1645,
+  "first_paper_year": 1990,
+  "papers_per_year": {
+   "2017": 1,
+   "2018": 2,
+   "2019": 0,
+   "2020": 1,
+   "2021": 2,
+   "2022": 4,
+   "2023": 2,
+   "2024": 2,
+   "2025": 1,
+   "2026": 1
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "An NHEJ-independent Role for DNA-PKcs in ATR activation at DNA Double-Strand Breaks",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.06.19.733426"
+  },
+  {
+   "title": "Sequential action of the nuclear Argonautes HRDE-1 and NRDE-3 promotes global transcriptional silencing during starvation in the nascent C. elegans germline",
+   "year": 2025,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.1101/2025.06.25.661390"
+  },
+  {
+   "title": "The topoisomerase II/condensin II axis silences transcription during germline specification in Caenorhabditis elegans",
+   "year": 2024,
+   "venue": "G3 Genes Genomes Genetics",
+   "url": "https://doi.org/10.1093/g3journal/jkae236"
+  },
+  {
+   "title": "Transcriptome analysis in C. elegans early embryos upon depletion of the Topoisomerase 2/condensin II axis",
+   "year": 2024,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.1101/2024.10.17.618010"
+  },
+  {
+   "title": "Characterization of factors that underlie transcriptional silencing in C. elegans oocytes",
+   "year": 2023,
+   "venue": "PLoS Genetics",
+   "url": "https://doi.org/10.1371/journal.pgen.1010831"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "susan-forsburg",
+    "name": "Susan L Forsburg"
+   },
+   {
+    "id": "irene-chiolo",
+    "name": "Irene Chiolo"
+   },
+   {
+    "id": "oscar-aparicio",
+    "name": "Oscar Aparicio"
+   },
+   {
+    "id": "carolyn-phillips",
+    "name": "Carolyn Phillips"
+   },
+   {
+    "id": "michael-lieber",
+    "name": "Michael Lieber"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "oscar-aparicio",
+    "name": "Oscar Aparicio"
+   },
+   {
+    "id": "helen-berman",
+    "name": "Helen Berman"
+   },
+   {
+    "id": "tsu-pei-chiu",
+    "name": "Tsu-Pei Chiu"
+   },
+   {
+    "id": "remo-rohs",
+    "name": "Remo Rohs"
+   },
+   {
+    "id": "judith-kribelbauer",
+    "name": "Judith Kribelbauer"
+   }
+  ]
+ }
+}

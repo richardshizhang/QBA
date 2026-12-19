@@ -1,0 +1,228 @@
+{
+ "id": "michael-lieber",
+ "name": "Michael Lieber",
+ "title": "Professor of Pathology and Molecular and Cellular Biosciences",
+ "department": "Pathology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "lieber@usc.edu",
+ "website": null,
+ "profile": "https://dornsife.usc.edu/profile/michael-lieber/",
+ "photo": null,
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/michael-lieber.html",
+ "research": {
+  "areas": {
+   "all/field": "DNA, chromatin & protein structure",
+   "all/technique": "Structure & molecular simulation"
+  },
+  "topics": [
+   {
+    "topic": "DNA Repair Mechanisms",
+    "share": 0.672
+   },
+   {
+    "topic": "Genomics and Chromatin Dynamics",
+    "share": 0.06
+   },
+   {
+    "topic": "Acute Lymphoblastic Leukemia research",
+    "share": 0.052
+   },
+   {
+    "topic": "DNA and Nucleic Acid Chemistry",
+    "share": 0.037
+   },
+   {
+    "topic": "Lymphoma Diagnosis and Treatment",
+    "share": 0.03
+   }
+  ],
+  "terms": [
+   "dna",
+   "end joining",
+   "recombination",
+   "non-homologous",
+   "double-strand",
+   "artemis",
+   "dna-pkcs",
+   "double-strand break",
+   "break repair",
+   "class switch",
+   "immunoglobulin",
+   "nhej",
+   "chromosomal",
+   "breaks",
+   "chromosomal translocation",
+   "activation-induced",
+   "dna ligase",
+   "nonhomologous",
+   "deaminase",
+   "activation-induced cytidine"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.05,
+   "papers": 7,
+   "of_papers": 247,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Analysis of Naturally Occurring Somatic Insertions in the Human Genome",
+    "year": 2025,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.1101/2025.09.24.677890"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 247,
+  "h_index": 90,
+  "citations": 29420,
+  "first_paper_year": 1986,
+  "papers_per_year": {
+   "2017": 7,
+   "2018": 3,
+   "2019": 5,
+   "2020": 6,
+   "2021": 5,
+   "2022": 4,
+   "2023": 3,
+   "2024": 2,
+   "2025": 3,
+   "2026": 6
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Insights into two modes of TdT action in human V(D)J recombination",
+   "year": 2026,
+   "venue": "Trends in Biochemical Sciences",
+   "url": "https://doi.org/10.1016/j.tibs.2026.09.010"
+  },
+  {
+   "title": "On the mechanism of NPM1 mutations in acute myeloid leukemia",
+   "year": 2025,
+   "venue": "Leukemia",
+   "url": "https://doi.org/10.1038/s41375-025-02722-3"
+  },
+  {
+   "title": "Analysis of Naturally Occurring Somatic Insertions in the Human Genome",
+   "year": 2025,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.1101/2025.09.24.677890"
+  },
+  {
+   "title": "The RNA tether model for human chromosomal translocation fragile zones",
+   "year": 2024,
+   "venue": "Trends in Biochemical Sciences",
+   "url": "https://doi.org/10.1016/j.tibs.2024.02.003"
+  },
+  {
+   "title": "The flexible and iterative steps within the NHEJ pathway",
+   "year": 2023,
+   "venue": "Progress in Biophysics and Molecular Biology",
+   "url": "https://doi.org/10.1016/j.pbiomolbio.2023.05.001"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "myron-goodman",
+   "name": "Myron Goodman",
+   "shared_papers": 4,
+   "strength": 0.668,
+   "years": [
+    2004,
+    2022
+   ]
+  },
+  {
+   "id": "phuong-pham",
+   "name": "Phuong Pham",
+   "shared_papers": 2,
+   "strength": 0.343,
+   "years": [
+    2021,
+    2022
+   ]
+  },
+  {
+   "id": "david-mckemy",
+   "name": "David McKemy",
+   "shared_papers": 1,
+   "strength": 0.143,
+   "years": [
+    2022,
+    2022
+   ]
+  },
+  {
+   "id": "daniel-stram",
+   "name": "Daniel Oscar Stram",
+   "shared_papers": 2,
+   "strength": 0.031,
+   "years": [
+    2015,
+    2016
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "phuong-pham",
+    "name": "Phuong Pham"
+   },
+   {
+    "id": "myron-goodman",
+    "name": "Myron Goodman"
+   },
+   {
+    "id": "irene-chiolo",
+    "name": "Irene Chiolo"
+   },
+   {
+    "id": "xiaojiang-chen",
+    "name": "Xiaojiang Chen"
+   },
+   {
+    "id": "susan-forsburg",
+    "name": "Susan L Forsburg"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "myron-goodman",
+    "name": "Myron Goodman"
+   },
+   {
+    "id": "lin-chen",
+    "name": "Lin Chen"
+   },
+   {
+    "id": "remo-rohs",
+    "name": "Remo Rohs"
+   },
+   {
+    "id": "xiaojiang-chen",
+    "name": "Xiaojiang Chen"
+   },
+   {
+    "id": "emily-liman",
+    "name": "Emily Liman"
+   }
+  ]
+ }
+}

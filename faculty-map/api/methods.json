@@ -1,0 +1,3966 @@
+{
+ "levels": {
+  "demonstrated": "shown in their papers or lab website",
+  "firsthand": "reported by someone who worked in the lab",
+  "potential": "the lab generates data this kind of work could use"
+ },
+ "methods": [
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "demonstrated": [
+    {
+     "id": "anand-joshi",
+     "name": "Anand Joshi",
+     "share_of_papers": 0.197
+    },
+    {
+     "id": "arthur-toga",
+     "name": "Arthur Toga",
+     "share_of_papers": 0.113
+    },
+    {
+     "id": "francesco-cutrale",
+     "name": "Francesco Cutrale",
+     "share_of_papers": 0.109
+    },
+    {
+     "id": "xianrui-cheng",
+     "name": "Xianrui Cheng",
+     "share_of_papers": 0.101
+    },
+    {
+     "id": "scott-fraser",
+     "name": "Scott Fraser",
+     "share_of_papers": 0.099
+    },
+    {
+     "id": "andrei-irimia",
+     "name": "Andrei Irimia",
+     "share_of_papers": 0.099
+    },
+    {
+     "id": "fabien-pinaud",
+     "name": "Fabien Pinaud",
+     "share_of_papers": 0.098
+    },
+    {
+     "id": "paul-thompson",
+     "name": "Paul Thompson",
+     "share_of_papers": 0.089
+    },
+    {
+     "id": "zhengchang-kou",
+     "name": "Zhengchang Kou",
+     "share_of_papers": 0.069
+    },
+    {
+     "id": "le-trinh",
+     "name": "Le Trinh",
+     "share_of_papers": 0.066
+    },
+    {
+     "id": "thai-truong",
+     "name": "Thai Truong",
+     "share_of_papers": 0.059
+    },
+    {
+     "id": "yan-liu",
+     "name": "Yan Liu",
+     "share_of_papers": 0.055
+    },
+    {
+     "id": "jean-bouteiller",
+     "name": "Jean Marie Charles Bouteiller",
+     "share_of_papers": 0.054
+    },
+    {
+     "id": "jerry-s-h-lee",
+     "name": "Jerry S.H. Lee",
+     "share_of_papers": 0.05
+    },
+    {
+     "id": "peter-yingxiao-wang",
+     "name": "Peter Yingxiao Wang",
+     "share_of_papers": 0.043
+    },
+    {
+     "id": "s-hires",
+     "name": "S. Andrew Hires",
+     "share_of_papers": 0.013
+    }
+   ],
+   "firsthand": [
+    {
+     "id": "julia-schwartzman",
+     "name": "Julia Schwartzman",
+     "share_of_papers": 0.0
+    }
+   ],
+   "potential": [
+    {
+     "id": "cristina-zavaleta",
+     "name": "Cristina Zavaleta",
+     "share_of_papers": 0.31
+    },
+    {
+     "id": "moh-el-naggar",
+     "name": "Moh El-Naggar",
+     "share_of_papers": 0.279
+    },
+    {
+     "id": "donald-barkauskas",
+     "name": "Donald A. Barkauskas",
+     "share_of_papers": 0.264
+    },
+    {
+     "id": "yaoheng-yang",
+     "name": "Yaoheng (Mack) Yang",
+     "share_of_papers": 0.254
+    },
+    {
+     "id": "peter-foster",
+     "name": "Peter Foster",
+     "share_of_papers": 0.239
+    },
+    {
+     "id": "jin-piao",
+     "name": "Jin Piao",
+     "share_of_papers": 0.214
+    },
+    {
+     "id": "qifa-zhou",
+     "name": "Qifa Zhou",
+     "share_of_papers": 0.214
+    },
+    {
+     "id": "don-b-arnold",
+     "name": "Don B. Arnold",
+     "share_of_papers": 0.201
+    },
+    {
+     "id": "lindsay-renfro",
+     "name": "Lindsay Anne Renfro",
+     "share_of_papers": 0.18
+    },
+    {
+     "id": "keyue-shen",
+     "name": "Keyue Shen",
+     "share_of_papers": 0.174
+    },
+    {
+     "id": "francesca-mariani",
+     "name": "Francesca Mariani",
+     "share_of_papers": 0.154
+    },
+    {
+     "id": "geoffrey-fudenberg",
+     "name": "Geoffrey Fudenberg",
+     "share_of_papers": 0.143
+    },
+    {
+     "id": "cornelius-gati",
+     "name": "Cornelius Gati",
+     "share_of_papers": 0.138
+    },
+    {
+     "id": "kelly-street",
+     "name": "Kelly N. Street",
+     "share_of_papers": 0.129
+    },
+    {
+     "id": "xiaojiang-chen",
+     "name": "Xiaojiang Chen",
+     "share_of_papers": 0.126
+    },
+    {
+     "id": "helen-berman",
+     "name": "Helen Berman",
+     "share_of_papers": 0.123
+    },
+    {
+     "id": "dion-dickman",
+     "name": "Dion Dickman",
+     "share_of_papers": 0.121
+    },
+    {
+     "id": "susan-forsburg",
+     "name": "Susan L Forsburg",
+     "share_of_papers": 0.115
+    },
+    {
+     "id": "christoph-haselwandter",
+     "name": "Christoph Haselwandter",
+     "share_of_papers": 0.106
+    },
+    {
+     "id": "arieh-warshel",
+     "name": "Arieh Warshel",
+     "share_of_papers": 0.106
+    },
+    {
+     "id": "jonathan-buckley",
+     "name": "Jonathan David Buckley",
+     "share_of_papers": 0.1
+    },
+    {
+     "id": "joel-hahn",
+     "name": "Joel Hahn",
+     "share_of_papers": 0.099
+    },
+    {
+     "id": "bodour-salhia",
+     "name": "Bodour Salhia",
+     "share_of_papers": 0.096
+    },
+    {
+     "id": "peter-kuhn",
+     "name": "Peter Kuhn",
+     "share_of_papers": 0.09
+    },
+    {
+     "id": "eun-chung",
+     "name": "Eun Ji Chung",
+     "share_of_papers": 0.085
+    },
+    {
+     "id": "jed-fuhrman",
+     "name": "Jed Fuhrman",
+     "share_of_papers": 0.076
+    },
+    {
+     "id": "david-caron",
+     "name": "David Caron",
+     "share_of_papers": 0.075
+    },
+    {
+     "id": "lin-chen",
+     "name": "Lin Chen",
+     "share_of_papers": 0.068
+    },
+    {
+     "id": "vsevolod-katritch",
+     "name": "Vsevolod \"Seva\" Katritch",
+     "share_of_papers": 0.066
+    },
+    {
+     "id": "larry-swanson",
+     "name": "Larry Swanson",
+     "share_of_papers": 0.066
+    },
+    {
+     "id": "naomi-levine",
+     "name": "Naomi Levine",
+     "share_of_papers": 0.058
+    },
+    {
+     "id": "myron-goodman",
+     "name": "Myron Goodman",
+     "share_of_papers": 0.058
+    },
+    {
+     "id": "ellis-meng",
+     "name": "Ellis Fan-Chuin Meng",
+     "share_of_papers": 0.056
+    },
+    {
+     "id": "james-hicks",
+     "name": "James Hicks",
+     "share_of_papers": 0.054
+    },
+    {
+     "id": "lingyun-ji",
+     "name": "Lingyun Ji",
+     "share_of_papers": 0.051
+    },
+    {
+     "id": "phuong-pham",
+     "name": "Phuong Pham",
+     "share_of_papers": 0.05
+    },
+    {
+     "id": "rosa-di-felice",
+     "name": "Rosa Di Felice",
+     "share_of_papers": 0.049
+    },
+    {
+     "id": "eric-webb",
+     "name": "Eric Webb",
+     "share_of_papers": 0.044
+    },
+    {
+     "id": "kimberly-siegmund",
+     "name": "Kimberly Siegmund",
+     "share_of_papers": 0.043
+    },
+    {
+     "id": "douglas-capone",
+     "name": "Douglas Capone",
+     "share_of_papers": 0.042
+    },
+    {
+     "id": "justin-haldar",
+     "name": "Justin Haldar",
+     "share_of_papers": 0.041
+    },
+    {
+     "id": "andrew-mcmahon",
+     "name": "Andrew McMahon",
+     "share_of_papers": 0.037
+    },
+    {
+     "id": "krishna-garikipati",
+     "name": "Krishna Garikipati",
+     "share_of_papers": 0.02
+    }
+   ]
+  },
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "demonstrated": [
+    {
+     "id": "paul-thompson",
+     "name": "Paul Thompson",
+     "share_of_papers": 0.626
+    },
+    {
+     "id": "andrei-irimia",
+     "name": "Andrei Irimia",
+     "share_of_papers": 0.594
+    },
+    {
+     "id": "anand-joshi",
+     "name": "Anand Joshi",
+     "share_of_papers": 0.582
+    },
+    {
+     "id": "xiao-fei-yang",
+     "name": "Xiao-Fei Yang",
+     "share_of_papers": 0.578
+    },
+    {
+     "id": "jonas-kaplan",
+     "name": "Jonas Kaplan",
+     "share_of_papers": 0.521
+    },
+    {
+     "id": "arthur-toga",
+     "name": "Arthur Toga",
+     "share_of_papers": 0.501
+    },
+    {
+     "id": "lisa-aziz-zadeh",
+     "name": "Lisa Aziz-Zadeh",
+     "share_of_papers": 0.396
+    },
+    {
+     "id": "justin-haldar",
+     "name": "Justin Haldar",
+     "share_of_papers": 0.368
+    },
+    {
+     "id": "vasileios-christopoulos",
+     "name": "Vasileios N. Christopoulos",
+     "share_of_papers": 0.332
+    },
+    {
+     "id": "mary-immordino-yang",
+     "name": "Mary Helen Immordino-Yang",
+     "share_of_papers": 0.297
+    },
+    {
+     "id": "joel-hahn",
+     "name": "Joel Hahn",
+     "share_of_papers": 0.253
+    },
+    {
+     "id": "larry-swanson",
+     "name": "Larry Swanson",
+     "share_of_papers": 0.231
+    },
+    {
+     "id": "hanna-damasio",
+     "name": "Hanna Damasio",
+     "share_of_papers": 0.222
+    },
+    {
+     "id": "john-monterosso",
+     "name": "John Monterosso",
+     "share_of_papers": 0.169
+    },
+    {
+     "id": "assal-habibi",
+     "name": "Assal Habibi",
+     "share_of_papers": 0.155
+    },
+    {
+     "id": "antoine-bechara",
+     "name": "Antoine Bechara",
+     "share_of_papers": 0.153
+    },
+    {
+     "id": "antonio-damasio",
+     "name": "Antonio Damasio",
+     "share_of_papers": 0.109
+    },
+    {
+     "id": "michelle-nuno",
+     "name": "Michelle Nuno",
+     "share_of_papers": 0.086
+    },
+    {
+     "id": "vasilis-marmarelis",
+     "name": "Vasilis Marmarelis",
+     "share_of_papers": 0.075
+    },
+    {
+     "id": "wendy-mack",
+     "name": "Wendy Jean Mack",
+     "share_of_papers": 0.064
+    },
+    {
+     "id": "jean-bouteiller",
+     "name": "Jean Marie Charles Bouteiller",
+     "share_of_papers": 0.043
+    },
+    {
+     "id": "morteza-dehghani",
+     "name": "Morteza Dehghani",
+     "share_of_papers": 0.043
+    }
+   ],
+   "firsthand": [],
+   "potential": [
+    {
+     "id": "hossein-jadvar",
+     "name": "Hossein Jadvar",
+     "share_of_papers": 0.306
+    },
+    {
+     "id": "yaoheng-yang",
+     "name": "Yaoheng (Mack) Yang",
+     "share_of_papers": 0.188
+    },
+    {
+     "id": "cristina-zavaleta",
+     "name": "Cristina Zavaleta",
+     "share_of_papers": 0.076
+    },
+    {
+     "id": "eun-chung",
+     "name": "Eun Ji Chung",
+     "share_of_papers": 0.054
+    },
+    {
+     "id": "trevor-pickering",
+     "name": "Trevor Pickering",
+     "share_of_papers": 0.049
+    },
+    {
+     "id": "michael-khoo",
+     "name": "Michael C.K. Khoo",
+     "share_of_papers": 0.032
+    },
+    {
+     "id": "gerald-loeb",
+     "name": "Gerald E. Loeb",
+     "share_of_papers": 0.009
+    },
+    {
+     "id": "ellis-meng",
+     "name": "Ellis Fan-Chuin Meng",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "francisco-valero-cuevas",
+     "name": "Francisco Valero-Cuevas",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "alan-watts",
+     "name": "Alan Watts",
+     "share_of_papers": 0.0
+    }
+   ]
+  },
+  {
+   "method": "Imaging physics and reconstruction",
+   "family": "Imaging",
+   "demonstrated": [
+    {
+     "id": "zhengchang-kou",
+     "name": "Zhengchang Kou",
+     "share_of_papers": 0.661
+    },
+    {
+     "id": "jesse-yen",
+     "name": "Jesse Tong-Pin Yen",
+     "share_of_papers": 0.591
+    },
+    {
+     "id": "justin-haldar",
+     "name": "Justin Haldar",
+     "share_of_papers": 0.479
+    },
+    {
+     "id": "qifa-zhou",
+     "name": "Qifa Zhou",
+     "share_of_papers": 0.37
+    },
+    {
+     "id": "yaoheng-yang",
+     "name": "Yaoheng (Mack) Yang",
+     "share_of_papers": 0.096
+    },
+    {
+     "id": "meisam-razaviyayn",
+     "name": "Meisam Razaviyayn",
+     "share_of_papers": 0.056
+    },
+    {
+     "id": "fabien-pinaud",
+     "name": "Fabien Pinaud",
+     "share_of_papers": 0.024
+    },
+    {
+     "id": "cristina-zavaleta",
+     "name": "Cristina Zavaleta",
+     "share_of_papers": 0.02
+    }
+   ],
+   "firsthand": [],
+   "potential": [
+    {
+     "id": "vasileios-christopoulos",
+     "name": "Vasileios N. Christopoulos",
+     "share_of_papers": 0.464
+    },
+    {
+     "id": "peter-yingxiao-wang",
+     "name": "Peter Yingxiao Wang",
+     "share_of_papers": 0.132
+    },
+    {
+     "id": "vasilis-marmarelis",
+     "name": "Vasilis Marmarelis",
+     "share_of_papers": 0.08
+    },
+    {
+     "id": "scott-fraser",
+     "name": "Scott Fraser",
+     "share_of_papers": 0.079
+    },
+    {
+     "id": "wendy-mack",
+     "name": "Wendy Jean Mack",
+     "share_of_papers": 0.061
+    },
+    {
+     "id": "cornelius-gati",
+     "name": "Cornelius Gati",
+     "share_of_papers": 0.058
+    },
+    {
+     "id": "ellis-meng",
+     "name": "Ellis Fan-Chuin Meng",
+     "share_of_papers": 0.042
+    }
+   ]
+  },
+  {
+   "method": "Structure determination",
+   "family": "Structural biology",
+   "demonstrated": [
+    {
+     "id": "cornelius-gati",
+     "name": "Cornelius Gati",
+     "share_of_papers": 0.641
+    },
+    {
+     "id": "xiaojiang-chen",
+     "name": "Xiaojiang Chen",
+     "share_of_papers": 0.45
+    },
+    {
+     "id": "vsevolod-katritch",
+     "name": "Vsevolod \"Seva\" Katritch",
+     "share_of_papers": 0.404
+    },
+    {
+     "id": "helen-berman",
+     "name": "Helen Berman",
+     "share_of_papers": 0.357
+    },
+    {
+     "id": "lin-chen",
+     "name": "Lin Chen",
+     "share_of_papers": 0.336
+    },
+    {
+     "id": "tsu-pei-chiu",
+     "name": "Tsu-Pei Chiu",
+     "share_of_papers": 0.194
+    },
+    {
+     "id": "remo-rohs",
+     "name": "Remo Rohs",
+     "share_of_papers": 0.17
+    },
+    {
+     "id": "david-mckemy",
+     "name": "David McKemy",
+     "share_of_papers": 0.132
+    },
+    {
+     "id": "peter-kuhn",
+     "name": "Peter Kuhn",
+     "share_of_papers": 0.098
+    },
+    {
+     "id": "phuong-pham",
+     "name": "Phuong Pham",
+     "share_of_papers": 0.086
+    },
+    {
+     "id": "myron-goodman",
+     "name": "Myron Goodman",
+     "share_of_papers": 0.08
+    },
+    {
+     "id": "christoph-haselwandter",
+     "name": "Christoph Haselwandter",
+     "share_of_papers": 0.075
+    },
+    {
+     "id": "moh-el-naggar",
+     "name": "Moh El-Naggar",
+     "share_of_papers": 0.052
+    },
+    {
+     "id": "s-hires",
+     "name": "S. Andrew Hires",
+     "share_of_papers": 0.02
+    }
+   ],
+   "firsthand": [],
+   "potential": []
+  },
+  {
+   "method": "Molecular simulation",
+   "family": "Structural biology",
+   "demonstrated": [
+    {
+     "id": "aiichiro-nakano",
+     "name": "Aiichiro Nakano",
+     "share_of_papers": 0.56
+    },
+    {
+     "id": "rosa-di-felice",
+     "name": "Rosa Di Felice",
+     "share_of_papers": 0.495
+    },
+    {
+     "id": "arieh-warshel",
+     "name": "Arieh Warshel",
+     "share_of_papers": 0.386
+    },
+    {
+     "id": "remo-rohs",
+     "name": "Remo Rohs",
+     "share_of_papers": 0.102
+    },
+    {
+     "id": "tsu-pei-chiu",
+     "name": "Tsu-Pei Chiu",
+     "share_of_papers": 0.09
+    },
+    {
+     "id": "cristina-zavaleta",
+     "name": "Cristina Zavaleta",
+     "share_of_papers": 0.085
+    },
+    {
+     "id": "cornelius-gati",
+     "name": "Cornelius Gati",
+     "share_of_papers": 0.078
+    },
+    {
+     "id": "vsevolod-katritch",
+     "name": "Vsevolod \"Seva\" Katritch",
+     "share_of_papers": 0.068
+    },
+    {
+     "id": "krishna-garikipati",
+     "name": "Krishna Garikipati",
+     "share_of_papers": 0.046
+    }
+   ],
+   "firsthand": [],
+   "potential": []
+  },
+  {
+   "method": "Docking and computational drug design",
+   "family": "Structural biology",
+   "demonstrated": [
+    {
+     "id": "vsevolod-katritch",
+     "name": "Vsevolod \"Seva\" Katritch",
+     "share_of_papers": 0.356
+    },
+    {
+     "id": "lin-chen",
+     "name": "Lin Chen",
+     "share_of_papers": 0.075
+    },
+    {
+     "id": "remo-rohs",
+     "name": "Remo Rohs",
+     "share_of_papers": 0.055
+    },
+    {
+     "id": "rosa-di-felice",
+     "name": "Rosa Di Felice",
+     "share_of_papers": 0.0
+    }
+   ],
+   "firsthand": [],
+   "potential": []
+  },
+  {
+   "method": "Structural bioinformatics",
+   "family": "Structural biology",
+   "demonstrated": [
+    {
+     "id": "tsu-pei-chiu",
+     "name": "Tsu-Pei Chiu",
+     "share_of_papers": 0.786
+    },
+    {
+     "id": "remo-rohs",
+     "name": "Remo Rohs",
+     "share_of_papers": 0.682
+    },
+    {
+     "id": "helen-berman",
+     "name": "Helen Berman",
+     "share_of_papers": 0.587
+    },
+    {
+     "id": "judith-kribelbauer",
+     "name": "Judith Kribelbauer",
+     "share_of_papers": 0.379
+    },
+    {
+     "id": "oscar-aparicio",
+     "name": "Oscar Aparicio",
+     "share_of_papers": 0.18
+    },
+    {
+     "id": "lin-chen",
+     "name": "Lin Chen",
+     "share_of_papers": 0.11
+    },
+    {
+     "id": "rosa-di-felice",
+     "name": "Rosa Di Felice",
+     "share_of_papers": 0.078
+    },
+    {
+     "id": "paul-thomas",
+     "name": "Paul Thomas",
+     "share_of_papers": 0.05
+    },
+    {
+     "id": "huaiyu-mi",
+     "name": "Huaiyu Mi",
+     "share_of_papers": 0.045
+    }
+   ],
+   "firsthand": [],
+   "potential": []
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "demonstrated": [
+    {
+     "id": "mark-chaisson",
+     "name": "Mark Chaisson",
+     "share_of_papers": 0.873
+    },
+    {
+     "id": "paul-thomas",
+     "name": "Paul Thomas",
+     "share_of_papers": 0.44
+    },
+    {
+     "id": "michael-waterman",
+     "name": "Michael Waterman",
+     "share_of_papers": 0.362
+    },
+    {
+     "id": "john-heidelberg",
+     "name": "John Heidelberg",
+     "share_of_papers": 0.303
+    },
+    {
+     "id": "huaiyu-mi",
+     "name": "Huaiyu Mi",
+     "share_of_papers": 0.236
+    },
+    {
+     "id": "cameron-thrash",
+     "name": "Cameron Thrash",
+     "share_of_papers": 0.215
+    },
+    {
+     "id": "matt-dean",
+     "name": "Matt Dean",
+     "share_of_papers": 0.176
+    },
+    {
+     "id": "eric-webb",
+     "name": "Eric Webb",
+     "share_of_papers": 0.176
+    },
+    {
+     "id": "andrew-smith",
+     "name": "Andrew Smith",
+     "share_of_papers": 0.161
+    },
+    {
+     "id": "fengzhu-sun",
+     "name": "Fengzhu Sun",
+     "share_of_papers": 0.148
+    },
+    {
+     "id": "sheng-li",
+     "name": "Sheng Li",
+     "share_of_papers": 0.129
+    },
+    {
+     "id": "simon-tavare",
+     "name": "Simon Tavaré",
+     "share_of_papers": 0.12
+    },
+    {
+     "id": "andrew-steen",
+     "name": "Andrew Steen",
+     "share_of_papers": 0.12
+    },
+    {
+     "id": "jed-fuhrman",
+     "name": "Jed Fuhrman",
+     "share_of_papers": 0.1
+    },
+    {
+     "id": "tsu-pei-chiu",
+     "name": "Tsu-Pei Chiu",
+     "share_of_papers": 0.098
+    },
+    {
+     "id": "geoffrey-fudenberg",
+     "name": "Geoffrey Fudenberg",
+     "share_of_papers": 0.098
+    },
+    {
+     "id": "suzanne-edmands",
+     "name": "Suzanne Edmands",
+     "share_of_papers": 0.085
+    },
+    {
+     "id": "sergey-nuzhdin",
+     "name": "Sergey Nuzhdin",
+     "share_of_papers": 0.083
+    },
+    {
+     "id": "steven-gazal",
+     "name": "Steven Gazal",
+     "share_of_papers": 0.076
+    },
+    {
+     "id": "arun-durvasula",
+     "name": "Arun Durvasula",
+     "share_of_papers": 0.07
+    },
+    {
+     "id": "james-hicks",
+     "name": "James Hicks",
+     "share_of_papers": 0.065
+    },
+    {
+     "id": "karen-lloyd",
+     "name": "Karen Lloyd",
+     "share_of_papers": 0.056
+    },
+    {
+     "id": "david-caron",
+     "name": "David Caron",
+     "share_of_papers": 0.049
+    },
+    {
+     "id": "andrew-gracey",
+     "name": "Andrew Gracey",
+     "share_of_papers": 0.049
+    },
+    {
+     "id": "nicholas-mancuso",
+     "name": "Nicholas Mancuso",
+     "share_of_papers": 0.042
+    }
+   ],
+   "firsthand": [],
+   "potential": [
+    {
+     "id": "bodour-salhia",
+     "name": "Bodour Salhia",
+     "share_of_papers": 0.128
+    },
+    {
+     "id": "jazlyn-mooney",
+     "name": "Jazlyn Mooney",
+     "share_of_papers": 0.12
+    },
+    {
+     "id": "jerry-s-h-lee",
+     "name": "Jerry S.H. Lee",
+     "share_of_papers": 0.084
+    },
+    {
+     "id": "jonathan-buckley",
+     "name": "Jonathan David Buckley",
+     "share_of_papers": 0.068
+    },
+    {
+     "id": "donald-barkauskas",
+     "name": "Donald A. Barkauskas",
+     "share_of_papers": 0.063
+    },
+    {
+     "id": "chun-li",
+     "name": "Chun Li",
+     "share_of_papers": 0.056
+    },
+    {
+     "id": "peter-kuhn",
+     "name": "Peter Kuhn",
+     "share_of_papers": 0.052
+    },
+    {
+     "id": "michael-lieber",
+     "name": "Michael Lieber",
+     "share_of_papers": 0.05
+    },
+    {
+     "id": "charleston-chiang",
+     "name": "Charleston Chiang",
+     "share_of_papers": 0.039
+    },
+    {
+     "id": "carly-kenkel",
+     "name": "Carly Kenkel",
+     "share_of_papers": 0.017
+    }
+   ]
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "demonstrated": [
+    {
+     "id": "nicholas-mancuso",
+     "name": "Nicholas Mancuso",
+     "share_of_papers": 0.755
+    },
+    {
+     "id": "steven-gazal",
+     "name": "Steven Gazal",
+     "share_of_papers": 0.672
+    },
+    {
+     "id": "michael-edge",
+     "name": "Michael \"Doc\" Edge",
+     "share_of_papers": 0.519
+    },
+    {
+     "id": "charleston-chiang",
+     "name": "Charleston Chiang",
+     "share_of_papers": 0.517
+    },
+    {
+     "id": "william-gauderman",
+     "name": "William Gauderman",
+     "share_of_papers": 0.492
+    },
+    {
+     "id": "juan-lewinger",
+     "name": "Juan Pablo Lewinger",
+     "share_of_papers": 0.452
+    },
+    {
+     "id": "chang-shu",
+     "name": "Chang (April) Shu",
+     "share_of_papers": 0.424
+    },
+    {
+     "id": "arun-durvasula",
+     "name": "Arun Durvasula",
+     "share_of_papers": 0.391
+    },
+    {
+     "id": "daniel-stram",
+     "name": "Daniel Oscar Stram",
+     "share_of_papers": 0.358
+    },
+    {
+     "id": "richard-watanabe",
+     "name": "Richard M. Watanabe",
+     "share_of_papers": 0.298
+    },
+    {
+     "id": "chun-li",
+     "name": "Chun Li",
+     "share_of_papers": 0.289
+    },
+    {
+     "id": "eric-kawaguchi",
+     "name": "Eric Kawaguchi",
+     "share_of_papers": 0.247
+    },
+    {
+     "id": "huaiyu-mi",
+     "name": "Huaiyu Mi",
+     "share_of_papers": 0.232
+    },
+    {
+     "id": "ian-ehrenreich",
+     "name": "Ian Ehrenreich",
+     "share_of_papers": 0.192
+    },
+    {
+     "id": "kimberly-siegmund",
+     "name": "Kimberly Siegmund",
+     "share_of_papers": 0.185
+    },
+    {
+     "id": "sergey-nuzhdin",
+     "name": "Sergey Nuzhdin",
+     "share_of_papers": 0.167
+    },
+    {
+     "id": "liang-chen",
+     "name": "Liang Chen",
+     "share_of_papers": 0.151
+    },
+    {
+     "id": "paul-thompson",
+     "name": "Paul Thompson",
+     "share_of_papers": 0.119
+    },
+    {
+     "id": "suzanne-edmands",
+     "name": "Suzanne Edmands",
+     "share_of_papers": 0.107
+    },
+    {
+     "id": "jazlyn-mooney",
+     "name": "Jazlyn Mooney",
+     "share_of_papers": 0.101
+    },
+    {
+     "id": "mark-chaisson",
+     "name": "Mark Chaisson",
+     "share_of_papers": 0.077
+    },
+    {
+     "id": "carly-kenkel",
+     "name": "Carly Kenkel",
+     "share_of_papers": 0.076
+    },
+    {
+     "id": "arthur-toga",
+     "name": "Arthur Toga",
+     "share_of_papers": 0.075
+    },
+    {
+     "id": "fengzhu-sun",
+     "name": "Fengzhu Sun",
+     "share_of_papers": 0.067
+    },
+    {
+     "id": "andrei-irimia",
+     "name": "Andrei Irimia",
+     "share_of_papers": 0.057
+    },
+    {
+     "id": "peter-calabrese",
+     "name": "Peter Calabrese",
+     "share_of_papers": 0.05
+    },
+    {
+     "id": "joshua-millstein",
+     "name": "Joshua Millstein",
+     "share_of_papers": 0.047
+    },
+    {
+     "id": "donald-barkauskas",
+     "name": "Donald A. Barkauskas",
+     "share_of_papers": 0.042
+    },
+    {
+     "id": "berenice-benayoun",
+     "name": "Berenice Benayoun",
+     "share_of_papers": 0.042
+    },
+    {
+     "id": "paul-thomas",
+     "name": "Paul Thomas",
+     "share_of_papers": 0.041
+    }
+   ],
+   "firsthand": [],
+   "potential": [
+    {
+     "id": "donal-manahan",
+     "name": "Donal Manahan",
+     "share_of_papers": 0.137
+    },
+    {
+     "id": "matt-dean",
+     "name": "Matt Dean",
+     "share_of_papers": 0.132
+    },
+    {
+     "id": "todd-alonzo",
+     "name": "Todd A. Alonzo",
+     "share_of_papers": 0.08
+    },
+    {
+     "id": "wendy-mack",
+     "name": "Wendy Jean Mack",
+     "share_of_papers": 0.064
+    },
+    {
+     "id": "eric-webb",
+     "name": "Eric Webb",
+     "share_of_papers": 0.053
+    },
+    {
+     "id": "simon-tavare",
+     "name": "Simon Tavaré",
+     "share_of_papers": 0.05
+    },
+    {
+     "id": "trevor-pickering",
+     "name": "Trevor Pickering",
+     "share_of_papers": 0.045
+    },
+    {
+     "id": "andrew-smith",
+     "name": "Andrew Smith",
+     "share_of_papers": 0.044
+    },
+    {
+     "id": "jin-piao",
+     "name": "Jin Piao",
+     "share_of_papers": 0.044
+    },
+    {
+     "id": "john-tower",
+     "name": "John Tower",
+     "share_of_papers": 0.033
+    },
+    {
+     "id": "judith-kribelbauer",
+     "name": "Judith Kribelbauer",
+     "share_of_papers": 0.0
+    }
+   ]
+  },
+  {
+   "method": "Population genetics",
+   "family": "Genomics",
+   "demonstrated": [
+    {
+     "id": "jazlyn-mooney",
+     "name": "Jazlyn Mooney",
+     "share_of_papers": 0.527
+    },
+    {
+     "id": "arun-durvasula",
+     "name": "Arun Durvasula",
+     "share_of_papers": 0.524
+    },
+    {
+     "id": "charleston-chiang",
+     "name": "Charleston Chiang",
+     "share_of_papers": 0.5
+    },
+    {
+     "id": "michael-edge",
+     "name": "Michael \"Doc\" Edge",
+     "share_of_papers": 0.358
+    },
+    {
+     "id": "steven-gazal",
+     "name": "Steven Gazal",
+     "share_of_papers": 0.222
+    },
+    {
+     "id": "sergey-nuzhdin",
+     "name": "Sergey Nuzhdin",
+     "share_of_papers": 0.199
+    },
+    {
+     "id": "simon-tavare",
+     "name": "Simon Tavaré",
+     "share_of_papers": 0.161
+    },
+    {
+     "id": "suzanne-edmands",
+     "name": "Suzanne Edmands",
+     "share_of_papers": 0.157
+    },
+    {
+     "id": "nicholas-mancuso",
+     "name": "Nicholas Mancuso",
+     "share_of_papers": 0.132
+    },
+    {
+     "id": "peter-calabrese",
+     "name": "Peter Calabrese",
+     "share_of_papers": 0.117
+    },
+    {
+     "id": "matt-dean",
+     "name": "Matt Dean",
+     "share_of_papers": 0.114
+    },
+    {
+     "id": "carly-kenkel",
+     "name": "Carly Kenkel",
+     "share_of_papers": 0.106
+    },
+    {
+     "id": "chun-li",
+     "name": "Chun Li",
+     "share_of_papers": 0.084
+    },
+    {
+     "id": "ian-ehrenreich",
+     "name": "Ian Ehrenreich",
+     "share_of_papers": 0.079
+    },
+    {
+     "id": "mark-chaisson",
+     "name": "Mark Chaisson",
+     "share_of_papers": 0.072
+    },
+    {
+     "id": "daniel-stram",
+     "name": "Daniel Oscar Stram",
+     "share_of_papers": 0.065
+    },
+    {
+     "id": "sheng-li",
+     "name": "Sheng Li",
+     "share_of_papers": 0.051
+    },
+    {
+     "id": "paul-newton",
+     "name": "Paul Newton",
+     "share_of_papers": 0.043
+    }
+   ],
+   "firsthand": [],
+   "potential": [
+    {
+     "id": "julia-schwartzman",
+     "name": "Julia Schwartzman",
+     "share_of_papers": 0.0
+    }
+   ]
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "demonstrated": [
+    {
+     "id": "kelly-street",
+     "name": "Kelly N. Street",
+     "share_of_papers": 0.535
+    },
+    {
+     "id": "andrew-gracey",
+     "name": "Andrew Gracey",
+     "share_of_papers": 0.361
+    },
+    {
+     "id": "berenice-benayoun",
+     "name": "Berenice Benayoun",
+     "share_of_papers": 0.245
+    },
+    {
+     "id": "adam-maclean",
+     "name": "Adam MacLean",
+     "share_of_papers": 0.193
+    },
+    {
+     "id": "bodour-salhia",
+     "name": "Bodour Salhia",
+     "share_of_papers": 0.166
+    },
+    {
+     "id": "rong-lu",
+     "name": "Rong Lu",
+     "share_of_papers": 0.16
+    },
+    {
+     "id": "liang-chen",
+     "name": "Liang Chen",
+     "share_of_papers": 0.155
+    },
+    {
+     "id": "sheng-li",
+     "name": "Sheng Li",
+     "share_of_papers": 0.145
+    },
+    {
+     "id": "chang-shu",
+     "name": "Chang (April) Shu",
+     "share_of_papers": 0.135
+    },
+    {
+     "id": "steven-gazal",
+     "name": "Steven Gazal",
+     "share_of_papers": 0.126
+    },
+    {
+     "id": "andrew-mcmahon",
+     "name": "Andrew McMahon",
+     "share_of_papers": 0.115
+    },
+    {
+     "id": "joshua-millstein",
+     "name": "Joshua Millstein",
+     "share_of_papers": 0.097
+    },
+    {
+     "id": "carly-kenkel",
+     "name": "Carly Kenkel",
+     "share_of_papers": 0.094
+    },
+    {
+     "id": "noelle-held",
+     "name": "Noelle Held",
+     "share_of_papers": 0.088
+    },
+    {
+     "id": "suzanne-edmands",
+     "name": "Suzanne Edmands",
+     "share_of_papers": 0.083
+    },
+    {
+     "id": "sergey-nuzhdin",
+     "name": "Sergey Nuzhdin",
+     "share_of_papers": 0.073
+    },
+    {
+     "id": "kimberly-siegmund",
+     "name": "Kimberly Siegmund",
+     "share_of_papers": 0.069
+    },
+    {
+     "id": "eric-webb",
+     "name": "Eric Webb",
+     "share_of_papers": 0.062
+    },
+    {
+     "id": "david-caron",
+     "name": "David Caron",
+     "share_of_papers": 0.059
+    },
+    {
+     "id": "simon-tavare",
+     "name": "Simon Tavaré",
+     "share_of_papers": 0.056
+    },
+    {
+     "id": "andrew-smith",
+     "name": "Andrew Smith",
+     "share_of_papers": 0.05
+    },
+    {
+     "id": "jerry-s-h-lee",
+     "name": "Jerry S.H. Lee",
+     "share_of_papers": 0.05
+    },
+    {
+     "id": "donald-barkauskas",
+     "name": "Donald A. Barkauskas",
+     "share_of_papers": 0.047
+    },
+    {
+     "id": "steve-kay",
+     "name": "Steve Kay",
+     "share_of_papers": 0.045
+    },
+    {
+     "id": "todd-alonzo",
+     "name": "Todd A. Alonzo",
+     "share_of_papers": 0.045
+    },
+    {
+     "id": "john-tower",
+     "name": "John Tower",
+     "share_of_papers": 0.045
+    },
+    {
+     "id": "jed-fuhrman",
+     "name": "Jed Fuhrman",
+     "share_of_papers": 0.032
+    }
+   ],
+   "firsthand": [],
+   "potential": [
+    {
+     "id": "jonathan-buckley",
+     "name": "Jonathan David Buckley",
+     "share_of_papers": 0.268
+    },
+    {
+     "id": "derrick-morton",
+     "name": "Derrick Morton",
+     "share_of_papers": 0.093
+    },
+    {
+     "id": "james-hicks",
+     "name": "James Hicks",
+     "share_of_papers": 0.088
+    },
+    {
+     "id": "oscar-aparicio",
+     "name": "Oscar Aparicio",
+     "share_of_papers": 0.082
+    },
+    {
+     "id": "fengzhu-sun",
+     "name": "Fengzhu Sun",
+     "share_of_papers": 0.077
+    },
+    {
+     "id": "mark-chaisson",
+     "name": "Mark Chaisson",
+     "share_of_papers": 0.067
+    },
+    {
+     "id": "nicholas-mancuso",
+     "name": "Nicholas Mancuso",
+     "share_of_papers": 0.06
+    },
+    {
+     "id": "lingyun-ji",
+     "name": "Lingyun Ji",
+     "share_of_papers": 0.044
+    },
+    {
+     "id": "remo-rohs",
+     "name": "Remo Rohs",
+     "share_of_papers": 0.042
+    },
+    {
+     "id": "matt-dean",
+     "name": "Matt Dean",
+     "share_of_papers": 0.027
+    },
+    {
+     "id": "cameron-thrash",
+     "name": "Cameron Thrash",
+     "share_of_papers": 0.004
+    },
+    {
+     "id": "arthur-toga",
+     "name": "Arthur Toga",
+     "share_of_papers": 0.002
+    }
+   ]
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "demonstrated": [
+    {
+     "id": "kelly-street",
+     "name": "Kelly N. Street",
+     "share_of_papers": 0.831
+    },
+    {
+     "id": "adam-maclean",
+     "name": "Adam MacLean",
+     "share_of_papers": 0.42
+    },
+    {
+     "id": "rong-lu",
+     "name": "Rong Lu",
+     "share_of_papers": 0.419
+    },
+    {
+     "id": "james-hicks",
+     "name": "James Hicks",
+     "share_of_papers": 0.232
+    },
+    {
+     "id": "liang-chen",
+     "name": "Liang Chen",
+     "share_of_papers": 0.178
+    },
+    {
+     "id": "jerry-s-h-lee",
+     "name": "Jerry S.H. Lee",
+     "share_of_papers": 0.178
+    },
+    {
+     "id": "sheng-li",
+     "name": "Sheng Li",
+     "share_of_papers": 0.175
+    },
+    {
+     "id": "francesca-mariani",
+     "name": "Francesca Mariani",
+     "share_of_papers": 0.155
+    },
+    {
+     "id": "andrew-mcmahon",
+     "name": "Andrew McMahon",
+     "share_of_papers": 0.14
+    },
+    {
+     "id": "peter-kuhn",
+     "name": "Peter Kuhn",
+     "share_of_papers": 0.13
+    },
+    {
+     "id": "steven-gazal",
+     "name": "Steven Gazal",
+     "share_of_papers": 0.123
+    },
+    {
+     "id": "chang-shu",
+     "name": "Chang (April) Shu",
+     "share_of_papers": 0.123
+    },
+    {
+     "id": "berenice-benayoun",
+     "name": "Berenice Benayoun",
+     "share_of_papers": 0.122
+    },
+    {
+     "id": "ruishan-liu",
+     "name": "Ruishan Liu",
+     "share_of_papers": 0.089
+    },
+    {
+     "id": "bodour-salhia",
+     "name": "Bodour Salhia",
+     "share_of_papers": 0.076
+    },
+    {
+     "id": "scott-fraser",
+     "name": "Scott Fraser",
+     "share_of_papers": 0.054
+    },
+    {
+     "id": "karen-lloyd",
+     "name": "Karen Lloyd",
+     "share_of_papers": 0.05
+    },
+    {
+     "id": "stacey-finley",
+     "name": "Stacey Finley",
+     "share_of_papers": 0.044
+    },
+    {
+     "id": "nicholas-mancuso",
+     "name": "Nicholas Mancuso",
+     "share_of_papers": 0.044
+    },
+    {
+     "id": "andrew-smith",
+     "name": "Andrew Smith",
+     "share_of_papers": 0.042
+    }
+   ],
+   "firsthand": [],
+   "potential": [
+    {
+     "id": "julia-schwartzman",
+     "name": "Julia Schwartzman",
+     "share_of_papers": 0.246
+    },
+    {
+     "id": "thai-truong",
+     "name": "Thai Truong",
+     "share_of_papers": 0.127
+    },
+    {
+     "id": "keyue-shen",
+     "name": "Keyue Shen",
+     "share_of_papers": 0.118
+    },
+    {
+     "id": "todd-alonzo",
+     "name": "Todd A. Alonzo",
+     "share_of_papers": 0.099
+    },
+    {
+     "id": "peter-yingxiao-wang",
+     "name": "Peter Yingxiao Wang",
+     "share_of_papers": 0.097
+    },
+    {
+     "id": "cristina-zavaleta",
+     "name": "Cristina Zavaleta",
+     "share_of_papers": 0.069
+    },
+    {
+     "id": "david-caron",
+     "name": "David Caron",
+     "share_of_papers": 0.066
+    },
+    {
+     "id": "jed-fuhrman",
+     "name": "Jed Fuhrman",
+     "share_of_papers": 0.066
+    },
+    {
+     "id": "lingyun-ji",
+     "name": "Lingyun Ji",
+     "share_of_papers": 0.064
+    },
+    {
+     "id": "cameron-thrash",
+     "name": "Cameron Thrash",
+     "share_of_papers": 0.06
+    },
+    {
+     "id": "james-boedicker",
+     "name": "James Boedicker",
+     "share_of_papers": 0.051
+    },
+    {
+     "id": "matt-dean",
+     "name": "Matt Dean",
+     "share_of_papers": 0.047
+    },
+    {
+     "id": "eun-chung",
+     "name": "Eun Ji Chung",
+     "share_of_papers": 0.046
+    },
+    {
+     "id": "fabien-pinaud",
+     "name": "Fabien Pinaud",
+     "share_of_papers": 0.034
+    },
+    {
+     "id": "naomi-levine",
+     "name": "Naomi Levine",
+     "share_of_papers": 0.032
+    },
+    {
+     "id": "charleston-chiang",
+     "name": "Charleston Chiang",
+     "share_of_papers": 0.011
+    },
+    {
+     "id": "susan-forsburg",
+     "name": "Susan L Forsburg",
+     "share_of_papers": 0.008
+    },
+    {
+     "id": "lauren-mcelvain",
+     "name": "Lauren McElvain",
+     "share_of_papers": 0.0
+    }
+   ]
+  },
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "demonstrated": [
+    {
+     "id": "judith-kribelbauer",
+     "name": "Judith Kribelbauer",
+     "share_of_papers": 0.86
+    },
+    {
+     "id": "tsu-pei-chiu",
+     "name": "Tsu-Pei Chiu",
+     "share_of_papers": 0.684
+    },
+    {
+     "id": "geoffrey-fudenberg",
+     "name": "Geoffrey Fudenberg",
+     "share_of_papers": 0.635
+    },
+    {
+     "id": "remo-rohs",
+     "name": "Remo Rohs",
+     "share_of_papers": 0.469
+    },
+    {
+     "id": "andrew-smith",
+     "name": "Andrew Smith",
+     "share_of_papers": 0.271
+    },
+    {
+     "id": "kelly-street",
+     "name": "Kelly N. Street",
+     "share_of_papers": 0.135
+    },
+    {
+     "id": "sheng-li",
+     "name": "Sheng Li",
+     "share_of_papers": 0.122
+    },
+    {
+     "id": "berenice-benayoun",
+     "name": "Berenice Benayoun",
+     "share_of_papers": 0.108
+    },
+    {
+     "id": "kimberly-siegmund",
+     "name": "Kimberly Siegmund",
+     "share_of_papers": 0.1
+    },
+    {
+     "id": "lin-chen",
+     "name": "Lin Chen",
+     "share_of_papers": 0.092
+    },
+    {
+     "id": "oscar-aparicio",
+     "name": "Oscar Aparicio",
+     "share_of_papers": 0.079
+    },
+    {
+     "id": "steven-gazal",
+     "name": "Steven Gazal",
+     "share_of_papers": 0.071
+    },
+    {
+     "id": "mark-chaisson",
+     "name": "Mark Chaisson",
+     "share_of_papers": 0.069
+    },
+    {
+     "id": "bodour-salhia",
+     "name": "Bodour Salhia",
+     "share_of_papers": 0.061
+    },
+    {
+     "id": "eun-chung",
+     "name": "Eun Ji Chung",
+     "share_of_papers": 0.061
+    },
+    {
+     "id": "matt-dean",
+     "name": "Matt Dean",
+     "share_of_papers": 0.05
+    },
+    {
+     "id": "sergey-nuzhdin",
+     "name": "Sergey Nuzhdin",
+     "share_of_papers": 0.047
+    },
+    {
+     "id": "steve-kay",
+     "name": "Steve Kay",
+     "share_of_papers": 0.044
+    }
+   ],
+   "firsthand": [],
+   "potential": [
+    {
+     "id": "chang-shu",
+     "name": "Chang (April) Shu",
+     "share_of_papers": 0.348
+    },
+    {
+     "id": "juan-lewinger",
+     "name": "Juan Pablo Lewinger",
+     "share_of_papers": 0.111
+    },
+    {
+     "id": "fengzhu-sun",
+     "name": "Fengzhu Sun",
+     "share_of_papers": 0.086
+    },
+    {
+     "id": "phuong-pham",
+     "name": "Phuong Pham",
+     "share_of_papers": 0.082
+    },
+    {
+     "id": "simon-tavare",
+     "name": "Simon Tavaré",
+     "share_of_papers": 0.08
+    },
+    {
+     "id": "jonathan-buckley",
+     "name": "Jonathan David Buckley",
+     "share_of_papers": 0.062
+    },
+    {
+     "id": "joshua-millstein",
+     "name": "Joshua Millstein",
+     "share_of_papers": 0.05
+    },
+    {
+     "id": "adam-maclean",
+     "name": "Adam MacLean",
+     "share_of_papers": 0.021
+    },
+    {
+     "id": "arthur-toga",
+     "name": "Arthur Toga",
+     "share_of_papers": 0.003
+    },
+    {
+     "id": "liang-chen",
+     "name": "Liang Chen",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "qifa-zhou",
+     "name": "Qifa Zhou",
+     "share_of_papers": 0.0
+    }
+   ]
+  },
+  {
+   "method": "Proteomics",
+   "family": "Genomics",
+   "demonstrated": [
+    {
+     "id": "noelle-held",
+     "name": "Noelle Held",
+     "share_of_papers": 0.499
+    },
+    {
+     "id": "eric-webb",
+     "name": "Eric Webb",
+     "share_of_papers": 0.143
+    },
+    {
+     "id": "peter-kuhn",
+     "name": "Peter Kuhn",
+     "share_of_papers": 0.118
+    },
+    {
+     "id": "james-hicks",
+     "name": "James Hicks",
+     "share_of_papers": 0.1
+    },
+    {
+     "id": "david-hutchins",
+     "name": "David Hutchins",
+     "share_of_papers": 0.069
+    },
+    {
+     "id": "adam-maclean",
+     "name": "Adam MacLean",
+     "share_of_papers": 0.068
+    },
+    {
+     "id": "jerry-s-h-lee",
+     "name": "Jerry S.H. Lee",
+     "share_of_papers": 0.054
+    },
+    {
+     "id": "huaiyu-mi",
+     "name": "Huaiyu Mi",
+     "share_of_papers": 0.051
+    },
+    {
+     "id": "donald-barkauskas",
+     "name": "Donald A. Barkauskas",
+     "share_of_papers": 0.044
+    },
+    {
+     "id": "cristina-zavaleta",
+     "name": "Cristina Zavaleta",
+     "share_of_papers": 0.023
+    }
+   ],
+   "firsthand": [],
+   "potential": [
+    {
+     "id": "matt-dean",
+     "name": "Matt Dean",
+     "share_of_papers": 0.018
+    },
+    {
+     "id": "liang-chen",
+     "name": "Liang Chen",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "andrew-steen",
+     "name": "Andrew Steen",
+     "share_of_papers": 0.0
+    }
+   ]
+  },
+  {
+   "method": "Metabolomics and metabolic modeling",
+   "family": "Genomics",
+   "demonstrated": [
+    {
+     "id": "stacey-finley",
+     "name": "Stacey Finley",
+     "share_of_papers": 0.134
+    },
+    {
+     "id": "huaiyu-mi",
+     "name": "Huaiyu Mi",
+     "share_of_papers": 0.064
+    },
+    {
+     "id": "john-tower",
+     "name": "John Tower",
+     "share_of_papers": 0.053
+    },
+    {
+     "id": "berenice-benayoun",
+     "name": "Berenice Benayoun",
+     "share_of_papers": 0.047
+    }
+   ],
+   "firsthand": [],
+   "potential": [
+    {
+     "id": "steve-kay",
+     "name": "Steve Kay",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "derrick-morton",
+     "name": "Derrick Morton",
+     "share_of_papers": 0.0
+    }
+   ]
+  },
+  {
+   "method": "Metagenomics and microbiome analysis",
+   "family": "Genomics",
+   "demonstrated": [
+    {
+     "id": "john-heidelberg",
+     "name": "John Heidelberg",
+     "share_of_papers": 0.59
+    },
+    {
+     "id": "jed-fuhrman",
+     "name": "Jed Fuhrman",
+     "share_of_papers": 0.572
+    },
+    {
+     "id": "eric-webb",
+     "name": "Eric Webb",
+     "share_of_papers": 0.492
+    },
+    {
+     "id": "fengzhu-sun",
+     "name": "Fengzhu Sun",
+     "share_of_papers": 0.473
+    },
+    {
+     "id": "cameron-thrash",
+     "name": "Cameron Thrash",
+     "share_of_papers": 0.455
+    },
+    {
+     "id": "karen-lloyd",
+     "name": "Karen Lloyd",
+     "share_of_papers": 0.409
+    },
+    {
+     "id": "andrew-steen",
+     "name": "Andrew Steen",
+     "share_of_papers": 0.323
+    },
+    {
+     "id": "julia-schwartzman",
+     "name": "Julia Schwartzman",
+     "share_of_papers": 0.24
+    },
+    {
+     "id": "carly-kenkel",
+     "name": "Carly Kenkel",
+     "share_of_papers": 0.136
+    },
+    {
+     "id": "noelle-held",
+     "name": "Noelle Held",
+     "share_of_papers": 0.127
+    },
+    {
+     "id": "douglas-capone",
+     "name": "Douglas Capone",
+     "share_of_papers": 0.121
+    },
+    {
+     "id": "david-caron",
+     "name": "David Caron",
+     "share_of_papers": 0.103
+    },
+    {
+     "id": "lisa-aziz-zadeh",
+     "name": "Lisa Aziz-Zadeh",
+     "share_of_papers": 0.096
+    },
+    {
+     "id": "david-hutchins",
+     "name": "David Hutchins",
+     "share_of_papers": 0.082
+    },
+    {
+     "id": "sergio-sanudo-wilhelmy",
+     "name": "Sergio Sanudo-Wilhelmy",
+     "share_of_papers": 0.07
+    },
+    {
+     "id": "sergey-nuzhdin",
+     "name": "Sergey Nuzhdin",
+     "share_of_papers": 0.068
+    },
+    {
+     "id": "naomi-levine",
+     "name": "Naomi Levine",
+     "share_of_papers": 0.066
+    },
+    {
+     "id": "bodour-salhia",
+     "name": "Bodour Salhia",
+     "share_of_papers": 0.065
+    },
+    {
+     "id": "ruishan-liu",
+     "name": "Ruishan Liu",
+     "share_of_papers": 0.064
+    },
+    {
+     "id": "andrew-smith",
+     "name": "Andrew Smith",
+     "share_of_papers": 0.057
+    },
+    {
+     "id": "jonathan-buckley",
+     "name": "Jonathan David Buckley",
+     "share_of_papers": 0.057
+    },
+    {
+     "id": "moh-el-naggar",
+     "name": "Moh El-Naggar",
+     "share_of_papers": 0.054
+    },
+    {
+     "id": "nicholas-mancuso",
+     "name": "Nicholas Mancuso",
+     "share_of_papers": 0.053
+    },
+    {
+     "id": "berenice-benayoun",
+     "name": "Berenice Benayoun",
+     "share_of_papers": 0.053
+    },
+    {
+     "id": "andrew-gracey",
+     "name": "Andrew Gracey",
+     "share_of_papers": 0.05
+    }
+   ],
+   "firsthand": [],
+   "potential": []
+  },
+  {
+   "method": "Bayesian modeling",
+   "family": "Statistics",
+   "demonstrated": [
+    {
+     "id": "willem-collier",
+     "name": "Willem H. Collier",
+     "share_of_papers": 0.457
+    },
+    {
+     "id": "lu-zhang",
+     "name": "Lu Zhang",
+     "share_of_papers": 0.43
+    },
+    {
+     "id": "adam-maclean",
+     "name": "Adam MacLean",
+     "share_of_papers": 0.167
+    },
+    {
+     "id": "lindsay-renfro",
+     "name": "Lindsay Anne Renfro",
+     "share_of_papers": 0.129
+    },
+    {
+     "id": "david-d-argenio",
+     "name": "David Z D'Argenio",
+     "share_of_papers": 0.127
+    },
+    {
+     "id": "simon-tavare",
+     "name": "Simon Tavaré",
+     "share_of_papers": 0.121
+    },
+    {
+     "id": "bartlett-mel",
+     "name": "Bartlett W. Mel",
+     "share_of_papers": 0.092
+    },
+    {
+     "id": "stacey-finley",
+     "name": "Stacey Finley",
+     "share_of_papers": 0.083
+    },
+    {
+     "id": "sandrah-eckel",
+     "name": "Sandrah Proctor Eckel",
+     "share_of_papers": 0.063
+    },
+    {
+     "id": "krishna-garikipati",
+     "name": "Krishna Garikipati",
+     "share_of_papers": 0.052
+    },
+    {
+     "id": "juan-lewinger",
+     "name": "Juan Pablo Lewinger",
+     "share_of_papers": 0.052
+    },
+    {
+     "id": "sergey-nuzhdin",
+     "name": "Sergey Nuzhdin",
+     "share_of_papers": 0.051
+    },
+    {
+     "id": "nicholas-mancuso",
+     "name": "Nicholas Mancuso",
+     "share_of_papers": 0.043
+    }
+   ],
+   "firsthand": [],
+   "potential": [
+    {
+     "id": "andrei-irimia",
+     "name": "Andrei Irimia",
+     "share_of_papers": 0.0
+    }
+   ]
+  },
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "demonstrated": [
+    {
+     "id": "lindsay-renfro",
+     "name": "Lindsay Anne Renfro",
+     "share_of_papers": 0.507
+    },
+    {
+     "id": "natalie-delrocco",
+     "name": "Natalie Delrocco",
+     "share_of_papers": 0.451
+    },
+    {
+     "id": "donald-barkauskas",
+     "name": "Donald A. Barkauskas",
+     "share_of_papers": 0.374
+    },
+    {
+     "id": "eric-kawaguchi",
+     "name": "Eric Kawaguchi",
+     "share_of_papers": 0.365
+    },
+    {
+     "id": "todd-alonzo",
+     "name": "Todd A. Alonzo",
+     "share_of_papers": 0.357
+    },
+    {
+     "id": "lingyun-ji",
+     "name": "Lingyun Ji",
+     "share_of_papers": 0.277
+    },
+    {
+     "id": "michelle-nuno",
+     "name": "Michelle Nuno",
+     "share_of_papers": 0.273
+    },
+    {
+     "id": "joshua-millstein",
+     "name": "Joshua Millstein",
+     "share_of_papers": 0.24
+    },
+    {
+     "id": "jin-piao",
+     "name": "Jin Piao",
+     "share_of_papers": 0.234
+    },
+    {
+     "id": "daniel-stram",
+     "name": "Daniel Oscar Stram",
+     "share_of_papers": 0.179
+    },
+    {
+     "id": "jonathan-buckley",
+     "name": "Jonathan David Buckley",
+     "share_of_papers": 0.167
+    },
+    {
+     "id": "ruishan-liu",
+     "name": "Ruishan Liu",
+     "share_of_papers": 0.105
+    },
+    {
+     "id": "juan-lewinger",
+     "name": "Juan Pablo Lewinger",
+     "share_of_papers": 0.083
+    },
+    {
+     "id": "sandrah-eckel",
+     "name": "Sandrah Proctor Eckel",
+     "share_of_papers": 0.066
+    },
+    {
+     "id": "jerry-s-h-lee",
+     "name": "Jerry S.H. Lee",
+     "share_of_papers": 0.058
+    },
+    {
+     "id": "stacey-finley",
+     "name": "Stacey Finley",
+     "share_of_papers": 0.056
+    },
+    {
+     "id": "bodour-salhia",
+     "name": "Bodour Salhia",
+     "share_of_papers": 0.055
+    },
+    {
+     "id": "wendy-mack",
+     "name": "Wendy Jean Mack",
+     "share_of_papers": 0.051
+    }
+   ],
+   "firsthand": [],
+   "potential": [
+    {
+     "id": "willem-collier",
+     "name": "Willem H. Collier",
+     "share_of_papers": 0.742
+    },
+    {
+     "id": "assal-habibi",
+     "name": "Assal Habibi",
+     "share_of_papers": 0.148
+    },
+    {
+     "id": "kelly-street",
+     "name": "Kelly N. Street",
+     "share_of_papers": 0.117
+    },
+    {
+     "id": "trevor-pickering",
+     "name": "Trevor Pickering",
+     "share_of_papers": 0.106
+    },
+    {
+     "id": "john-monterosso",
+     "name": "John Monterosso",
+     "share_of_papers": 0.105
+    },
+    {
+     "id": "david-d-argenio",
+     "name": "David Z D'Argenio",
+     "share_of_papers": 0.098
+    },
+    {
+     "id": "paula-cannon",
+     "name": "Paula Cannon",
+     "share_of_papers": 0.089
+    },
+    {
+     "id": "peter-kuhn",
+     "name": "Peter Kuhn",
+     "share_of_papers": 0.089
+    },
+    {
+     "id": "hossein-jadvar",
+     "name": "Hossein Jadvar",
+     "share_of_papers": 0.083
+    },
+    {
+     "id": "arthur-toga",
+     "name": "Arthur Toga",
+     "share_of_papers": 0.064
+    },
+    {
+     "id": "meisam-razaviyayn",
+     "name": "Meisam Razaviyayn",
+     "share_of_papers": 0.062
+    },
+    {
+     "id": "eun-chung",
+     "name": "Eun Ji Chung",
+     "share_of_papers": 0.058
+    },
+    {
+     "id": "chun-li",
+     "name": "Chun Li",
+     "share_of_papers": 0.051
+    },
+    {
+     "id": "steve-kay",
+     "name": "Steve Kay",
+     "share_of_papers": 0.045
+    },
+    {
+     "id": "adam-maclean",
+     "name": "Adam MacLean",
+     "share_of_papers": 0.041
+    },
+    {
+     "id": "paul-thompson",
+     "name": "Paul Thompson",
+     "share_of_papers": 0.024
+    },
+    {
+     "id": "qifa-zhou",
+     "name": "Qifa Zhou",
+     "share_of_papers": 0.012
+    }
+   ]
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "demonstrated": [
+    {
+     "id": "willem-collier",
+     "name": "Willem H. Collier",
+     "share_of_papers": 0.373
+    },
+    {
+     "id": "richard-watanabe",
+     "name": "Richard M. Watanabe",
+     "share_of_papers": 0.183
+    },
+    {
+     "id": "joshua-millstein",
+     "name": "Joshua Millstein",
+     "share_of_papers": 0.162
+    },
+    {
+     "id": "trevor-pickering",
+     "name": "Trevor Pickering",
+     "share_of_papers": 0.155
+    },
+    {
+     "id": "wendy-mack",
+     "name": "Wendy Jean Mack",
+     "share_of_papers": 0.14
+    },
+    {
+     "id": "nicholas-mancuso",
+     "name": "Nicholas Mancuso",
+     "share_of_papers": 0.139
+    },
+    {
+     "id": "william-gauderman",
+     "name": "William Gauderman",
+     "share_of_papers": 0.135
+    },
+    {
+     "id": "sandrah-eckel",
+     "name": "Sandrah Proctor Eckel",
+     "share_of_papers": 0.121
+    },
+    {
+     "id": "assal-habibi",
+     "name": "Assal Habibi",
+     "share_of_papers": 0.121
+    },
+    {
+     "id": "charleston-chiang",
+     "name": "Charleston Chiang",
+     "share_of_papers": 0.116
+    },
+    {
+     "id": "paul-thompson",
+     "name": "Paul Thompson",
+     "share_of_papers": 0.108
+    },
+    {
+     "id": "chun-li",
+     "name": "Chun Li",
+     "share_of_papers": 0.108
+    },
+    {
+     "id": "chang-shu",
+     "name": "Chang (April) Shu",
+     "share_of_papers": 0.085
+    },
+    {
+     "id": "jin-piao",
+     "name": "Jin Piao",
+     "share_of_papers": 0.078
+    },
+    {
+     "id": "arthur-toga",
+     "name": "Arthur Toga",
+     "share_of_papers": 0.068
+    },
+    {
+     "id": "kimberly-siegmund",
+     "name": "Kimberly Siegmund",
+     "share_of_papers": 0.067
+    },
+    {
+     "id": "daniel-stram",
+     "name": "Daniel Oscar Stram",
+     "share_of_papers": 0.067
+    },
+    {
+     "id": "juan-lewinger",
+     "name": "Juan Pablo Lewinger",
+     "share_of_papers": 0.062
+    },
+    {
+     "id": "berenice-benayoun",
+     "name": "Berenice Benayoun",
+     "share_of_papers": 0.054
+    },
+    {
+     "id": "yan-liu",
+     "name": "Yan Liu",
+     "share_of_papers": 0.051
+    },
+    {
+     "id": "lisa-aziz-zadeh",
+     "name": "Lisa Aziz-Zadeh",
+     "share_of_papers": 0.05
+    },
+    {
+     "id": "david-d-argenio",
+     "name": "David Z D'Argenio",
+     "share_of_papers": 0.05
+    },
+    {
+     "id": "steven-gazal",
+     "name": "Steven Gazal",
+     "share_of_papers": 0.042
+    },
+    {
+     "id": "andrei-irimia",
+     "name": "Andrei Irimia",
+     "share_of_papers": 0.042
+    },
+    {
+     "id": "donald-barkauskas",
+     "name": "Donald A. Barkauskas",
+     "share_of_papers": 0.042
+    },
+    {
+     "id": "john-monterosso",
+     "name": "John Monterosso",
+     "share_of_papers": 0.041
+    }
+   ],
+   "firsthand": [],
+   "potential": [
+    {
+     "id": "michelle-nuno",
+     "name": "Michelle Nuno",
+     "share_of_papers": 0.133
+    },
+    {
+     "id": "natalie-delrocco",
+     "name": "Natalie Delrocco",
+     "share_of_papers": 0.12
+    },
+    {
+     "id": "eric-kawaguchi",
+     "name": "Eric Kawaguchi",
+     "share_of_papers": 0.094
+    },
+    {
+     "id": "jonathan-buckley",
+     "name": "Jonathan David Buckley",
+     "share_of_papers": 0.068
+    }
+   ]
+  },
+  {
+   "method": "Spatial statistics and geospatial data",
+   "family": "Statistics",
+   "demonstrated": [
+    {
+     "id": "lu-zhang",
+     "name": "Lu Zhang",
+     "share_of_papers": 0.86
+    },
+    {
+     "id": "dale-kiefer",
+     "name": "Dale Kiefer",
+     "share_of_papers": 0.241
+    },
+    {
+     "id": "douglas-capone",
+     "name": "Douglas Capone",
+     "share_of_papers": 0.079
+    },
+    {
+     "id": "joshua-millstein",
+     "name": "Joshua Millstein",
+     "share_of_papers": 0.074
+    }
+   ],
+   "firsthand": [],
+   "potential": []
+  },
+  {
+   "method": "High-dimensional statistics",
+   "family": "Statistics",
+   "demonstrated": [
+    {
+     "id": "juan-lewinger",
+     "name": "Juan Pablo Lewinger",
+     "share_of_papers": 0.128
+    },
+    {
+     "id": "eric-kawaguchi",
+     "name": "Eric Kawaguchi",
+     "share_of_papers": 0.112
+    },
+    {
+     "id": "francisco-valero-cuevas",
+     "name": "Francisco Valero-Cuevas",
+     "share_of_papers": 0.089
+    },
+    {
+     "id": "joshua-millstein",
+     "name": "Joshua Millstein",
+     "share_of_papers": 0.076
+    },
+    {
+     "id": "justin-haldar",
+     "name": "Justin Haldar",
+     "share_of_papers": 0.068
+    },
+    {
+     "id": "sheng-li",
+     "name": "Sheng Li",
+     "share_of_papers": 0.053
+    },
+    {
+     "id": "fengzhu-sun",
+     "name": "Fengzhu Sun",
+     "share_of_papers": 0.052
+    },
+    {
+     "id": "krishna-garikipati",
+     "name": "Krishna Garikipati",
+     "share_of_papers": 0.043
+    },
+    {
+     "id": "bartlett-mel",
+     "name": "Bartlett W. Mel",
+     "share_of_papers": 0.042
+    },
+    {
+     "id": "nicholas-mancuso",
+     "name": "Nicholas Mancuso",
+     "share_of_papers": 0.04
+    },
+    {
+     "id": "andrew-steen",
+     "name": "Andrew Steen",
+     "share_of_papers": 0.032
+    }
+   ],
+   "firsthand": [],
+   "potential": [
+    {
+     "id": "adam-maclean",
+     "name": "Adam MacLean",
+     "share_of_papers": 0.0
+    }
+   ]
+  },
+  {
+   "method": "Deep learning",
+   "family": "Machine learning",
+   "demonstrated": [
+    {
+     "id": "yan-liu",
+     "name": "Yan Liu",
+     "share_of_papers": 0.355
+    },
+    {
+     "id": "ruishan-liu",
+     "name": "Ruishan Liu",
+     "share_of_papers": 0.181
+    },
+    {
+     "id": "meisam-razaviyayn",
+     "name": "Meisam Razaviyayn",
+     "share_of_papers": 0.168
+    },
+    {
+     "id": "anand-joshi",
+     "name": "Anand Joshi",
+     "share_of_papers": 0.153
+    },
+    {
+     "id": "andrei-irimia",
+     "name": "Andrei Irimia",
+     "share_of_papers": 0.151
+    },
+    {
+     "id": "jean-bouteiller",
+     "name": "Jean Marie Charles Bouteiller",
+     "share_of_papers": 0.15
+    },
+    {
+     "id": "remo-rohs",
+     "name": "Remo Rohs",
+     "share_of_papers": 0.144
+    },
+    {
+     "id": "tsu-pei-chiu",
+     "name": "Tsu-Pei Chiu",
+     "share_of_papers": 0.143
+    },
+    {
+     "id": "geoffrey-fudenberg",
+     "name": "Geoffrey Fudenberg",
+     "share_of_papers": 0.123
+    },
+    {
+     "id": "judith-kribelbauer",
+     "name": "Judith Kribelbauer",
+     "share_of_papers": 0.112
+    },
+    {
+     "id": "fengzhu-sun",
+     "name": "Fengzhu Sun",
+     "share_of_papers": 0.105
+    },
+    {
+     "id": "krishna-garikipati",
+     "name": "Krishna Garikipati",
+     "share_of_papers": 0.104
+    },
+    {
+     "id": "liang-chen",
+     "name": "Liang Chen",
+     "share_of_papers": 0.101
+    },
+    {
+     "id": "paul-thompson",
+     "name": "Paul Thompson",
+     "share_of_papers": 0.077
+    },
+    {
+     "id": "sheng-li",
+     "name": "Sheng Li",
+     "share_of_papers": 0.068
+    },
+    {
+     "id": "francisco-valero-cuevas",
+     "name": "Francisco Valero-Cuevas",
+     "share_of_papers": 0.068
+    },
+    {
+     "id": "aiichiro-nakano",
+     "name": "Aiichiro Nakano",
+     "share_of_papers": 0.064
+    },
+    {
+     "id": "paul-newton",
+     "name": "Paul Newton",
+     "share_of_papers": 0.064
+    },
+    {
+     "id": "alan-watts",
+     "name": "Alan Watts",
+     "share_of_papers": 0.061
+    },
+    {
+     "id": "eva-kanso",
+     "name": "Eva Kanso",
+     "share_of_papers": 0.06
+    },
+    {
+     "id": "assal-habibi",
+     "name": "Assal Habibi",
+     "share_of_papers": 0.053
+    },
+    {
+     "id": "justin-haldar",
+     "name": "Justin Haldar",
+     "share_of_papers": 0.045
+    },
+    {
+     "id": "jerry-s-h-lee",
+     "name": "Jerry S.H. Lee",
+     "share_of_papers": 0.041
+    }
+   ],
+   "firsthand": [],
+   "potential": [
+    {
+     "id": "vasileios-christopoulos",
+     "name": "Vasileios N. Christopoulos",
+     "share_of_papers": 0.0
+    }
+   ]
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "demonstrated": [
+    {
+     "id": "meisam-razaviyayn",
+     "name": "Meisam Razaviyayn",
+     "share_of_papers": 0.252
+    },
+    {
+     "id": "ruishan-liu",
+     "name": "Ruishan Liu",
+     "share_of_papers": 0.221
+    },
+    {
+     "id": "yan-liu",
+     "name": "Yan Liu",
+     "share_of_papers": 0.209
+    },
+    {
+     "id": "krishna-garikipati",
+     "name": "Krishna Garikipati",
+     "share_of_papers": 0.186
+    },
+    {
+     "id": "fengzhu-sun",
+     "name": "Fengzhu Sun",
+     "share_of_papers": 0.143
+    },
+    {
+     "id": "juan-lewinger",
+     "name": "Juan Pablo Lewinger",
+     "share_of_papers": 0.139
+    },
+    {
+     "id": "anand-joshi",
+     "name": "Anand Joshi",
+     "share_of_papers": 0.123
+    },
+    {
+     "id": "chang-shu",
+     "name": "Chang (April) Shu",
+     "share_of_papers": 0.113
+    },
+    {
+     "id": "paul-thompson",
+     "name": "Paul Thompson",
+     "share_of_papers": 0.107
+    },
+    {
+     "id": "liang-chen",
+     "name": "Liang Chen",
+     "share_of_papers": 0.094
+    },
+    {
+     "id": "tsu-pei-chiu",
+     "name": "Tsu-Pei Chiu",
+     "share_of_papers": 0.088
+    },
+    {
+     "id": "remo-rohs",
+     "name": "Remo Rohs",
+     "share_of_papers": 0.083
+    },
+    {
+     "id": "aiichiro-nakano",
+     "name": "Aiichiro Nakano",
+     "share_of_papers": 0.083
+    },
+    {
+     "id": "morteza-dehghani",
+     "name": "Morteza Dehghani",
+     "share_of_papers": 0.083
+    },
+    {
+     "id": "jerry-s-h-lee",
+     "name": "Jerry S.H. Lee",
+     "share_of_papers": 0.08
+    },
+    {
+     "id": "bodour-salhia",
+     "name": "Bodour Salhia",
+     "share_of_papers": 0.078
+    },
+    {
+     "id": "andrei-irimia",
+     "name": "Andrei Irimia",
+     "share_of_papers": 0.076
+    },
+    {
+     "id": "michael-khoo",
+     "name": "Michael C.K. Khoo",
+     "share_of_papers": 0.071
+    },
+    {
+     "id": "jean-bouteiller",
+     "name": "Jean Marie Charles Bouteiller",
+     "share_of_papers": 0.069
+    },
+    {
+     "id": "jonas-kaplan",
+     "name": "Jonas Kaplan",
+     "share_of_papers": 0.062
+    },
+    {
+     "id": "kimberly-siegmund",
+     "name": "Kimberly Siegmund",
+     "share_of_papers": 0.062
+    },
+    {
+     "id": "sheng-li",
+     "name": "Sheng Li",
+     "share_of_papers": 0.061
+    },
+    {
+     "id": "sandrah-eckel",
+     "name": "Sandrah Proctor Eckel",
+     "share_of_papers": 0.056
+    },
+    {
+     "id": "chun-li",
+     "name": "Chun Li",
+     "share_of_papers": 0.053
+    },
+    {
+     "id": "nicholas-mancuso",
+     "name": "Nicholas Mancuso",
+     "share_of_papers": 0.051
+    },
+    {
+     "id": "judith-kribelbauer",
+     "name": "Judith Kribelbauer",
+     "share_of_papers": 0.05
+    },
+    {
+     "id": "arthur-toga",
+     "name": "Arthur Toga",
+     "share_of_papers": 0.046
+    },
+    {
+     "id": "vsevolod-katritch",
+     "name": "Vsevolod \"Seva\" Katritch",
+     "share_of_papers": 0.044
+    },
+    {
+     "id": "peter-kuhn",
+     "name": "Peter Kuhn",
+     "share_of_papers": 0.044
+    },
+    {
+     "id": "charleston-chiang",
+     "name": "Charleston Chiang",
+     "share_of_papers": 0.041
+    },
+    {
+     "id": "sergey-nuzhdin",
+     "name": "Sergey Nuzhdin",
+     "share_of_papers": 0.041
+    },
+    {
+     "id": "assal-habibi",
+     "name": "Assal Habibi",
+     "share_of_papers": 0.023
+    }
+   ],
+   "firsthand": [],
+   "potential": [
+    {
+     "id": "geoffrey-fudenberg",
+     "name": "Geoffrey Fudenberg",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "rosa-di-felice",
+     "name": "Rosa Di Felice",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "berenice-benayoun",
+     "name": "Berenice Benayoun",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "francisco-valero-cuevas",
+     "name": "Francisco Valero-Cuevas",
+     "share_of_papers": 0.0
+    }
+   ]
+  },
+  {
+   "method": "Language models and text analysis",
+   "family": "Machine learning",
+   "demonstrated": [
+    {
+     "id": "morteza-dehghani",
+     "name": "Morteza Dehghani",
+     "share_of_papers": 0.443
+    },
+    {
+     "id": "yan-liu",
+     "name": "Yan Liu",
+     "share_of_papers": 0.275
+    },
+    {
+     "id": "ruishan-liu",
+     "name": "Ruishan Liu",
+     "share_of_papers": 0.197
+    },
+    {
+     "id": "meisam-razaviyayn",
+     "name": "Meisam Razaviyayn",
+     "share_of_papers": 0.088
+    },
+    {
+     "id": "lisa-aziz-zadeh",
+     "name": "Lisa Aziz-Zadeh",
+     "share_of_papers": 0.081
+    },
+    {
+     "id": "jonas-kaplan",
+     "name": "Jonas Kaplan",
+     "share_of_papers": 0.075
+    },
+    {
+     "id": "krishna-garikipati",
+     "name": "Krishna Garikipati",
+     "share_of_papers": 0.011
+    }
+   ],
+   "firsthand": [],
+   "potential": []
+  },
+  {
+   "method": "Dynamical systems and differential equations",
+   "family": "Mathematical modeling",
+   "demonstrated": [
+    {
+     "id": "stacey-finley",
+     "name": "Stacey Finley",
+     "share_of_papers": 0.442
+    },
+    {
+     "id": "paul-newton",
+     "name": "Paul Newton",
+     "share_of_papers": 0.305
+    },
+    {
+     "id": "david-d-argenio",
+     "name": "David Z D'Argenio",
+     "share_of_papers": 0.287
+    },
+    {
+     "id": "adam-maclean",
+     "name": "Adam MacLean",
+     "share_of_papers": 0.272
+    },
+    {
+     "id": "krishna-garikipati",
+     "name": "Krishna Garikipati",
+     "share_of_papers": 0.261
+    },
+    {
+     "id": "vasilis-marmarelis",
+     "name": "Vasilis Marmarelis",
+     "share_of_papers": 0.193
+    },
+    {
+     "id": "jean-bouteiller",
+     "name": "Jean Marie Charles Bouteiller",
+     "share_of_papers": 0.178
+    },
+    {
+     "id": "christoph-haselwandter",
+     "name": "Christoph Haselwandter",
+     "share_of_papers": 0.171
+    },
+    {
+     "id": "xianrui-cheng",
+     "name": "Xianrui Cheng",
+     "share_of_papers": 0.128
+    },
+    {
+     "id": "james-boedicker",
+     "name": "James Boedicker",
+     "share_of_papers": 0.126
+    },
+    {
+     "id": "michael-khoo",
+     "name": "Michael C.K. Khoo",
+     "share_of_papers": 0.118
+    },
+    {
+     "id": "eva-kanso",
+     "name": "Eva Kanso",
+     "share_of_papers": 0.114
+    },
+    {
+     "id": "jazlyn-mooney",
+     "name": "Jazlyn Mooney",
+     "share_of_papers": 0.088
+    },
+    {
+     "id": "peter-calabrese",
+     "name": "Peter Calabrese",
+     "share_of_papers": 0.072
+    },
+    {
+     "id": "dale-kiefer",
+     "name": "Dale Kiefer",
+     "share_of_papers": 0.062
+    },
+    {
+     "id": "naomi-levine",
+     "name": "Naomi Levine",
+     "share_of_papers": 0.044
+    },
+    {
+     "id": "gerald-loeb",
+     "name": "Gerald E. Loeb",
+     "share_of_papers": 0.026
+    }
+   ],
+   "firsthand": [],
+   "potential": [
+    {
+     "id": "michael-edge",
+     "name": "Michael \"Doc\" Edge",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "steve-kay",
+     "name": "Steve Kay",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "fengzhu-sun",
+     "name": "Fengzhu Sun",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "peter-kuhn",
+     "name": "Peter Kuhn",
+     "share_of_papers": 0.0
+    }
+   ]
+  },
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "demonstrated": [
+    {
+     "id": "james-boedicker",
+     "name": "James Boedicker",
+     "share_of_papers": 0.638
+    },
+    {
+     "id": "stacey-finley",
+     "name": "Stacey Finley",
+     "share_of_papers": 0.59
+    },
+    {
+     "id": "jean-bouteiller",
+     "name": "Jean Marie Charles Bouteiller",
+     "share_of_papers": 0.479
+    },
+    {
+     "id": "xianrui-cheng",
+     "name": "Xianrui Cheng",
+     "share_of_papers": 0.262
+    },
+    {
+     "id": "adam-maclean",
+     "name": "Adam MacLean",
+     "share_of_papers": 0.225
+    },
+    {
+     "id": "huaiyu-mi",
+     "name": "Huaiyu Mi",
+     "share_of_papers": 0.222
+    },
+    {
+     "id": "moh-el-naggar",
+     "name": "Moh El-Naggar",
+     "share_of_papers": 0.153
+    },
+    {
+     "id": "ian-ehrenreich",
+     "name": "Ian Ehrenreich",
+     "share_of_papers": 0.147
+    },
+    {
+     "id": "judith-kribelbauer",
+     "name": "Judith Kribelbauer",
+     "share_of_papers": 0.14
+    },
+    {
+     "id": "peter-yingxiao-wang",
+     "name": "Peter Yingxiao Wang",
+     "share_of_papers": 0.094
+    },
+    {
+     "id": "geoffrey-fudenberg",
+     "name": "Geoffrey Fudenberg",
+     "share_of_papers": 0.079
+    },
+    {
+     "id": "remo-rohs",
+     "name": "Remo Rohs",
+     "share_of_papers": 0.07
+    },
+    {
+     "id": "francisco-valero-cuevas",
+     "name": "Francisco Valero-Cuevas",
+     "share_of_papers": 0.066
+    },
+    {
+     "id": "julia-schwartzman",
+     "name": "Julia Schwartzman",
+     "share_of_papers": 0.065
+    },
+    {
+     "id": "sergey-nuzhdin",
+     "name": "Sergey Nuzhdin",
+     "share_of_papers": 0.061
+    },
+    {
+     "id": "paul-thomas",
+     "name": "Paul Thomas",
+     "share_of_papers": 0.056
+    },
+    {
+     "id": "michael-khoo",
+     "name": "Michael C.K. Khoo",
+     "share_of_papers": 0.047
+    },
+    {
+     "id": "christoph-haselwandter",
+     "name": "Christoph Haselwandter",
+     "share_of_papers": 0.046
+    },
+    {
+     "id": "bodour-salhia",
+     "name": "Bodour Salhia",
+     "share_of_papers": 0.044
+    },
+    {
+     "id": "andrew-mcmahon",
+     "name": "Andrew McMahon",
+     "share_of_papers": 0.043
+    },
+    {
+     "id": "scott-fraser",
+     "name": "Scott Fraser",
+     "share_of_papers": 0.043
+    },
+    {
+     "id": "noelle-held",
+     "name": "Noelle Held",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "keyue-shen",
+     "name": "Keyue Shen",
+     "share_of_papers": 0.0
+    }
+   ],
+   "firsthand": [],
+   "potential": [
+    {
+     "id": "vsevolod-katritch",
+     "name": "Vsevolod \"Seva\" Katritch",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "steve-kay",
+     "name": "Steve Kay",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "krishna-garikipati",
+     "name": "Krishna Garikipati",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "arthur-toga",
+     "name": "Arthur Toga",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "vasileios-christopoulos",
+     "name": "Vasileios N. Christopoulos",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "jed-fuhrman",
+     "name": "Jed Fuhrman",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "rong-lu",
+     "name": "Rong Lu",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "lauren-mcelvain",
+     "name": "Lauren McElvain",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "qifa-zhou",
+     "name": "Qifa Zhou",
+     "share_of_papers": 0.0
+    }
+   ]
+  },
+  {
+   "method": "Stochastic and agent-based modeling",
+   "family": "Mathematical modeling",
+   "demonstrated": [
+    {
+     "id": "paul-newton",
+     "name": "Paul Newton",
+     "share_of_papers": 0.444
+    },
+    {
+     "id": "meisam-razaviyayn",
+     "name": "Meisam Razaviyayn",
+     "share_of_papers": 0.255
+    },
+    {
+     "id": "adam-maclean",
+     "name": "Adam MacLean",
+     "share_of_papers": 0.169
+    },
+    {
+     "id": "julia-schwartzman",
+     "name": "Julia Schwartzman",
+     "share_of_papers": 0.147
+    },
+    {
+     "id": "christoph-haselwandter",
+     "name": "Christoph Haselwandter",
+     "share_of_papers": 0.12
+    },
+    {
+     "id": "stacey-finley",
+     "name": "Stacey Finley",
+     "share_of_papers": 0.114
+    },
+    {
+     "id": "james-boedicker",
+     "name": "James Boedicker",
+     "share_of_papers": 0.095
+    },
+    {
+     "id": "simon-tavare",
+     "name": "Simon Tavaré",
+     "share_of_papers": 0.084
+    },
+    {
+     "id": "paul-thomas",
+     "name": "Paul Thomas",
+     "share_of_papers": 0.083
+    },
+    {
+     "id": "huaiyu-mi",
+     "name": "Huaiyu Mi",
+     "share_of_papers": 0.082
+    },
+    {
+     "id": "fengzhu-sun",
+     "name": "Fengzhu Sun",
+     "share_of_papers": 0.078
+    },
+    {
+     "id": "phuong-pham",
+     "name": "Phuong Pham",
+     "share_of_papers": 0.076
+    },
+    {
+     "id": "steven-finkel",
+     "name": "Steven Finkel",
+     "share_of_papers": 0.074
+    },
+    {
+     "id": "naomi-levine",
+     "name": "Naomi Levine",
+     "share_of_papers": 0.057
+    },
+    {
+     "id": "peter-calabrese",
+     "name": "Peter Calabrese",
+     "share_of_papers": 0.049
+    },
+    {
+     "id": "michael-waterman",
+     "name": "Michael Waterman",
+     "share_of_papers": 0.049
+    },
+    {
+     "id": "sergey-nuzhdin",
+     "name": "Sergey Nuzhdin",
+     "share_of_papers": 0.048
+    },
+    {
+     "id": "francisco-valero-cuevas",
+     "name": "Francisco Valero-Cuevas",
+     "share_of_papers": 0.044
+    },
+    {
+     "id": "yan-liu",
+     "name": "Yan Liu",
+     "share_of_papers": 0.042
+    },
+    {
+     "id": "krishna-garikipati",
+     "name": "Krishna Garikipati",
+     "share_of_papers": 0.023
+    }
+   ],
+   "firsthand": [],
+   "potential": [
+    {
+     "id": "paul-thompson",
+     "name": "Paul Thompson",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "dale-kiefer",
+     "name": "Dale Kiefer",
+     "share_of_papers": 0.0
+    }
+   ]
+  },
+  {
+   "method": "Pharmacokinetic modeling",
+   "family": "Mathematical modeling",
+   "demonstrated": [
+    {
+     "id": "david-d-argenio",
+     "name": "David Z D'Argenio",
+     "share_of_papers": 0.608
+    },
+    {
+     "id": "willem-collier",
+     "name": "Willem H. Collier",
+     "share_of_papers": 0.127
+    },
+    {
+     "id": "donald-barkauskas",
+     "name": "Donald A. Barkauskas",
+     "share_of_papers": 0.043
+    },
+    {
+     "id": "vasilis-marmarelis",
+     "name": "Vasilis Marmarelis",
+     "share_of_papers": 0.0
+    }
+   ],
+   "firsthand": [],
+   "potential": []
+  },
+  {
+   "method": "Physics-based simulation",
+   "family": "Mathematical modeling",
+   "demonstrated": [
+    {
+     "id": "eva-kanso",
+     "name": "Eva Kanso",
+     "share_of_papers": 0.364
+    },
+    {
+     "id": "peter-foster",
+     "name": "Peter Foster",
+     "share_of_papers": 0.254
+    },
+    {
+     "id": "krishna-garikipati",
+     "name": "Krishna Garikipati",
+     "share_of_papers": 0.242
+    },
+    {
+     "id": "francisco-valero-cuevas",
+     "name": "Francisco Valero-Cuevas",
+     "share_of_papers": 0.181
+    },
+    {
+     "id": "qifa-zhou",
+     "name": "Qifa Zhou",
+     "share_of_papers": 0.128
+    },
+    {
+     "id": "paul-newton",
+     "name": "Paul Newton",
+     "share_of_papers": 0.093
+    },
+    {
+     "id": "gerald-loeb",
+     "name": "Gerald E. Loeb",
+     "share_of_papers": 0.092
+    },
+    {
+     "id": "christoph-haselwandter",
+     "name": "Christoph Haselwandter",
+     "share_of_papers": 0.084
+    },
+    {
+     "id": "anand-joshi",
+     "name": "Anand Joshi",
+     "share_of_papers": 0.08
+    }
+   ],
+   "firsthand": [],
+   "potential": [
+    {
+     "id": "keyue-shen",
+     "name": "Keyue Shen",
+     "share_of_papers": 0.0
+    }
+   ]
+  },
+  {
+   "method": "Control, optimization and system identification",
+   "family": "Mathematical modeling",
+   "demonstrated": [
+    {
+     "id": "meisam-razaviyayn",
+     "name": "Meisam Razaviyayn",
+     "share_of_papers": 0.357
+    },
+    {
+     "id": "vasilis-marmarelis",
+     "name": "Vasilis Marmarelis",
+     "share_of_papers": 0.339
+    },
+    {
+     "id": "vasileios-christopoulos",
+     "name": "Vasileios N. Christopoulos",
+     "share_of_papers": 0.169
+    },
+    {
+     "id": "krishna-garikipati",
+     "name": "Krishna Garikipati",
+     "share_of_papers": 0.085
+    },
+    {
+     "id": "paul-newton",
+     "name": "Paul Newton",
+     "share_of_papers": 0.078
+    },
+    {
+     "id": "jean-bouteiller",
+     "name": "Jean Marie Charles Bouteiller",
+     "share_of_papers": 0.076
+    },
+    {
+     "id": "james-boedicker",
+     "name": "James Boedicker",
+     "share_of_papers": 0.053
+    },
+    {
+     "id": "francisco-valero-cuevas",
+     "name": "Francisco Valero-Cuevas",
+     "share_of_papers": 0.04
+    }
+   ],
+   "firsthand": [],
+   "potential": [
+    {
+     "id": "michael-khoo",
+     "name": "Michael C.K. Khoo",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "gerald-loeb",
+     "name": "Gerald E. Loeb",
+     "share_of_papers": 0.0
+    }
+   ]
+  },
+  {
+   "method": "Ecosystem and biogeochemical modeling",
+   "family": "Mathematical modeling",
+   "demonstrated": [
+    {
+     "id": "naomi-levine",
+     "name": "Naomi Levine",
+     "share_of_papers": 0.404
+    },
+    {
+     "id": "dale-kiefer",
+     "name": "Dale Kiefer",
+     "share_of_papers": 0.063
+    },
+    {
+     "id": "james-moffett",
+     "name": "James Moffett",
+     "share_of_papers": 0.046
+    },
+    {
+     "id": "douglas-capone",
+     "name": "Douglas Capone",
+     "share_of_papers": 0.041
+    },
+    {
+     "id": "david-hutchins",
+     "name": "David Hutchins",
+     "share_of_papers": 0.04
+    },
+    {
+     "id": "jed-fuhrman",
+     "name": "Jed Fuhrman",
+     "share_of_papers": 0.021
+    }
+   ],
+   "firsthand": [],
+   "potential": []
+  },
+  {
+   "method": "Neural data analysis",
+   "family": "Neural data",
+   "demonstrated": [
+    {
+     "id": "vasileios-christopoulos",
+     "name": "Vasileios N. Christopoulos",
+     "share_of_papers": 0.248
+    },
+    {
+     "id": "s-hires",
+     "name": "S. Andrew Hires",
+     "share_of_papers": 0.164
+    },
+    {
+     "id": "jean-bouteiller",
+     "name": "Jean Marie Charles Bouteiller",
+     "share_of_papers": 0.142
+    },
+    {
+     "id": "anand-joshi",
+     "name": "Anand Joshi",
+     "share_of_papers": 0.107
+    },
+    {
+     "id": "assal-habibi",
+     "name": "Assal Habibi",
+     "share_of_papers": 0.071
+    },
+    {
+     "id": "vasilis-marmarelis",
+     "name": "Vasilis Marmarelis",
+     "share_of_papers": 0.045
+    },
+    {
+     "id": "ellis-meng",
+     "name": "Ellis Fan-Chuin Meng",
+     "share_of_papers": 0.023
+    }
+   ],
+   "firsthand": [],
+   "potential": [
+    {
+     "id": "bruce-herring",
+     "name": "Bruce Herring",
+     "share_of_papers": 0.28
+    },
+    {
+     "id": "judith-hirsch",
+     "name": "Judith Hirsch",
+     "share_of_papers": 0.223
+    },
+    {
+     "id": "don-b-arnold",
+     "name": "Don B. Arnold",
+     "share_of_papers": 0.206
+    },
+    {
+     "id": "dion-dickman",
+     "name": "Dion Dickman",
+     "share_of_papers": 0.187
+    },
+    {
+     "id": "emily-liman",
+     "name": "Emily Liman",
+     "share_of_papers": 0.098
+    },
+    {
+     "id": "sarah-bottjer",
+     "name": "Sarah Bottjer",
+     "share_of_papers": 0.077
+    },
+    {
+     "id": "michael-quick",
+     "name": "Michael Quick",
+     "share_of_papers": 0.065
+    },
+    {
+     "id": "lauren-mcelvain",
+     "name": "Lauren McElvain",
+     "share_of_papers": 0.064
+    },
+    {
+     "id": "david-mckemy",
+     "name": "David McKemy",
+     "share_of_papers": 0.022
+    },
+    {
+     "id": "arthur-toga",
+     "name": "Arthur Toga",
+     "share_of_papers": 0.004
+    }
+   ]
+  },
+  {
+   "method": "Computational neuroscience",
+   "family": "Neural data",
+   "demonstrated": [
+    {
+     "id": "bartlett-mel",
+     "name": "Bartlett W. Mel",
+     "share_of_papers": 0.392
+    },
+    {
+     "id": "jean-bouteiller",
+     "name": "Jean Marie Charles Bouteiller",
+     "share_of_papers": 0.14
+    },
+    {
+     "id": "geoffrey-fudenberg",
+     "name": "Geoffrey Fudenberg",
+     "share_of_papers": 0.086
+    },
+    {
+     "id": "james-boedicker",
+     "name": "James Boedicker",
+     "share_of_papers": 0.069
+    }
+   ],
+   "firsthand": [],
+   "potential": [
+    {
+     "id": "moh-el-naggar",
+     "name": "Moh El-Naggar",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "eric-webb",
+     "name": "Eric Webb",
+     "share_of_papers": 0.0
+    }
+   ]
+  },
+  {
+   "method": "Microfluidics, sensors and devices",
+   "family": "Engineering",
+   "demonstrated": [
+    {
+     "id": "maral-mousavi",
+     "name": "Maral Mousavi",
+     "share_of_papers": 0.639
+    },
+    {
+     "id": "ellis-meng",
+     "name": "Ellis Fan-Chuin Meng",
+     "share_of_papers": 0.561
+    },
+    {
+     "id": "peter-yingxiao-wang",
+     "name": "Peter Yingxiao Wang",
+     "share_of_papers": 0.403
+    },
+    {
+     "id": "keyue-shen",
+     "name": "Keyue Shen",
+     "share_of_papers": 0.227
+    },
+    {
+     "id": "gerald-loeb",
+     "name": "Gerald E. Loeb",
+     "share_of_papers": 0.145
+    },
+    {
+     "id": "eva-kanso",
+     "name": "Eva Kanso",
+     "share_of_papers": 0.067
+    },
+    {
+     "id": "yaoheng-yang",
+     "name": "Yaoheng (Mack) Yang",
+     "share_of_papers": 0.067
+    },
+    {
+     "id": "qifa-zhou",
+     "name": "Qifa Zhou",
+     "share_of_papers": 0.06
+    },
+    {
+     "id": "michael-khoo",
+     "name": "Michael C.K. Khoo",
+     "share_of_papers": 0.057
+    }
+   ],
+   "firsthand": [],
+   "potential": []
+  },
+  {
+   "method": "Robotics and motion analysis",
+   "family": "Engineering",
+   "demonstrated": [
+    {
+     "id": "gerald-loeb",
+     "name": "Gerald E. Loeb",
+     "share_of_papers": 0.298
+    },
+    {
+     "id": "francisco-valero-cuevas",
+     "name": "Francisco Valero-Cuevas",
+     "share_of_papers": 0.296
+    },
+    {
+     "id": "vasileios-christopoulos",
+     "name": "Vasileios N. Christopoulos",
+     "share_of_papers": 0.195
+    },
+    {
+     "id": "eva-kanso",
+     "name": "Eva Kanso",
+     "share_of_papers": 0.115
+    },
+    {
+     "id": "vasilis-marmarelis",
+     "name": "Vasilis Marmarelis",
+     "share_of_papers": 0.107
+    },
+    {
+     "id": "jean-bouteiller",
+     "name": "Jean Marie Charles Bouteiller",
+     "share_of_papers": 0.089
+    },
+    {
+     "id": "david-caron",
+     "name": "David Caron",
+     "share_of_papers": 0.073
+    },
+    {
+     "id": "yan-liu",
+     "name": "Yan Liu",
+     "share_of_papers": 0.06
+    },
+    {
+     "id": "ellis-meng",
+     "name": "Ellis Fan-Chuin Meng",
+     "share_of_papers": 0.052
+    },
+    {
+     "id": "qifa-zhou",
+     "name": "Qifa Zhou",
+     "share_of_papers": 0.047
+    },
+    {
+     "id": "david-d-argenio",
+     "name": "David Z D'Argenio",
+     "share_of_papers": 0.0
+    }
+   ],
+   "firsthand": [],
+   "potential": []
+  },
+  {
+   "method": "Software, databases and curation",
+   "family": "Engineering",
+   "demonstrated": [
+    {
+     "id": "paul-thomas",
+     "name": "Paul Thomas",
+     "share_of_papers": 0.625
+    },
+    {
+     "id": "huaiyu-mi",
+     "name": "Huaiyu Mi",
+     "share_of_papers": 0.524
+    },
+    {
+     "id": "helen-berman",
+     "name": "Helen Berman",
+     "share_of_papers": 0.127
+    },
+    {
+     "id": "tsu-pei-chiu",
+     "name": "Tsu-Pei Chiu",
+     "share_of_papers": 0.121
+    },
+    {
+     "id": "remo-rohs",
+     "name": "Remo Rohs",
+     "share_of_papers": 0.113
+    },
+    {
+     "id": "thai-truong",
+     "name": "Thai Truong",
+     "share_of_papers": 0.111
+    },
+    {
+     "id": "andrew-smith",
+     "name": "Andrew Smith",
+     "share_of_papers": 0.108
+    },
+    {
+     "id": "arun-durvasula",
+     "name": "Arun Durvasula",
+     "share_of_papers": 0.107
+    },
+    {
+     "id": "kelly-street",
+     "name": "Kelly N. Street",
+     "share_of_papers": 0.096
+    },
+    {
+     "id": "juan-lewinger",
+     "name": "Juan Pablo Lewinger",
+     "share_of_papers": 0.084
+    },
+    {
+     "id": "fengzhu-sun",
+     "name": "Fengzhu Sun",
+     "share_of_papers": 0.06
+    },
+    {
+     "id": "sheng-li",
+     "name": "Sheng Li",
+     "share_of_papers": 0.057
+    },
+    {
+     "id": "joshua-millstein",
+     "name": "Joshua Millstein",
+     "share_of_papers": 0.054
+    },
+    {
+     "id": "bodour-salhia",
+     "name": "Bodour Salhia",
+     "share_of_papers": 0.052
+    },
+    {
+     "id": "andrew-gracey",
+     "name": "Andrew Gracey",
+     "share_of_papers": 0.052
+    },
+    {
+     "id": "chun-li",
+     "name": "Chun Li",
+     "share_of_papers": 0.051
+    },
+    {
+     "id": "simon-tavare",
+     "name": "Simon Tavaré",
+     "share_of_papers": 0.041
+    },
+    {
+     "id": "arthur-toga",
+     "name": "Arthur Toga",
+     "share_of_papers": 0.017
+    }
+   ],
+   "firsthand": [],
+   "potential": [
+    {
+     "id": "michael-waterman",
+     "name": "Michael Waterman",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "berenice-benayoun",
+     "name": "Berenice Benayoun",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "david-d-argenio",
+     "name": "David Z D'Argenio",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "jed-fuhrman",
+     "name": "Jed Fuhrman",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "gerald-loeb",
+     "name": "Gerald E. Loeb",
+     "share_of_papers": 0.0
+    },
+    {
+     "id": "vasilis-marmarelis",
+     "name": "Vasilis Marmarelis",
+     "share_of_papers": 0.0
+    }
+   ]
+  },
+  {
+   "method": "Health informatics",
+   "family": "Engineering",
+   "demonstrated": [
+    {
+     "id": "ruishan-liu",
+     "name": "Ruishan Liu",
+     "share_of_papers": 0.247
+    },
+    {
+     "id": "yan-liu",
+     "name": "Yan Liu",
+     "share_of_papers": 0.092
+    },
+    {
+     "id": "jerry-s-h-lee",
+     "name": "Jerry S.H. Lee",
+     "share_of_papers": 0.057
+    },
+    {
+     "id": "joshua-millstein",
+     "name": "Joshua Millstein",
+     "share_of_papers": 0.057
+    },
+    {
+     "id": "chun-li",
+     "name": "Chun Li",
+     "share_of_papers": 0.04
+    }
+   ],
+   "firsthand": [],
+   "potential": []
+  }
+ ]
+}

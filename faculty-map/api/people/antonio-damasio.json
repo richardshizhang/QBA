@@ -1,0 +1,278 @@
+{
+ "id": "antonio-damasio",
+ "name": "Antonio Damasio",
+ "title": "University Professor, Professor of Psychology, Philosophy and Neurology, and David Dornsife Chair in Neuroscience",
+ "department": "Psychology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "damasio@usc.edu",
+ "website": "https://dornsife.usc.edu/bci/",
+ "profile": "https://dornsife.usc.edu/profile/antonio-damasio/",
+ "photo": null,
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/antonio-damasio.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Neuroimaging analysis"
+  },
+  "topics": [
+   {
+    "topic": "Philosophy and Theoretical Science",
+    "share": 0.183
+   },
+   {
+    "topic": "Neural and Behavioral Psychology Studies",
+    "share": 0.114
+   },
+   {
+    "topic": "Neurobiology of Language and Bilingualism",
+    "share": 0.083
+   },
+   {
+    "topic": "Neuroscience and Music Perception",
+    "share": 0.044
+   },
+   {
+    "topic": "Neuroscience, Education and Cognitive Function",
+    "share": 0.034
+   }
+  ],
+  "terms": [
+   "consciousness",
+   "neuroscience",
+   "emotions",
+   "emotion",
+   "feelings",
+   "mind",
+   "cortex",
+   "brain",
+   "feeling",
+   "neurobiology",
+   "neural",
+   "emotional",
+   "cognition",
+   "social",
+   "subjectivity",
+   "affective",
+   "damasio",
+   "self",
+   "antonio damasio",
+   "language"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.109,
+   "papers": 26,
+   "of_papers": 303,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Processing Narratives Concerning Protected Values: A Cross-Cultural Investigation of Neural Correlates",
+    "year": 2016,
+    "venue": "Cerebral Cortex",
+    "url": "https://doi.org/10.1093/cercor/bhv325"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 303,
+  "h_index": 116,
+  "citations": 91622,
+  "first_paper_year": 1973,
+  "papers_per_year": {
+   "2017": 4,
+   "2018": 3,
+   "2019": 6,
+   "2020": 4,
+   "2021": 3,
+   "2022": 9,
+   "2023": 3,
+   "2024": 4,
+   "2025": 5,
+   "2026": 2
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Advances in the Neuroanatomical Correlates of Aphasia and the Understanding of the Neural Substrates of Language",
+   "year": 2025,
+   "venue": "Routledge eBooks",
+   "url": "https://doi.org/10.4324/9781003629610-8"
+  },
+  {
+   "title": "The physiology of interoception and its adaptive role in consciousness",
+   "year": 2025,
+   "venue": "Philosophical Transactions of the Royal Society B Biological Sciences",
+   "url": "https://doi.org/10.1098/rstb.2024.0305"
+  },
+  {
+   "title": "The new science of consciousness",
+   "year": 2025,
+   "venue": "Prospects",
+   "url": "https://doi.org/10.1007/s11125-025-09716-0"
+  },
+  {
+   "title": "The Conditions of Physical Embodiment Enable Generalization and Care",
+   "year": 2025,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2510.07117"
+  },
+  {
+   "title": "Homeostatic Feelings and the Emergence of Consciousness",
+   "year": 2024,
+   "venue": "Journal of Cognitive Neuroscience",
+   "url": "https://doi.org/10.1162/jocn_a_02119"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "hanna-damasio",
+   "name": "Hanna Damasio",
+   "shared_papers": 87,
+   "strength": 46.789,
+   "years": [
+    1975,
+    2025
+   ]
+  },
+  {
+   "id": "antoine-bechara",
+   "name": "Antoine Bechara",
+   "shared_papers": 19,
+   "strength": 6.267,
+   "years": [
+    1994,
+    2010
+   ]
+  },
+  {
+   "id": "jonas-kaplan",
+   "name": "Jonas Kaplan",
+   "shared_papers": 23,
+   "strength": 6.081,
+   "years": [
+    2010,
+    2026
+   ]
+  },
+  {
+   "id": "assal-habibi",
+   "name": "Assal Habibi",
+   "shared_papers": 10,
+   "strength": 3.944,
+   "years": [
+    2014,
+    2021
+   ]
+  },
+  {
+   "id": "mary-immordino-yang",
+   "name": "Mary Helen Immordino-Yang",
+   "shared_papers": 4,
+   "strength": 1.544,
+   "years": [
+    2007,
+    2017
+   ]
+  },
+  {
+   "id": "lisa-aziz-zadeh",
+   "name": "Lisa Aziz-Zadeh",
+   "shared_papers": 4,
+   "strength": 1.475,
+   "years": [
+    2008,
+    2026
+   ]
+  },
+  {
+   "id": "morteza-dehghani",
+   "name": "Morteza Dehghani",
+   "shared_papers": 2,
+   "strength": 0.211,
+   "years": [
+    2016,
+    2017
+   ]
+  },
+  {
+   "id": "anand-joshi",
+   "name": "Anand Joshi",
+   "shared_papers": 2,
+   "strength": 0.194,
+   "years": [
+    2014,
+    2017
+   ]
+  },
+  {
+   "id": "justin-haldar",
+   "name": "Justin Haldar",
+   "shared_papers": 2,
+   "strength": 0.194,
+   "years": [
+    2014,
+    2017
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "hanna-damasio",
+    "name": "Hanna Damasio"
+   },
+   {
+    "id": "jonas-kaplan",
+    "name": "Jonas Kaplan"
+   },
+   {
+    "id": "mary-immordino-yang",
+    "name": "Mary Helen Immordino-Yang"
+   },
+   {
+    "id": "xiao-fei-yang",
+    "name": "Xiao-Fei Yang"
+   },
+   {
+    "id": "lisa-aziz-zadeh",
+    "name": "Lisa Aziz-Zadeh"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "jonas-kaplan",
+    "name": "Jonas Kaplan"
+   },
+   {
+    "id": "antoine-bechara",
+    "name": "Antoine Bechara"
+   },
+   {
+    "id": "mary-immordino-yang",
+    "name": "Mary Helen Immordino-Yang"
+   },
+   {
+    "id": "anand-joshi",
+    "name": "Anand Joshi"
+   },
+   {
+    "id": "john-monterosso",
+    "name": "John Monterosso"
+   }
+  ]
+ }
+}

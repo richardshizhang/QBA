@@ -1,0 +1,221 @@
+{
+ "id": "zhengchang-kou",
+ "name": "Zhengchang Kou",
+ "title": null,
+ "department": "Biomedical Engineering",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": null,
+ "profile": "https://bme.usc.edu/directory/faculty/profile/?lname=Kou&fname=Zhengchang",
+ "photo": null,
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/zhengchang-kou.html",
+ "research": {
+  "areas": {
+   "all/field": "Imaging & biophysics",
+   "all/technique": "Imaging physics & devices"
+  },
+  "topics": [
+   {
+    "topic": "Ultrasound Imaging and Elastography",
+    "share": 0.421
+   },
+   {
+    "topic": "Photoacoustic and Ultrasonic Imaging",
+    "share": 0.323
+   },
+   {
+    "topic": "Wireless Body Area Networks",
+    "share": 0.089
+   },
+   {
+    "topic": "Ultrasonics and Acoustic Wave Propagation",
+    "share": 0.047
+   },
+   {
+    "topic": "Ultrasound and Hyperthermia Applications",
+    "share": 0.034
+   }
+  ],
+  "terms": [
+   "ultrasound",
+   "beamforming",
+   "imaging",
+   "ultrafast ultrasound",
+   "delay-and-sum",
+   "microvessel",
+   "fpga",
+   "subtraction",
+   "ultrasound localization",
+   "power doppler",
+   "localization microscopy",
+   "spatial resolution",
+   "functional ultrasound",
+   "images",
+   "super-resolution",
+   "apodization",
+   "nonlinear",
+   "das",
+   "image",
+   "resolution contrast"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Imaging physics and reconstruction",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.661,
+   "papers": 22,
+   "of_papers": 37,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Ultrasound phase microscopy for rapid label-free super-resolution vascular imaging",
+    "year": 2026,
+    "venue": "Research Square",
+    "url": "https://doi.org/10.21203/rs.3.rs-9488223/v1"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.069,
+   "papers": 3,
+   "of_papers": 37,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Improving ultrafast ultrasound imaging in both image quality and processing speed",
+    "year": 2023,
+    "venue": "Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)",
+    "url": "https://openalex.org/W7220794658"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 37,
+  "h_index": 6,
+  "citations": 198,
+  "first_paper_year": 2020,
+  "papers_per_year": {
+   "2020": 2,
+   "2021": 1,
+   "2022": 5,
+   "2023": 5,
+   "2024": 6,
+   "2025": 10,
+   "2026": 8
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Ultrasound phase microscopy for rapid label-free super-resolution vascular imaging",
+   "year": 2026,
+   "venue": "Research Square",
+   "url": "https://doi.org/10.21203/rs.3.rs-9488223/v1"
+  },
+  {
+   "title": "Short-Acquisition Contrast-Free Super-Resolution Microvascular Imaging in Rabbit Kidney",
+   "year": 2026,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2606.02782"
+  },
+  {
+   "title": "Label-free super-resolution color flow imaging using ultrasound phase microscopy",
+   "year": 2025,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2505.21384"
+  },
+  {
+   "title": "High-Resolution Power Doppler Using Null Subtraction Imaging",
+   "year": 2024,
+   "venue": "IEEE Transactions on Medical Imaging",
+   "url": "https://doi.org/10.1109/tmi.2024.3383768"
+  },
+  {
+   "title": "Towards Wearable Ultrafast Ultrasound: A FPGA Solution",
+   "year": 2024,
+   "venue": "IEEE Ultrasonics, Ferroelectrics, and Frequency Control Joint Symposium (UFFC-JS)",
+   "url": "https://doi.org/10.1109/uffc-js60046.2024.10793974"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "yaoheng-yang",
+   "name": "Yaoheng (Mack) Yang",
+   "shared_papers": 3,
+   "strength": 0.311,
+   "years": [
+    2025,
+    2026
+   ]
+  },
+  {
+   "id": "qifa-zhou",
+   "name": "Qifa Zhou",
+   "shared_papers": 2,
+   "strength": 0.211,
+   "years": [
+    2025,
+    2025
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "jesse-yen",
+    "name": "Jesse Tong-Pin Yen"
+   },
+   {
+    "id": "qifa-zhou",
+    "name": "Qifa Zhou"
+   },
+   {
+    "id": "yaoheng-yang",
+    "name": "Yaoheng (Mack) Yang"
+   },
+   {
+    "id": "justin-haldar",
+    "name": "Justin Haldar"
+   },
+   {
+    "id": "cristina-zavaleta",
+    "name": "Cristina Zavaleta"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "jesse-yen",
+    "name": "Jesse Tong-Pin Yen"
+   },
+   {
+    "id": "yaoheng-yang",
+    "name": "Yaoheng (Mack) Yang"
+   },
+   {
+    "id": "fabien-pinaud",
+    "name": "Fabien Pinaud"
+   },
+   {
+    "id": "qifa-zhou",
+    "name": "Qifa Zhou"
+   },
+   {
+    "id": "justin-haldar",
+    "name": "Justin Haldar"
+   }
+  ]
+ }
+}

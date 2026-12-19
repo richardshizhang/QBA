@@ -1,0 +1,400 @@
+{
+ "id": "juan-lewinger",
+ "name": "Juan Pablo Lewinger",
+ "title": null,
+ "department": "Biostatistics and Health Data Science",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": null,
+ "profile": "https://keck.usc.edu/faculty-search/juan-pablo-lewinger/",
+ "photo": "https://researcherprofiles.org/profile/Modules/CustomViewPersonGeneralInfo/PhotoHandler.ashx?NodeID=191301&cachekey=000eb458-df2a-48c7-96fd-7822a2af556e",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/juan-lewinger.html",
+ "research": {
+  "areas": {
+   "all/field": "Genomics & statistical genetics",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Genetic Associations and Epidemiology",
+    "share": 0.337
+   },
+   {
+    "topic": "Statistical Methods and Inference",
+    "share": 0.082
+   },
+   {
+    "topic": "Ovarian cancer diagnosis and treatment",
+    "share": 0.049
+   },
+   {
+    "topic": "Statistical Methods in Epidemiology",
+    "share": 0.049
+   },
+   {
+    "topic": "Glaucoma and retinal disorders",
+    "share": 0.03
+   }
+  ],
+  "terms": [
+   "cancer",
+   "gene-environment",
+   "gene-environment interaction",
+   "risk",
+   "colorectal",
+   "regression",
+   "genome-wide",
+   "crc",
+   "gene environment",
+   "power",
+   "genetic",
+   "snps",
+   "two-step",
+   "meat",
+   "statistical power",
+   "mixtures",
+   "gwis",
+   "breast cancer",
+   "exposure",
+   "gxe"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.452,
+   "papers": 52,
+   "of_papers": 108,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Advancing Gene Environment interaction scans through Targeted Learning",
+    "year": 2026,
+    "venue": "AJE Advances Research in Epidemiology",
+    "url": "https://doi.org/10.1093/ajeadv/uuag014"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.139,
+   "papers": 11,
+   "of_papers": 108,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A Scalable Hierarchical Lasso for Gene–Environment Interactions",
+    "year": 2022,
+    "venue": "Journal of Computational and Graphical Statistics",
+    "url": "https://doi.org/10.1080/10618600.2022.2039161"
+   }
+  },
+  {
+   "method": "High-dimensional statistics",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.128,
+   "papers": 7,
+   "of_papers": 108,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Advancing Gene Environment interaction scans through Targeted Learning",
+    "year": 2026,
+    "venue": "AJE Advances Research in Epidemiology",
+    "url": "https://doi.org/10.1093/ajeadv/uuag014"
+   }
+  },
+  {
+   "method": "Software, databases and curation",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.084,
+   "papers": 4,
+   "of_papers": 108,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "fgwqsr: An R package for Frequentist Grouped Weighted Quantile Sum Regression",
+    "year": 2025,
+    "venue": "The Journal of Open Source Software",
+    "url": "https://doi.org/10.21105/joss.08692"
+   }
+  },
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.083,
+   "papers": 8,
+   "of_papers": 108,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "xrnet: Hierarchical Regularized Regression to Incorporate External Data",
+    "year": 2019,
+    "venue": "The Journal of Open Source Software",
+    "url": "https://doi.org/10.21105/joss.01761"
+   }
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.062,
+   "papers": 6,
+   "of_papers": 108,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Advancing Gene Environment interaction scans through Targeted Learning",
+    "year": 2026,
+    "venue": "AJE Advances Research in Epidemiology",
+    "url": "https://doi.org/10.1093/ajeadv/uuag014"
+   }
+  },
+  {
+   "method": "Bayesian modeling",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.052,
+   "papers": 4,
+   "of_papers": 108,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Frequentist Grouped Weighted Quantile Sum Regression for Correlated Chemical Mixtures",
+    "year": 2025,
+    "venue": "Statistics in Medicine",
+    "url": "https://doi.org/10.1002/sim.70078"
+   }
+  },
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.111,
+   "papers": 8,
+   "of_papers": 108,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Hierarchical Ridge Regression for Incorporating Prior Information in Genomic Studies",
+    "year": 2021,
+    "venue": "Journal of Data Science",
+    "url": "https://doi.org/10.6339/21-jds1030"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 108,
+  "h_index": 29,
+  "citations": 2574,
+  "first_paper_year": 2001,
+  "papers_per_year": {
+   "2017": 2,
+   "2018": 4,
+   "2019": 4,
+   "2020": 5,
+   "2021": 3,
+   "2022": 9,
+   "2023": 11,
+   "2024": 8,
+   "2025": 7,
+   "2026": 8
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Advancing Gene Environment interaction scans through Targeted Learning",
+   "year": 2026,
+   "venue": "AJE Advances Research in Epidemiology",
+   "url": "https://doi.org/10.1093/ajeadv/uuag014"
+  },
+  {
+   "title": "Frequentist Grouped Weighted Quantile Sum Regression for Correlated Chemical Mixtures",
+   "year": 2025,
+   "venue": "Statistics in Medicine",
+   "url": "https://doi.org/10.1002/sim.70078"
+  },
+  {
+   "title": "fgwqsr: An R package for Frequentist Grouped Weighted Quantile Sum Regression",
+   "year": 2025,
+   "venue": "The Journal of Open Source Software",
+   "url": "https://doi.org/10.21105/joss.08692"
+  },
+  {
+   "title": "P-Values for Two-Step Genome-Wide Gene–Environment Interaction Scans",
+   "year": 2023,
+   "venue": "medRxiv",
+   "url": "https://doi.org/10.1101/2023.06.27.23291946"
+  },
+  {
+   "title": "A Scalable Hierarchical Lasso for Gene–Environment Interactions",
+   "year": 2022,
+   "venue": "Journal of Computational and Graphical Statistics",
+   "url": "https://doi.org/10.1080/10618600.2022.2039161"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "william-gauderman",
+   "name": "William Gauderman",
+   "shared_papers": 27,
+   "strength": 5.849,
+   "years": [
+    2008,
+    2026
+   ]
+  },
+  {
+   "id": "eric-kawaguchi",
+   "name": "Eric Kawaguchi",
+   "shared_papers": 22,
+   "strength": 2.629,
+   "years": [
+    2021,
+    2026
+   ]
+  },
+  {
+   "id": "huaiyu-mi",
+   "name": "Huaiyu Mi",
+   "shared_papers": 6,
+   "strength": 0.696,
+   "years": [
+    2020,
+    2026
+   ]
+  },
+  {
+   "id": "kimberly-siegmund",
+   "name": "Kimberly Siegmund",
+   "shared_papers": 4,
+   "strength": 0.559,
+   "years": [
+    2013,
+    2026
+   ]
+  },
+  {
+   "id": "bodour-salhia",
+   "name": "Bodour Salhia",
+   "shared_papers": 6,
+   "strength": 0.516,
+   "years": [
+    2023,
+    2026
+   ]
+  },
+  {
+   "id": "sandrah-eckel",
+   "name": "Sandrah Proctor Eckel",
+   "shared_papers": 4,
+   "strength": 0.5,
+   "years": [
+    2022,
+    2026
+   ]
+  },
+  {
+   "id": "daniel-stram",
+   "name": "Daniel Oscar Stram",
+   "shared_papers": 2,
+   "strength": 0.3,
+   "years": [
+    2009,
+    2013
+   ]
+  },
+  {
+   "id": "lingyun-ji",
+   "name": "Lingyun Ji",
+   "shared_papers": 1,
+   "strength": 0.167,
+   "years": [
+    2019,
+    2019
+   ]
+  },
+  {
+   "id": "paul-thomas",
+   "name": "Paul Thomas",
+   "shared_papers": 1,
+   "strength": 0.167,
+   "years": [
+    2020,
+    2020
+   ]
+  },
+  {
+   "id": "chang-shu",
+   "name": "Chang (April) Shu",
+   "shared_papers": 1,
+   "strength": 0.071,
+   "years": [
+    2026,
+    2026
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "william-gauderman",
+    "name": "William Gauderman"
+   },
+   {
+    "id": "daniel-stram",
+    "name": "Daniel Oscar Stram"
+   },
+   {
+    "id": "chun-li",
+    "name": "Chun Li"
+   },
+   {
+    "id": "eric-kawaguchi",
+    "name": "Eric Kawaguchi"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "william-gauderman",
+    "name": "William Gauderman"
+   },
+   {
+    "id": "eric-kawaguchi",
+    "name": "Eric Kawaguchi"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "kimberly-siegmund",
+    "name": "Kimberly Siegmund"
+   },
+   {
+    "id": "daniel-stram",
+    "name": "Daniel Oscar Stram"
+   }
+  ]
+ }
+}

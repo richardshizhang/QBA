@@ -1,0 +1,229 @@
+{
+ "id": "alan-watts",
+ "name": "Alan Watts",
+ "title": "Professor of Neurobiology, Physiology and Biophysics",
+ "department": "Neurobiology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "watts@usc.edu",
+ "website": "http://www.usc.edu/programs/neuroscience/faculty/profile.php?fid=25",
+ "profile": "https://dornsife.usc.edu/profile/alan-watts/",
+ "photo": "https://dornsife.usc.edu/neurobiology/wp-content/uploads/sites/171/2023/01/Alan-Watts.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/alan-watts.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Neuroimaging analysis"
+  },
+  "topics": [
+   {
+    "topic": "Regulation of Appetite and Obesity",
+    "share": 0.489
+   },
+   {
+    "topic": "Neuropeptides and Animal Physiology",
+    "share": 0.069
+   },
+   {
+    "topic": "Stress Responses and Cortisol",
+    "share": 0.051
+   },
+   {
+    "topic": "Diabetes Management and Research",
+    "share": 0.05
+   },
+   {
+    "topic": "Pancreatic function and diabetes",
+    "share": 0.05
+   }
+  ],
+  "terms": [
+   "hypothalamus",
+   "paraventricular",
+   "neurons",
+   "paraventricular nucleus",
+   "anorexia",
+   "dehydration",
+   "vasopressin",
+   "hypothalamic",
+   "hypoglycemia",
+   "neuroendocrine",
+   "catecholaminergic",
+   "feeding",
+   "glucose",
+   "ingestive behavior",
+   "appetite regulation",
+   "crh",
+   "corticotropin-releasing",
+   "rats",
+   "intake",
+   "arcuate"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Deep learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.061,
+   "papers": 3,
+   "of_papers": 75,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "The physiological control of eating: signals, neurons, and networks",
+    "year": 2021,
+    "venue": "Physiological Reviews",
+    "url": "https://doi.org/10.1152/physrev.00028.2020"
+   }
+  },
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 75,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 75,
+  "h_index": 31,
+  "citations": 4118,
+  "first_paper_year": 1985,
+  "papers_per_year": {
+   "2017": 2,
+   "2018": 4,
+   "2019": 1,
+   "2020": 0,
+   "2021": 2,
+   "2022": 2,
+   "2023": 1,
+   "2024": 1,
+   "2025": 1,
+   "2026": 0
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Paraventricular nucleus–Medullary interactions: How they help enable endocrine responses to metabolic stress",
+   "year": 2022,
+   "venue": "Current Opinion in Endocrine and Metabolic Research",
+   "url": "https://doi.org/10.1016/j.coemr.2022.100401"
+  },
+  {
+   "title": "The physiological control of eating: signals, neurons, and networks",
+   "year": 2021,
+   "venue": "Physiological Reviews",
+   "url": "https://doi.org/10.1152/physrev.00028.2020"
+  },
+  {
+   "title": "The Medullary Targets of Neurally Conveyed Sensory Information from the Rat Hepatic Portal and Superior Mesenteric Veins",
+   "year": 2021,
+   "venue": "eNeuro",
+   "url": "https://doi.org/10.1523/eneuro.0419-20.2021"
+  },
+  {
+   "title": "Loss of dorsomedial hypothalamic GLP-1 signaling reduces BAT thermogenesis and increases adiposity",
+   "year": 2018,
+   "venue": "Molecular Metabolism",
+   "url": "https://doi.org/10.1016/j.molmet.2018.03.008"
+  },
+  {
+   "title": "Catecholaminergic projections into an interconnected forebrain network control the sensitivity of male rats to diet-induced obesity",
+   "year": 2018,
+   "venue": "American Journal of Physiology-Regulatory, Integrative and Comparative Physiology",
+   "url": "https://doi.org/10.1152/ajpregu.00423.2017"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "larry-swanson",
+   "name": "Larry Swanson",
+   "shared_papers": 7,
+   "strength": 4.0,
+   "years": [
+    1987,
+    2019
+   ]
+  },
+  {
+   "id": "joel-hahn",
+   "name": "Joel Hahn",
+   "shared_papers": 2,
+   "strength": 0.583,
+   "years": [
+    2006,
+    2019
+   ]
+  },
+  {
+   "id": "david-mckemy",
+   "name": "David McKemy",
+   "shared_papers": 1,
+   "strength": 0.2,
+   "years": [
+    2013,
+    2013
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "joel-hahn",
+    "name": "Joel Hahn"
+   },
+   {
+    "id": "larry-swanson",
+    "name": "Larry Swanson"
+   },
+   {
+    "id": "john-monterosso",
+    "name": "John Monterosso"
+   },
+   {
+    "id": "lauren-mcelvain",
+    "name": "Lauren McElvain"
+   },
+   {
+    "id": "jeffrey-moore",
+    "name": "Jeffrey Moore"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "larry-swanson",
+    "name": "Larry Swanson"
+   },
+   {
+    "id": "mary-immordino-yang",
+    "name": "Mary Helen Immordino-Yang"
+   },
+   {
+    "id": "anand-joshi",
+    "name": "Anand Joshi"
+   },
+   {
+    "id": "justin-haldar",
+    "name": "Justin Haldar"
+   },
+   {
+    "id": "andrei-irimia",
+    "name": "Andrei Irimia"
+   }
+  ]
+ }
+}

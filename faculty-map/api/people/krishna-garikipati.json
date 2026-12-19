@@ -1,0 +1,573 @@
+{
+ "id": "krishna-garikipati",
+ "name": "Krishna Garikipati",
+ "title": "Professor of Aerospace and Mechanical Engineering and Quantitative and Computational Biology",
+ "department": "Aerospace and Mechanical Engineering",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "garikipa@usc.edu",
+ "website": "https://sites.usc.edu/compphys/",
+ "profile": "https://viterbi.usc.edu/directory/faculty/Garikipati/Krishna",
+ "photo": "https://static.wixstatic.com/media/be55f0_f77c83d3368c490da242f722fd1af695~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_f77c83d3368c490da242f722fd1af695~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/krishna-garikipati.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Physical modeling & simulation",
+   "qcb/technique": "Physics-based modeling",
+   "all/field": "Physical modeling & simulation",
+   "all/technique": "Dynamical modeling & control"
+  },
+  "topics": [
+   {
+    "topic": "Model Reduction and Neural Networks",
+    "share": 0.179
+   },
+   {
+    "topic": "Machine Learning in Materials Science",
+    "share": 0.131
+   },
+   {
+    "topic": "Elasticity and Material Modeling",
+    "share": 0.087
+   },
+   {
+    "topic": "Cellular Mechanics and Interactions",
+    "share": 0.059
+   },
+   {
+    "topic": "Advanced Numerical Methods in Computational Mathematics",
+    "share": 0.055
+   }
+  ],
+  "terms": [
+   "continuum",
+   "equations",
+   "elasticity",
+   "partial differential",
+   "nonlinear elasticity",
+   "physics",
+   "free energy",
+   "materials",
+   "model",
+   "mechanics",
+   "fracture",
+   "microstructure",
+   "finite",
+   "finite element",
+   "numerical",
+   "learning",
+   "phase",
+   "diffusion",
+   "modeling",
+   "variational"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Dynamical systems and differential equations",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.261,
+   "papers": 43,
+   "of_papers": 194,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Inference of weak-form partial differential equations describing migration and proliferation mechanisms in wound healing experiments on cancer cells",
+    "year": 2025,
+    "venue": "PLoS Computational Biology",
+    "url": "https://doi.org/10.1371/journal.pcbi.1013607"
+   }
+  },
+  {
+   "method": "Physics-based simulation",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.242,
+   "papers": 52,
+   "of_papers": 194,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Physics- and data-driven Active Learning of neural network representations for free energy functions of materials from statistical mechanics",
+    "year": 2025,
+    "venue": "arXiv (Cornell University)",
+    "url": "https://doi.org/10.48550/arxiv.2503.07619"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.186,
+   "papers": 23,
+   "of_papers": 194,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Physics- and data-driven Active Learning of neural network representations for free energy functions of materials from statistical mechanics",
+    "year": 2025,
+    "venue": "arXiv (Cornell University)",
+    "url": "https://doi.org/10.48550/arxiv.2503.07619"
+   }
+  },
+  {
+   "method": "Deep learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.104,
+   "papers": 13,
+   "of_papers": 194,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "FP-IRL: Fokker–Planck inverse reinforcement learning — A physics-constrained approach to Markov decision processes",
+    "year": 2026,
+    "venue": "Computer Methods in Applied Mechanics and Engineering",
+    "url": "https://doi.org/10.1016/j.cma.2026.119010"
+   }
+  },
+  {
+   "method": "Control, optimization and system identification",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.085,
+   "papers": 11,
+   "of_papers": 194,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "FP-IRL: Fokker–Planck inverse reinforcement learning — A physics-constrained approach to Markov decision processes",
+    "year": 2026,
+    "venue": "Computer Methods in Applied Mechanics and Engineering",
+    "url": "https://doi.org/10.1016/j.cma.2026.119010"
+   }
+  },
+  {
+   "method": "Bayesian modeling",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.052,
+   "papers": 7,
+   "of_papers": 194,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "The inference of Fokker-Planck equations via transport maps",
+    "year": 2026,
+    "venue": "Computer Methods in Applied Mechanics and Engineering",
+    "url": "https://doi.org/10.1016/j.cma.2026.118760"
+   }
+  },
+  {
+   "method": "Molecular simulation",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.046,
+   "papers": 6,
+   "of_papers": 194,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "The inference of Fokker-Planck equations via transport maps",
+    "year": 2026,
+    "venue": "Computer Methods in Applied Mechanics and Engineering",
+    "url": "https://doi.org/10.1016/j.cma.2026.118760"
+   }
+  },
+  {
+   "method": "High-dimensional statistics",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.043,
+   "papers": 5,
+   "of_papers": 194,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Physics- and data-driven Active Learning of neural network representations for free energy functions of materials from statistical mechanics",
+    "year": 2025,
+    "venue": "arXiv (Cornell University)",
+    "url": "https://doi.org/10.48550/arxiv.2503.07619"
+   }
+  },
+  {
+   "method": "Stochastic and agent-based modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.023,
+   "papers": 2,
+   "of_papers": 194,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "The inference of Fokker-Planck equations via transport maps",
+    "year": 2026,
+    "venue": "Computer Methods in Applied Mechanics and Engineering",
+    "url": "https://doi.org/10.1016/j.cma.2026.118760"
+   }
+  },
+  {
+   "method": "Language models and text analysis",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.011,
+   "papers": 1,
+   "of_papers": 194,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "AI University: An LLM-Powered Learning Assistant for Engineering---A Finite Element Method Case Study",
+    "year": 2025,
+    "venue": "arXiv (Cornell University)",
+    "url": "https://doi.org/10.48550/arxiv.2504.08846"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.02,
+   "papers": 4,
+   "of_papers": 194,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Variational system identification of the partial differential equations governing microstructure evolution in materials: Inference over sparse and spatially unrelated data",
+    "year": 2021,
+    "venue": "Computer Methods in Applied Mechanics and Engineering",
+    "url": "https://doi.org/10.1016/j.cma.2021.113706"
+   }
+  },
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 194,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": 9,
+  "members_source": "website",
+  "members_page": "https://sites.usc.edu/compphys/staff/",
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 194,
+  "h_index": 36,
+  "citations": 6243,
+  "first_paper_year": 1996,
+  "papers_per_year": {
+   "2017": 4,
+   "2018": 5,
+   "2019": 9,
+   "2020": 12,
+   "2021": 11,
+   "2022": 11,
+   "2023": 7,
+   "2024": 20,
+   "2025": 9,
+   "2026": 9
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "FP-IRL: Fokker–Planck inverse reinforcement learning — A physics-constrained approach to Markov decision processes",
+   "year": 2026,
+   "venue": "Computer Methods in Applied Mechanics and Engineering",
+   "url": "https://doi.org/10.1016/j.cma.2026.119010"
+  },
+  {
+   "title": "The inference of Fokker-Planck equations via transport maps",
+   "year": 2026,
+   "venue": "Computer Methods in Applied Mechanics and Engineering",
+   "url": "https://doi.org/10.1016/j.cma.2026.118760"
+  },
+  {
+   "title": "Learning Population-Level Dynamics through a Latent Fokker--Planck Model and Discrepancy Transport Maps",
+   "year": 2026,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2607.21921"
+  },
+  {
+   "title": "Inference of weak-form partial differential equations describing migration and proliferation mechanisms in wound healing experiments on cancer cells",
+   "year": 2025,
+   "venue": "PLoS Computational Biology",
+   "url": "https://doi.org/10.1371/journal.pcbi.1013607"
+  },
+  {
+   "title": "Physics- and data-driven active learning of neural network representations for free energy density functions of materials from statistical mechanics",
+   "year": 2025,
+   "venue": "Computer Methods in Applied Mechanics and Engineering",
+   "url": "https://doi.org/10.1016/j.cma.2025.118434"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NSF",
+   "funder": "MMS",
+   "kind": null,
+   "title": "FDT-BioTech: Credible Foundations for Composable Immune System Digital Twins",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2026,
+   "end_date": "2029-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2625699",
+   "active": true
+  },
+  {
+   "source": "NSF",
+   "funder": "CMMI",
+   "kind": null,
+   "title": "EAGER: Generative AI for Learning Emergent Complexity in Mechanics-driven Coupled Physics Problems",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2024,
+   "end_date": "2027-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2427856",
+   "active": true
+  },
+  {
+   "source": "NSF",
+   "funder": "CMMI",
+   "kind": null,
+   "title": "Travel Support for 18th US National Congress on Computational Mechanics (USNCCM18); Chicago, Illinois; 20-24 July 2025",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2025,
+   "end_date": "2026-05-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2512845",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "CMMI",
+   "kind": null,
+   "title": "Model Development for Soft Tissue Biomechanics by Full-Field Characterization and Variational System Identification",
+   "role": "co-PI",
+   "institution": "University of Michigan",
+   "start_year": 2022,
+   "end_date": "2025-01-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2211346",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "TI",
+   "kind": null,
+   "title": "STTR Phase I: Feasibility Study of a Reduced Order Model for Calculating Fractional Flow Reserve (FFR) Using Angiographic Data",
+   "role": "co-PI",
+   "institution": "Angioinsight, Inc.",
+   "start_year": 2022,
+   "end_date": "2024-01-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2151555",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "CMMI",
+   "kind": null,
+   "title": "DMREF/GOALI: Integrated Framework for Design of Alloy-Oxide Structures",
+   "role": "co-PI",
+   "institution": "UC Santa Barbara",
+   "start_year": 2018,
+   "end_date": "2022-03-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1729166",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "CMMI",
+   "kind": null,
+   "title": "Workshop/Collaborative Research: Computational Mechanics Vision and Future Challenges; Ann Arbor, Michigan; October 31 to November 1, 2019",
+   "role": "PI",
+   "institution": "University of Michigan",
+   "start_year": 2019,
+   "end_date": "2020-05-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1931806",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "OAC",
+   "kind": null,
+   "title": "MRI: Acquisition of Conflux, A Novel Platform for Data-Driven Computational Physics",
+   "role": "co-PI",
+   "institution": "University of Michigan",
+   "start_year": 2015,
+   "end_date": "2019-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1531752",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMR",
+   "kind": null,
+   "title": "DMREF: Integrated Computational Framework for Designing Dynamically Controlled Alloy-Oxide Heterostructures",
+   "role": "co-PI",
+   "institution": "UC Santa Barbara",
+   "start_year": 2014,
+   "end_date": "2018-09-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1436154",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "CHE",
+   "kind": null,
+   "title": "CDI-Type I: Meta-Codes for Computational Kinetics",
+   "role": "PI",
+   "institution": "University of Michigan",
+   "start_year": 2010,
+   "end_date": "2014-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1027729",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "CMMI",
+   "kind": null,
+   "title": "IUTAM Symposium on Cellular, Molecular and Tissue Mechanics; held Woods Hole, MA, June 18 & 21, 2008",
+   "role": "PI",
+   "institution": "University of Michigan",
+   "start_year": 2008,
+   "end_date": "2009-12-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0738977",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "CMMI",
+   "kind": null,
+   "title": "Integrated Atomistic and Continuum Simulation Studies of Stress-Defect Interactions in Semiconductors",
+   "role": "co-PI",
+   "institution": "University of Michigan",
+   "start_year": 2003,
+   "end_date": "2008-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0331016",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "CMMI",
+   "kind": null,
+   "title": "LCE: Variational Multiscale Methods to Embed Macromechanical Formulations with Fine Scale Physics",
+   "role": "PI",
+   "institution": "University of Michigan",
+   "start_year": 2001,
+   "end_date": "2005-10-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0087019",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "CMMI",
+   "kind": null,
+   "title": "A Coupled Lattice-based Continuum Formulation for Stress and Electromigration-mediated Diffusion in Polycrystalline Solids",
+   "role": "PI",
+   "institution": "University of Michigan",
+   "start_year": 2000,
+   "end_date": "2004-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0075989",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "aiichiro-nakano",
+    "name": "Aiichiro Nakano"
+   },
+   {
+    "id": "paul-newton",
+    "name": "Paul Newton"
+   },
+   {
+    "id": "eva-kanso",
+    "name": "Eva Kanso"
+   },
+   {
+    "id": "peter-foster",
+    "name": "Peter Foster"
+   },
+   {
+    "id": "christoph-haselwandter",
+    "name": "Christoph Haselwandter"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "paul-newton",
+    "name": "Paul Newton"
+   },
+   {
+    "id": "eva-kanso",
+    "name": "Eva Kanso"
+   },
+   {
+    "id": "yan-liu",
+    "name": "Yan Liu"
+   },
+   {
+    "id": "christoph-haselwandter",
+    "name": "Christoph Haselwandter"
+   },
+   {
+    "id": "meisam-razaviyayn",
+    "name": "Meisam Razaviyayn"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "aiichiro-nakano",
+    "name": "Aiichiro Nakano"
+   },
+   {
+    "id": "paul-newton",
+    "name": "Paul Newton"
+   },
+   {
+    "id": "eva-kanso",
+    "name": "Eva Kanso"
+   },
+   {
+    "id": "peter-foster",
+    "name": "Peter Foster"
+   },
+   {
+    "id": "christoph-haselwandter",
+    "name": "Christoph Haselwandter"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "paul-newton",
+    "name": "Paul Newton"
+   },
+   {
+    "id": "eva-kanso",
+    "name": "Eva Kanso"
+   },
+   {
+    "id": "francisco-valero-cuevas",
+    "name": "Francisco Valero-Cuevas"
+   },
+   {
+    "id": "yan-liu",
+    "name": "Yan Liu"
+   },
+   {
+    "id": "christoph-haselwandter",
+    "name": "Christoph Haselwandter"
+   }
+  ]
+ }
+}

@@ -1,0 +1,294 @@
+{
+ "id": "jonathan-buckley",
+ "name": "Jonathan David Buckley",
+ "title": null,
+ "department": "Biostatistics and Health Data Science",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": null,
+ "profile": "https://keck.usc.edu/faculty-search/jonathan-david-buckley/",
+ "photo": "https://researcherprofiles.org/profile/Modules/CustomViewPersonGeneralInfo/PhotoHandler.ashx?NodeID=176808",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/jonathan-buckley.html",
+ "research": {
+  "areas": {
+   "all/field": "Cancer & clinical research",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Sarcoma Diagnosis and Treatment",
+    "share": 0.186
+   },
+   {
+    "topic": "Acute Myeloid Leukemia Research",
+    "share": 0.12
+   },
+   {
+    "topic": "Cancer Genomics and Diagnostics",
+    "share": 0.11
+   },
+   {
+    "topic": "Cancer-related molecular mechanisms research",
+    "share": 0.057
+   },
+   {
+    "topic": "Acute Lymphoblastic Leukemia research",
+    "share": 0.053
+   }
+  ],
+  "terms": [
+   "cancer",
+   "biotechnology",
+   "pediatric",
+   "industry",
+   "leukemia",
+   "tumors",
+   "children",
+   "childhood",
+   "sarcoma",
+   "cancer group",
+   "ewing",
+   "gene",
+   "exercise",
+   "fusion",
+   "acute myeloid",
+   "prescription",
+   "patients",
+   "training",
+   "path",
+   "weight loss"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.167,
+   "papers": 28,
+   "of_papers": 162,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract 5170: Coding and non-coding gene meta-features predict outcome in pediatric rhabdomyosarcomas",
+    "year": 2022,
+    "venue": "Cancer Research",
+    "url": "https://doi.org/10.1158/1538-7445.am2022-5170"
+   }
+  },
+  {
+   "method": "Metagenomics and microbiome analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.057,
+   "papers": 3,
+   "of_papers": 162,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Combined genomic profiling of cell-free DNA (cfDNA) and circulating tumor cell DNA (ctcDNA) in S1802, a prospective phase 3 trial for metastatic prostate cancer (mHSPC).",
+    "year": 2025,
+    "venue": "Journal of Clinical Oncology",
+    "url": "https://doi.org/10.1200/jco.2025.43.16_suppl.e17111"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.268,
+   "papers": 26,
+   "of_papers": 162,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "An Exome Capture-Based RNA-Sequencing Assay for Genome-Wide Identification and Prioritization of Clinically Important Fusions in Pediatric Tumors",
+    "year": 2023,
+    "venue": "Journal of Molecular Diagnostics",
+    "url": "https://doi.org/10.1016/j.jmoldx.2023.11.003"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.1,
+   "papers": 14,
+   "of_papers": 162,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract 5170: Coding and non-coding gene meta-features predict outcome in pediatric rhabdomyosarcomas",
+    "year": 2022,
+    "venue": "Cancer Research",
+    "url": "https://doi.org/10.1158/1538-7445.am2022-5170"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.068,
+   "papers": 3,
+   "of_papers": 162,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "An Exome Capture-Based RNA-Sequencing Assay for Genome-Wide Identification and Prioritization of Clinically Important Fusions in Pediatric Tumors",
+    "year": 2023,
+    "venue": "Journal of Molecular Diagnostics",
+    "url": "https://doi.org/10.1016/j.jmoldx.2023.11.003"
+   }
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "potential",
+   "share_of_papers": 0.068,
+   "papers": 20,
+   "of_papers": 162,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Pesticide exposures in children with non-Hodgkin lymphoma",
+    "year": 2000,
+    "venue": "Cancer",
+    "url": "https://doi.org/10.1002/1097-0142(20001201)89:11<2315::aid-cncr21>3.0.co;2-g"
+   }
+  },
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.062,
+   "papers": 7,
+   "of_papers": 162,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Potential methylation-regulated genes and pathways in hepatocellular neoplasm, not otherwise specified",
+    "year": 2022,
+    "venue": "Frontiers in Oncology",
+    "url": "https://doi.org/10.3389/fonc.2022.952325"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 162,
+  "h_index": 62,
+  "citations": 13663,
+  "first_paper_year": 1979,
+  "papers_per_year": {
+   "2017": 2,
+   "2018": 3,
+   "2019": 1,
+   "2020": 0,
+   "2021": 0,
+   "2022": 5,
+   "2023": 3,
+   "2024": 1,
+   "2025": 1,
+   "2026": 0
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "An Exome Capture-Based RNA-Sequencing Assay for Genome-Wide Identification and Prioritization of Clinically Important Fusions in Pediatric Tumors",
+   "year": 2023,
+   "venue": "Journal of Molecular Diagnostics",
+   "url": "https://doi.org/10.1016/j.jmoldx.2023.11.003"
+  },
+  {
+   "title": "Low-carbohydrate diets, weight loss and cardiovascular disease",
+   "year": 2013,
+   "venue": "Journal of Diabetes & Metabolism",
+   "url": "https://openalex.org/W2603749725"
+  },
+  {
+   "title": "John’s cheese sandwich : taking on PPI, with relish.",
+   "year": 2011,
+   "venue": "Durham Research Online (Durham University)",
+   "url": "https://openalex.org/W2270557318"
+  },
+  {
+   "title": "The Physiotherapist's Pocket Guide to Exercise: Assessment, Prescription and Training",
+   "year": 2010,
+   "venue": "Dialnet (Universidad de la Rioja)",
+   "url": "https://openalex.org/W2588879902"
+  },
+  {
+   "title": "Off the beaten path",
+   "year": 2006,
+   "venue": "Nature Biotechnology",
+   "url": "https://doi.org/10.1038/nbt0306-309"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "todd-alonzo",
+   "name": "Todd A. Alonzo",
+   "shared_papers": 5,
+   "strength": 0.496,
+   "years": [
+    2002,
+    2007
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "donald-barkauskas",
+    "name": "Donald A. Barkauskas"
+   },
+   {
+    "id": "todd-alonzo",
+    "name": "Todd A. Alonzo"
+   },
+   {
+    "id": "jin-piao",
+    "name": "Jin Piao"
+   },
+   {
+    "id": "lingyun-ji",
+    "name": "Lingyun Ji"
+   },
+   {
+    "id": "natalie-delrocco",
+    "name": "Natalie Delrocco"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "todd-alonzo",
+    "name": "Todd A. Alonzo"
+   },
+   {
+    "id": "donald-barkauskas",
+    "name": "Donald A. Barkauskas"
+   },
+   {
+    "id": "berenice-benayoun",
+    "name": "Berenice Benayoun"
+   },
+   {
+    "id": "james-hicks",
+    "name": "James Hicks"
+   }
+  ]
+ }
+}

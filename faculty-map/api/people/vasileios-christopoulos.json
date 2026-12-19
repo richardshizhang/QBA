@@ -1,0 +1,273 @@
+{
+ "id": "vasileios-christopoulos",
+ "name": "Vasileios N. Christopoulos",
+ "title": "Assistant Professor of Biomedical Engineering",
+ "department": "Biomedical Engineering",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "vchristo@usc.edu",
+ "website": "http://www.christopouloslab.com",
+ "profile": "https://bme.usc.edu/directory/faculty/profile/?lname=Christopoulos&fname=Vasileios",
+ "photo": "https://viterbi.usc.edu/directory/images/4c253b4c05b6578a5bda28d0738a142b.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/vasileios-christopoulos.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Dynamical modeling & control"
+  },
+  "topics": [
+   {
+    "topic": "Motor Control and Adaptation",
+    "share": 0.226
+   },
+   {
+    "topic": "Neuroscience and Neural Engineering",
+    "share": 0.187
+   },
+   {
+    "topic": "Functional Brain Connectivity Studies",
+    "share": 0.11
+   },
+   {
+    "topic": "Neurological disorders and treatments",
+    "share": 0.091
+   },
+   {
+    "topic": "Medical Image Segmentation Techniques",
+    "share": 0.091
+   }
+  ],
+  "terms": [
+   "fusi",
+   "functional ultrasound",
+   "brain",
+   "ultrasound imaging",
+   "motor",
+   "motor planning",
+   "grasping",
+   "blood volume",
+   "action selection",
+   "cerebral blood",
+   "animal models",
+   "interface",
+   "brain-computer interface",
+   "dbs",
+   "neuroimaging",
+   "cbv",
+   "visuomotor",
+   "preclinical testing",
+   "movements",
+   "neuroanatomy brain"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.332,
+   "papers": 6,
+   "of_papers": 19,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Comparative evaluation of image registration techniques in functional ultrasound imaging",
+    "year": 2025,
+    "venue": "Imaging Neuroscience",
+    "url": "https://doi.org/10.1162/imag.a.47"
+   }
+  },
+  {
+   "method": "Neural data analysis",
+   "family": "Neural data",
+   "level": "demonstrated",
+   "share_of_papers": 0.248,
+   "papers": 5,
+   "of_papers": 19,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Exploring the Feasibility of Bidirectional Spinal Cord Machine Interface Through Sensing and Stimulation of Axonal Bundles",
+    "year": 2025,
+    "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "url": "https://doi.org/10.1109/tnsre.2025.3570324"
+   }
+  },
+  {
+   "method": "Robotics and motion analysis",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.195,
+   "papers": 5,
+   "of_papers": 19,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "1009 In-House Microelectrode Arrays Detect Urodynamic Changes in Spinal Cord Compound Action Potentials",
+    "year": 2025,
+    "venue": "Neurosurgery",
+    "url": "https://doi.org/10.1227/neu.0000000000003360_1009"
+   }
+  },
+  {
+   "method": "Control, optimization and system identification",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.169,
+   "papers": 3,
+   "of_papers": 19,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "An integrative computational approach for obstacle avoidance during action selection",
+    "year": 2026,
+    "venue": "PLoS Computational Biology",
+    "url": "https://doi.org/10.1371/journal.pcbi.1013756"
+   }
+  },
+  {
+   "method": "Imaging physics and reconstruction",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.464,
+   "papers": 9,
+   "of_papers": 19,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Comparative evaluation of image registration techniques in functional ultrasound imaging",
+    "year": 2025,
+    "venue": "Imaging Neuroscience",
+    "url": "https://doi.org/10.1162/imag.a.47"
+   }
+  },
+  {
+   "method": "Deep learning",
+   "family": "Machine learning",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 19,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  },
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 19,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": 6,
+  "members_source": "website",
+  "members_page": "https://www.christopouloslab.com/people",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 19,
+  "h_index": 5,
+  "citations": 194,
+  "first_paper_year": 2010,
+  "papers_per_year": {
+   "2017": 0,
+   "2018": 0,
+   "2019": 0,
+   "2020": 1,
+   "2021": 0,
+   "2022": 0,
+   "2023": 3,
+   "2024": 4,
+   "2025": 7,
+   "2026": 1
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "An integrative computational approach for obstacle avoidance during action selection",
+   "year": 2026,
+   "venue": "PLoS Computational Biology",
+   "url": "https://doi.org/10.1371/journal.pcbi.1013756"
+  },
+  {
+   "title": "Comparative evaluation of image registration techniques in functional ultrasound imaging",
+   "year": 2025,
+   "venue": "Imaging Neuroscience",
+   "url": "https://doi.org/10.1162/imag.a.47"
+  },
+  {
+   "title": "Exploring the Feasibility of Bidirectional Spinal Cord Machine Interface Through Sensing and Stimulation of Axonal Bundles",
+   "year": 2025,
+   "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+   "url": "https://doi.org/10.1109/tnsre.2025.3570324"
+  },
+  {
+   "title": "Functional ultrasound imaging and prewhitening analysis reveal MK-801-induced disruption of brain network connectivity",
+   "year": 2025,
+   "venue": "Frontiers in Pharmacology",
+   "url": "https://doi.org/10.3389/fphar.2025.1562102"
+  },
+  {
+   "title": "Computational mechanism underlying switching of motor actions",
+   "year": 2025,
+   "venue": "PLoS Computational Biology",
+   "url": "https://doi.org/10.1371/journal.pcbi.1012811"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "gerald-loeb",
+    "name": "Gerald E. Loeb"
+   },
+   {
+    "id": "francisco-valero-cuevas",
+    "name": "Francisco Valero-Cuevas"
+   },
+   {
+    "id": "vasilis-marmarelis",
+    "name": "Vasilis Marmarelis"
+   },
+   {
+    "id": "anand-joshi",
+    "name": "Anand Joshi"
+   },
+   {
+    "id": "s-hires",
+    "name": "S. Andrew Hires"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "vasilis-marmarelis",
+    "name": "Vasilis Marmarelis"
+   },
+   {
+    "id": "justin-haldar",
+    "name": "Justin Haldar"
+   },
+   {
+    "id": "jean-bouteiller",
+    "name": "Jean Marie Charles Bouteiller"
+   },
+   {
+    "id": "jonas-kaplan",
+    "name": "Jonas Kaplan"
+   },
+   {
+    "id": "hossein-jadvar",
+    "name": "Hossein Jadvar"
+   }
+  ]
+ }
+}

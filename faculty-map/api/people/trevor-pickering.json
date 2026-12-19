@@ -1,0 +1,286 @@
+{
+ "id": "trevor-pickering",
+ "name": "Trevor Pickering",
+ "title": null,
+ "department": "Biostatistics and Health Data Science",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": null,
+ "profile": "https://keck.usc.edu/faculty-search/trevor-pickering/",
+ "photo": "https://researcherprofiles.org/profile/Modules/CustomViewPersonGeneralInfo/PhotoHandler.ashx?NodeID=50528868&cachekey=0920058c-4850-4737-8fcc-cf7a15eeeb8b",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/trevor-pickering.html",
+ "research": {
+  "areas": {
+   "all/field": "Cancer & clinical research",
+   "all/technique": "Clinical trials & biostatistics"
+  },
+  "topics": [
+   {
+    "topic": "Burn Injury Management and Outcomes",
+    "share": 0.145
+   },
+   {
+    "topic": "Suicide and Self-Harm Studies",
+    "share": 0.064
+   },
+   {
+    "topic": "Sexual Differentiation and Disorders",
+    "share": 0.056
+   },
+   {
+    "topic": "Pregnancy and preeclampsia studies",
+    "share": 0.048
+   },
+   {
+    "topic": "Ethics in Clinical Research",
+    "share": 0.037
+   }
+  ],
+  "terms": [
+   "care",
+   "burn",
+   "patients",
+   "response",
+   "disparities",
+   "health",
+   "satisfaction",
+   "racial ethnic",
+   "students",
+   "social",
+   "cancer",
+   "race ethnicity",
+   "outcomes",
+   "retrospective",
+   "patient",
+   "ethnicity sex",
+   "burns",
+   "mental",
+   "covid-19",
+   "risk"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.155,
+   "papers": 17,
+   "of_papers": 117,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "907. Resilience Amidst Disparity: Family Income and Recovery Outcomes in Pediatric Burn Survivors",
+    "year": 2026,
+    "venue": "Journal of Burn Care & Research",
+    "url": "https://doi.org/10.1093/jbcr/irag033.411"
+   }
+  },
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "potential",
+   "share_of_papers": 0.106,
+   "papers": 12,
+   "of_papers": 117,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "387P Clinical trial enrollment is associated with longer survival time among metastatic lung cancer patients: A population-based California cohort",
+    "year": 2026,
+    "venue": "ESMO Open",
+    "url": "https://doi.org/10.1016/j.esmoop.2026.106700"
+   }
+  },
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.049,
+   "papers": 6,
+   "of_papers": 117,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Bone Health in Youth with Congenital Adrenal Hyperplasia: Abdominal and Total Adiposity Is Associated with Bone Mineral Density",
+    "year": 2025,
+    "venue": "Hormone Research in Paediatrics",
+    "url": "https://doi.org/10.1159/000548651"
+   }
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.045,
+   "papers": 5,
+   "of_papers": 117,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Soluble Fms-like tyrosine kinase-1 polymorphisms associated with severe-spectrum hypertensive disorders of pregnancy",
+    "year": 2025,
+    "venue": "Archives of Gynecology and Obstetrics",
+    "url": "https://doi.org/10.1007/s00404-024-07917-0"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 117,
+  "h_index": 19,
+  "citations": 1087,
+  "first_paper_year": 2008,
+  "papers_per_year": {
+   "2017": 0,
+   "2018": 2,
+   "2019": 1,
+   "2020": 7,
+   "2021": 7,
+   "2022": 10,
+   "2023": 13,
+   "2024": 20,
+   "2025": 26,
+   "2026": 20
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "The synergy of depression and flourishing/languishing on suicidal thoughts and behaviors: Findings from a national sample of emerging adult students in higher education in the United States",
+   "year": 2024,
+   "venue": "PLoS ONE",
+   "url": "https://doi.org/10.1371/journal.pone.0309020"
+  },
+  {
+   "title": "A comparison of peer change agent selection methods: Evidence from a high-school based suicide preventive intervention",
+   "year": 2022,
+   "venue": "BMC Public Health",
+   "url": "https://doi.org/10.1186/s12889-022-13372-w"
+  },
+  {
+   "title": "Evaluating current chest imaging practices of pediatric patients with COVID-19: A retrospective analysis",
+   "year": 2021,
+   "venue": "Clinical Imaging",
+   "url": "https://doi.org/10.1016/j.clinimag.2021.08.019"
+  },
+  {
+   "title": "Diffusion of a Peer-Led Suicide Preventive Intervention Through School-Based Student Peer and Adult Networks",
+   "year": 2018,
+   "venue": "Frontiers in Psychiatry",
+   "url": "https://doi.org/10.3389/fpsyt.2018.00598"
+  },
+  {
+   "title": "STEM conversations in social media: Implications on STEM education",
+   "year": 2016,
+   "venue": "IEEE International Conference on Teaching, Assessment, and Learning for Engineering",
+   "url": "https://doi.org/10.1109/tale.2016.7851810"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "wendy-mack",
+   "name": "Wendy Jean Mack",
+   "shared_papers": 4,
+   "strength": 0.553,
+   "years": [
+    2022,
+    2026
+   ]
+  },
+  {
+   "id": "john-monterosso",
+   "name": "John Monterosso",
+   "shared_papers": 4,
+   "strength": 0.49,
+   "years": [
+    2020,
+    2022
+   ]
+  },
+  {
+   "id": "lindsay-renfro",
+   "name": "Lindsay Anne Renfro",
+   "shared_papers": 2,
+   "strength": 0.4,
+   "years": [
+    2024,
+    2026
+   ]
+  },
+  {
+   "id": "michelle-nuno",
+   "name": "Michelle Nuno",
+   "shared_papers": 2,
+   "strength": 0.4,
+   "years": [
+    2024,
+    2026
+   ]
+  },
+  {
+   "id": "paul-thompson",
+   "name": "Paul Thompson",
+   "shared_papers": 1,
+   "strength": 0.125,
+   "years": [
+    2023,
+    2023
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "eric-kawaguchi",
+    "name": "Eric Kawaguchi"
+   },
+   {
+    "id": "sandrah-eckel",
+    "name": "Sandrah Proctor Eckel"
+   },
+   {
+    "id": "michelle-nuno",
+    "name": "Michelle Nuno"
+   },
+   {
+    "id": "wendy-mack",
+    "name": "Wendy Jean Mack"
+   },
+   {
+    "id": "john-monterosso",
+    "name": "John Monterosso"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "wendy-mack",
+    "name": "Wendy Jean Mack"
+   },
+   {
+    "id": "sandrah-eckel",
+    "name": "Sandrah Proctor Eckel"
+   },
+   {
+    "id": "michelle-nuno",
+    "name": "Michelle Nuno"
+   },
+   {
+    "id": "john-monterosso",
+    "name": "John Monterosso"
+   },
+   {
+    "id": "eric-kawaguchi",
+    "name": "Eric Kawaguchi"
+   }
+  ]
+ }
+}

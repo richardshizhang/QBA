@@ -1,0 +1,330 @@
+{
+ "id": "vasilis-marmarelis",
+ "name": "Vasilis Marmarelis",
+ "title": "David Packard Chair in Engineering and Professor of Biomedical Engineering",
+ "department": "Biomedical Engineering",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "vzm@bmsr.usc.edu",
+ "website": "http://bmsr.usc.edu/",
+ "profile": "https://bme.usc.edu/directory/faculty/profile/?lname=Marmarelis&fname=Vasilis",
+ "photo": "https://viterbi.usc.edu/directory/images/d1165d52d6143056378f1340048f21d0.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/vasilis-marmarelis.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Dynamical modeling & control"
+  },
+  "topics": [
+   {
+    "topic": "Neural dynamics and brain function",
+    "share": 0.148
+   },
+   {
+    "topic": "Control Systems and Identification",
+    "share": 0.126
+   },
+   {
+    "topic": "Dementia and Cognitive Impairment Research",
+    "share": 0.112
+   },
+   {
+    "topic": "Heart Rate Variability and Autonomic Control",
+    "share": 0.106
+   },
+   {
+    "topic": "Memory and Neural Mechanisms",
+    "share": 0.081
+   }
+  ],
+  "terms": [
+   "nonlinear",
+   "volterra",
+   "cerebral",
+   "modeling",
+   "autoregulation",
+   "input-output",
+   "kernels",
+   "blood",
+   "physiological systems",
+   "neural",
+   "hippocampal",
+   "dynamic",
+   "model",
+   "nonlinear identification",
+   "ca1",
+   "mci",
+   "laguerre",
+   "end-tidal",
+   "mci patients",
+   "blood flow"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Control, optimization and system identification",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.339,
+   "papers": 114,
+   "of_papers": 288,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Identification of Nonlinear Systems through Quasi-White Test Signals",
+    "year": 2026,
+    "venue": "Caltech Library",
+    "url": "https://doi.org/10.7907/tqrq-3b96"
+   }
+  },
+  {
+   "method": "Dynamical systems and differential equations",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.193,
+   "papers": 69,
+   "of_papers": 288,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Predictive Modeling of Covid-19 Data in the US: Adaptive Phase-Space Approach",
+    "year": 2020,
+    "venue": "IEEE Open Journal of Engineering in Medicine and Biology",
+    "url": "https://doi.org/10.1109/ojemb.2020.3008313"
+   }
+  },
+  {
+   "method": "Robotics and motion analysis",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.107,
+   "papers": 36,
+   "of_papers": 288,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "System identification of point-process neural systems using Probability Based Volterra kernels",
+    "year": 2014,
+    "venue": "Journal of Neuroscience Methods",
+    "url": "https://doi.org/10.1016/j.jneumeth.2014.11.013"
+   }
+  },
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.075,
+   "papers": 15,
+   "of_papers": 288,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Novel 3D imaging technology, as adjunct to mammography, improves Specificity markedly without reducing Sensitivity in BIRADS-4 patients",
+    "year": 2025,
+    "venue": "medRxiv",
+    "url": "https://doi.org/10.1101/2025.11.27.25341183"
+   }
+  },
+  {
+   "method": "Neural data analysis",
+   "family": "Neural data",
+   "level": "demonstrated",
+   "share_of_papers": 0.045,
+   "papers": 14,
+   "of_papers": 288,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Principal Dynamic Mode Analysis of EEG Data for Assisting the Diagnosis of Alzheimer’s Disease",
+    "year": 2015,
+    "venue": "IEEE Journal of Translational Engineering in Health and Medicine",
+    "url": "https://doi.org/10.1109/jtehm.2015.2401005"
+   }
+  },
+  {
+   "method": "Pharmacokinetic modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 288,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  },
+  {
+   "method": "Imaging physics and reconstruction",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.08,
+   "papers": 17,
+   "of_papers": 288,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Novel 3D imaging technology, as adjunct to mammography, improves Specificity markedly without reducing Sensitivity in BIRADS-4 patients",
+    "year": 2025,
+    "venue": "medRxiv",
+    "url": "https://doi.org/10.1101/2025.11.27.25341183"
+   }
+  },
+  {
+   "method": "Software, databases and curation",
+   "family": "Engineering",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 288,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 288,
+  "h_index": 41,
+  "citations": 8218,
+  "first_paper_year": 1977,
+  "papers_per_year": {
+   "2017": 3,
+   "2018": 4,
+   "2019": 6,
+   "2020": 5,
+   "2021": 3,
+   "2022": 5,
+   "2023": 3,
+   "2024": 7,
+   "2025": 5,
+   "2026": 3
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "PRBS Gas Challenges Reveal Impaired Chemoreflex and Cholinergic Dynamics in MCI",
+   "year": 2026,
+   "venue": "Annals of Biomedical Engineering",
+   "url": "https://doi.org/10.1007/s10439-026-04213-7"
+  },
+  {
+   "title": "Quantifying ventilatory control with 3% CO2 inhalation during exercise",
+   "year": 2025,
+   "venue": "Frontiers in Physiology",
+   "url": "https://doi.org/10.3389/fphys.2025.1528519"
+  },
+  {
+   "title": "Dysregulation of cerebral perfusion dynamics is associated with Alzheimer's disease",
+   "year": 2025,
+   "venue": "Alzheimer s & Dementia Diagnosis Assessment & Disease Monitoring",
+   "url": "https://doi.org/10.1002/dad2.70134"
+  },
+  {
+   "title": "Novel 3D imaging technology, as adjunct to mammography, improves Specificity markedly without reducing Sensitivity in BIRADS-4 patients",
+   "year": 2025,
+   "venue": "medRxiv",
+   "url": "https://doi.org/10.1101/2025.11.27.25341183"
+  },
+  {
+   "title": "Data-based modeling of cerebral hemodynamics quantifies impairment of cerebral blood flow regulation in type-2 diabetes",
+   "year": 2024,
+   "venue": "Journal of Cerebral Blood Flow & Metabolism",
+   "url": "https://doi.org/10.1177/0271678x241254716"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "michael-khoo",
+   "name": "Michael C.K. Khoo",
+   "shared_papers": 1,
+   "strength": 1.0,
+   "years": [
+    1989,
+    1989
+   ]
+  },
+  {
+   "id": "qifa-zhou",
+   "name": "Qifa Zhou",
+   "shared_papers": 3,
+   "strength": 0.733,
+   "years": [
+    2004,
+    2005
+   ]
+  },
+  {
+   "id": "david-d-argenio",
+   "name": "David Z D'Argenio",
+   "shared_papers": 2,
+   "strength": 0.533,
+   "years": [
+    1994,
+    2013
+   ]
+  },
+  {
+   "id": "gerald-loeb",
+   "name": "Gerald E. Loeb",
+   "shared_papers": 1,
+   "strength": 0.167,
+   "years": [
+    2008,
+    2008
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "jean-bouteiller",
+    "name": "Jean Marie Charles Bouteiller"
+   },
+   {
+    "id": "vasileios-christopoulos",
+    "name": "Vasileios N. Christopoulos"
+   },
+   {
+    "id": "michael-khoo",
+    "name": "Michael C.K. Khoo"
+   },
+   {
+    "id": "anand-joshi",
+    "name": "Anand Joshi"
+   },
+   {
+    "id": "gerald-loeb",
+    "name": "Gerald E. Loeb"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "david-d-argenio",
+    "name": "David Z D'Argenio"
+   },
+   {
+    "id": "gerald-loeb",
+    "name": "Gerald E. Loeb"
+   },
+   {
+    "id": "vasileios-christopoulos",
+    "name": "Vasileios N. Christopoulos"
+   },
+   {
+    "id": "michael-khoo",
+    "name": "Michael C.K. Khoo"
+   },
+   {
+    "id": "jean-bouteiller",
+    "name": "Jean Marie Charles Bouteiller"
+   }
+  ]
+ }
+}

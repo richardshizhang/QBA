@@ -1,0 +1,262 @@
+{
+ "id": "carly-kenkel",
+ "name": "Carly Kenkel",
+ "title": "Wilford and Daris Zinsmeyer Early Career Chair in Marine Studies and Associate Professor of Marine and Environmental Biology",
+ "department": "Marine and Environmental Biology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "ckenkel@usc.edu",
+ "website": "https://dornsife.usc.edu/carlslab/",
+ "profile": "https://dornsife.usc.edu/profile/carly-kenkel/",
+ "photo": "https://dornsife.usc.edu/meb/wp-content/uploads/sites/117/2023/03/Kenkel-768x432.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/carly-kenkel.html",
+ "research": {
+  "areas": {
+   "all/field": "Ocean & microbial ecology",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Coral and Marine Ecosystems Studies",
+    "share": 0.853
+   },
+   {
+    "topic": "3D Surveying and Cultural Heritage",
+    "share": 0.034
+   },
+   {
+    "topic": "Single-cell and spatial transcriptomics",
+    "share": 0.018
+   },
+   {
+    "topic": "Marine Toxins and Detection Methods",
+    "share": 0.015
+   },
+   {
+    "topic": "Genomics and Phylogenetic Studies",
+    "share": 0.012
+   }
+  ],
+  "terms": [
+   "coral",
+   "corals",
+   "reef",
+   "acropora",
+   "symbiont",
+   "bleaching",
+   "thermal stress",
+   "restoration",
+   "reefs",
+   "symbionts",
+   "climate change",
+   "symbiosis",
+   "symbiodinium",
+   "keys",
+   "caribbean",
+   "florida",
+   "holobiont",
+   "tolerance",
+   "algal",
+   "heat tolerance"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Metagenomics and microbiome analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.136,
+   "papers": 10,
+   "of_papers": 89,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Immune gene expression as a biomarker for predicting restoration success in the branching coral Acropora cervicornis",
+    "year": 2025,
+    "venue": "Research Square",
+    "url": "https://doi.org/10.21203/rs.3.rs-7697331/v1"
+   }
+  },
+  {
+   "method": "Population genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.106,
+   "papers": 12,
+   "of_papers": 89,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Limited neutral and adaptive genomic divergence suggests Acropora cervicornis can be managed as a single conservation unit across its range",
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.08.26.747420"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.094,
+   "papers": 7,
+   "of_papers": 89,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Integrating single-cell and bulk transcriptomes identifies neuronal heat-stress-associated candidate genes in a reef-building coral",
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.10.05.756843"
+   }
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.076,
+   "papers": 5,
+   "of_papers": 89,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Genomic variation associated with endosymbiont shuffling and areal growth in the endangered elkhorn coral, Acropora palmata",
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.08.14.744775"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.017,
+   "papers": 1,
+   "of_papers": 89,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Complete Genome Sequence of Roseibium sp. Strain Sym1, a Bacterial Associate of Symbiodinium linucheae, the Microalgal Symbiont of the Anemone Aiptasia",
+    "year": 2023,
+    "venue": "Microbiology Resource Announcements",
+    "url": "https://doi.org/10.1128/mra.01118-22"
+   }
+  }
+ ],
+ "lab": {
+  "members": 16,
+  "members_source": "website",
+  "members_page": "https://dornsife.usc.edu/carlslab/lab-members/",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 89,
+  "h_index": 29,
+  "citations": 3507,
+  "first_paper_year": 2011,
+  "papers_per_year": {
+   "2017": 5,
+   "2018": 2,
+   "2019": 7,
+   "2020": 8,
+   "2021": 6,
+   "2022": 7,
+   "2023": 8,
+   "2024": 7,
+   "2025": 13,
+   "2026": 7
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "High relatedness in sexually produced restoration cohorts of the endangered elkhorn coral, Acropora palmata",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.07.15.738610"
+  },
+  {
+   "title": "Environmentally-determined symbiont communities highlight flexibility of Aiptasia-algal symbiosis",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.05.11.724104"
+  },
+  {
+   "title": "Reproductive Trade-offs in Caribbean Corals: Plasticity Accelerates While Fragmentation Delays Reproductive Capacity",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.05.14.725203"
+  },
+  {
+   "title": "Genomic variation associated with endosymbiont shuffling and areal growth in the endangered elkhorn coral, Acropora palmata",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.08.14.744775"
+  },
+  {
+   "title": "Limited neutral and adaptive genomic divergence suggests Acropora cervicornis can be managed as a single conservation unit across its range",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.08.26.747420"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "david-caron",
+   "name": "David Caron",
+   "shared_papers": 1,
+   "strength": 0.167,
+   "years": [
+    2022,
+    2022
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "david-caron",
+    "name": "David Caron"
+   },
+   {
+    "id": "andrew-gracey",
+    "name": "Andrew Gracey"
+   },
+   {
+    "id": "david-hutchins",
+    "name": "David Hutchins"
+   },
+   {
+    "id": "suzanne-edmands",
+    "name": "Suzanne Edmands"
+   },
+   {
+    "id": "naomi-levine",
+    "name": "Naomi Levine"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "suzanne-edmands",
+    "name": "Suzanne Edmands"
+   },
+   {
+    "id": "sergey-nuzhdin",
+    "name": "Sergey Nuzhdin"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "fengzhu-sun",
+    "name": "Fengzhu Sun"
+   }
+  ]
+ }
+}

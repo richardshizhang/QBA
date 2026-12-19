@@ -1,0 +1,440 @@
+{
+ "id": "adam-maclean",
+ "name": "Adam MacLean",
+ "title": "Associate Professor of Quantitative and Computational Biology",
+ "department": "Quantitative and Computational Biology",
+ "group": "core",
+ "group_name": "Core QCB faculty",
+ "institution": "University of Southern California",
+ "email": "macleana@usc.edu",
+ "website": "http://macleanlab.usc.edu/",
+ "profile": "https://dornsife.usc.edu/profile/adam-maclean/",
+ "photo": "https://static.wixstatic.com/media/be55f0_2e960ce0f9394c5d9fc28c9c01cf5b27~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_2e960ce0f9394c5d9fc28c9c01cf5b27~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/adam-maclean.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Cancer & cell systems",
+   "qcb/technique": "Systems biology & single cells",
+   "all/field": "Cancer & clinical research",
+   "all/technique": "Single-cell analysis"
+  },
+  "topics": [
+   {
+    "topic": "Single-cell and spatial transcriptomics",
+    "share": 0.158
+   },
+   {
+    "topic": "Cancer Immunotherapy and Biomarkers",
+    "share": 0.146
+   },
+   {
+    "topic": "Gene Regulatory Network Analysis",
+    "share": 0.132
+   },
+   {
+    "topic": "Hematopoietic Stem Cell Transplantation",
+    "share": 0.089
+   },
+   {
+    "topic": "Mathematical Biology Tumor Growth",
+    "share": 0.085
+   }
+  ],
+  "terms": [
+   "cell",
+   "stem",
+   "cells",
+   "single-cell",
+   "hematopoietic",
+   "hematopoiesis",
+   "cell state",
+   "entinostat",
+   "niche",
+   "intercellular communication",
+   "state transitions",
+   "cell fate",
+   "gene",
+   "emt",
+   "myeloid",
+   "cell states",
+   "tumor",
+   "cancer",
+   "modeling",
+   "dynamics"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.42,
+   "papers": 31,
+   "of_papers": 80,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Inference of marker genes of subtle cell state changes via iLR: iterative logistic regression",
+    "year": 2026,
+    "venue": "Bioinformatics",
+    "url": "https://doi.org/10.1093/bioinformatics/btag051"
+   }
+  },
+  {
+   "method": "Dynamical systems and differential equations",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.272,
+   "papers": 20,
+   "of_papers": 80,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract PS3-13-16: Cancer systems immunology unravels complexity of reversing immune suppression and predicts beyond RECIST in metastatic breast cancer",
+    "year": 2026,
+    "venue": "Clinical Cancer Research",
+    "url": "https://doi.org/10.1158/1557-3265.sabcs25-ps3-13-16"
+   }
+  },
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.225,
+   "papers": 18,
+   "of_papers": 80,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Transition paths across the epithelial-mesenchymal transition landscape are dictated by network logic",
+    "year": 2025,
+    "venue": "Development",
+    "url": "https://doi.org/10.1242/dev.204583"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.193,
+   "papers": 17,
+   "of_papers": 80,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Inference of marker genes of subtle cell state changes via iLR: iterative logistic regression",
+    "year": 2026,
+    "venue": "Bioinformatics",
+    "url": "https://doi.org/10.1093/bioinformatics/btag051"
+   }
+  },
+  {
+   "method": "Stochastic and agent-based modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.169,
+   "papers": 14,
+   "of_papers": 80,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A Mecom—Cdk6 toggle switch governs hematopoietic stem-to-multipotent fate transitions via distinct multistable landscapes",
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.06.26.734844"
+   }
+  },
+  {
+   "method": "Bayesian modeling",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.167,
+   "papers": 11,
+   "of_papers": 80,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract PS3-13-16: Cancer systems immunology unravels complexity of reversing immune suppression and predicts beyond RECIST in metastatic breast cancer",
+    "year": 2026,
+    "venue": "Clinical Cancer Research",
+    "url": "https://doi.org/10.1158/1557-3265.sabcs25-ps3-13-16"
+   }
+  },
+  {
+   "method": "Proteomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.068,
+   "papers": 4,
+   "of_papers": 80,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract PS3-13-16: Cancer systems immunology unravels complexity of reversing immune suppression and predicts beyond RECIST in metastatic breast cancer",
+    "year": 2026,
+    "venue": "Clinical Cancer Research",
+    "url": "https://doi.org/10.1158/1557-3265.sabcs25-ps3-13-16"
+   }
+  },
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "potential",
+   "share_of_papers": 0.041,
+   "papers": 4,
+   "of_papers": 80,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract C058: Myeloid-T cell interactions and B cell activation mediate response to treatment with entinostat and checkpoint inhibitors in metastatic breast cancer",
+    "year": 2026,
+    "venue": "Cancer Immunology Research",
+    "url": "https://doi.org/10.1158/2326-6074.io2026-c058"
+   }
+  },
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.021,
+   "papers": 2,
+   "of_papers": 80,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract A068: HDAC1 and HDAC3 inhibition decreases myeloid derived suppressor cell function through STAT3-mediated apoptosis",
+    "year": 2025,
+    "venue": "Cancer Immunology Research",
+    "url": "https://doi.org/10.1158/2326-6074.io2025-a068"
+   }
+  },
+  {
+   "method": "High-dimensional statistics",
+   "family": "Statistics",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 80,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": 8,
+  "members_source": "website",
+  "members_page": "https://macleanlab.usc.edu/people/",
+  "note": null,
+  "qcb_phd_students": 4
+ },
+ "stats": {
+  "papers": 80,
+  "h_index": 22,
+  "citations": 1962,
+  "first_paper_year": 2013,
+  "papers_per_year": {
+   "2017": 4,
+   "2018": 7,
+   "2019": 3,
+   "2020": 1,
+   "2021": 7,
+   "2022": 2,
+   "2023": 13,
+   "2024": 9,
+   "2025": 13,
+   "2026": 9
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Inference of marker genes of subtle cell state changes via iLR: iterative logistic regression",
+   "year": 2026,
+   "venue": "Bioinformatics",
+   "url": "https://doi.org/10.1093/bioinformatics/btag051"
+  },
+  {
+   "title": "A Mecom—Cdk6 toggle switch governs hematopoietic stem-to-multipotent fate transitions via distinct multistable landscapes",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.06.26.734844"
+  },
+  {
+   "title": "Modeling the dynamics of EMT reveals genes associated with pan-cancer intermediate states and plasticity",
+   "year": 2025,
+   "venue": "npj Systems Biology and Applications",
+   "url": "https://doi.org/10.1038/s41540-025-00512-2"
+  },
+  {
+   "title": "Data-driven model discovery and model selection for noisy biological systems",
+   "year": 2025,
+   "venue": "PLoS Computational Biology",
+   "url": "https://doi.org/10.1371/journal.pcbi.1012762"
+  },
+  {
+   "title": "Transition paths across the epithelial-mesenchymal transition landscape are dictated by network logic",
+   "year": 2025,
+   "venue": "Development",
+   "url": "https://doi.org/10.1242/dev.204583"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R35",
+   "title": "Computational methods to predict gene regulatory network dynamics and cell state transitions",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2021,
+   "end_date": "2027-08-31",
+   "url": "https://reporter.nih.gov/project-details/11158630",
+   "active": true
+  },
+  {
+   "source": "NSF",
+   "funder": "CDP",
+   "kind": null,
+   "title": "NSF/BIO-DFG: Developmental IGF/growth-signaling induced influences on adult life trajectories of hematopoietic stem cell selection and function",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2024,
+   "end_date": "2027-05-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2421941",
+   "active": true
+  },
+  {
+   "source": "NSF",
+   "funder": "MMS",
+   "kind": "CAREER",
+   "title": "Inference of Gene Regulatory Networks and Cell Dynamics That Control Stem Cell Fate",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2021,
+   "end_date": "2027-02-28",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2045327",
+   "active": true
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "andrew-mcmahon",
+   "name": "Andrew McMahon",
+   "shared_papers": 3,
+   "strength": 0.674,
+   "years": [
+    2023,
+    2023
+   ]
+  },
+  {
+   "id": "jazlyn-mooney",
+   "name": "Jazlyn Mooney",
+   "shared_papers": 1,
+   "strength": 0.333,
+   "years": [
+    2024,
+    2024
+   ]
+  },
+  {
+   "id": "berenice-benayoun",
+   "name": "Berenice Benayoun",
+   "shared_papers": 1,
+   "strength": 0.1,
+   "years": [
+    2025,
+    2025
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "stacey-finley",
+    "name": "Stacey Finley"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "andrew-mcmahon",
+    "name": "Andrew McMahon"
+   },
+   {
+    "id": "jerry-s-h-lee",
+    "name": "Jerry S.H. Lee"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "andrew-mcmahon",
+    "name": "Andrew McMahon"
+   },
+   {
+    "id": "stacey-finley",
+    "name": "Stacey Finley"
+   },
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "simon-tavare",
+    "name": "Simon Tavaré"
+   },
+   {
+    "id": "liang-chen",
+    "name": "Liang Chen"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "kelly-street",
+    "name": "Kelly N. Street"
+   },
+   {
+    "id": "stacey-finley",
+    "name": "Stacey Finley"
+   },
+   {
+    "id": "rong-lu",
+    "name": "Rong Lu"
+   },
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "andrew-mcmahon",
+    "name": "Andrew McMahon"
+   },
+   {
+    "id": "francesca-mariani",
+    "name": "Francesca Mariani"
+   },
+   {
+    "id": "stacey-finley",
+    "name": "Stacey Finley"
+   },
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "james-hicks",
+    "name": "James Hicks"
+   }
+  ]
+ }
+}

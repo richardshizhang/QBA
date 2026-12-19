@@ -1,0 +1,283 @@
+{
+ "id": "michael-khoo",
+ "name": "Michael C.K. Khoo",
+ "title": "Dean's Professor of Biomedical Engineering and Professor of Biomedical Engineering and Pediatrics",
+ "department": "Biomedical Engineering",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "khoo@usc.edu",
+ "website": "https://crsl.usc.edu/",
+ "profile": "https://bme.usc.edu/directory/faculty/profile/?lname=Khoo&fname=Michael",
+ "photo": "https://viterbi.usc.edu/directory/images/1f5ff43ba808f4e018ea0e58bfe76b97.jpeg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/michael-khoo.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Dynamical modeling & control"
+  },
+  "topics": [
+   {
+    "topic": "Obstructive Sleep Apnea Research",
+    "share": 0.253
+   },
+   {
+    "topic": "Hemoglobinopathies and Related Disorders",
+    "share": 0.226
+   },
+   {
+    "topic": "Heart Rate Variability and Autonomic Control",
+    "share": 0.213
+   },
+   {
+    "topic": "Neuroscience of respiration and sleep",
+    "share": 0.119
+   },
+   {
+    "topic": "Optical Imaging and Spectroscopy Techniques",
+    "share": 0.029
+   }
+  ],
+  "terms": [
+   "sleep",
+   "apnea",
+   "obstructive sleep",
+   "autonomic",
+   "breathing",
+   "heart rate",
+   "ventilatory",
+   "sickle",
+   "respiratory",
+   "sickle cell",
+   "sleep-disordered breathing",
+   "cell disease",
+   "rate variability",
+   "osa",
+   "scd",
+   "baroreflex",
+   "vasoconstriction",
+   "blood",
+   "sympathetic",
+   "autonomic dysfunction"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Dynamical systems and differential equations",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.118,
+   "papers": 19,
+   "of_papers": 196,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Effects of Ventilation-Perfusion Mismatch on Severity of Obstructive Sleep Apnea: A Modeling Study",
+    "year": 2020,
+    "venue": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+    "url": "https://doi.org/10.1109/embc44109.2020.9175297"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.071,
+   "papers": 5,
+   "of_papers": 196,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Towards automatic home screening of obstructive sleep apnea using combined features from pulse wave amplitude, pulse-to-pulse interval and oxygen desaturation",
+    "year": 2026,
+    "venue": "Sleep And Breathing",
+    "url": "https://doi.org/10.1007/s11325-026-03592-4"
+   }
+  },
+  {
+   "method": "Microfluidics, sensors and devices",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.057,
+   "papers": 6,
+   "of_papers": 196,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Integrating Machine Learning with Biomedical Signal Processing and Systems Analysis: An Applications-based Course",
+    "year": 2023,
+    "venue": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+    "url": "https://doi.org/10.1109/embc40787.2023.10340498"
+   }
+  },
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.047,
+   "papers": 7,
+   "of_papers": 196,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Quantitative Models of Periodic Breathing and Cheyne–Stokes Respiration",
+    "year": 2016,
+    "venue": "CRC Press eBooks",
+    "url": "https://doi.org/10.3109/9781420018516-19"
+   }
+  },
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.032,
+   "papers": 8,
+   "of_papers": 196,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Upper Airway Narrowing during Central Apnea in Obese Adolescents",
+    "year": 2018,
+    "venue": "Annals of the American Thoracic Society",
+    "url": "https://doi.org/10.1513/annalsats.201806-412oc"
+   }
+  },
+  {
+   "method": "Control, optimization and system identification",
+   "family": "Mathematical modeling",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 196,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": 4,
+  "members_source": "website",
+  "members_page": "https://crsl.usc.edu/people/",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 196,
+  "h_index": 36,
+  "citations": 4440,
+  "first_paper_year": 1982,
+  "papers_per_year": {
+   "2017": 4,
+   "2018": 13,
+   "2019": 12,
+   "2020": 12,
+   "2021": 3,
+   "2022": 2,
+   "2023": 3,
+   "2024": 1,
+   "2025": 2,
+   "2026": 1
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Towards automatic home screening of obstructive sleep apnea using combined features from pulse wave amplitude, pulse-to-pulse interval and oxygen desaturation",
+   "year": 2026,
+   "venue": "Sleep And Breathing",
+   "url": "https://doi.org/10.1007/s11325-026-03592-4"
+  },
+  {
+   "title": "Cardiorespiratory Markers of Type 2 Diabetes: Machine Learning–Based Analysis",
+   "year": 2025,
+   "venue": "JMIR Diabetes",
+   "url": "https://doi.org/10.2196/82084"
+  },
+  {
+   "title": "Functional near-infrared spectroscopy-based prefrontal cortex oxygenation during working memory tasks in sickle cell disease",
+   "year": 2023,
+   "venue": "Neurophotonics",
+   "url": "https://doi.org/10.1117/1.nph.10.4.045004"
+  },
+  {
+   "title": "Integrating Machine Learning with Biomedical Signal Processing and Systems Analysis: An Applications-based Course",
+   "year": 2023,
+   "venue": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+   "url": "https://doi.org/10.1109/embc40787.2023.10340498"
+  },
+  {
+   "title": "Treatment of Cheyne-Stokes Respiration in Heart Failure with Adaptive Servo-Ventilation: An Integrative Model",
+   "year": 2022,
+   "venue": "Advances in experimental medicine and biology",
+   "url": "https://doi.org/10.1007/978-3-031-06413-5_6"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "vasilis-marmarelis",
+   "name": "Vasilis Marmarelis",
+   "shared_papers": 1,
+   "strength": 1.0,
+   "years": [
+    1989,
+    1989
+   ]
+  },
+  {
+   "id": "ellis-meng",
+   "name": "Ellis Fan-Chuin Meng",
+   "shared_papers": 1,
+   "strength": 0.5,
+   "years": [
+    2020,
+    2020
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "vasilis-marmarelis",
+    "name": "Vasilis Marmarelis"
+   },
+   {
+    "id": "jeffrey-moore",
+    "name": "Jeffrey Moore"
+   },
+   {
+    "id": "gerald-loeb",
+    "name": "Gerald E. Loeb"
+   },
+   {
+    "id": "alan-watts",
+    "name": "Alan Watts"
+   },
+   {
+    "id": "vasileios-christopoulos",
+    "name": "Vasileios N. Christopoulos"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "vasilis-marmarelis",
+    "name": "Vasilis Marmarelis"
+   },
+   {
+    "id": "jean-bouteiller",
+    "name": "Jean Marie Charles Bouteiller"
+   },
+   {
+    "id": "james-boedicker",
+    "name": "James Boedicker"
+   },
+   {
+    "id": "vasileios-christopoulos",
+    "name": "Vasileios N. Christopoulos"
+   },
+   {
+    "id": "paul-newton",
+    "name": "Paul Newton"
+   }
+  ]
+ }
+}

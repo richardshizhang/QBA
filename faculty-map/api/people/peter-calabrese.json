@@ -1,0 +1,407 @@
+{
+ "id": "peter-calabrese",
+ "name": "Peter Calabrese",
+ "title": "Professor (Teaching) of Quantitative and Computational Biology",
+ "department": "Quantitative and Computational Biology",
+ "group": "core",
+ "group_name": "Core QCB faculty",
+ "institution": "University of Southern California",
+ "email": "petercal@usc.edu",
+ "website": "https://dornsife.usc.edu/petercalabrese/",
+ "profile": "https://dornsife.usc.edu/profile/peter-calabrese/",
+ "photo": "https://static.wixstatic.com/media/be55f0_0680b6cb65ec4df99a6c9abf07b07394~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_0680b6cb65ec4df99a6c9abf07b07394~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/peter-calabrese.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Genomics & statistical genetics",
+   "qcb/technique": "Genomics & statistical genetics",
+   "all/field": "Genomics & statistical genetics",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Genomics and Rare Diseases",
+    "share": 0.113
+   },
+   {
+    "topic": "Sperm and Testicular Function",
+    "share": 0.094
+   },
+   {
+    "topic": "Evolution and Genetic Dynamics",
+    "share": 0.091
+   },
+   {
+    "topic": "Colorectal Cancer Screening and Detection",
+    "share": 0.089
+   },
+   {
+    "topic": "Genetic diversity and population structure",
+    "share": 0.064
+   }
+  ],
+  "terms": [
+   "mutation",
+   "spermatogonial",
+   "germline",
+   "mutations",
+   "microsatellite",
+   "spermatogonial stem",
+   "paternal age",
+   "mutation frequency",
+   "colorectal",
+   "colorectal cancer",
+   "microsatellite markers",
+   "stem cell",
+   "mutational",
+   "hotspots",
+   "syndrome",
+   "mutation frequencies",
+   "mutation rate",
+   "testis",
+   "models molecular",
+   "evolution"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Population genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.117,
+   "papers": 7,
+   "of_papers": 47,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Frequency of Human Disease Mutations and Spermatogonial Stem Cell Function",
+    "year": 2017,
+    "venue": "Springer eBooks",
+    "url": "https://doi.org/10.1007/978-1-4939-7505-1_8"
+   }
+  },
+  {
+   "method": "Dynamical systems and differential equations",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.072,
+   "papers": 3,
+   "of_papers": 47,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Germline selection of PTPN11 (HGNC:9644) variants make a major contribution to both Noonan syndrome's high birth rate and the transmission of sporadic cancer variants resulting in fetal abnormality",
+    "year": 2022,
+    "venue": "Human Mutation",
+    "url": "https://doi.org/10.1002/humu.24493"
+   }
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.05,
+   "papers": 4,
+   "of_papers": 47,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A population genetics model with recombination hotspots that are heterogeneous across the population",
+    "year": 2007,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "url": "https://doi.org/10.1073/pnas.0610195104"
+   }
+  },
+  {
+   "method": "Stochastic and agent-based modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.049,
+   "papers": 3,
+   "of_papers": 47,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Single cell lineage tracing reveals a role for TgfβR2 in intestinal stem cell dynamics and differentiation",
+    "year": 2016,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "url": "https://doi.org/10.1073/pnas.1611980113"
+   }
+  }
+ ],
+ "lab": {
+  "members": 2,
+  "members_source": "estimate",
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 47,
+  "h_index": 29,
+  "citations": 3704,
+  "first_paper_year": 2001,
+  "papers_per_year": {
+   "2017": 1,
+   "2018": 0,
+   "2019": 2,
+   "2020": 1,
+   "2021": 0,
+   "2022": 2,
+   "2023": 0,
+   "2024": 1,
+   "2025": 1,
+   "2026": 2
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Frequency of Human Disease Mutations and Spermatogonial Stem Cell Function",
+   "year": 2017,
+   "venue": "Springer eBooks",
+   "url": "https://doi.org/10.1007/978-1-4939-7505-1_8"
+  },
+  {
+   "title": "Germline Stem Cell Competition, Mutation Hot Spots, Genetic Disorders, and Older Fathers",
+   "year": 2016,
+   "venue": "Annual Review of Genomics and Human Genetics",
+   "url": "https://doi.org/10.1146/annurev-genom-083115-022656"
+  },
+  {
+   "title": "Estimating Exceptionally Rare Germline and Somatic Mutation Frequencies via Next Generation Sequencing",
+   "year": 2016,
+   "venue": "PLoS ONE",
+   "url": "https://doi.org/10.1371/journal.pone.0158340"
+  },
+  {
+   "title": "Recurrent Germline Mutations in the FGFR2/3 Genes, High Mutation Frequency, Paternal Skewing and Age-Dependence",
+   "year": 2011,
+   "venue": "Monographs in human genetics",
+   "url": "https://doi.org/10.1159/000318834"
+  },
+  {
+   "title": "A simple algebraic cancer equation: calculating how cancers may arise with normal mutation rates",
+   "year": 2010,
+   "venue": "BMC Cancer",
+   "url": "https://doi.org/10.1186/1471-2407-10-3"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R01",
+   "title": "Genetic Analysis Using Sperm Typing",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 1985,
+   "end_date": "2019-08-31",
+   "url": "https://reporter.nih.gov/project-details/9330855",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMS",
+   "kind": "fellowship",
+   "title": "Problems in Probability Arising from Genetics",
+   "role": "fellowship",
+   "institution": "USC",
+   "start_year": 2001,
+   "end_date": "2005-06-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0102008",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "myron-goodman",
+   "name": "Myron Goodman",
+   "shared_papers": 5,
+   "strength": 1.367,
+   "years": [
+    2004,
+    2019
+   ]
+  },
+  {
+   "id": "phuong-pham",
+   "name": "Phuong Pham",
+   "shared_papers": 5,
+   "strength": 1.367,
+   "years": [
+    2004,
+    2019
+   ]
+  },
+  {
+   "id": "simon-tavare",
+   "name": "Simon Tavaré",
+   "shared_papers": 4,
+   "strength": 1.158,
+   "years": [
+    2004,
+    2005
+   ]
+  },
+  {
+   "id": "andrew-smith",
+   "name": "Andrew Smith",
+   "shared_papers": 2,
+   "strength": 0.5,
+   "years": [
+    2016,
+    2019
+   ]
+  },
+  {
+   "id": "fengzhu-sun",
+   "name": "Fengzhu Sun",
+   "shared_papers": 1,
+   "strength": 0.333,
+   "years": [
+    2002,
+    2002
+   ]
+  },
+  {
+   "id": "john-tower",
+   "name": "John Tower",
+   "shared_papers": 1,
+   "strength": 0.333,
+   "years": [
+    2020,
+    2020
+   ]
+  },
+  {
+   "id": "sergey-nuzhdin",
+   "name": "Sergey Nuzhdin",
+   "shared_papers": 1,
+   "strength": 0.2,
+   "years": [
+    2009,
+    2009
+   ]
+  },
+  {
+   "id": "jerry-s-h-lee",
+   "name": "Jerry S.H. Lee",
+   "shared_papers": 1,
+   "strength": 0.167,
+   "years": [
+    2025,
+    2025
+   ]
+  },
+  {
+   "id": "vsevolod-katritch",
+   "name": "Vsevolod \"Seva\" Katritch",
+   "shared_papers": 1,
+   "strength": 0.167,
+   "years": [
+    2022,
+    2022
+   ]
+  },
+  {
+   "id": "xiaojiang-chen",
+   "name": "Xiaojiang Chen",
+   "shared_papers": 1,
+   "strength": 0.167,
+   "years": [
+    2022,
+    2022
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "simon-tavare",
+    "name": "Simon Tavaré"
+   },
+   {
+    "id": "jazlyn-mooney",
+    "name": "Jazlyn Mooney"
+   },
+   {
+    "id": "michael-edge",
+    "name": "Michael \"Doc\" Edge"
+   },
+   {
+    "id": "arun-durvasula",
+    "name": "Arun Durvasula"
+   },
+   {
+    "id": "mark-chaisson",
+    "name": "Mark Chaisson"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "jazlyn-mooney",
+    "name": "Jazlyn Mooney"
+   },
+   {
+    "id": "michael-edge",
+    "name": "Michael \"Doc\" Edge"
+   },
+   {
+    "id": "simon-tavare",
+    "name": "Simon Tavaré"
+   },
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "simon-tavare",
+    "name": "Simon Tavaré"
+   },
+   {
+    "id": "jazlyn-mooney",
+    "name": "Jazlyn Mooney"
+   },
+   {
+    "id": "arun-durvasula",
+    "name": "Arun Durvasula"
+   },
+   {
+    "id": "michael-edge",
+    "name": "Michael \"Doc\" Edge"
+   },
+   {
+    "id": "kimberly-siegmund",
+    "name": "Kimberly Siegmund"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "jazlyn-mooney",
+    "name": "Jazlyn Mooney"
+   },
+   {
+    "id": "michael-edge",
+    "name": "Michael \"Doc\" Edge"
+   },
+   {
+    "id": "simon-tavare",
+    "name": "Simon Tavaré"
+   },
+   {
+    "id": "sergey-nuzhdin",
+    "name": "Sergey Nuzhdin"
+   },
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   }
+  ]
+ }
+}

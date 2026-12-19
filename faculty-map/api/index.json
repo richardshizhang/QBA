@@ -1,0 +1,2769 @@
+{
+ "name": "QCB Research Map",
+ "about": "USC Quantitative and Computational Biology faculty, and faculty in related USC departments, described from their published papers: research areas, techniques, labs, grants and co-authors.",
+ "map": "https://richardshizhang.github.io/QBA/faculty-map/",
+ "directory": "https://richardshizhang.github.io/QBA/faculty-map/directory/",
+ "papers_through": 2026,
+ "grants_checked": "2026-11-20",
+ "caveats": [
+  "Unofficial: made by QBA, USC's Quantitative Biology student association, not by USC or QCB.",
+  "It knows nothing about who is taking students, funding, or fit. Check with the lab.",
+  "Research areas come from each person's papers in OpenAlex, so new directions and unpublished work don't show.",
+  "Similarity and match scores are relative: the best match is always first, even when nothing fits well.",
+  "Lab sizes count everyone a lab's website lists, PI and undergraduates included; some are estimates from co-authors."
+ ],
+ "files": {
+  "person": "https://richardshizhang.github.io/QBA/faculty-map/api/people/{id}.json",
+  "clusters": "https://richardshizhang.github.io/QBA/faculty-map/api/clusters.json",
+  "methods": "https://richardshizhang.github.io/QBA/faculty-map/api/methods.json",
+  "match_tables": {
+   "qcb": "https://richardshizhang.github.io/QBA/faculty-map/match-data.js",
+   "all": "https://richardshizhang.github.io/QBA/faculty-map/match-data-extended.js"
+  }
+ },
+ "maps": {
+  "qcb/field": {
+   "description": "QCB faculty by research field",
+   "people": 48,
+   "papers": 10435,
+   "collaborations": 51,
+   "clusters": [
+    "Genomics & statistical genetics",
+    "Gene regulation & genome structure",
+    "Protein structure & drug design",
+    "Ocean & microbial ecology",
+    "Physical modeling & simulation",
+    "Cancer & cell systems",
+    "Cells, development & imaging",
+    "Machine learning & optimization",
+    "Brain imaging & brain health"
+   ]
+  },
+  "qcb/technique": {
+   "description": "QCB faculty by technique",
+   "people": 48,
+   "papers": 10435,
+   "collaborations": 51,
+   "clusters": [
+    "Structure & molecular simulation",
+    "Physics-based modeling",
+    "Systems biology & single cells",
+    "Genomics & statistical genetics",
+    "Neuroimaging analysis",
+    "Machine learning & health data",
+    "Ecosystem modeling"
+   ]
+  },
+  "all/field": {
+   "description": "QCB and related USC departments by research field",
+   "people": 161,
+   "papers": 23845,
+   "collaborations": 333,
+   "clusters": [
+    "Physical modeling & simulation",
+    "Imaging & biophysics",
+    "Machine learning & optimization",
+    "Brain, behavior & neuroimaging",
+    "Ocean & microbial ecology",
+    "Genomics & statistical genetics",
+    "Cancer & clinical research",
+    "Development, stem cells & aging",
+    "DNA, chromatin & protein structure"
+   ]
+  },
+  "all/technique": {
+   "description": "QCB and related USC departments by technique",
+   "people": 161,
+   "papers": 23845,
+   "collaborations": 333,
+   "clusters": [
+    "Spatial statistics",
+    "Neural data & computation",
+    "Structure & molecular simulation",
+    "Genome folding",
+    "Microbiome & marine omics",
+    "Single-cell analysis",
+    "Clinical trials & biostatistics",
+    "Genomics & statistical genetics",
+    "Language models & health data",
+    "Neuroimaging analysis",
+    "Dynamical modeling & control",
+    "Imaging physics & devices"
+   ]
+  }
+ },
+ "people": [
+  {
+   "id": "helen-berman",
+   "name": "Helen Berman",
+   "department": "Quantitative and Computational Biology",
+   "group": "core",
+   "areas": {
+    "qcb/field": "Protein structure & drug design",
+    "qcb/technique": "Structure & molecular simulation",
+    "all/field": "DNA, chromatin & protein structure",
+    "all/technique": "Structure & molecular simulation"
+   },
+   "topics": [
+    "Enzyme Structure and Function",
+    "Protein Structure and Dynamics",
+    "DNA and Nucleic Acid Chemistry"
+   ],
+   "email": "helen.berman@usc.edu"
+  },
+  {
+   "id": "peter-calabrese",
+   "name": "Peter Calabrese",
+   "department": "Quantitative and Computational Biology",
+   "group": "core",
+   "areas": {
+    "qcb/field": "Genomics & statistical genetics",
+    "qcb/technique": "Genomics & statistical genetics",
+    "all/field": "Genomics & statistical genetics",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Genomics and Rare Diseases",
+    "Sperm and Testicular Function",
+    "Evolution and Genetic Dynamics"
+   ],
+   "email": "petercal@usc.edu"
+  },
+  {
+   "id": "mark-chaisson",
+   "name": "Mark Chaisson",
+   "department": "Quantitative and Computational Biology",
+   "group": "core",
+   "areas": {
+    "qcb/field": "Genomics & statistical genetics",
+    "qcb/technique": "Genomics & statistical genetics",
+    "all/field": "Genomics & statistical genetics",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Genomics and Phylogenetic Studies",
+    "Genomic variations and chromosomal abnormalities",
+    "Genomics and Chromatin Dynamics"
+   ],
+   "email": "mchaisso@usc.edu"
+  },
+  {
+   "id": "liang-chen",
+   "name": "Liang Chen",
+   "department": "Quantitative and Computational Biology",
+   "group": "core",
+   "areas": {
+    "qcb/field": "Genomics & statistical genetics",
+    "qcb/technique": "Genomics & statistical genetics",
+    "all/field": "Genomics & statistical genetics",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "RNA Research and Splicing",
+    "Single-cell and spatial transcriptomics",
+    "Amyotrophic Lateral Sclerosis Research"
+   ],
+   "email": "liang.chen@usc.edu"
+  },
+  {
+   "id": "tsu-pei-chiu",
+   "name": "Tsu-Pei Chiu",
+   "department": "Quantitative and Computational Biology",
+   "group": "core",
+   "areas": {
+    "qcb/field": "Gene regulation & genome structure",
+    "qcb/technique": "Structure & molecular simulation",
+    "all/field": "DNA, chromatin & protein structure",
+    "all/technique": "Structure & molecular simulation"
+   },
+   "topics": [
+    "Genomics and Chromatin Dynamics",
+    "DNA and Nucleic Acid Chemistry",
+    "Protein Structure and Dynamics"
+   ],
+   "email": "tsupeich@usc.edu"
+  },
+  {
+   "id": "michael-edge",
+   "name": "Michael \"Doc\" Edge",
+   "department": "Quantitative and Computational Biology",
+   "group": "core",
+   "areas": {
+    "qcb/field": "Genomics & statistical genetics",
+    "qcb/technique": "Genomics & statistical genetics",
+    "all/field": "Genomics & statistical genetics",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Forensic and Genetic Research",
+    "Genetic Associations and Epidemiology",
+    "Genetic diversity and population structure"
+   ],
+   "email": "edgem@usc.edu"
+  },
+  {
+   "id": "geoffrey-fudenberg",
+   "name": "Geoffrey Fudenberg",
+   "department": "Quantitative and Computational Biology",
+   "group": "core",
+   "areas": {
+    "qcb/field": "Gene regulation & genome structure",
+    "qcb/technique": "Genomics & statistical genetics",
+    "all/field": "DNA, chromatin & protein structure",
+    "all/technique": "Genome folding"
+   },
+   "topics": [
+    "Genomics and Chromatin Dynamics",
+    "Genomic variations and chromosomal abnormalities",
+    "Nuclear Structure and Function"
+   ],
+   "email": "fudenber@usc.edu"
+  },
+  {
+   "id": "vsevolod-katritch",
+   "name": "Vsevolod \"Seva\" Katritch",
+   "department": "Quantitative and Computational Biology",
+   "group": "core",
+   "areas": {
+    "qcb/field": "Protein structure & drug design",
+    "qcb/technique": "Structure & molecular simulation",
+    "all/field": "DNA, chromatin & protein structure",
+    "all/technique": "Structure & molecular simulation"
+   },
+   "topics": [
+    "Receptor Mechanisms and Signaling",
+    "Computational Drug Discovery Methods",
+    "Cannabis and Cannabinoid Research"
+   ],
+   "email": "katritch@usc.edu"
+  },
+  {
+   "id": "steve-kay",
+   "name": "Steve Kay",
+   "department": "Quantitative and Computational Biology",
+   "group": "core",
+   "areas": {
+    "qcb/field": "Cells, development & imaging",
+    "qcb/technique": "Systems biology & single cells",
+    "all/field": "DNA, chromatin & protein structure",
+    "all/technique": "Dynamical modeling & control"
+   },
+   "topics": [
+    "Circadian rhythm and melatonin",
+    "Light effects on plants",
+    "Plant Molecular Biology Research"
+   ],
+   "email": "stevekay@usc.edu"
+  },
+  {
+   "id": "adam-maclean",
+   "name": "Adam MacLean",
+   "department": "Quantitative and Computational Biology",
+   "group": "core",
+   "areas": {
+    "qcb/field": "Cancer & cell systems",
+    "qcb/technique": "Systems biology & single cells",
+    "all/field": "Cancer & clinical research",
+    "all/technique": "Single-cell analysis"
+   },
+   "topics": [
+    "Single-cell and spatial transcriptomics",
+    "Cancer Immunotherapy and Biomarkers",
+    "Gene Regulatory Network Analysis"
+   ],
+   "email": "macleana@usc.edu"
+  },
+  {
+   "id": "jazlyn-mooney",
+   "name": "Jazlyn Mooney",
+   "department": "Quantitative and Computational Biology",
+   "group": "core",
+   "areas": {
+    "qcb/field": "Genomics & statistical genetics",
+    "qcb/technique": "Genomics & statistical genetics",
+    "all/field": "Genomics & statistical genetics",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Genetic diversity and population structure",
+    "Forensic and Genetic Research",
+    "Evolution and Genetic Dynamics"
+   ],
+   "email": "jazlynmo@usc.edu"
+  },
+  {
+   "id": "remo-rohs",
+   "name": "Remo Rohs",
+   "department": "Quantitative and Computational Biology",
+   "group": "core",
+   "areas": {
+    "qcb/field": "Gene regulation & genome structure",
+    "qcb/technique": "Structure & molecular simulation",
+    "all/field": "DNA, chromatin & protein structure",
+    "all/technique": "Structure & molecular simulation"
+   },
+   "topics": [
+    "Genomics and Chromatin Dynamics",
+    "DNA and Nucleic Acid Chemistry",
+    "Protein Structure and Dynamics"
+   ],
+   "email": "rohs@usc.edu"
+  },
+  {
+   "id": "andrew-smith",
+   "name": "Andrew Smith",
+   "department": "Quantitative and Computational Biology",
+   "group": "core",
+   "areas": {
+    "qcb/field": "Genomics & statistical genetics",
+    "qcb/technique": "Genomics & statistical genetics",
+    "all/field": "Genomics & statistical genetics",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Epigenetics and DNA Methylation",
+    "Genomics and Phylogenetic Studies",
+    "Genomics and Chromatin Dynamics"
+   ],
+   "email": "andrewds@usc.edu"
+  },
+  {
+   "id": "fengzhu-sun",
+   "name": "Fengzhu Sun",
+   "department": "Quantitative and Computational Biology",
+   "group": "core",
+   "areas": {
+    "qcb/field": "Genomics & statistical genetics",
+    "qcb/technique": "Genomics & statistical genetics",
+    "all/field": "Genomics & statistical genetics",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Genomics and Phylogenetic Studies",
+    "Genetic Associations and Epidemiology",
+    "Bacteriophages and microbial interactions"
+   ],
+   "email": "fsun@usc.edu"
+  },
+  {
+   "id": "andrew-mcmahon",
+   "name": "Andrew McMahon",
+   "department": "Quantitative and Computational Biology",
+   "group": "emeritus",
+   "areas": {
+    "qcb/field": "Cells, development & imaging",
+    "qcb/technique": "Systems biology & single cells",
+    "all/field": "Development, stem cells & aging",
+    "all/technique": "Single-cell analysis"
+   },
+   "topics": [
+    "Renal and related cancers",
+    "Hedgehog Signaling Pathway Studies",
+    "Acute Kidney Injury Research"
+   ],
+   "email": null
+  },
+  {
+   "id": "simon-tavare",
+   "name": "Simon Tavaré",
+   "department": "Quantitative and Computational Biology",
+   "group": "emeritus",
+   "areas": {
+    "qcb/field": "Genomics & statistical genetics",
+    "qcb/technique": "Genomics & statistical genetics",
+    "all/field": "Genomics & statistical genetics",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Cancer Genomics and Diagnostics",
+    "Esophageal Cancer Research and Treatment",
+    "Stochastic processes and statistical mechanics"
+   ],
+   "email": "stavare@usc.edu"
+  },
+  {
+   "id": "michael-waterman",
+   "name": "Michael Waterman",
+   "department": "Quantitative and Computational Biology",
+   "group": "emeritus",
+   "areas": {
+    "qcb/field": "Genomics & statistical genetics",
+    "qcb/technique": "Genomics & statistical genetics",
+    "all/field": "Genomics & statistical genetics",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Genomics and Phylogenetic Studies",
+    "Algorithms and Data Compression",
+    "RNA and protein synthesis mechanisms"
+   ],
+   "email": "msw@usc.edu"
+  },
+  {
+   "id": "don-b-arnold",
+   "name": "Don B. Arnold",
+   "department": "Biological Sciences",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Cells, development & imaging",
+    "qcb/technique": "Systems biology & single cells",
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Neural data & computation"
+   },
+   "topics": [
+    "Neuroscience and Neuropharmacology Research",
+    "Cellular transport and secretion",
+    "Zebrafish Biomedical Research Applications"
+   ],
+   "email": "darnold@usc.edu"
+  },
+  {
+   "id": "charleston-chiang",
+   "name": "Charleston Chiang",
+   "department": "Population and Public Health Sciences",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Genomics & statistical genetics",
+    "qcb/technique": "Genomics & statistical genetics",
+    "all/field": "Genomics & statistical genetics",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Genetic Associations and Epidemiology",
+    "Forensic and Genetic Research",
+    "Acute Lymphoblastic Leukemia research"
+   ],
+   "email": "charleston.chiang@med.usc.edu"
+  },
+  {
+   "id": "rosa-di-felice",
+   "name": "Rosa Di Felice",
+   "department": "Physics and Astronomy",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Physical modeling & simulation",
+    "qcb/technique": "Structure & molecular simulation",
+    "all/field": "Physical modeling & simulation",
+    "all/technique": "Structure & molecular simulation"
+   },
+   "topics": [
+    "Molecular Junctions and Nanostructures",
+    "DNA and Nucleic Acid Chemistry",
+    "Advanced Chemical Physics Studies"
+   ],
+   "email": "difelice@usc.edu"
+  },
+  {
+   "id": "arun-durvasula",
+   "name": "Arun Durvasula",
+   "department": "Population and Public Health Sciences",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Genomics & statistical genetics",
+    "qcb/technique": "Genomics & statistical genetics",
+    "all/field": "Genomics & statistical genetics",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Genetic Associations and Epidemiology",
+    "Genetic diversity and population structure",
+    "Forensic and Genetic Research"
+   ],
+   "email": "durvasul@usc.edu"
+  },
+  {
+   "id": "stacey-finley",
+   "name": "Stacey Finley",
+   "department": "Biomedical Engineering",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Cancer & cell systems",
+    "qcb/technique": "Systems biology & single cells",
+    "all/field": "Cancer & clinical research",
+    "all/technique": "Dynamical modeling & control"
+   },
+   "topics": [
+    "Mathematical Biology Tumor Growth",
+    "Angiogenesis and VEGF in Cancer",
+    "CAR-T cell therapy research"
+   ],
+   "email": "sfinley@usc.edu"
+  },
+  {
+   "id": "peter-foster",
+   "name": "Peter Foster",
+   "department": "Physics and Astronomy",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Physical modeling & simulation",
+    "qcb/technique": "Physics-based modeling",
+    "all/field": "Imaging & biophysics",
+    "all/technique": "Dynamical modeling & control"
+   },
+   "topics": [
+    "Microtubule and mitosis dynamics",
+    "Advanced Thermodynamics and Statistical Mechanics",
+    "Cellular Mechanics and Interactions"
+   ],
+   "email": "peterfos@usc.edu"
+  },
+  {
+   "id": "scott-fraser",
+   "name": "Scott Fraser",
+   "department": "Biological Sciences",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Cells, development & imaging",
+    "qcb/technique": "Systems biology & single cells",
+    "all/field": "Imaging & biophysics",
+    "all/technique": "Imaging physics & devices"
+   },
+   "topics": [
+    "Advanced Fluorescence Microscopy Techniques",
+    "Developmental Biology and Gene Regulation",
+    "Optical Coherence Tomography Applications"
+   ],
+   "email": "sfraser@provost.usc.edu"
+  },
+  {
+   "id": "krishna-garikipati",
+   "name": "Krishna Garikipati",
+   "department": "Aerospace and Mechanical Engineering",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Physical modeling & simulation",
+    "qcb/technique": "Physics-based modeling",
+    "all/field": "Physical modeling & simulation",
+    "all/technique": "Dynamical modeling & control"
+   },
+   "topics": [
+    "Model Reduction and Neural Networks",
+    "Machine Learning in Materials Science",
+    "Elasticity and Material Modeling"
+   ],
+   "email": "garikipa@usc.edu"
+  },
+  {
+   "id": "steven-gazal",
+   "name": "Steven Gazal",
+   "department": "Population and Public Health Sciences",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Genomics & statistical genetics",
+    "qcb/technique": "Genomics & statistical genetics",
+    "all/field": "Genomics & statistical genetics",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Genetic Associations and Epidemiology",
+    "Interstitial Lung Diseases and Idiopathic Pulmonary Fibrosis",
+    "Forensic and Genetic Research"
+   ],
+   "email": "gazal@usc.edu"
+  },
+  {
+   "id": "christoph-haselwandter",
+   "name": "Christoph Haselwandter",
+   "department": "Physics and Astronomy",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Physical modeling & simulation",
+    "qcb/technique": "Physics-based modeling",
+    "all/field": "Imaging & biophysics",
+    "all/technique": "Dynamical modeling & control"
+   },
+   "topics": [
+    "Lipid Membrane Structure and Behavior",
+    "Neuroscience and Neuropharmacology Research",
+    "Erythrocyte Function and Pathophysiology"
+   ],
+   "email": "cah77@usc.edu"
+  },
+  {
+   "id": "andrei-irimia",
+   "name": "Andrei Irimia",
+   "department": "Gerontology",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Brain imaging & brain health",
+    "qcb/technique": "Neuroimaging analysis",
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Neuroimaging analysis"
+   },
+   "topics": [
+    "Traumatic Brain Injury Research",
+    "Dementia and Cognitive Impairment Research",
+    "Advanced Neuroimaging Techniques and Applications"
+   ],
+   "email": "irimia@usc.edu"
+  },
+  {
+   "id": "eva-kanso",
+   "name": "Eva Kanso",
+   "department": "Aerospace and Mechanical Engineering",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Physical modeling & simulation",
+    "qcb/technique": "Physics-based modeling",
+    "all/field": "Physical modeling & simulation",
+    "all/technique": "Dynamical modeling & control"
+   },
+   "topics": [
+    "Biomimetic flight and propulsion mechanisms",
+    "Micro and Nano Robotics",
+    "Distributed Control Multi-Agent Systems"
+   ],
+   "email": "kanso@usc.edu"
+  },
+  {
+   "id": "judith-kribelbauer",
+   "name": "Judith Kribelbauer",
+   "department": "Biological Sciences",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Gene regulation & genome structure",
+    "qcb/technique": "Structure & molecular simulation",
+    "all/field": "DNA, chromatin & protein structure",
+    "all/technique": "Structure & molecular simulation"
+   },
+   "topics": [
+    "Genomics and Chromatin Dynamics",
+    "Epigenetics and DNA Methylation",
+    "Bacterial Genetics and Biotechnology"
+   ],
+   "email": "kribelba@usc.edu"
+  },
+  {
+   "id": "jerry-s-h-lee",
+   "name": "Jerry S.H. Lee",
+   "department": "Medicine",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Cancer & cell systems",
+    "qcb/technique": "Machine learning & health data",
+    "all/field": "Cancer & clinical research",
+    "all/technique": "Single-cell analysis"
+   },
+   "topics": [
+    "Cancer Genomics and Diagnostics",
+    "Prostate Cancer Treatment and Research",
+    "Cellular Mechanics and Interactions"
+   ],
+   "email": "jerry@eitm.org"
+  },
+  {
+   "id": "naomi-levine",
+   "name": "Naomi Levine",
+   "department": "Biological Sciences",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Ocean & microbial ecology",
+    "qcb/technique": "Ecosystem modeling",
+    "all/field": "Ocean & microbial ecology",
+    "all/technique": "Microbiome & marine omics"
+   },
+   "topics": [
+    "Marine and coastal ecosystems",
+    "Microbial Community Ecology and Physiology",
+    "Evolution and Genetic Dynamics"
+   ],
+   "email": "n.levine@usc.edu"
+  },
+  {
+   "id": "sheng-li",
+   "name": "Sheng Li",
+   "department": "Cancer Biology",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Genomics & statistical genetics",
+    "qcb/technique": "Genomics & statistical genetics",
+    "all/field": "Genomics & statistical genetics",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Epigenetics and DNA Methylation",
+    "Acute Myeloid Leukemia Research",
+    "Genomics and Chromatin Dynamics"
+   ],
+   "email": "sli68423@usc.edu"
+  },
+  {
+   "id": "ruishan-liu",
+   "name": "Ruishan Liu",
+   "department": "Computer Science",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Machine learning & optimization",
+    "qcb/technique": "Machine learning & health data",
+    "all/field": "Machine learning & optimization",
+    "all/technique": "Language models & health data"
+   },
+   "topics": [
+    "Artificial Intelligence in Healthcare and Education",
+    "Cancer Genomics and Diagnostics",
+    "Genomics and Phylogenetic Studies"
+   ],
+   "email": "ruishanl@usc.edu"
+  },
+  {
+   "id": "yan-liu",
+   "name": "Yan Liu",
+   "department": "Computer Science",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Machine learning & optimization",
+    "qcb/technique": "Machine learning & health data",
+    "all/field": "Machine learning & optimization",
+    "all/technique": "Language models & health data"
+   },
+   "topics": [
+    "Time Series Analysis and Forecasting",
+    "Misinformation and Its Impacts",
+    "Machine Learning in Healthcare"
+   ],
+   "email": "yanliu.cs@usc.edu"
+  },
+  {
+   "id": "nicholas-mancuso",
+   "name": "Nicholas Mancuso",
+   "department": "Population and Public Health Sciences",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Genomics & statistical genetics",
+    "qcb/technique": "Genomics & statistical genetics",
+    "all/field": "Genomics & statistical genetics",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Genetic Associations and Epidemiology",
+    "Genomics and Phylogenetic Studies",
+    "Acute Lymphoblastic Leukemia research"
+   ],
+   "email": "nmancuso@usc.edu"
+  },
+  {
+   "id": "aiichiro-nakano",
+   "name": "Aiichiro Nakano",
+   "department": "Computer Science",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Physical modeling & simulation",
+    "qcb/technique": "Structure & molecular simulation",
+    "all/field": "Physical modeling & simulation",
+    "all/technique": "Structure & molecular simulation"
+   },
+   "topics": [
+    "2D Materials and Applications",
+    "Machine Learning in Materials Science",
+    "Parallel Computing and Optimization Techniques"
+   ],
+   "email": "anakano@usc.edu"
+  },
+  {
+   "id": "paul-newton",
+   "name": "Paul Newton",
+   "department": "Aerospace and Mechanical Engineering",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Physical modeling & simulation",
+    "qcb/technique": "Physics-based modeling",
+    "all/field": "Physical modeling & simulation",
+    "all/technique": "Dynamical modeling & control"
+   },
+   "topics": [
+    "Mathematical Biology Tumor Growth",
+    "Fluid Dynamics and Turbulent Flows",
+    "Evolutionary Game Theory and Cooperation"
+   ],
+   "email": "newton@usc.edu"
+  },
+  {
+   "id": "meisam-razaviyayn",
+   "name": "Meisam Razaviyayn",
+   "department": "Industrial and Systems Engineering",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Machine learning & optimization",
+    "qcb/technique": "Machine learning & health data",
+    "all/field": "Machine learning & optimization",
+    "all/technique": "Dynamical modeling & control"
+   },
+   "topics": [
+    "Privacy-Preserving Technologies in Data",
+    "Stochastic Gradient Optimization Techniques",
+    "Advanced MIMO Systems Optimization"
+   ],
+   "email": "razaviya@usc.edu"
+  },
+  {
+   "id": "bodour-salhia",
+   "name": "Bodour Salhia",
+   "department": "Cancer Biology",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Cancer & cell systems",
+    "qcb/technique": "Genomics & statistical genetics",
+    "all/field": "Cancer & clinical research",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Epigenetics and DNA Methylation",
+    "Brain Metastases and Treatment",
+    "Ovarian cancer diagnosis and treatment"
+   ],
+   "email": "salhia@usc.edu"
+  },
+  {
+   "id": "julia-schwartzman",
+   "name": "Julia Schwartzman",
+   "department": "Biological Sciences",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Ocean & microbial ecology",
+    "qcb/technique": "Systems biology & single cells",
+    "all/field": "Ocean & microbial ecology",
+    "all/technique": "Microbiome & marine omics"
+   },
+   "topics": [
+    "Microbial Community Ecology and Physiology",
+    "Bacterial biofilms and quorum sensing",
+    "Bacterial Genetics and Biotechnology"
+   ],
+   "email": "julias21@usc.edu"
+  },
+  {
+   "id": "chang-shu",
+   "name": "Chang (April) Shu",
+   "department": "Population and Public Health Sciences",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Brain imaging & brain health",
+    "qcb/technique": "Genomics & statistical genetics",
+    "all/field": "Genomics & statistical genetics",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Epigenetics and DNA Methylation",
+    "Autism Spectrum Disorder Research",
+    "Urban Green Space and Health"
+   ],
+   "email": "april.shu@usc.edu"
+  },
+  {
+   "id": "rory-spence",
+   "name": "Rory Spence",
+   "department": "Biological Sciences",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Brain imaging & brain health",
+    "qcb/technique": "Neuroimaging analysis",
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Neuroimaging analysis"
+   },
+   "topics": [
+    "Multiple Sclerosis Research Studies",
+    "Estrogen and related hormone effects",
+    "Zebrafish Biomedical Research Applications"
+   ],
+   "email": "rspence@usc.edu"
+  },
+  {
+   "id": "paul-thomas",
+   "name": "Paul Thomas",
+   "department": "Population and Public Health Sciences",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Genomics & statistical genetics",
+    "qcb/technique": "Genomics & statistical genetics",
+    "all/field": "Genomics & statistical genetics",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Genomics and Phylogenetic Studies",
+    "Bioinformatics and Genomic Networks",
+    "Biomedical Text Mining and Ontologies"
+   ],
+   "email": "pdthomas@usc.edu"
+  },
+  {
+   "id": "paul-thompson",
+   "name": "Paul Thompson",
+   "department": "Neurology",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Brain imaging & brain health",
+    "qcb/technique": "Neuroimaging analysis",
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Neuroimaging analysis"
+   },
+   "topics": [
+    "Dementia and Cognitive Impairment Research",
+    "Advanced Neuroimaging Techniques and Applications",
+    "Functional Brain Connectivity Studies"
+   ],
+   "email": "pthomp@usc.edu"
+  },
+  {
+   "id": "arthur-toga",
+   "name": "Arthur Toga",
+   "department": "Ophthalmology",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Brain imaging & brain health",
+    "qcb/technique": "Neuroimaging analysis",
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Neuroimaging analysis"
+   },
+   "topics": [
+    "Dementia and Cognitive Impairment Research",
+    "Advanced Neuroimaging Techniques and Applications",
+    "Medical Image Segmentation Techniques"
+   ],
+   "email": "toga@loni.usc.edu"
+  },
+  {
+   "id": "peter-yingxiao-wang",
+   "name": "Peter Yingxiao Wang",
+   "department": "Biomedical Engineering",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Cells, development & imaging",
+    "qcb/technique": "Systems biology & single cells",
+    "all/field": "Imaging & biophysics",
+    "all/technique": "Imaging physics & devices"
+   },
+   "topics": [
+    "Cellular Mechanics and Interactions",
+    "Advanced Fluorescence Microscopy Techniques",
+    "CAR-T cell therapy research"
+   ],
+   "email": "ywang283@usc.edu"
+  },
+  {
+   "id": "arieh-warshel",
+   "name": "Arieh Warshel",
+   "department": "Chemistry",
+   "group": "joint",
+   "areas": {
+    "qcb/field": "Physical modeling & simulation",
+    "qcb/technique": "Structure & molecular simulation",
+    "all/field": "Physical modeling & simulation",
+    "all/technique": "Structure & molecular simulation"
+   },
+   "topics": [
+    "Protein Structure and Dynamics",
+    "Chemical Reaction Mechanisms",
+    "Advanced Chemical Physics Studies"
+   ],
+   "email": "warshel@usc.edu"
+  },
+  {
+   "id": "todd-alonzo",
+   "name": "Todd A. Alonzo",
+   "department": "Biostatistics and Health Data Science",
+   "group": "related",
+   "areas": {
+    "all/field": "Cancer & clinical research",
+    "all/technique": "Clinical trials & biostatistics"
+   },
+   "topics": [
+    "Acute Myeloid Leukemia Research",
+    "Statistical Methods in Clinical Trials",
+    "Cervical Cancer and HPV Research"
+   ],
+   "email": null
+  },
+  {
+   "id": "oscar-aparicio",
+   "name": "Oscar Aparicio",
+   "department": "Molecular and Cellular Biosciences",
+   "group": "related",
+   "areas": {
+    "all/field": "DNA, chromatin & protein structure",
+    "all/technique": "Structure & molecular simulation"
+   },
+   "topics": [
+    "Genomics and Chromatin Dynamics",
+    "DNA Repair Mechanisms",
+    "Fungal and yeast genetics research"
+   ],
+   "email": "oaparici@usc.edu"
+  },
+  {
+   "id": "lisa-aziz-zadeh",
+   "name": "Lisa Aziz-Zadeh",
+   "department": "Occupational Science",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Neuroimaging analysis"
+   },
+   "topics": [
+    "Autism Spectrum Disorder Research",
+    "Action Observation and Synchronization",
+    "Gut microbiota and health"
+   ],
+   "email": "lazizzad@osot.usc.edu"
+  },
+  {
+   "id": "donald-barkauskas",
+   "name": "Donald A. Barkauskas",
+   "department": "Biostatistics and Health Data Science",
+   "group": "related",
+   "areas": {
+    "all/field": "Cancer & clinical research",
+    "all/technique": "Clinical trials & biostatistics"
+   },
+   "topics": [
+    "Sarcoma Diagnosis and Treatment",
+    "Cancer Immunotherapy and Biomarkers",
+    "Lymphoma Diagnosis and Treatment"
+   ],
+   "email": null
+  },
+  {
+   "id": "antoine-bechara",
+   "name": "Antoine Bechara",
+   "department": "Psychology",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Neuroimaging analysis"
+   },
+   "topics": [
+    "Neural and Behavioral Psychology Studies",
+    "Impact of Technology on Adolescents",
+    "Gambling Behavior and Treatments"
+   ],
+   "email": "bechara@usc.edu"
+  },
+  {
+   "id": "berenice-benayoun",
+   "name": "Berenice Benayoun",
+   "department": "Gerontology",
+   "group": "related",
+   "areas": {
+    "all/field": "Development, stem cells & aging",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Genetics, Aging, and Longevity in Model Organisms",
+    "Sex and Gender in Healthcare",
+    "Reproductive Biology and Fertility"
+   ],
+   "email": null
+  },
+  {
+   "id": "james-boedicker",
+   "name": "James Boedicker",
+   "department": "Physics and Astronomy",
+   "group": "related",
+   "areas": {
+    "all/field": "Ocean & microbial ecology",
+    "all/technique": "Dynamical modeling & control"
+   },
+   "topics": [
+    "Bacterial biofilms and quorum sensing",
+    "Bacterial Genetics and Biotechnology",
+    "Microbial Fuel Cells and Bioremediation"
+   ],
+   "email": "boedicke@usc.edu"
+  },
+  {
+   "id": "sarah-bottjer",
+   "name": "Sarah Bottjer",
+   "department": "Neurobiology",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Neural data & computation"
+   },
+   "topics": [
+    "Animal Vocal Communication and Behavior",
+    "Neurogenesis and neuroplasticity mechanisms",
+    "Neuropeptides and Animal Physiology"
+   ],
+   "email": "bottjer@usc.edu"
+  },
+  {
+   "id": "jean-bouteiller",
+   "name": "Jean Marie Charles Bouteiller",
+   "department": "Biomedical Engineering",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Dynamical modeling & control"
+   },
+   "topics": [
+    "Neuroscience and Neuropharmacology Research",
+    "Neuroscience and Neural Engineering",
+    "Neural dynamics and brain function"
+   ],
+   "email": "jbouteil@usc.edu"
+  },
+  {
+   "id": "jonathan-buckley",
+   "name": "Jonathan David Buckley",
+   "department": "Biostatistics and Health Data Science",
+   "group": "related",
+   "areas": {
+    "all/field": "Cancer & clinical research",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Sarcoma Diagnosis and Treatment",
+    "Acute Myeloid Leukemia Research",
+    "Cancer Genomics and Diagnostics"
+   ],
+   "email": null
+  },
+  {
+   "id": "paula-cannon",
+   "name": "Paula Cannon",
+   "department": "Molecular Microbiology and Immunology",
+   "group": "related",
+   "areas": {
+    "all/field": "DNA, chromatin & protein structure",
+    "all/technique": "Clinical trials & biostatistics"
+   },
+   "topics": [
+    "Virus-based gene therapy research",
+    "HIV Research and Treatment",
+    "CRISPR and Genetic Engineering"
+   ],
+   "email": "pcannon@usc.edu"
+  },
+  {
+   "id": "douglas-capone",
+   "name": "Douglas Capone",
+   "department": "Marine and Environmental Biology",
+   "group": "related",
+   "areas": {
+    "all/field": "Ocean & microbial ecology",
+    "all/technique": "Microbiome & marine omics"
+   },
+   "topics": [
+    "Marine Plankton and Biogeochemistry",
+    "Microbial Community Ecology and Physiology",
+    "Polar Research and Ecology"
+   ],
+   "email": "capone@usc.edu"
+  },
+  {
+   "id": "david-caron",
+   "name": "David Caron",
+   "department": "Marine and Environmental Biology",
+   "group": "related",
+   "areas": {
+    "all/field": "Ocean & microbial ecology",
+    "all/technique": "Microbiome & marine omics"
+   },
+   "topics": [
+    "Protist diversity and phylogeny",
+    "Marine Plankton and Biogeochemistry",
+    "Aquatic Ecosystems and Phytoplankton Dynamics"
+   ],
+   "email": "dcaron@usc.edu"
+  },
+  {
+   "id": "lin-chen",
+   "name": "Lin Chen",
+   "department": "Molecular and Cellular Biosciences",
+   "group": "related",
+   "areas": {
+    "all/field": "DNA, chromatin & protein structure",
+    "all/technique": "Structure & molecular simulation"
+   },
+   "topics": [
+    "Genomics and Chromatin Dynamics",
+    "Nicotinic Acetylcholine Receptors Study",
+    "Protein Structure and Dynamics"
+   ],
+   "email": "linchen@usc.edu"
+  },
+  {
+   "id": "xiaojiang-chen",
+   "name": "Xiaojiang Chen",
+   "department": "Molecular and Cellular Biosciences",
+   "group": "related",
+   "areas": {
+    "all/field": "DNA, chromatin & protein structure",
+    "all/technique": "Structure & molecular simulation"
+   },
+   "topics": [
+    "RNA regulation and disease",
+    "HIV Research and Treatment",
+    "DNA Repair Mechanisms"
+   ],
+   "email": "xiaojiac@usc.edu"
+  },
+  {
+   "id": "xianrui-cheng",
+   "name": "Xianrui Cheng",
+   "department": "Molecular and Cellular Biosciences",
+   "group": "related",
+   "areas": {
+    "all/field": "Imaging & biophysics",
+    "all/technique": "Dynamical modeling & control"
+   },
+   "topics": [
+    "Microtubule and mitosis dynamics",
+    "Gene Regulatory Network Analysis",
+    "Developmental Biology and Gene Regulation"
+   ],
+   "email": "xianruic@usc.edu"
+  },
+  {
+   "id": "irene-chiolo",
+   "name": "Irene Chiolo",
+   "department": "Molecular and Cellular Biosciences",
+   "group": "related",
+   "areas": {
+    "all/field": "DNA, chromatin & protein structure",
+    "all/technique": "Genome folding"
+   },
+   "topics": [
+    "DNA Repair Mechanisms",
+    "Epigenetics and DNA Methylation",
+    "Nuclear Structure and Function"
+   ],
+   "email": "chiolo@usc.edu"
+  },
+  {
+   "id": "vasileios-christopoulos",
+   "name": "Vasileios N. Christopoulos",
+   "department": "Biomedical Engineering",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Dynamical modeling & control"
+   },
+   "topics": [
+    "Motor Control and Adaptation",
+    "Neuroscience and Neural Engineering",
+    "Functional Brain Connectivity Studies"
+   ],
+   "email": "vchristo@usc.edu"
+  },
+  {
+   "id": "eun-chung",
+   "name": "Eun Ji Chung",
+   "department": "Biomedical Engineering",
+   "group": "related",
+   "areas": {
+    "all/field": "Imaging & biophysics",
+    "all/technique": "Clinical trials & biostatistics"
+   },
+   "topics": [
+    "Nanoparticle-Based Drug Delivery",
+    "RNA Interference and Gene Delivery",
+    "Extracellular vesicles in disease"
+   ],
+   "email": "eunchung@usc.edu"
+  },
+  {
+   "id": "willem-collier",
+   "name": "Willem H. Collier",
+   "department": "Biostatistics and Health Data Science",
+   "group": "related",
+   "areas": {
+    "all/field": "Cancer & clinical research",
+    "all/technique": "Clinical trials & biostatistics"
+   },
+   "topics": [
+    "Statistical Methods in Clinical Trials",
+    "Chronic Kidney Disease and Diabetes",
+    "Hematopoietic Stem Cell Transplantation"
+   ],
+   "email": null
+  },
+  {
+   "id": "francesco-cutrale",
+   "name": "Francesco Cutrale",
+   "department": "Biomedical Engineering",
+   "group": "related",
+   "areas": {
+    "all/field": "Imaging & biophysics",
+    "all/technique": "Imaging physics & devices"
+   },
+   "topics": [
+    "Advanced Fluorescence Microscopy Techniques",
+    "Optical Imaging and Spectroscopy Techniques",
+    "Reproductive Biology and Fertility"
+   ],
+   "email": "cutrale@usc.edu"
+  },
+  {
+   "id": "david-d-argenio",
+   "name": "David Z D'Argenio",
+   "department": "Biomedical Engineering",
+   "group": "related",
+   "areas": {
+    "all/field": "Cancer & clinical research",
+    "all/technique": "Dynamical modeling & control"
+   },
+   "topics": [
+    "Antibiotics Pharmacokinetics and Efficacy",
+    "Monoclonal and Polyclonal Antibodies Research",
+    "Statistical Methods in Clinical Trials"
+   ],
+   "email": "dargenio@usc.edu"
+  },
+  {
+   "id": "antonio-damasio",
+   "name": "Antonio Damasio",
+   "department": "Psychology",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Neuroimaging analysis"
+   },
+   "topics": [
+    "Philosophy and Theoretical Science",
+    "Neural and Behavioral Psychology Studies",
+    "Neurobiology of Language and Bilingualism"
+   ],
+   "email": "damasio@usc.edu"
+  },
+  {
+   "id": "hanna-damasio",
+   "name": "Hanna Damasio",
+   "department": "Psychology",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Neuroimaging analysis"
+   },
+   "topics": [
+    "Neurobiology of Language and Bilingualism",
+    "Philosophy and Theoretical Science",
+    "Neuroscience and Music Perception"
+   ],
+   "email": "hdamasio@college.usc.edu"
+  },
+  {
+   "id": "matt-dean",
+   "name": "Matt Dean",
+   "department": "Molecular and Cellular Biosciences",
+   "group": "related",
+   "areas": {
+    "all/field": "Genomics & statistical genetics",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Animal Behavior and Reproduction",
+    "Morphological variations and asymmetry",
+    "Sperm and Testicular Function"
+   ],
+   "email": "matthew.dean@usc.edu"
+  },
+  {
+   "id": "morteza-dehghani",
+   "name": "Morteza Dehghani",
+   "department": "Psychology",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Language models & health data"
+   },
+   "topics": [
+    "Psychology of Moral and Emotional Judgment",
+    "Social and Intergroup Psychology",
+    "Topic Modeling"
+   ],
+   "email": "mdehghan@usc.edu"
+  },
+  {
+   "id": "natalie-delrocco",
+   "name": "Natalie Delrocco",
+   "department": "Biostatistics and Health Data Science",
+   "group": "related",
+   "areas": {
+    "all/field": "Cancer & clinical research",
+    "all/technique": "Clinical trials & biostatistics"
+   },
+   "topics": [
+    "Sarcoma Diagnosis and Treatment",
+    "Acute Lymphoblastic Leukemia research",
+    "Statistical Methods in Clinical Trials"
+   ],
+   "email": null
+  },
+  {
+   "id": "dion-dickman",
+   "name": "Dion Dickman",
+   "department": "Neurobiology",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Neural data & computation"
+   },
+   "topics": [
+    "Neuroscience and Neuropharmacology Research",
+    "Cellular transport and secretion",
+    "Neurobiology and Insect Physiology Research"
+   ],
+   "email": "dickman@usc.edu"
+  },
+  {
+   "id": "sandrah-eckel",
+   "name": "Sandrah Proctor Eckel",
+   "department": "Biostatistics and Health Data Science",
+   "group": "related",
+   "areas": {
+    "all/field": "Cancer & clinical research",
+    "all/technique": "Clinical trials & biostatistics"
+   },
+   "topics": [
+    "Air Quality and Health Impacts",
+    "Per- and polyfluoroalkyl substances research",
+    "Asthma and respiratory diseases"
+   ],
+   "email": null
+  },
+  {
+   "id": "suzanne-edmands",
+   "name": "Suzanne Edmands",
+   "department": "Marine and Environmental Biology",
+   "group": "related",
+   "areas": {
+    "all/field": "Ocean & microbial ecology",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Genetic diversity and population structure",
+    "Evolution and Genetic Dynamics",
+    "Environmental Toxicology and Ecotoxicology"
+   ],
+   "email": "sedmands@usc.edu"
+  },
+  {
+   "id": "ian-ehrenreich",
+   "name": "Ian Ehrenreich",
+   "department": "Molecular and Cellular Biosciences",
+   "group": "related",
+   "areas": {
+    "all/field": "Genomics & statistical genetics",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Fungal and yeast genetics research",
+    "Evolution and Genetic Dynamics",
+    "Genetic Mapping and Diversity in Plants and Animals"
+   ],
+   "email": "Ian.Ehrenreich@usc.edu"
+  },
+  {
+   "id": "moh-el-naggar",
+   "name": "Moh El-Naggar",
+   "department": "Physics and Astronomy",
+   "group": "related",
+   "areas": {
+    "all/field": "Ocean & microbial ecology",
+    "all/technique": "Microbiome & marine omics"
+   },
+   "topics": [
+    "Microbial Fuel Cells and Bioremediation",
+    "Advanced Electron Microscopy Techniques and Applications",
+    "Bacterial biofilms and quorum sensing"
+   ],
+   "email": "mnaggar@usc.edu"
+  },
+  {
+   "id": "steven-finkel",
+   "name": "Steven Finkel",
+   "department": "Molecular and Cellular Biosciences",
+   "group": "related",
+   "areas": {
+    "all/field": "Ocean & microbial ecology",
+    "all/technique": "Microbiome & marine omics"
+   },
+   "topics": [
+    "Bacterial Genetics and Biotechnology",
+    "Evolution and Genetic Dynamics",
+    "Microbial Fuel Cells and Bioremediation"
+   ],
+   "email": "sfinkel@usc.edu"
+  },
+  {
+   "id": "susan-forsburg",
+   "name": "Susan L Forsburg",
+   "department": "Molecular and Cellular Biosciences",
+   "group": "related",
+   "areas": {
+    "all/field": "DNA, chromatin & protein structure",
+    "all/technique": "Single-cell analysis"
+   },
+   "topics": [
+    "DNA Repair Mechanisms",
+    "Fungal and yeast genetics research",
+    "Genomics and Chromatin Dynamics"
+   ],
+   "email": "forsburg@usc.edu"
+  },
+  {
+   "id": "jed-fuhrman",
+   "name": "Jed Fuhrman",
+   "department": "Marine and Environmental Biology",
+   "group": "related",
+   "areas": {
+    "all/field": "Ocean & microbial ecology",
+    "all/technique": "Microbiome & marine omics"
+   },
+   "topics": [
+    "Microbial Community Ecology and Physiology",
+    "Bacteriophages and microbial interactions",
+    "Genomics and Phylogenetic Studies"
+   ],
+   "email": "fuhrman@usc.edu"
+  },
+  {
+   "id": "cornelius-gati",
+   "name": "Cornelius Gati",
+   "department": "Molecular and Cellular Biosciences",
+   "group": "related",
+   "areas": {
+    "all/field": "DNA, chromatin & protein structure",
+    "all/technique": "Structure & molecular simulation"
+   },
+   "topics": [
+    "Receptor Mechanisms and Signaling",
+    "Enzyme Structure and Function",
+    "Neuroscience and Neuropharmacology Research"
+   ],
+   "email": "gati@usc.edu"
+  },
+  {
+   "id": "william-gauderman",
+   "name": "William Gauderman",
+   "department": "Biostatistics and Health Data Science",
+   "group": "related",
+   "areas": {
+    "all/field": "Genomics & statistical genetics",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Genetic Associations and Epidemiology",
+    "Air Quality and Health Impacts",
+    "Asthma and respiratory diseases"
+   ],
+   "email": null
+  },
+  {
+   "id": "myron-goodman",
+   "name": "Myron Goodman",
+   "department": "Molecular and Cellular Biosciences",
+   "group": "related",
+   "areas": {
+    "all/field": "DNA, chromatin & protein structure",
+    "all/technique": "Structure & molecular simulation"
+   },
+   "topics": [
+    "DNA Repair Mechanisms",
+    "DNA and Nucleic Acid Chemistry",
+    "Bacterial Genetics and Biotechnology"
+   ],
+   "email": "mgoodman@usc.edu"
+  },
+  {
+   "id": "andrew-gracey",
+   "name": "Andrew Gracey",
+   "department": "Marine and Environmental Biology",
+   "group": "related",
+   "areas": {
+    "all/field": "Ocean & microbial ecology",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Physiological and biochemical adaptations",
+    "Ocean Acidification Effects and Responses",
+    "Environmental Toxicology and Ecotoxicology"
+   ],
+   "email": "gracey@usc.edu"
+  },
+  {
+   "id": "assal-habibi",
+   "name": "Assal Habibi",
+   "department": "Psychology",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Neuroimaging analysis"
+   },
+   "topics": [
+    "Neuroscience and Music Perception",
+    "Diverse Music Education Insights",
+    "Music Therapy and Health"
+   ],
+   "email": "ahabibi@usc.edu"
+  },
+  {
+   "id": "joel-hahn",
+   "name": "Joel Hahn",
+   "department": "Neurobiology",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Neuroimaging analysis"
+   },
+   "topics": [
+    "Functional Brain Connectivity Studies",
+    "Regulation of Appetite and Obesity",
+    "Memory and Neural Mechanisms"
+   ],
+   "email": "joelhahn@usc.edu"
+  },
+  {
+   "id": "justin-haldar",
+   "name": "Justin Haldar",
+   "department": "Electrical and Computer Engineering",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Neuroimaging analysis"
+   },
+   "topics": [
+    "Advanced MRI Techniques and Applications",
+    "Advanced Neuroimaging Techniques and Applications",
+    "Sparse and Compressive Sensing Techniques"
+   ],
+   "email": null
+  },
+  {
+   "id": "john-heidelberg",
+   "name": "John Heidelberg",
+   "department": "Marine and Environmental Biology",
+   "group": "related",
+   "areas": {
+    "all/field": "Ocean & microbial ecology",
+    "all/technique": "Microbiome & marine omics"
+   },
+   "topics": [
+    "Microbial Community Ecology and Physiology",
+    "Genomics and Phylogenetic Studies",
+    "Vibrio bacteria research studies"
+   ],
+   "email": "jheidelb@usc.edu"
+  },
+  {
+   "id": "noelle-held",
+   "name": "Noelle Held",
+   "department": "Marine and Environmental Biology",
+   "group": "related",
+   "areas": {
+    "all/field": "Ocean & microbial ecology",
+    "all/technique": "Microbiome & marine omics"
+   },
+   "topics": [
+    "Marine Plankton and Biogeochemistry",
+    "Microbial Community Ecology and Physiology",
+    "Advanced Proteomics Techniques and Applications"
+   ],
+   "email": "nheld@usc.edu"
+  },
+  {
+   "id": "bruce-herring",
+   "name": "Bruce Herring",
+   "department": "Neurobiology",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Neural data & computation"
+   },
+   "topics": [
+    "Neuroscience and Neuropharmacology Research",
+    "Genetics and Neurodevelopmental Disorders",
+    "Advanced Glycation End Products research"
+   ],
+   "email": "bherring@usc.edu"
+  },
+  {
+   "id": "james-hicks",
+   "name": "James Hicks",
+   "department": "Molecular and Cellular Biosciences",
+   "group": "related",
+   "areas": {
+    "all/field": "Cancer & clinical research",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Cancer Genomics and Diagnostics",
+    "Ocular Oncology and Treatments",
+    "Prostate Cancer Treatment and Research"
+   ],
+   "email": "james.hicks@usc.edu"
+  },
+  {
+   "id": "s-hires",
+   "name": "S. Andrew Hires",
+   "department": "Neurobiology",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Neural data & computation"
+   },
+   "topics": [
+    "Tactile and Sensory Interactions",
+    "Neural dynamics and brain function",
+    "Advanced Fluorescence Microscopy Techniques"
+   ],
+   "email": null
+  },
+  {
+   "id": "judith-hirsch",
+   "name": "Judith Hirsch",
+   "department": "Neurobiology",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Neural data & computation"
+   },
+   "topics": [
+    "Visual perception and processing mechanisms",
+    "Neural dynamics and brain function",
+    "Neuroscience and Neuropharmacology Research"
+   ],
+   "email": "jhirsch@usc.edu"
+  },
+  {
+   "id": "david-hutchins",
+   "name": "David Hutchins",
+   "department": "Biological Sciences",
+   "group": "related",
+   "areas": {
+    "all/field": "Ocean & microbial ecology",
+    "all/technique": "Microbiome & marine omics"
+   },
+   "topics": [
+    "Marine Plankton and Biogeochemistry",
+    "Ocean Acidification Effects and Responses",
+    "Marine Toxins and Detection Methods"
+   ],
+   "email": "dahutch@usc.edu"
+  },
+  {
+   "id": "mary-immordino-yang",
+   "name": "Mary Helen Immordino-Yang",
+   "department": "Psychology",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Neuroimaging analysis"
+   },
+   "topics": [
+    "Neuroscience, Education and Cognitive Function",
+    "Functional Brain Connectivity Studies",
+    "Cultural Differences and Values"
+   ],
+   "email": null
+  },
+  {
+   "id": "hossein-jadvar",
+   "name": "Hossein Jadvar",
+   "department": "Radiology",
+   "group": "related",
+   "areas": {
+    "all/field": "Cancer & clinical research",
+    "all/technique": "Neuroimaging analysis"
+   },
+   "topics": [
+    "Medical Imaging Techniques and Applications",
+    "Radiopharmaceutical Chemistry and Applications",
+    "Prostate Cancer Diagnosis and Treatment"
+   ],
+   "email": "jadvar@usc.edu"
+  },
+  {
+   "id": "lingyun-ji",
+   "name": "Lingyun Ji",
+   "department": "Biostatistics and Health Data Science",
+   "group": "related",
+   "areas": {
+    "all/field": "Cancer & clinical research",
+    "all/technique": "Clinical trials & biostatistics"
+   },
+   "topics": [
+    "Acute Lymphoblastic Leukemia research",
+    "Statistical Methods in Clinical Trials",
+    "Glioma Diagnosis and Treatment"
+   ],
+   "email": null
+  },
+  {
+   "id": "anand-joshi",
+   "name": "Anand Joshi",
+   "department": "Electrical and Computer Engineering",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Neuroimaging analysis"
+   },
+   "topics": [
+    "Medical Image Segmentation Techniques",
+    "Functional Brain Connectivity Studies",
+    "Advanced MRI Techniques and Applications"
+   ],
+   "email": null
+  },
+  {
+   "id": "jonas-kaplan",
+   "name": "Jonas Kaplan",
+   "department": "Psychology",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Neuroimaging analysis"
+   },
+   "topics": [
+    "Action Observation and Synchronization",
+    "Neural and Behavioral Psychology Studies",
+    "Functional Brain Connectivity Studies"
+   ],
+   "email": "jtkaplan@usc.edu"
+  },
+  {
+   "id": "eric-kawaguchi",
+   "name": "Eric Kawaguchi",
+   "department": "Biostatistics and Health Data Science",
+   "group": "related",
+   "areas": {
+    "all/field": "Cancer & clinical research",
+    "all/technique": "Clinical trials & biostatistics"
+   },
+   "topics": [
+    "Genetic Associations and Epidemiology",
+    "Statistical Methods and Inference",
+    "Transplantation: Methods and Outcomes"
+   ],
+   "email": null
+  },
+  {
+   "id": "carly-kenkel",
+   "name": "Carly Kenkel",
+   "department": "Marine and Environmental Biology",
+   "group": "related",
+   "areas": {
+    "all/field": "Ocean & microbial ecology",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Coral and Marine Ecosystems Studies",
+    "3D Surveying and Cultural Heritage",
+    "Single-cell and spatial transcriptomics"
+   ],
+   "email": "ckenkel@usc.edu"
+  },
+  {
+   "id": "michael-khoo",
+   "name": "Michael C.K. Khoo",
+   "department": "Biomedical Engineering",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Dynamical modeling & control"
+   },
+   "topics": [
+    "Obstructive Sleep Apnea Research",
+    "Hemoglobinopathies and Related Disorders",
+    "Heart Rate Variability and Autonomic Control"
+   ],
+   "email": "khoo@usc.edu"
+  },
+  {
+   "id": "dale-kiefer",
+   "name": "Dale Kiefer",
+   "department": "Marine and Environmental Biology",
+   "group": "related",
+   "areas": {
+    "all/field": "Ocean & microbial ecology",
+    "all/technique": "Spatial statistics"
+   },
+   "topics": [
+    "Marine Plankton and Biogeochemistry",
+    "Marine and fisheries research",
+    "Ocean Acidification Effects and Responses"
+   ],
+   "email": "kiefer@usc.edu"
+  },
+  {
+   "id": "zhengchang-kou",
+   "name": "Zhengchang Kou",
+   "department": "Biomedical Engineering",
+   "group": "related",
+   "areas": {
+    "all/field": "Imaging & biophysics",
+    "all/technique": "Imaging physics & devices"
+   },
+   "topics": [
+    "Ultrasound Imaging and Elastography",
+    "Photoacoustic and Ultrasonic Imaging",
+    "Wireless Body Area Networks"
+   ],
+   "email": null
+  },
+  {
+   "id": "peter-kuhn",
+   "name": "Peter Kuhn",
+   "department": "Biological Sciences",
+   "group": "related",
+   "areas": {
+    "all/field": "Cancer & clinical research",
+    "all/technique": "Single-cell analysis"
+   },
+   "topics": [
+    "Cancer Genomics and Diagnostics",
+    "Prostate Cancer Treatment and Research",
+    "Ocular Oncology and Treatments"
+   ],
+   "email": "kuhn42@usc.edu"
+  },
+  {
+   "id": "juan-lewinger",
+   "name": "Juan Pablo Lewinger",
+   "department": "Biostatistics and Health Data Science",
+   "group": "related",
+   "areas": {
+    "all/field": "Genomics & statistical genetics",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Genetic Associations and Epidemiology",
+    "Statistical Methods and Inference",
+    "Ovarian cancer diagnosis and treatment"
+   ],
+   "email": null
+  },
+  {
+   "id": "chun-li",
+   "name": "Chun Li",
+   "department": "Biostatistics and Health Data Science",
+   "group": "related",
+   "areas": {
+    "all/field": "Genomics & statistical genetics",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Genetic Associations and Epidemiology",
+    "Statistical Methods and Inference",
+    "Ovarian function and disorders"
+   ],
+   "email": null
+  },
+  {
+   "id": "michael-lieber",
+   "name": "Michael Lieber",
+   "department": "Pathology",
+   "group": "related",
+   "areas": {
+    "all/field": "DNA, chromatin & protein structure",
+    "all/technique": "Structure & molecular simulation"
+   },
+   "topics": [
+    "DNA Repair Mechanisms",
+    "Genomics and Chromatin Dynamics",
+    "Acute Lymphoblastic Leukemia research"
+   ],
+   "email": "lieber@usc.edu"
+  },
+  {
+   "id": "emily-liman",
+   "name": "Emily Liman",
+   "department": "Neuroscience",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Structure & molecular simulation"
+   },
+   "topics": [
+    "Biochemical Analysis and Sensing Techniques",
+    "Ion Channels and Receptors",
+    "Ion channel regulation and function"
+   ],
+   "email": "Liman@usc.edu"
+  },
+  {
+   "id": "karen-lloyd",
+   "name": "Karen Lloyd",
+   "department": "Earth Sciences",
+   "group": "related",
+   "areas": {
+    "all/field": "Ocean & microbial ecology",
+    "all/technique": "Microbiome & marine omics"
+   },
+   "topics": [
+    "Microbial Community Ecology and Physiology",
+    "Methane Hydrates and Related Phenomena",
+    "Geological and Geochemical Analysis"
+   ],
+   "email": "lloydk@usc.edu"
+  },
+  {
+   "id": "gerald-loeb",
+   "name": "Gerald E. Loeb",
+   "department": "Biomedical Engineering",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Dynamical modeling & control"
+   },
+   "topics": [
+    "Neuroscience and Neural Engineering",
+    "Muscle activation and electromyography studies",
+    "Motor Control and Adaptation"
+   ],
+   "email": "gloeb@usc.edu"
+  },
+  {
+   "id": "rong-lu",
+   "name": "Rong Lu",
+   "department": "Stem Cell Biology and Regenerative Medicine",
+   "group": "related",
+   "areas": {
+    "all/field": "Cancer & clinical research",
+    "all/technique": "Single-cell analysis"
+   },
+   "topics": [
+    "Hematopoietic Stem Cell Transplantation",
+    "Single-cell and spatial transcriptomics",
+    "Cytokine Signaling Pathways and Interactions"
+   ],
+   "email": "ronglu@usc.edu"
+  },
+  {
+   "id": "wendy-mack",
+   "name": "Wendy Jean Mack",
+   "department": "Biostatistics and Health Data Science",
+   "group": "related",
+   "areas": {
+    "all/field": "Cancer & clinical research",
+    "all/technique": "Clinical trials & biostatistics"
+   },
+   "topics": [
+    "Menopause: Health Impacts and Treatments",
+    "Dementia and Cognitive Impairment Research",
+    "HIV-related health complications and treatments"
+   ],
+   "email": null
+  },
+  {
+   "id": "donal-manahan",
+   "name": "Donal Manahan",
+   "department": "Marine and Environmental Biology",
+   "group": "related",
+   "areas": {
+    "all/field": "Ocean & microbial ecology",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Physiological and biochemical adaptations",
+    "Marine Bivalve and Aquaculture Studies",
+    "Echinoderm biology and ecology"
+   ],
+   "email": "manahan@usc.edu"
+  },
+  {
+   "id": "francesca-mariani",
+   "name": "Francesca Mariani",
+   "department": "Stem Cell Biology and Regenerative Medicine",
+   "group": "related",
+   "areas": {
+    "all/field": "Development, stem cells & aging",
+    "all/technique": "Single-cell analysis"
+   },
+   "topics": [
+    "Developmental Biology and Gene Regulation",
+    "Hedgehog Signaling Pathway Studies",
+    "Osteoarthritis Treatment and Mechanisms"
+   ],
+   "email": null
+  },
+  {
+   "id": "vasilis-marmarelis",
+   "name": "Vasilis Marmarelis",
+   "department": "Biomedical Engineering",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Dynamical modeling & control"
+   },
+   "topics": [
+    "Neural dynamics and brain function",
+    "Control Systems and Identification",
+    "Dementia and Cognitive Impairment Research"
+   ],
+   "email": "vzm@bmsr.usc.edu"
+  },
+  {
+   "id": "lauren-mcelvain",
+   "name": "Lauren McElvain",
+   "department": "Neurobiology",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Single-cell analysis"
+   },
+   "topics": [
+    "Neuroscience and Neuropharmacology Research",
+    "Vestibular and auditory disorders",
+    "Cleft Lip and Palate Research"
+   ],
+   "email": "mcelvain@usc.edu"
+  },
+  {
+   "id": "david-mckemy",
+   "name": "David McKemy",
+   "department": "Neurobiology",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Structure & molecular simulation"
+   },
+   "topics": [
+    "Ion Channels and Receptors",
+    "Migraine and Headache Studies",
+    "Pain Mechanisms and Treatments"
+   ],
+   "email": "mckemy@usc.edu"
+  },
+  {
+   "id": "bartlett-mel",
+   "name": "Bartlett W. Mel",
+   "department": "Biomedical Engineering",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Neural data & computation"
+   },
+   "topics": [
+    "Visual perception and processing mechanisms",
+    "Neuroscience and Neuropharmacology Research",
+    "Neural dynamics and brain function"
+   ],
+   "email": "mel@usc.edu"
+  },
+  {
+   "id": "ellis-meng",
+   "name": "Ellis Fan-Chuin Meng",
+   "department": "Biomedical Engineering",
+   "group": "related",
+   "areas": {
+    "all/field": "Imaging & biophysics",
+    "all/technique": "Imaging physics & devices"
+   },
+   "topics": [
+    "Neuroscience and Neural Engineering",
+    "Advanced MEMS and NEMS Technologies",
+    "Microfluidic and Capillary Electrophoresis Applications"
+   ],
+   "email": "ellis.meng@usc.edu"
+  },
+  {
+   "id": "huaiyu-mi",
+   "name": "Huaiyu Mi",
+   "department": "Biostatistics and Health Data Science",
+   "group": "related",
+   "areas": {
+    "all/field": "Genomics & statistical genetics",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Bioinformatics and Genomic Networks",
+    "Genomics and Phylogenetic Studies",
+    "Gene Regulatory Network Analysis"
+   ],
+   "email": null
+  },
+  {
+   "id": "matthew-michael",
+   "name": "Matt Michael",
+   "department": "Molecular and Cellular Biosciences",
+   "group": "related",
+   "areas": {
+    "all/field": "DNA, chromatin & protein structure",
+    "all/technique": "Structure & molecular simulation"
+   },
+   "topics": [
+    "DNA Repair Mechanisms",
+    "Genomics and Chromatin Dynamics",
+    "Developmental Biology and Gene Regulation"
+   ],
+   "email": "mattm@usc.edu"
+  },
+  {
+   "id": "joshua-millstein",
+   "name": "Joshua Millstein",
+   "department": "Biostatistics and Health Data Science",
+   "group": "related",
+   "areas": {
+    "all/field": "Cancer & clinical research",
+    "all/technique": "Clinical trials & biostatistics"
+   },
+   "topics": [
+    "Colorectal Cancer Treatments and Studies",
+    "Air Quality and Health Impacts",
+    "Cancer Immunotherapy and Biomarkers"
+   ],
+   "email": null
+  },
+  {
+   "id": "james-moffett",
+   "name": "James Moffett",
+   "department": "Marine and Environmental Biology",
+   "group": "related",
+   "areas": {
+    "all/field": "Ocean & microbial ecology",
+    "all/technique": "Microbiome & marine omics"
+   },
+   "topics": [
+    "Marine Plankton and Biogeochemistry",
+    "Geochemistry and Elemental Analysis",
+    "Paleontology and Stratigraphy of Fossils"
+   ],
+   "email": "jmoffett@usc.edu"
+  },
+  {
+   "id": "john-monterosso",
+   "name": "John Monterosso",
+   "department": "Psychology",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Neuroimaging analysis"
+   },
+   "topics": [
+    "Smoking Behavior and Cessation",
+    "Neural and Behavioral Psychology Studies",
+    "Decision-Making and Behavioral Economics"
+   ],
+   "email": "johnrmon@usc.edu"
+  },
+  {
+   "id": "jeffrey-moore",
+   "name": "Jeffrey Moore",
+   "department": "Neurobiology",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Single-cell analysis"
+   },
+   "topics": [
+    "Neuroscience of respiration and sleep",
+    "Tactile and Sensory Interactions",
+    "Neural dynamics and brain function"
+   ],
+   "email": "jdmoore@usc.edu"
+  },
+  {
+   "id": "derrick-morton",
+   "name": "Derrick Morton",
+   "department": "Molecular and Cellular Biosciences",
+   "group": "related",
+   "areas": {
+    "all/field": "Development, stem cells & aging",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "RNA Research and Splicing",
+    "Career Development and Diversity",
+    "Mentoring and Academic Development"
+   ],
+   "email": "mortond@usc.edu"
+  },
+  {
+   "id": "maral-mousavi",
+   "name": "Maral Mousavi",
+   "department": "Biomedical Engineering",
+   "group": "related",
+   "areas": {
+    "all/field": "Imaging & biophysics",
+    "all/technique": "Imaging physics & devices"
+   },
+   "topics": [
+    "Electrochemical sensors and biosensors",
+    "Analytical Chemistry and Sensors",
+    "Biosensors and Analytical Detection"
+   ],
+   "email": "mousavi.maral@usc.edu"
+  },
+  {
+   "id": "michelle-nuno",
+   "name": "Michelle Nuno",
+   "department": "Biostatistics and Health Data Science",
+   "group": "related",
+   "areas": {
+    "all/field": "Cancer & clinical research",
+    "all/technique": "Clinical trials & biostatistics"
+   },
+   "topics": [
+    "Testicular diseases and treatments",
+    "Dementia and Cognitive Impairment Research",
+    "MicroRNA in disease regulation"
+   ],
+   "email": null
+  },
+  {
+   "id": "sergey-nuzhdin",
+   "name": "Sergey Nuzhdin",
+   "department": "Molecular and Cellular Biosciences",
+   "group": "related",
+   "areas": {
+    "all/field": "Genomics & statistical genetics",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Genetic and Environmental Crop Studies",
+    "Evolution and Genetic Dynamics",
+    "Genetic Mapping and Diversity in Plants and Animals"
+   ],
+   "email": "snuzhdin@usc.edu"
+  },
+  {
+   "id": "phuong-pham",
+   "name": "Phuong Pham",
+   "department": "Molecular and Cellular Biosciences",
+   "group": "related",
+   "areas": {
+    "all/field": "DNA, chromatin & protein structure",
+    "all/technique": "Structure & molecular simulation"
+   },
+   "topics": [
+    "DNA Repair Mechanisms",
+    "Bacterial Genetics and Biotechnology",
+    "HIV Research and Treatment"
+   ],
+   "email": "ppham@usc.edu"
+  },
+  {
+   "id": "carolyn-phillips",
+   "name": "Carolyn Phillips",
+   "department": "Molecular and Cellular Biosciences",
+   "group": "related",
+   "areas": {
+    "all/field": "DNA, chromatin & protein structure",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "RNA Interference and Gene Delivery",
+    "RNA Research and Splicing",
+    "Chromosomal and Genetic Variations"
+   ],
+   "email": "cphil@usc.edu"
+  },
+  {
+   "id": "jin-piao",
+   "name": "Jin Piao",
+   "department": "Biostatistics and Health Data Science",
+   "group": "related",
+   "areas": {
+    "all/field": "Cancer & clinical research",
+    "all/technique": "Clinical trials & biostatistics"
+   },
+   "topics": [
+    "Hepatocellular Carcinoma Treatment and Prognosis",
+    "Testicular diseases and treatments",
+    "Cancer Genomics and Diagnostics"
+   ],
+   "email": null
+  },
+  {
+   "id": "trevor-pickering",
+   "name": "Trevor Pickering",
+   "department": "Biostatistics and Health Data Science",
+   "group": "related",
+   "areas": {
+    "all/field": "Cancer & clinical research",
+    "all/technique": "Clinical trials & biostatistics"
+   },
+   "topics": [
+    "Burn Injury Management and Outcomes",
+    "Suicide and Self-Harm Studies",
+    "Sexual Differentiation and Disorders"
+   ],
+   "email": null
+  },
+  {
+   "id": "fabien-pinaud",
+   "name": "Fabien Pinaud",
+   "department": "Molecular and Cellular Biosciences",
+   "group": "related",
+   "areas": {
+    "all/field": "Imaging & biophysics",
+    "all/technique": "Imaging physics & devices"
+   },
+   "topics": [
+    "Nuclear Structure and Function",
+    "Advanced Fluorescence Microscopy Techniques",
+    "Quantum Dots Synthesis And Properties"
+   ],
+   "email": "pinaud@usc.edu"
+  },
+  {
+   "id": "michael-quick",
+   "name": "Michael Quick",
+   "department": "Molecular and Cellular Biosciences",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Neural data & computation"
+   },
+   "topics": [
+    "Neuroscience and Neuropharmacology Research",
+    "Nicotinic Acetylcholine Receptors Study",
+    "Cellular transport and secretion"
+   ],
+   "email": "mquick@usc.edu"
+  },
+  {
+   "id": "lindsay-renfro",
+   "name": "Lindsay Anne Renfro",
+   "department": "Biostatistics and Health Data Science",
+   "group": "related",
+   "areas": {
+    "all/field": "Cancer & clinical research",
+    "all/technique": "Clinical trials & biostatistics"
+   },
+   "topics": [
+    "Statistical Methods in Clinical Trials",
+    "Renal and related cancers",
+    "Colorectal Cancer Treatments and Studies"
+   ],
+   "email": null
+  },
+  {
+   "id": "sergio-sanudo-wilhelmy",
+   "name": "Sergio Sanudo-Wilhelmy",
+   "department": "Marine and Environmental Biology",
+   "group": "related",
+   "areas": {
+    "all/field": "Ocean & microbial ecology",
+    "all/technique": "Microbiome & marine omics"
+   },
+   "topics": [
+    "Marine Plankton and Biogeochemistry",
+    "Heavy metals in environment",
+    "Microbial Community Ecology and Physiology"
+   ],
+   "email": "sanudo@usc.edu"
+  },
+  {
+   "id": "keyue-shen",
+   "name": "Keyue Shen",
+   "department": "Biomedical Engineering",
+   "group": "related",
+   "areas": {
+    "all/field": "Imaging & biophysics",
+    "all/technique": "Imaging physics & devices"
+   },
+   "topics": [
+    "3D Printing in Biomedical Research",
+    "Advanced Fluorescence Microscopy Techniques",
+    "Cellular Mechanics and Interactions"
+   ],
+   "email": "keyue.shen@usc.edu"
+  },
+  {
+   "id": "kimberly-siegmund",
+   "name": "Kimberly Siegmund",
+   "department": "Biostatistics and Health Data Science",
+   "group": "related",
+   "areas": {
+    "all/field": "Genomics & statistical genetics",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Epigenetics and DNA Methylation",
+    "Cancer Genomics and Diagnostics",
+    "Genetic Associations and Epidemiology"
+   ],
+   "email": null
+  },
+  {
+   "id": "andrew-steen",
+   "name": "Andrew Steen",
+   "department": "Marine and Environmental Biology",
+   "group": "related",
+   "areas": {
+    "all/field": "Ocean & microbial ecology",
+    "all/technique": "Microbiome & marine omics"
+   },
+   "topics": [
+    "Microbial Community Ecology and Physiology",
+    "Marine Plankton and Biogeochemistry",
+    "Genomics and Phylogenetic Studies"
+   ],
+   "email": "asteen@usc.edu"
+  },
+  {
+   "id": "daniel-stram",
+   "name": "Daniel Oscar Stram",
+   "department": "Biostatistics and Health Data Science",
+   "group": "related",
+   "areas": {
+    "all/field": "Genomics & statistical genetics",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Genetic Associations and Epidemiology",
+    "Air Quality and Health Impacts",
+    "Smoking Behavior and Cessation"
+   ],
+   "email": null
+  },
+  {
+   "id": "kelly-street",
+   "name": "Kelly N. Street",
+   "department": "Biostatistics and Health Data Science",
+   "group": "related",
+   "areas": {
+    "all/field": "Cancer & clinical research",
+    "all/technique": "Single-cell analysis"
+   },
+   "topics": [
+    "Single-cell and spatial transcriptomics",
+    "Cancer Immunotherapy and Biomarkers",
+    "Neurogenesis and neuroplasticity mechanisms"
+   ],
+   "email": null
+  },
+  {
+   "id": "larry-swanson",
+   "name": "Larry Swanson",
+   "department": "Biological Sciences",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Neuroimaging analysis"
+   },
+   "topics": [
+    "Functional Brain Connectivity Studies",
+    "Memory and Neural Mechanisms",
+    "Neurology and Historical Studies"
+   ],
+   "email": "lswanson@usc.edu"
+  },
+  {
+   "id": "cameron-thrash",
+   "name": "Cameron Thrash",
+   "department": "Marine and Environmental Biology",
+   "group": "related",
+   "areas": {
+    "all/field": "Ocean & microbial ecology",
+    "all/technique": "Microbiome & marine omics"
+   },
+   "topics": [
+    "Microbial Community Ecology and Physiology",
+    "Genomics and Phylogenetic Studies",
+    "Science Education and Pedagogy"
+   ],
+   "email": "thrash@usc.edu"
+  },
+  {
+   "id": "john-tower",
+   "name": "John Tower",
+   "department": "Molecular and Cellular Biosciences",
+   "group": "related",
+   "areas": {
+    "all/field": "Development, stem cells & aging",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Genetics, Aging, and Longevity in Model Organisms",
+    "Neurobiology and Insect Physiology Research",
+    "Evolution and Genetic Dynamics"
+   ],
+   "email": "jtower@usc.edu"
+  },
+  {
+   "id": "le-trinh",
+   "name": "Le Trinh",
+   "department": "Molecular and Cellular Biosciences",
+   "group": "related",
+   "areas": {
+    "all/field": "Imaging & biophysics",
+    "all/technique": "Imaging physics & devices"
+   },
+   "topics": [
+    "Advanced Fluorescence Microscopy Techniques",
+    "Zebrafish Biomedical Research Applications",
+    "Congenital heart defects research"
+   ],
+   "email": "letrinh@usc.edu"
+  },
+  {
+   "id": "thai-truong",
+   "name": "Thai Truong",
+   "department": "Molecular and Cellular Biosciences",
+   "group": "related",
+   "areas": {
+    "all/field": "Imaging & biophysics",
+    "all/technique": "Imaging physics & devices"
+   },
+   "topics": [
+    "Advanced Fluorescence Microscopy Techniques",
+    "Zebrafish Biomedical Research Applications",
+    "Cognitive and developmental aspects of mathematical skills"
+   ],
+   "email": "tvtruong@usc.edu"
+  },
+  {
+   "id": "francisco-valero-cuevas",
+   "name": "Francisco Valero-Cuevas",
+   "department": "Biomedical Engineering",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Dynamical modeling & control"
+   },
+   "topics": [
+    "Motor Control and Adaptation",
+    "Muscle activation and electromyography studies",
+    "Robotic Locomotion and Control"
+   ],
+   "email": "valero@usc.edu"
+  },
+  {
+   "id": "richard-watanabe",
+   "name": "Richard M. Watanabe",
+   "department": "Biostatistics and Health Data Science",
+   "group": "related",
+   "areas": {
+    "all/field": "Genomics & statistical genetics",
+    "all/technique": "Genomics & statistical genetics"
+   },
+   "topics": [
+    "Genetic Associations and Epidemiology",
+    "Pancreatic function and diabetes",
+    "Gestational Diabetes Research and Management"
+   ],
+   "email": null
+  },
+  {
+   "id": "alan-watts",
+   "name": "Alan Watts",
+   "department": "Neurobiology",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Neuroimaging analysis"
+   },
+   "topics": [
+    "Regulation of Appetite and Obesity",
+    "Neuropeptides and Animal Physiology",
+    "Stress Responses and Cortisol"
+   ],
+   "email": "watts@usc.edu"
+  },
+  {
+   "id": "eric-webb",
+   "name": "Eric Webb",
+   "department": "Marine and Environmental Biology",
+   "group": "related",
+   "areas": {
+    "all/field": "Ocean & microbial ecology",
+    "all/technique": "Microbiome & marine omics"
+   },
+   "topics": [
+    "Marine Plankton and Biogeochemistry",
+    "Microbial Community Ecology and Physiology",
+    "Genomics and Phylogenetic Studies"
+   ],
+   "email": "eawebb@usc.edu"
+  },
+  {
+   "id": "xiao-fei-yang",
+   "name": "Xiao-Fei Yang",
+   "department": "Brain and Creativity Institute",
+   "group": "related",
+   "areas": {
+    "all/field": "Brain, behavior & neuroimaging",
+    "all/technique": "Neuroimaging analysis"
+   },
+   "topics": [
+    "Functional Brain Connectivity Studies",
+    "Cultural Differences and Values",
+    "Child Abuse and Trauma"
+   ],
+   "email": null
+  },
+  {
+   "id": "yaoheng-yang",
+   "name": "Yaoheng (Mack) Yang",
+   "department": "Biomedical Engineering",
+   "group": "related",
+   "areas": {
+    "all/field": "Imaging & biophysics",
+    "all/technique": "Imaging physics & devices"
+   },
+   "topics": [
+    "Ultrasound and Hyperthermia Applications",
+    "Photoacoustic and Ultrasonic Imaging",
+    "Acoustic Wave Phenomena Research"
+   ],
+   "email": "yaohengy@usc.edu"
+  },
+  {
+   "id": "jesse-yen",
+   "name": "Jesse Tong-Pin Yen",
+   "department": "Biomedical Engineering",
+   "group": "related",
+   "areas": {
+    "all/field": "Imaging & biophysics",
+    "all/technique": "Imaging physics & devices"
+   },
+   "topics": [
+    "Ultrasound Imaging and Elastography",
+    "Ultrasonics and Acoustic Wave Propagation",
+    "Photoacoustic and Ultrasonic Imaging"
+   ],
+   "email": "jesse.yen@usc.edu"
+  },
+  {
+   "id": "cristina-zavaleta",
+   "name": "Cristina Zavaleta",
+   "department": "Biomedical Engineering",
+   "group": "related",
+   "areas": {
+    "all/field": "Imaging & biophysics",
+    "all/technique": "Imaging physics & devices"
+   },
+   "topics": [
+    "Gold and Silver Nanoparticles Synthesis and Applications",
+    "Spectroscopy Techniques in Biomedical and Chemical Research",
+    "Nanoplatforms for cancer theranostics"
+   ],
+   "email": "czavalet@usc.edu"
+  },
+  {
+   "id": "lu-zhang",
+   "name": "Lu Zhang",
+   "department": "Biostatistics and Health Data Science",
+   "group": "related",
+   "areas": {
+    "all/field": "Machine learning & optimization",
+    "all/technique": "Spatial statistics"
+   },
+   "topics": [
+    "Spatial and Panel Data Analysis",
+    "Atmospheric aerosols and clouds",
+    "Gaussian Processes and Bayesian Inference"
+   ],
+   "email": null
+  },
+  {
+   "id": "qifa-zhou",
+   "name": "Qifa Zhou",
+   "department": "Biomedical Engineering",
+   "group": "related",
+   "areas": {
+    "all/field": "Imaging & biophysics",
+    "all/technique": "Imaging physics & devices"
+   },
+   "topics": [
+    "Photoacoustic and Ultrasonic Imaging",
+    "Ultrasonics and Acoustic Wave Propagation",
+    "Ferroelectric and Piezoelectric Materials"
+   ],
+   "email": "qifazhou@usc.edu"
+  }
+ ]
+}

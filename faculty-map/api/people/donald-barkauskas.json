@@ -1,0 +1,310 @@
+{
+ "id": "donald-barkauskas",
+ "name": "Donald A. Barkauskas",
+ "title": null,
+ "department": "Biostatistics and Health Data Science",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": null,
+ "profile": "https://keck.usc.edu/faculty-search/donald-barkauskas/",
+ "photo": "https://researcherprofiles.org/profile/Modules/CustomViewPersonGeneralInfo/PhotoHandler.ashx?NodeID=197613&cachekey=2da6cd0d-c990-48a6-8339-36d0fe8a1272",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/donald-barkauskas.html",
+ "research": {
+  "areas": {
+   "all/field": "Cancer & clinical research",
+   "all/technique": "Clinical trials & biostatistics"
+  },
+  "topics": [
+   {
+    "topic": "Sarcoma Diagnosis and Treatment",
+    "share": 0.549
+   },
+   {
+    "topic": "Cancer Immunotherapy and Biomarkers",
+    "share": 0.093
+   },
+   {
+    "topic": "Lymphoma Diagnosis and Treatment",
+    "share": 0.062
+   },
+   {
+    "topic": "Glycosylation and Glycoproteins Research",
+    "share": 0.019
+   },
+   {
+    "topic": "AI in cancer detection",
+    "share": 0.017
+   }
+  ],
+  "terms": [
+   "osteosarcoma",
+   "patients",
+   "children oncology",
+   "sarcoma",
+   "oncology group",
+   "npy",
+   "survival",
+   "pediatric",
+   "rhabdomyosarcoma",
+   "overall survival",
+   "event-free",
+   "tumor",
+   "neuropeptide",
+   "tissue sarcoma",
+   "prognostic",
+   "cancer",
+   "soft tissue",
+   "rms",
+   "efs",
+   "chemotherapy"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.374,
+   "papers": 44,
+   "of_papers": 121,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Alveolar Soft Part Sarcoma in Pediatric and Young Adult Patients: A Report From the Children's Oncology Group Study ARST0332",
+    "year": 2026,
+    "venue": "Pediatric Blood & Cancer",
+    "url": "https://doi.org/10.1002/1545-5017.70228"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.047,
+   "papers": 5,
+   "of_papers": 121,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "ICOS and ICOS ligand: expression patterns and outcomes in oncology patients",
+    "year": 2025,
+    "venue": "Therapeutic Advances in Medical Oncology",
+    "url": "https://doi.org/10.1177/17588359251330514"
+   }
+  },
+  {
+   "method": "Proteomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.044,
+   "papers": 5,
+   "of_papers": 121,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Efficacy of the Allosteric MEK Inhibitor Trametinib in Relapsed and Refractory Juvenile Myelomonocytic Leukemia: a Report from the Children’s Oncology Group",
+    "year": 2024,
+    "venue": "Cancer Discovery",
+    "url": "https://doi.org/10.1158/2159-8290.cd-23-1376"
+   }
+  },
+  {
+   "method": "Pharmacokinetic modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.043,
+   "papers": 5,
+   "of_papers": 121,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Toxicity and pharmacokinetics of actinomycin-D and vincristine in children and adolescents: Children’s Oncology Group Study ADVL06B1",
+    "year": 2021,
+    "venue": "Cancer Chemotherapy and Pharmacology",
+    "url": "https://doi.org/10.1007/s00280-021-04295-1"
+   }
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.042,
+   "papers": 6,
+   "of_papers": 121,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Germline genetic variants and pediatric rhabdomyosarcoma outcomes: a report from the Children’s Oncology Group",
+    "year": 2023,
+    "venue": "JNCI Journal of the National Cancer Institute",
+    "url": "https://doi.org/10.1093/jnci/djad055"
+   }
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.042,
+   "papers": 6,
+   "of_papers": 121,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract 683: Identification of common germline variants associated with pediatric rhabdomyosarcoma survival: A report from the Children's Oncology Group (COG)",
+    "year": 2022,
+    "venue": "Cancer Research",
+    "url": "https://doi.org/10.1158/1538-7445.am2022-683"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.264,
+   "papers": 28,
+   "of_papers": 121,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Leveraging Large Language Models to Extract Prognostic Pathology Features in Ewing Sarcoma",
+    "year": 2026,
+    "venue": "SSRN Electronic Journal",
+    "url": "https://doi.org/10.2139/ssrn.6385058"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.063,
+   "papers": 7,
+   "of_papers": 121,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "CINSARC score use in pediatric non-rhabdomyosarcoma soft tissue sarcoma (NRSTS) in the Children’s Oncology Group (COG) studies ARST0332 and ARST1321.",
+    "year": 2024,
+    "venue": "Journal of Clinical Oncology",
+    "url": "https://doi.org/10.1200/jco.2024.42.16_suppl.10013"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 121,
+  "h_index": 37,
+  "citations": 6299,
+  "first_paper_year": 2008,
+  "papers_per_year": {
+   "2017": 9,
+   "2018": 10,
+   "2019": 5,
+   "2020": 14,
+   "2021": 9,
+   "2022": 7,
+   "2023": 8,
+   "2024": 8,
+   "2025": 4,
+   "2026": 4
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Lymph node metastases in paediatric and young adult patients with non-rhabdomyosarcoma soft tissue sarcoma (NRSTS): Findings from Children's Oncology Group (COG) study ARST0332",
+   "year": 2022,
+   "venue": "European Journal of Cancer",
+   "url": "https://doi.org/10.1016/j.ejca.2022.11.014"
+  },
+  {
+   "title": "A general-purpose baseline estimation algorithm for spectroscopic data",
+   "year": 2009,
+   "venue": "Analytica Chimica Acta",
+   "url": "https://doi.org/10.1016/j.aca.2009.10.043"
+  },
+  {
+   "title": "Analysis of MALDI FT-ICR mass spectrometry data: A time series approach",
+   "year": 2009,
+   "venue": "Analytica Chimica Acta",
+   "url": "https://doi.org/10.1016/j.aca.2009.06.064"
+  },
+  {
+   "title": "Detecting glycan cancer biomarkers in serum samples using MALDI FT-ICR mass spectrometry data",
+   "year": 2008,
+   "venue": "Bioinformatics",
+   "url": "https://doi.org/10.1093/bioinformatics/btn610"
+  },
+  {
+   "title": "Leveraging Large Language Models to Extract Prognostic Pathology Features in Ewing Sarcoma",
+   "year": 2026,
+   "venue": "SSRN Electronic Journal",
+   "url": "https://doi.org/10.2139/ssrn.6385058"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "daniel-stram",
+   "name": "Daniel Oscar Stram",
+   "shared_papers": 1,
+   "strength": 0.01,
+   "years": [
+    2012,
+    2012
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "jonathan-buckley",
+    "name": "Jonathan David Buckley"
+   },
+   {
+    "id": "natalie-delrocco",
+    "name": "Natalie Delrocco"
+   },
+   {
+    "id": "jin-piao",
+    "name": "Jin Piao"
+   },
+   {
+    "id": "lingyun-ji",
+    "name": "Lingyun Ji"
+   },
+   {
+    "id": "lindsay-renfro",
+    "name": "Lindsay Anne Renfro"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "todd-alonzo",
+    "name": "Todd A. Alonzo"
+   },
+   {
+    "id": "jin-piao",
+    "name": "Jin Piao"
+   },
+   {
+    "id": "lingyun-ji",
+    "name": "Lingyun Ji"
+   },
+   {
+    "id": "natalie-delrocco",
+    "name": "Natalie Delrocco"
+   },
+   {
+    "id": "jonathan-buckley",
+    "name": "Jonathan David Buckley"
+   }
+  ]
+ }
+}

@@ -1,0 +1,240 @@
+{
+ "id": "ian-ehrenreich",
+ "name": "Ian Ehrenreich",
+ "title": "Professor of Molecular and Cellular Biosciences",
+ "department": "Molecular and Cellular Biosciences",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "Ian.Ehrenreich@usc.edu",
+ "website": "http://dornsife.usc.edu/ehrenreich-lab",
+ "profile": "https://dornsife.usc.edu/profile/ian-ehrenreich/",
+ "photo": "https://dornsife.usc.edu/wp-content/uploads/2023/04/photo_1038374-500x700.jpg?v=1793917193",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/ian-ehrenreich.html",
+ "research": {
+  "areas": {
+   "all/field": "Genomics & statistical genetics",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Fungal and yeast genetics research",
+    "share": 0.388
+   },
+   {
+    "topic": "Evolution and Genetic Dynamics",
+    "share": 0.214
+   },
+   {
+    "topic": "Genetic Mapping and Diversity in Plants and Animals",
+    "share": 0.098
+   },
+   {
+    "topic": "Animal Behavior and Reproduction",
+    "share": 0.062
+   },
+   {
+    "topic": "Plant Molecular Biology Research",
+    "share": 0.025
+   }
+  ],
+  "terms": [
+   "genetic",
+   "epistasis",
+   "yeast",
+   "loci",
+   "cerevisiae",
+   "phenotypic",
+   "saccharomyces cerevisiae",
+   "traits",
+   "genetic interactions",
+   "segregants",
+   "complex traits",
+   "cross",
+   "variation",
+   "genetic perturbations",
+   "genetic variants",
+   "trait",
+   "gene",
+   "synthetic",
+   "thaliana",
+   "arabidopsis"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.192,
+   "papers": 11,
+   "of_papers": 53,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Genetic Variation in Phenotypic Plasticity",
+    "year": 2021,
+    "venue": "CRC Press eBooks",
+    "url": "https://doi.org/10.1201/9780429343001-6"
+   }
+  },
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.147,
+   "papers": 7,
+   "of_papers": 53,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Synthetic Chromosomes in Yeast: A Platform for Understanding and Programming Eukaryotic Life",
+    "year": 2026,
+    "venue": "Microbial Biotechnology",
+    "url": "https://doi.org/10.1111/1751-7915.70444"
+   }
+  },
+  {
+   "method": "Population genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.079,
+   "papers": 5,
+   "of_papers": 53,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Genetic Variation in Phenotypic Plasticity",
+    "year": 2021,
+    "venue": "CRC Press eBooks",
+    "url": "https://doi.org/10.1201/9780429343001-6"
+   }
+  }
+ ],
+ "lab": {
+  "members": 10,
+  "members_source": "website",
+  "members_page": "https://dornsife.usc.edu/ehrenreich-lab/people/",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 53,
+  "h_index": 25,
+  "citations": 3481,
+  "first_paper_year": 2006,
+  "papers_per_year": {
+   "2017": 5,
+   "2018": 2,
+   "2019": 3,
+   "2020": 2,
+   "2021": 3,
+   "2022": 3,
+   "2023": 1,
+   "2024": 2,
+   "2025": 1,
+   "2026": 3
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Synthetic collinearization of a chromosome segment enables genetic dissection of incompatibility between distant genera",
+   "year": 2026,
+   "venue": "Genetics",
+   "url": "https://doi.org/10.1093/genetics/iyag306"
+  },
+  {
+   "title": "Synthetic Chromosomes in Yeast: A Platform for Understanding and Programming Eukaryotic Life",
+   "year": 2026,
+   "venue": "Microbial Biotechnology",
+   "url": "https://doi.org/10.1111/1751-7915.70444"
+  },
+  {
+   "title": "Global epistasis in budding yeast driven by many natural variants whose effects scale with fitness",
+   "year": 2025,
+   "venue": "Genetics",
+   "url": "https://doi.org/10.1093/genetics/iyaf136"
+  },
+  {
+   "title": "Genome-scale analysis of interactions between genetic perturbations and natural variation",
+   "year": 2024,
+   "venue": "Nature Communications",
+   "url": "https://doi.org/10.1038/s41467-024-48626-1"
+  },
+  {
+   "title": "Building synthetic chromosomes from natural DNA",
+   "year": 2023,
+   "venue": "Nature Communications",
+   "url": "https://doi.org/10.1038/s41467-023-44112-2"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "steven-finkel",
+   "name": "Steven Finkel",
+   "shared_papers": 2,
+   "strength": 0.583,
+   "years": [
+    2016,
+    2021
+   ]
+  },
+  {
+   "id": "matt-dean",
+   "name": "Matt Dean",
+   "shared_papers": 1,
+   "strength": 0.143,
+   "years": [
+    2022,
+    2022
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "sergey-nuzhdin",
+    "name": "Sergey Nuzhdin"
+   },
+   {
+    "id": "arun-durvasula",
+    "name": "Arun Durvasula"
+   },
+   {
+    "id": "michael-edge",
+    "name": "Michael \"Doc\" Edge"
+   },
+   {
+    "id": "jazlyn-mooney",
+    "name": "Jazlyn Mooney"
+   },
+   {
+    "id": "suzanne-edmands",
+    "name": "Suzanne Edmands"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "michael-edge",
+    "name": "Michael \"Doc\" Edge"
+   },
+   {
+    "id": "sergey-nuzhdin",
+    "name": "Sergey Nuzhdin"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "donal-manahan",
+    "name": "Donal Manahan"
+   },
+   {
+    "id": "arun-durvasula",
+    "name": "Arun Durvasula"
+   }
+  ]
+ }
+}

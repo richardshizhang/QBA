@@ -1,0 +1,340 @@
+{
+ "id": "jonas-kaplan",
+ "name": "Jonas Kaplan",
+ "title": "Associate Professor of Psychology",
+ "department": "Psychology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "jtkaplan@usc.edu",
+ "website": "http://www.jonaskaplan.com",
+ "profile": "https://dornsife.usc.edu/profile/jonas-kaplan/",
+ "photo": null,
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/jonas-kaplan.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Neuroimaging analysis"
+  },
+  "topics": [
+   {
+    "topic": "Action Observation and Synchronization",
+    "share": 0.122
+   },
+   {
+    "topic": "Neural and Behavioral Psychology Studies",
+    "share": 0.099
+   },
+   {
+    "topic": "Functional Brain Connectivity Studies",
+    "share": 0.068
+   },
+   {
+    "topic": "Multisensory perception and integration",
+    "share": 0.06
+   },
+   {
+    "topic": "Neuroscience and Music Perception",
+    "share": 0.048
+   }
+  ],
+  "terms": [
+   "cortex",
+   "affective",
+   "empathy",
+   "emotion",
+   "prefrontal",
+   "neural",
+   "insula",
+   "prosocial",
+   "brain",
+   "auditory",
+   "cognitive",
+   "fmri",
+   "emotional",
+   "affective states",
+   "social",
+   "connectivity",
+   "emotions",
+   "ventromedial prefrontal",
+   "empathic",
+   "moral"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.521,
+   "papers": 54,
+   "of_papers": 99,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "First-person spoken narratives elicit consistent event structures in the angular gyrus",
+    "year": 2025,
+    "venue": "Cortex",
+    "url": "https://doi.org/10.1016/j.cortex.2025.03.002"
+   }
+  },
+  {
+   "method": "Language models and text analysis",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.075,
+   "papers": 5,
+   "of_papers": 99,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "\"Dark Triad\" Model Organisms of Misalignment: Narrow Fine-Tuning Mirrors Human Antisocial Behavior",
+    "year": 2026,
+    "venue": "arXiv (Cornell University)",
+    "url": "https://doi.org/10.17605/osf.io/rfymg"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.062,
+   "papers": 6,
+   "of_papers": 99,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Keep Making That Face and It Will Stay That Way: Cross-Cohort Prediction of Empathy from Task-Relevant Connectivity in Task-Free Data",
+    "year": 2026,
+    "venue": "Neuroimaging",
+    "url": "https://doi.org/10.3390/neuroimaging1030011"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 99,
+  "h_index": 35,
+  "citations": 5853,
+  "first_paper_year": 2001,
+  "papers_per_year": {
+   "2017": 7,
+   "2018": 3,
+   "2019": 3,
+   "2020": 5,
+   "2021": 3,
+   "2022": 6,
+   "2023": 6,
+   "2024": 5,
+   "2025": 8,
+   "2026": 10
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "The Rhythm of Connection: Interpersonal Synchrony Cultivates Belonging Across Minimal Group Boundaries",
+   "year": 2026,
+   "venue": "SSRN Electronic Journal",
+   "url": "https://doi.org/10.2139/ssrn.6817920"
+  },
+  {
+   "title": "\"Dark Triad\" Model Organisms of Misalignment: Narrow Fine-Tuning Mirrors Human Antisocial Behavior",
+   "year": 2026,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.17605/osf.io/rfymg"
+  },
+  {
+   "title": "Mind wandering during creative incubation predicts increases in creative performance in a writing task",
+   "year": 2025,
+   "venue": "Scientific Reports",
+   "url": "https://doi.org/10.1038/s41598-025-09736-y"
+  },
+  {
+   "title": "First-person spoken narratives elicit consistent event structures in the angular gyrus",
+   "year": 2025,
+   "venue": "Cortex",
+   "url": "https://doi.org/10.1016/j.cortex.2025.03.002"
+  },
+  {
+   "title": "Individual differences in feelings of certainty surrounding mixed emotions",
+   "year": 2025,
+   "venue": "PLoS ONE",
+   "url": "https://doi.org/10.1371/journal.pone.0332417"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "antonio-damasio",
+   "name": "Antonio Damasio",
+   "shared_papers": 23,
+   "strength": 6.081,
+   "years": [
+    2010,
+    2026
+   ]
+  },
+  {
+   "id": "assal-habibi",
+   "name": "Assal Habibi",
+   "shared_papers": 10,
+   "strength": 3.367,
+   "years": [
+    2014,
+    2026
+   ]
+  },
+  {
+   "id": "hanna-damasio",
+   "name": "Hanna Damasio",
+   "shared_papers": 9,
+   "strength": 2.228,
+   "years": [
+    2010,
+    2017
+   ]
+  },
+  {
+   "id": "lisa-aziz-zadeh",
+   "name": "Lisa Aziz-Zadeh",
+   "shared_papers": 8,
+   "strength": 1.769,
+   "years": [
+    2008,
+    2026
+   ]
+  },
+  {
+   "id": "morteza-dehghani",
+   "name": "Morteza Dehghani",
+   "shared_papers": 7,
+   "strength": 1.147,
+   "years": [
+    2013,
+    2025
+   ]
+  },
+  {
+   "id": "mary-immordino-yang",
+   "name": "Mary Helen Immordino-Yang",
+   "shared_papers": 5,
+   "strength": 0.836,
+   "years": [
+    2013,
+    2017
+   ]
+  },
+  {
+   "id": "anand-joshi",
+   "name": "Anand Joshi",
+   "shared_papers": 3,
+   "strength": 0.393,
+   "years": [
+    2014,
+    2024
+   ]
+  },
+  {
+   "id": "justin-haldar",
+   "name": "Justin Haldar",
+   "shared_papers": 3,
+   "strength": 0.393,
+   "years": [
+    2014,
+    2024
+   ]
+  },
+  {
+   "id": "john-monterosso",
+   "name": "John Monterosso",
+   "shared_papers": 2,
+   "strength": 0.254,
+   "years": [
+    2020,
+    2026
+   ]
+  },
+  {
+   "id": "sandrah-eckel",
+   "name": "Sandrah Proctor Eckel",
+   "shared_papers": 1,
+   "strength": 0.143,
+   "years": [
+    2020,
+    2020
+   ]
+  },
+  {
+   "id": "wendy-mack",
+   "name": "Wendy Jean Mack",
+   "shared_papers": 1,
+   "strength": 0.143,
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  {
+   "id": "arthur-toga",
+   "name": "Arthur Toga",
+   "shared_papers": 1,
+   "strength": 0.125,
+   "years": [
+    2008,
+    2008
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "xiao-fei-yang",
+    "name": "Xiao-Fei Yang"
+   },
+   {
+    "id": "antonio-damasio",
+    "name": "Antonio Damasio"
+   },
+   {
+    "id": "hanna-damasio",
+    "name": "Hanna Damasio"
+   },
+   {
+    "id": "mary-immordino-yang",
+    "name": "Mary Helen Immordino-Yang"
+   },
+   {
+    "id": "lisa-aziz-zadeh",
+    "name": "Lisa Aziz-Zadeh"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "antonio-damasio",
+    "name": "Antonio Damasio"
+   },
+   {
+    "id": "antoine-bechara",
+    "name": "Antoine Bechara"
+   },
+   {
+    "id": "mary-immordino-yang",
+    "name": "Mary Helen Immordino-Yang"
+   },
+   {
+    "id": "hanna-damasio",
+    "name": "Hanna Damasio"
+   },
+   {
+    "id": "lisa-aziz-zadeh",
+    "name": "Lisa Aziz-Zadeh"
+   }
+  ]
+ }
+}

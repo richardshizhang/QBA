@@ -1,0 +1,214 @@
+{
+ "id": "hossein-jadvar",
+ "name": "Hossein Jadvar",
+ "title": "Professor of Radiology, Urology, and Biomedical Engineering",
+ "department": "Radiology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "jadvar@usc.edu",
+ "website": null,
+ "profile": "https://bme.usc.edu/directory/faculty/profile/?lname=Jadvar&fname=Hossein",
+ "photo": "https://viterbi.usc.edu/directory/images/f81eaa7979cbefeb058ad357173c9aa6.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/hossein-jadvar.html",
+ "research": {
+  "areas": {
+   "all/field": "Cancer & clinical research",
+   "all/technique": "Neuroimaging analysis"
+  },
+  "topics": [
+   {
+    "topic": "Medical Imaging Techniques and Applications",
+    "share": 0.318
+   },
+   {
+    "topic": "Radiopharmaceutical Chemistry and Applications",
+    "share": 0.2
+   },
+   {
+    "topic": "Prostate Cancer Diagnosis and Treatment",
+    "share": 0.158
+   },
+   {
+    "topic": "Prostate Cancer Treatment and Research",
+    "share": 0.09
+   },
+   {
+    "topic": "Neuroendocrine Tumor Research Advances",
+    "share": 0.018
+   }
+  ],
+  "terms": [
+   "pet",
+   "prostate cancer",
+   "nuclear medicine",
+   "fdg",
+   "imaging",
+   "prostate-specific",
+   "therapy",
+   "tumor",
+   "prostate-specific membrane",
+   "membrane antigen",
+   "metastatic",
+   "psma",
+   "theranostics",
+   "molecular imaging",
+   "positron",
+   "positron emission",
+   "emission tomography",
+   "fdg-pet",
+   "leadership",
+   "scintigraphy"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.306,
+   "papers": 74,
+   "of_papers": 239,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Cellular Proliferation Imaging With 18F-FMAU PET/CT as Adjunct to mpMRI in Image-Guided Biopsy of Suspected Prostate Cancer",
+    "year": 2025,
+    "venue": "Clinical Nuclear Medicine",
+    "url": "https://doi.org/10.1097/rlu.0000000000005702"
+   }
+  },
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "potential",
+   "share_of_papers": 0.083,
+   "papers": 13,
+   "of_papers": 239,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Clinical trials in cancer theranostics with potential near-term impact on clinical practice",
+    "year": 2025,
+    "venue": "British Journal of Radiology",
+    "url": "https://doi.org/10.1093/bjr/tqaf017"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 239,
+  "h_index": 45,
+  "citations": 7168,
+  "first_paper_year": 1988,
+  "papers_per_year": {
+   "2017": 17,
+   "2018": 13,
+   "2019": 10,
+   "2020": 11,
+   "2021": 8,
+   "2022": 10,
+   "2023": 3,
+   "2024": 6,
+   "2025": 9,
+   "2026": 6
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "A Conversation Between the Honorable NRC Commissioner David A. Wright and ACMUI Chair Hossein Jadvar",
+   "year": 2026,
+   "venue": "Journal of Nuclear Medicine",
+   "url": "https://doi.org/10.2967/jnumed.126.272330"
+  },
+  {
+   "title": "Update to the Appropriate Use Criteria for 18 F-FDG PET/CT for Initial Staging of Malignant Disease",
+   "year": 2026,
+   "venue": "Journal of Nuclear Medicine",
+   "url": "https://doi.org/10.2967/jnumed.126.272400"
+  },
+  {
+   "title": "The Semicentenary Anniversary of FDG",
+   "year": 2026,
+   "venue": "Clinical Nuclear Medicine",
+   "url": "https://doi.org/10.1097/rlu.0000000000006565"
+  },
+  {
+   "title": "Clinical trials in cancer theranostics with potential near-term impact on clinical practice",
+   "year": 2025,
+   "venue": "British Journal of Radiology",
+   "url": "https://doi.org/10.1093/bjr/tqaf017"
+  },
+  {
+   "title": "Summary: Appropriate Use Criteria for18F-FDG PET/CT for Initial Staging of Malignant Disease",
+   "year": 2025,
+   "venue": "Journal of Nuclear Medicine",
+   "url": "https://doi.org/10.2967/jnumed.125.270429"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "lingyun-ji",
+   "name": "Lingyun Ji",
+   "shared_papers": 10,
+   "strength": 1.644,
+   "years": [
+    2012,
+    2020
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "peter-kuhn",
+    "name": "Peter Kuhn"
+   },
+   {
+    "id": "jerry-s-h-lee",
+    "name": "Jerry S.H. Lee"
+   },
+   {
+    "id": "lindsay-renfro",
+    "name": "Lindsay Anne Renfro"
+   },
+   {
+    "id": "lingyun-ji",
+    "name": "Lingyun Ji"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "jonas-kaplan",
+    "name": "Jonas Kaplan"
+   },
+   {
+    "id": "wendy-mack",
+    "name": "Wendy Jean Mack"
+   },
+   {
+    "id": "john-monterosso",
+    "name": "John Monterosso"
+   },
+   {
+    "id": "hanna-damasio",
+    "name": "Hanna Damasio"
+   },
+   {
+    "id": "paul-thompson",
+    "name": "Paul Thompson"
+   }
+  ]
+ }
+}

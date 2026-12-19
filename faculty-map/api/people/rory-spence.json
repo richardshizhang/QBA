@@ -1,0 +1,216 @@
+{
+ "id": "rory-spence",
+ "name": "Rory Spence",
+ "title": "Associate Professor (Teaching) of Biological Sciences and Quantitative and Computational Biology",
+ "department": "Biological Sciences",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "rspence@usc.edu",
+ "website": null,
+ "profile": "https://dornsife.usc.edu/profile/rory-spence/",
+ "photo": "https://static.wixstatic.com/media/be55f0_7f359c5cc7104e56a7785b7fa6a3edfb~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_7f359c5cc7104e56a7785b7fa6a3edfb~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/rory-spence.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Brain imaging & brain health",
+   "qcb/technique": "Neuroimaging analysis",
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Neuroimaging analysis"
+  },
+  "topics": [
+   {
+    "topic": "Multiple Sclerosis Research Studies",
+    "share": 0.432
+   },
+   {
+    "topic": "Estrogen and related hormone effects",
+    "share": 0.136
+   },
+   {
+    "topic": "Zebrafish Biomedical Research Applications",
+    "share": 0.127
+   },
+   {
+    "topic": "Undergraduate Neuroscience Education and Research",
+    "share": 0.127
+   },
+   {
+    "topic": "Advanced Fluorescence Microscopy Techniques",
+    "share": 0.045
+   }
+  ],
+  "terms": [
+   "autoimmune encephalomyelitis",
+   "experimental autoimmune",
+   "multiple sclerosis",
+   "cns",
+   "eae",
+   "neuroprotection",
+   "estrogen",
+   "axonal",
+   "neuroprotective",
+   "estrogen receptor",
+   "ihc",
+   "neuroinflammation",
+   "neurodegeneration",
+   "astrocytes",
+   "receptor alpha",
+   "conditional",
+   "glucocorticoid",
+   "nervous",
+   "conditional gene",
+   "brain"
+  ]
+ },
+ "methods": [],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 12,
+  "h_index": 9,
+  "citations": 897,
+  "first_paper_year": 2011,
+  "papers_per_year": {
+   "2017": 0,
+   "2018": 1,
+   "2019": 0,
+   "2020": 0,
+   "2021": 0,
+   "2022": 1,
+   "2023": 0,
+   "2024": 0,
+   "2025": 0,
+   "2026": 0
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Introducing immunohistochemistry to the molecular biology laboratory",
+   "year": 2022,
+   "venue": "Biochemistry and Molecular Biology Education",
+   "url": "https://doi.org/10.1002/bmb.21611"
+  },
+  {
+   "title": "Genetic Pathways of Neuroregeneration in a Novel Mild Traumatic Brain Injury Model in Adult Zebrafish",
+   "year": 2018,
+   "venue": "eNeuro",
+   "url": "https://doi.org/10.1523/eneuro.0208-17.2017"
+  },
+  {
+   "title": "Bringing CLARITY to gray matter atrophy",
+   "year": 2014,
+   "venue": "NeuroImage",
+   "url": "https://doi.org/10.1016/j.neuroimage.2014.07.017"
+  },
+  {
+   "title": "Neuroprotective effects of estrogens and androgens in CNS inflammation and neurodegeneration",
+   "year": 2011,
+   "venue": "Frontiers in Neuroendocrinology",
+   "url": "https://doi.org/10.1016/j.yfrne.2011.12.001"
+  },
+  {
+   "title": "Neuroprotection mediated through estrogen receptor-α in astrocytes",
+   "year": 2011,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.1103833108"
+  }
+ ],
+ "grants": [],
+ "collaborators_at_usc": [],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "don-b-arnold",
+    "name": "Don B. Arnold"
+   },
+   {
+    "id": "andrei-irimia",
+    "name": "Andrei Irimia"
+   },
+   {
+    "id": "arthur-toga",
+    "name": "Arthur Toga"
+   },
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   },
+   {
+    "id": "paul-thompson",
+    "name": "Paul Thompson"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "arthur-toga",
+    "name": "Arthur Toga"
+   },
+   {
+    "id": "paul-thompson",
+    "name": "Paul Thompson"
+   },
+   {
+    "id": "andrei-irimia",
+    "name": "Andrei Irimia"
+   },
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   },
+   {
+    "id": "andrew-mcmahon",
+    "name": "Andrew McMahon"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "don-b-arnold",
+    "name": "Don B. Arnold"
+   },
+   {
+    "id": "bruce-herring",
+    "name": "Bruce Herring"
+   },
+   {
+    "id": "larry-swanson",
+    "name": "Larry Swanson"
+   },
+   {
+    "id": "joel-hahn",
+    "name": "Joel Hahn"
+   },
+   {
+    "id": "andrei-irimia",
+    "name": "Andrei Irimia"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "larry-swanson",
+    "name": "Larry Swanson"
+   },
+   {
+    "id": "arthur-toga",
+    "name": "Arthur Toga"
+   },
+   {
+    "id": "joel-hahn",
+    "name": "Joel Hahn"
+   },
+   {
+    "id": "xiao-fei-yang",
+    "name": "Xiao-Fei Yang"
+   },
+   {
+    "id": "hanna-damasio",
+    "name": "Hanna Damasio"
+   }
+  ]
+ }
+}

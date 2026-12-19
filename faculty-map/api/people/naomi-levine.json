@@ -1,0 +1,469 @@
+{
+ "id": "naomi-levine",
+ "name": "Naomi Levine",
+ "title": "Gabilan Distinguished Professorship in Science and Engineering; Professor of Biological Sciences, Quantitative and Computational Biology and Earth Sciences",
+ "department": "Biological Sciences",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "n.levine@usc.edu",
+ "website": "https://dornsife.usc.edu/levine/",
+ "profile": "https://dornsife.usc.edu/profile/naomi-levine/",
+ "photo": "https://static.wixstatic.com/media/be55f0_bc95d86036034a30be80daa073f7ea82~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_bc95d86036034a30be80daa073f7ea82~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/naomi-levine.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Ocean & microbial ecology",
+   "qcb/technique": "Ecosystem modeling",
+   "all/field": "Ocean & microbial ecology",
+   "all/technique": "Microbiome & marine omics"
+  },
+  "topics": [
+   {
+    "topic": "Marine and coastal ecosystems",
+    "share": 0.493
+   },
+   {
+    "topic": "Microbial Community Ecology and Physiology",
+    "share": 0.161
+   },
+   {
+    "topic": "Evolution and Genetic Dynamics",
+    "share": 0.1
+   },
+   {
+    "topic": "Plant Water Relations and Carbon Dynamics",
+    "share": 0.082
+   },
+   {
+    "topic": "Oceanographic and Atmospheric Processes",
+    "share": 0.052
+   }
+  ],
+  "terms": [
+   "ocean",
+   "marine",
+   "carbon",
+   "microbial",
+   "phytoplankton",
+   "carbon cycle",
+   "biogeochemical",
+   "biogeochemistry",
+   "dissolved",
+   "organic",
+   "climate",
+   "organic matter",
+   "cycling",
+   "ecosystem",
+   "heterotrophic",
+   "nutrient",
+   "chlorophyll",
+   "climate change",
+   "oligotrophic",
+   "microbial communities"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Ecosystem and biogeochemical modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.404,
+   "papers": 30,
+   "of_papers": 86,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Defining metabolic niches for marine microbial heterotrophs",
+    "year": 2026,
+    "venue": "Science Advances",
+    "url": "https://doi.org/10.1126/sciadv.adz0537"
+   }
+  },
+  {
+   "method": "Metagenomics and microbiome analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.066,
+   "papers": 4,
+   "of_papers": 86,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Defining metabolic niches for marine microbial heterotrophs",
+    "year": 2026,
+    "venue": "Science Advances",
+    "url": "https://doi.org/10.1126/sciadv.adz0537"
+   }
+  },
+  {
+   "method": "Stochastic and agent-based modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.057,
+   "papers": 4,
+   "of_papers": 86,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Macro evolutionary patterns do not predict micro evolutionary trajectories",
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.07.10.737868"
+   }
+  },
+  {
+   "method": "Dynamical systems and differential equations",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.044,
+   "papers": 4,
+   "of_papers": 86,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A unified theory for organic matter accumulation",
+    "year": 2021,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "url": "https://doi.org/10.1073/pnas.2016896118"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.058,
+   "papers": 3,
+   "of_papers": 86,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Defining metabolic niches for marine microbial heterotrophs",
+    "year": 2026,
+    "venue": "Science Advances",
+    "url": "https://doi.org/10.1126/sciadv.adz0537"
+   }
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.032,
+   "papers": 2,
+   "of_papers": 86,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Microbial Ecology to Ocean Carbon Cycling: From Genomes to Numerical Models",
+    "year": 2025,
+    "venue": "Annual Review of Earth and Planetary Sciences",
+    "url": "https://doi.org/10.1146/annurev-earth-040523-020630"
+   }
+  }
+ ],
+ "lab": {
+  "members": 13,
+  "members_source": "website",
+  "members_page": "https://dornsife.usc.edu/levine/our-group/",
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 86,
+  "h_index": 35,
+  "citations": 3855,
+  "first_paper_year": 2003,
+  "papers_per_year": {
+   "2017": 2,
+   "2018": 4,
+   "2019": 8,
+   "2020": 3,
+   "2021": 11,
+   "2022": 7,
+   "2023": 5,
+   "2024": 8,
+   "2025": 4,
+   "2026": 6
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Heat stress drives increases in phytoplankton cell size in future oligotrophic oceans",
+   "year": 2026,
+   "venue": "Cell Reports",
+   "url": "https://doi.org/10.1016/j.celrep.2026.117991"
+  },
+  {
+   "title": "Defining metabolic niches for marine microbial heterotrophs",
+   "year": 2026,
+   "venue": "Science Advances",
+   "url": "https://doi.org/10.1126/sciadv.adz0537"
+  },
+  {
+   "title": "Macro evolutionary patterns do not predict micro evolutionary trajectories",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.07.10.737868"
+  },
+  {
+   "title": "Life out of equilibrium: Rethinking how we quantify and model marine microbial phenotypes",
+   "year": 2026,
+   "venue": "Cell Host & Microbe",
+   "url": "https://doi.org/10.1016/j.chom.2026.07.008"
+  },
+  {
+   "title": "Functional biogeography of marine microbial heterotrophs",
+   "year": 2025,
+   "venue": "Science",
+   "url": "https://doi.org/10.1126/science.ado5323"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NSF",
+   "funder": "BCP",
+   "kind": null,
+   "title": "MIM: Defining the rules governing microbiome interactions critical for providing key ecosystem functions using a model diazotroph community",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2021,
+   "end_date": "2027-09-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2125191",
+   "active": true
+  },
+  {
+   "source": "NSF",
+   "funder": "OISE",
+   "kind": null,
+   "title": "AccelNet - Implementation: Development of an International Network for the Study of Ocean Metabolism and Nutrient Cycles on a Changing Planet (Biogeoscapes)",
+   "role": "co-PI",
+   "institution": "Woods Hole Oceanographic Institution",
+   "start_year": 2022,
+   "end_date": "2027-06-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2201571",
+   "active": true
+  },
+  {
+   "source": "NSF",
+   "funder": "GCP",
+   "kind": "CAREER",
+   "title": "Implications of phytoplankton trait adaptation for biogeochemical cycling",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2021,
+   "end_date": "2027-03-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2044852",
+   "active": true
+  },
+  {
+   "source": "NSF",
+   "funder": "OCE",
+   "kind": null,
+   "title": "2024 Marine Microbes Gordon Research Conference and Seminar",
+   "role": "PI",
+   "institution": "Gordon Research Conferences",
+   "start_year": 2024,
+   "end_date": "2024-09-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2421100",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "OCE",
+   "kind": null,
+   "title": "How does intensity and frequency of environmental variability affect phytoplankton growth?",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2015,
+   "end_date": "2020-11-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1538525",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "EAR",
+   "kind": null,
+   "title": "Earth-Life Transitions: Linked geochemical/biotic response to massive volcanic CO2 injection during the Triassic-Jurassic mass extinction",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2013,
+   "end_date": "2019-07-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1338329",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "OCE",
+   "kind": null,
+   "title": "OCE-RIG: The impact of submesoscale processes on oligotrophic carbon cycling and the sensitivity of this interaction to climatically driven changes",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2013,
+   "end_date": "2017-07-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1323319",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "jed-fuhrman",
+   "name": "Jed Fuhrman",
+   "shared_papers": 4,
+   "strength": 0.547,
+   "years": [
+    2016,
+    2025
+   ]
+  },
+  {
+   "id": "eric-webb",
+   "name": "Eric Webb",
+   "shared_papers": 3,
+   "strength": 0.493,
+   "years": [
+    2017,
+    2021
+   ]
+  },
+  {
+   "id": "david-hutchins",
+   "name": "David Hutchins",
+   "shared_papers": 3,
+   "strength": 0.354,
+   "years": [
+    2017,
+    2021
+   ]
+  },
+  {
+   "id": "sergio-sanudo-wilhelmy",
+   "name": "Sergio Sanudo-Wilhelmy",
+   "shared_papers": 3,
+   "strength": 0.347,
+   "years": [
+    2017,
+    2019
+   ]
+  },
+  {
+   "id": "cameron-thrash",
+   "name": "Cameron Thrash",
+   "shared_papers": 1,
+   "strength": 0.167,
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  {
+   "id": "julia-schwartzman",
+   "name": "Julia Schwartzman",
+   "shared_papers": 1,
+   "strength": 0.091,
+   "years": [
+    2022,
+    2022
+   ]
+  },
+  {
+   "id": "noelle-held",
+   "name": "Noelle Held",
+   "shared_papers": 1,
+   "strength": 0.016,
+   "years": [
+    2026,
+    2026
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "julia-schwartzman",
+    "name": "Julia Schwartzman"
+   },
+   {
+    "id": "eva-kanso",
+    "name": "Eva Kanso"
+   },
+   {
+    "id": "fengzhu-sun",
+    "name": "Fengzhu Sun"
+   },
+   {
+    "id": "arieh-warshel",
+    "name": "Arieh Warshel"
+   },
+   {
+    "id": "christoph-haselwandter",
+    "name": "Christoph Haselwandter"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "fengzhu-sun",
+    "name": "Fengzhu Sun"
+   },
+   {
+    "id": "julia-schwartzman",
+    "name": "Julia Schwartzman"
+   },
+   {
+    "id": "simon-tavare",
+    "name": "Simon Tavaré"
+   },
+   {
+    "id": "stacey-finley",
+    "name": "Stacey Finley"
+   },
+   {
+    "id": "steve-kay",
+    "name": "Steve Kay"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "david-hutchins",
+    "name": "David Hutchins"
+   },
+   {
+    "id": "noelle-held",
+    "name": "Noelle Held"
+   },
+   {
+    "id": "jed-fuhrman",
+    "name": "Jed Fuhrman"
+   },
+   {
+    "id": "douglas-capone",
+    "name": "Douglas Capone"
+   },
+   {
+    "id": "david-caron",
+    "name": "David Caron"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "james-moffett",
+    "name": "James Moffett"
+   },
+   {
+    "id": "david-hutchins",
+    "name": "David Hutchins"
+   },
+   {
+    "id": "jed-fuhrman",
+    "name": "Jed Fuhrman"
+   },
+   {
+    "id": "douglas-capone",
+    "name": "Douglas Capone"
+   },
+   {
+    "id": "david-caron",
+    "name": "David Caron"
+   }
+  ]
+ }
+}

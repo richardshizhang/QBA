@@ -1,0 +1,483 @@
+{
+ "id": "nicholas-mancuso",
+ "name": "Nicholas Mancuso",
+ "title": "Associate Professor of Population and Public Health Sciences, and Quantitative and Computational Biology",
+ "department": "Population and Public Health Sciences",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "nmancuso@usc.edu",
+ "website": "http://www.mancusolab.com/",
+ "profile": "https://keck.usc.edu/faculty-search/nicholas-mancuso/",
+ "photo": "https://static.wixstatic.com/media/be55f0_c6b4dc8f0b2446638e0e87cf8f71bf10~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_c6b4dc8f0b2446638e0e87cf8f71bf10~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/nicholas-mancuso.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Genomics & statistical genetics",
+   "qcb/technique": "Genomics & statistical genetics",
+   "all/field": "Genomics & statistical genetics",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Genetic Associations and Epidemiology",
+    "share": 0.557
+   },
+   {
+    "topic": "Genomics and Phylogenetic Studies",
+    "share": 0.086
+   },
+   {
+    "topic": "Acute Lymphoblastic Leukemia research",
+    "share": 0.069
+   },
+   {
+    "topic": "Pregnancy and Medication Impact",
+    "share": 0.039
+   },
+   {
+    "topic": "Matrix Theory and Algorithms",
+    "share": 0.022
+   }
+  ],
+  "terms": [
+   "genetic",
+   "transcriptome-wide",
+   "risk",
+   "gwas",
+   "traits",
+   "loci",
+   "susceptibility",
+   "genes",
+   "complex traits",
+   "expression",
+   "causal",
+   "gene",
+   "gdf15",
+   "genome-wide",
+   "ancestry",
+   "hyperemesis gravidarum",
+   "fine-mapping",
+   "variants",
+   "summary statistics",
+   "pregnancy"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.755,
+   "papers": 72,
+   "of_papers": 98,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Improved multiancestry fine-mapping identifies cis-regulatory variants underlying molecular traits and disease risk",
+    "year": 2025,
+    "venue": "Nature Genetics",
+    "url": "https://doi.org/10.1038/s41588-025-02262-7"
+   }
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.139,
+   "papers": 16,
+   "of_papers": 98,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Genome-wide association study meta-analysis of hyperemesis gravidarum confirms GDF15 and identifies additional risk loci",
+    "year": 2023,
+    "venue": "American Journal of Obstetrics and Gynecology",
+    "url": "https://doi.org/10.1016/j.ajog.2022.11.349"
+   }
+  },
+  {
+   "method": "Population genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.132,
+   "papers": 13,
+   "of_papers": 98,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Estimating heritability explained by local ancestry and evaluating stratification bias in admixture mapping from summary statistics",
+    "year": 2023,
+    "venue": "The American Journal of Human Genetics",
+    "url": "https://doi.org/10.1016/j.ajhg.2023.09.012"
+   }
+  },
+  {
+   "method": "Metagenomics and microbiome analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.053,
+   "papers": 6,
+   "of_papers": 98,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Algorithms for Viral Population Analysis",
+    "year": 2022,
+    "venue": "Digital Archive @ GSU",
+    "url": "https://doi.org/10.57709/5813329"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.051,
+   "papers": 3,
+   "of_papers": 98,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "traceax : a JAX-based framework for stochastic trace estimation",
+    "year": 2025,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.1101/2025.07.14.662216"
+   }
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.044,
+   "papers": 4,
+   "of_papers": 98,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Single-cell full-length transcriptome of human lung reveals genetic effects on isoform regulation beyond gene-level expression",
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.03.27.714873"
+   }
+  },
+  {
+   "method": "Bayesian modeling",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.043,
+   "papers": 4,
+   "of_papers": 98,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "SuSiE PCA: A scalable Bayesian variable selection technique for principal component analysis",
+    "year": 2023,
+    "venue": "iScience",
+    "url": "https://doi.org/10.1016/j.isci.2023.108181"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.042,
+   "papers": 5,
+   "of_papers": 98,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Single-cell full-length transcriptome of human lung reveals genetic effects on isoform regulation beyond gene-level expression",
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.03.27.714873"
+   }
+  },
+  {
+   "method": "High-dimensional statistics",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.04,
+   "papers": 3,
+   "of_papers": 98,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "SuSiE PCA: A scalable Bayesian variable selection technique for principal component analysis",
+    "year": 2023,
+    "venue": "iScience",
+    "url": "https://doi.org/10.1016/j.isci.2023.108181"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.06,
+   "papers": 6,
+   "of_papers": 98,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Single-cell full-length transcriptome of human lung reveals genetic effects on isoform regulation beyond gene-level expression",
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.03.27.714873"
+   }
+  }
+ ],
+ "lab": {
+  "members": 11,
+  "members_source": "estimate",
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": 1
+ },
+ "stats": {
+  "papers": 98,
+  "h_index": 29,
+  "citations": 5429,
+  "first_paper_year": 2011,
+  "papers_per_year": {
+   "2017": 5,
+   "2018": 6,
+   "2019": 6,
+   "2020": 5,
+   "2021": 12,
+   "2022": 10,
+   "2023": 16,
+   "2024": 11,
+   "2025": 7,
+   "2026": 9
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Multi-ancestry genome-wide association study of severe pregnancy nausea and vomiting",
+   "year": 2026,
+   "venue": "Nature Genetics",
+   "url": "https://doi.org/10.1038/s41588-026-02564-4"
+  },
+  {
+   "title": "Improved multiancestry fine-mapping identifies cis-regulatory variants underlying molecular traits and disease risk",
+   "year": 2025,
+   "venue": "Nature Genetics",
+   "url": "https://doi.org/10.1038/s41588-025-02262-7"
+  },
+  {
+   "title": "traceax : a JAX-based framework for stochastic trace estimation",
+   "year": 2025,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.1101/2025.07.14.662216"
+  },
+  {
+   "title": "Multi-ancestry GWAS of severe pregnancy nausea and vomiting identifies risk loci associated with appetite, insulin signaling, and brain plasticity",
+   "year": 2024,
+   "venue": "medRxiv",
+   "url": "https://doi.org/10.1101/2024.11.19.24317559"
+  },
+  {
+   "title": "A scalable approach to characterize pleiotropy across thousands of human diseases and complex traits using GWAS summary statistics",
+   "year": 2023,
+   "venue": "The American Journal of Human Genetics",
+   "url": "https://doi.org/10.1016/j.ajhg.2023.09.015"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NCI",
+   "kind": "R01",
+   "title": "An integrative multi-omics approach to characterize prostate cancer risk in diverse populations",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2021,
+   "end_date": "2027-12-31",
+   "url": "https://reporter.nih.gov/project-details/11177848",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NHGRI",
+   "kind": "R01",
+   "title": "Characterizing the evolutionary architecture of complex disease within and across diverse populations",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2021,
+   "end_date": "2027-06-30",
+   "url": "https://reporter.nih.gov/project-details/11140495",
+   "active": true
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "charleston-chiang",
+   "name": "Charleston Chiang",
+   "shared_papers": 11,
+   "strength": 1.433,
+   "years": [
+    2021,
+    2026
+   ]
+  },
+  {
+   "id": "steven-gazal",
+   "name": "Steven Gazal",
+   "shared_papers": 11,
+   "strength": 1.379,
+   "years": [
+    2022,
+    2026
+   ]
+  },
+  {
+   "id": "michael-edge",
+   "name": "Michael \"Doc\" Edge",
+   "shared_papers": 2,
+   "strength": 0.31,
+   "years": [
+    2023,
+    2025
+   ]
+  },
+  {
+   "id": "geoffrey-fudenberg",
+   "name": "Geoffrey Fudenberg",
+   "shared_papers": 1,
+   "strength": 0.25,
+   "years": [
+    2023,
+    2023
+   ]
+  },
+  {
+   "id": "mark-chaisson",
+   "name": "Mark Chaisson",
+   "shared_papers": 1,
+   "strength": 0.25,
+   "years": [
+    2023,
+    2023
+   ]
+  },
+  {
+   "id": "daniel-stram",
+   "name": "Daniel Oscar Stram",
+   "shared_papers": 3,
+   "strength": 0.13,
+   "years": [
+    2015,
+    2025
+   ]
+  },
+  {
+   "id": "arun-durvasula",
+   "name": "Arun Durvasula",
+   "shared_papers": 1,
+   "strength": 0.111,
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  {
+   "id": "chang-shu",
+   "name": "Chang (April) Shu",
+   "shared_papers": 2,
+   "strength": 0.046,
+   "years": [
+    2024,
+    2026
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   },
+   {
+    "id": "arun-durvasula",
+    "name": "Arun Durvasula"
+   },
+   {
+    "id": "michael-edge",
+    "name": "Michael \"Doc\" Edge"
+   },
+   {
+    "id": "mark-chaisson",
+    "name": "Mark Chaisson"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   },
+   {
+    "id": "arun-durvasula",
+    "name": "Arun Durvasula"
+   },
+   {
+    "id": "michael-edge",
+    "name": "Michael \"Doc\" Edge"
+   },
+   {
+    "id": "chang-shu",
+    "name": "Chang (April) Shu"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   },
+   {
+    "id": "chun-li",
+    "name": "Chun Li"
+   },
+   {
+    "id": "arun-durvasula",
+    "name": "Arun Durvasula"
+   },
+   {
+    "id": "juan-lewinger",
+    "name": "Juan Pablo Lewinger"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "william-gauderman",
+    "name": "William Gauderman"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   },
+   {
+    "id": "juan-lewinger",
+    "name": "Juan Pablo Lewinger"
+   },
+   {
+    "id": "daniel-stram",
+    "name": "Daniel Oscar Stram"
+   }
+  ]
+ }
+}

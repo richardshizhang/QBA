@@ -1,0 +1,325 @@
+{
+ "id": "arun-durvasula",
+ "name": "Arun Durvasula",
+ "title": "Assistant Professor of Population and Public Health Sciences and Quantitative and Computational Biology",
+ "department": "Population and Public Health Sciences",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "durvasul@usc.edu",
+ "website": "https://www.durvasula-lab.usc.edu/",
+ "profile": "https://keck.usc.edu/faculty-search/arun-durvasula/",
+ "photo": "https://static.wixstatic.com/media/be55f0_13cf3699bb28423f8929bfd7e01fd9fc~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_13cf3699bb28423f8929bfd7e01fd9fc~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/arun-durvasula.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Genomics & statistical genetics",
+   "qcb/technique": "Genomics & statistical genetics",
+   "all/field": "Genomics & statistical genetics",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Genetic Associations and Epidemiology",
+    "share": 0.387
+   },
+   {
+    "topic": "Genetic diversity and population structure",
+    "share": 0.185
+   },
+   {
+    "topic": "Forensic and Genetic Research",
+    "share": 0.143
+   },
+   {
+    "topic": "Evolution and Genetic Dynamics",
+    "share": 0.097
+   },
+   {
+    "topic": "Pleistocene-Era Hominins and Archaeology",
+    "share": 0.063
+   }
+  ],
+  "terms": [
+   "biobank",
+   "polygenic",
+   "genetic",
+   "complex traits",
+   "polygenic risk",
+   "population",
+   "bottleneck",
+   "archaic",
+   "population history",
+   "selection",
+   "gene-environment",
+   "risk score",
+   "modern humans",
+   "introgression",
+   "heritability",
+   "populations",
+   "model",
+   "demographic",
+   "gene-environment interaction",
+   "admixture"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Population genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.524,
+   "papers": 19,
+   "of_papers": 32,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Accurate inference of population history in the presence of background selection",
+    "year": 2024,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.1101/2024.01.18.576291"
+   }
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.391,
+   "papers": 11,
+   "of_papers": 32,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Distinct explanations underlie gene-environment interactions in the UK Biobank",
+    "year": 2025,
+    "venue": "The American Journal of Human Genetics",
+    "url": "https://doi.org/10.1016/j.ajhg.2025.01.014"
+   }
+  },
+  {
+   "method": "Software, databases and curation",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.107,
+   "papers": 4,
+   "of_papers": 32,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "angsd ‐wrapper: utilities for analysing next‐generation sequencing data",
+    "year": 2016,
+    "venue": "Molecular Ecology Resources",
+    "url": "https://doi.org/10.1111/1755-0998.12578"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.07,
+   "papers": 3,
+   "of_papers": 32,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Not Just N e N e -More: New Applications for SMC from Ecology to Phylogenies",
+    "year": 2025,
+    "venue": "Genome Biology and Evolution",
+    "url": "https://doi.org/10.1093/gbe/evaf229"
+   }
+  }
+ ],
+ "lab": {
+  "members": 5,
+  "members_source": "website",
+  "members_page": "https://durvasula-lab.usc.edu/people/",
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 32,
+  "h_index": 17,
+  "citations": 1770,
+  "first_paper_year": 2015,
+  "papers_per_year": {
+   "2017": 1,
+   "2018": 3,
+   "2019": 1,
+   "2020": 2,
+   "2021": 3,
+   "2022": 1,
+   "2023": 4,
+   "2024": 2,
+   "2025": 8,
+   "2026": 3
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Accelerated Evolution of Context-Dependent Gene Expression in Primate Immune Cells",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.09.23.753790"
+  },
+  {
+   "title": "Distinct explanations underlie gene-environment interactions in the UK Biobank",
+   "year": 2025,
+   "venue": "The American Journal of Human Genetics",
+   "url": "https://doi.org/10.1016/j.ajhg.2025.01.014"
+  },
+  {
+   "title": "Insufficient Evidence for a Severe Bottleneck in Humans During the Early to Middle Pleistocene Transition",
+   "year": 2025,
+   "venue": "Molecular Biology and Evolution",
+   "url": "https://doi.org/10.1093/molbev/msaf041"
+  },
+  {
+   "title": "Pathway-specific polygenic scores substantially increase the discovery of gene-adiposity interactions impacting liver biomarkers",
+   "year": 2025,
+   "venue": "Human Genetics and Genomics Advances",
+   "url": "https://doi.org/10.1016/j.xhgg.2025.100515"
+  },
+  {
+   "title": "Exposure accumulation drives age-dependent disease architectures and polygenic risk scores",
+   "year": 2025,
+   "venue": "medRxiv",
+   "url": "https://doi.org/10.1101/2025.08.29.25334745"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R35",
+   "title": "Leveraging diverse ancestry and environmental variables to understand the evolution and architecture of complex traits",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2025,
+   "end_date": "2030-07-31",
+   "url": "https://reporter.nih.gov/project-details/11393775",
+   "active": true
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "steven-gazal",
+   "name": "Steven Gazal",
+   "shared_papers": 5,
+   "strength": 0.393,
+   "years": [
+    2023,
+    2026
+   ]
+  },
+  {
+   "id": "william-gauderman",
+   "name": "William Gauderman",
+   "shared_papers": 1,
+   "strength": 0.333,
+   "years": [
+    2025,
+    2025
+   ]
+  },
+  {
+   "id": "nicholas-mancuso",
+   "name": "Nicholas Mancuso",
+   "shared_papers": 1,
+   "strength": 0.111,
+   "years": [
+    2026,
+    2026
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "michael-edge",
+    "name": "Michael \"Doc\" Edge"
+   },
+   {
+    "id": "jazlyn-mooney",
+    "name": "Jazlyn Mooney"
+   },
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   },
+   {
+    "id": "michael-edge",
+    "name": "Michael \"Doc\" Edge"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "jazlyn-mooney",
+    "name": "Jazlyn Mooney"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "michael-edge",
+    "name": "Michael \"Doc\" Edge"
+   },
+   {
+    "id": "jazlyn-mooney",
+    "name": "Jazlyn Mooney"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   },
+   {
+    "id": "michael-edge",
+    "name": "Michael \"Doc\" Edge"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "chun-li",
+    "name": "Chun Li"
+   },
+   {
+    "id": "jazlyn-mooney",
+    "name": "Jazlyn Mooney"
+   }
+  ]
+ }
+}

@@ -1,0 +1,342 @@
+{
+ "id": "judith-kribelbauer",
+ "name": "Judith Kribelbauer",
+ "title": "Gabilan Assistant Professor of Biological Sciences and Quantitative and Computational Biology",
+ "department": "Biological Sciences",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "kribelba@usc.edu",
+ "website": "https://dornsife.usc.edu/kribelbauer/",
+ "profile": "https://dornsife.usc.edu/profile/judith-kribelbauer/",
+ "photo": "https://static.wixstatic.com/media/be55f0_4ea00618f9b0494db2714dc18e2a733a~mv2.jpeg/v1/fill/w_240,h_300,al_c,q_85/be55f0_4ea00618f9b0494db2714dc18e2a733a~mv2.jpeg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/judith-kribelbauer.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Gene regulation & genome structure",
+   "qcb/technique": "Structure & molecular simulation",
+   "all/field": "DNA, chromatin & protein structure",
+   "all/technique": "Structure & molecular simulation"
+  },
+  "topics": [
+   {
+    "topic": "Genomics and Chromatin Dynamics",
+    "share": 0.751
+   },
+   {
+    "topic": "Epigenetics and DNA Methylation",
+    "share": 0.137
+   },
+   {
+    "topic": "Bacterial Genetics and Biotechnology",
+    "share": 0.04
+   },
+   {
+    "topic": "Protein Structure and Dynamics",
+    "share": 0.022
+   },
+   {
+    "topic": "Diffusion and Search Dynamics",
+    "share": 0.012
+   }
+  ],
+  "terms": [
+   "transcription",
+   "binding",
+   "transcription factor",
+   "tfs",
+   "dna",
+   "transcription factors",
+   "binding specificity",
+   "gene",
+   "homeodomain",
+   "binding sites",
+   "regulation",
+   "protein-dna",
+   "readout",
+   "expression",
+   "regulatory",
+   "enhancer",
+   "protein-dna interactions",
+   "sequence",
+   "chromatin",
+   "context-dependent"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.86,
+   "papers": 24,
+   "of_papers": 28,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Context transcription factors establish cooperative environments and mediate enhancer communication",
+    "year": 2024,
+    "venue": "Nature Genetics",
+    "url": "https://doi.org/10.1038/s41588-024-01892-7"
+   }
+  },
+  {
+   "method": "Structural bioinformatics",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.379,
+   "papers": 10,
+   "of_papers": 28,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Context-Dependent Gene Regulation by Homeodomain Transcription Factor Complexes Revealed by Shape-Readout Deficient Proteins",
+    "year": 2020,
+    "venue": "Molecular Cell",
+    "url": "https://doi.org/10.1016/j.molcel.2020.01.027"
+   }
+  },
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.14,
+   "papers": 3,
+   "of_papers": 28,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Context-Dependent Gene Regulation by Homeodomain Transcription Factor Complexes Revealed by Shape-Readout Deficient Proteins",
+    "year": 2020,
+    "venue": "Molecular Cell",
+    "url": "https://doi.org/10.1016/j.molcel.2020.01.027"
+   }
+  },
+  {
+   "method": "Deep learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.112,
+   "papers": 2,
+   "of_papers": 28,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "EXTRA-seq: a genome-integrated extended massively parallel reporter assay to quantify enhancer-promoter communication",
+    "year": 2024,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.1101/2024.12.08.627402"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.05,
+   "papers": 2,
+   "of_papers": 28,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Prediction of protein–ligand binding affinity from sequencing data with interpretable machine learning",
+    "year": 2022,
+    "venue": "Nature Biotechnology",
+    "url": "https://doi.org/10.1038/s41587-022-01307-0"
+   }
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 28,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": 8,
+  "members_source": "website",
+  "members_page": "https://dornsife.usc.edu/kribelbauer/content-sample-page2/",
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 28,
+  "h_index": 13,
+  "citations": 1061,
+  "first_paper_year": 2017,
+  "papers_per_year": {
+   "2017": 2,
+   "2018": 4,
+   "2019": 4,
+   "2020": 1,
+   "2021": 0,
+   "2022": 3,
+   "2023": 2,
+   "2024": 3,
+   "2025": 3,
+   "2026": 6
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Context transcription factors establish cooperative environments and mediate enhancer communication",
+   "year": 2024,
+   "venue": "Nature Genetics",
+   "url": "https://doi.org/10.1038/s41588-024-01892-7"
+  },
+  {
+   "title": "EXTRA-seq: a genome-integrated extended massively parallel reporter assay to quantify enhancer-promoter communication",
+   "year": 2024,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.1101/2024.12.08.627402"
+  },
+  {
+   "title": "Context-Dependent Gene Regulation by Homeodomain Transcription Factor Complexes Revealed by Shape-Readout Deficient Proteins",
+   "year": 2020,
+   "venue": "Molecular Cell",
+   "url": "https://doi.org/10.1016/j.molcel.2020.01.027"
+  },
+  {
+   "title": "Low-Affinity Binding Sites and the Transcription Factor Specificity Paradox in Eukaryotes",
+   "year": 2019,
+   "venue": "Annual Review of Cell and Developmental Biology",
+   "url": "https://doi.org/10.1146/annurev-cellbio-100617-062719"
+  },
+  {
+   "title": "Toward a Mechanistic Understanding of DNA Methylation Readout by Transcription Factors",
+   "year": 2019,
+   "venue": "Journal of Molecular Biology",
+   "url": "https://doi.org/10.1016/j.jmb.2019.10.021"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R35",
+   "title": "Reconstituting gene regulatory landscapes to identify mechanisms of transcriptional control and dysregulation",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2026,
+   "end_date": "2031-04-30",
+   "url": "https://reporter.nih.gov/project-details/11429735",
+   "active": true
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "remo-rohs",
+   "name": "Remo Rohs",
+   "shared_papers": 4,
+   "strength": 0.675,
+   "years": [
+    2018,
+    2026
+   ]
+  },
+  {
+   "id": "tsu-pei-chiu",
+   "name": "Tsu-Pei Chiu",
+   "shared_papers": 3,
+   "strength": 0.425,
+   "years": [
+    2018,
+    2026
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "tsu-pei-chiu",
+    "name": "Tsu-Pei Chiu"
+   },
+   {
+    "id": "remo-rohs",
+    "name": "Remo Rohs"
+   },
+   {
+    "id": "geoffrey-fudenberg",
+    "name": "Geoffrey Fudenberg"
+   },
+   {
+    "id": "andrew-smith",
+    "name": "Andrew Smith"
+   },
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "tsu-pei-chiu",
+    "name": "Tsu-Pei Chiu"
+   },
+   {
+    "id": "remo-rohs",
+    "name": "Remo Rohs"
+   },
+   {
+    "id": "geoffrey-fudenberg",
+    "name": "Geoffrey Fudenberg"
+   },
+   {
+    "id": "chang-shu",
+    "name": "Chang (April) Shu"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "tsu-pei-chiu",
+    "name": "Tsu-Pei Chiu"
+   },
+   {
+    "id": "remo-rohs",
+    "name": "Remo Rohs"
+   },
+   {
+    "id": "geoffrey-fudenberg",
+    "name": "Geoffrey Fudenberg"
+   },
+   {
+    "id": "andrew-smith",
+    "name": "Andrew Smith"
+   },
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "tsu-pei-chiu",
+    "name": "Tsu-Pei Chiu"
+   },
+   {
+    "id": "remo-rohs",
+    "name": "Remo Rohs"
+   },
+   {
+    "id": "oscar-aparicio",
+    "name": "Oscar Aparicio"
+   },
+   {
+    "id": "geoffrey-fudenberg",
+    "name": "Geoffrey Fudenberg"
+   },
+   {
+    "id": "kimberly-siegmund",
+    "name": "Kimberly Siegmund"
+   }
+  ]
+ }
+}

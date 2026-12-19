@@ -1,0 +1,294 @@
+{
+ "id": "gerald-loeb",
+ "name": "Gerald E. Loeb",
+ "title": "Professor of Biomedical Engineering and Neurology",
+ "department": "Biomedical Engineering",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "gloeb@usc.edu",
+ "website": "https://mddf.usc.edu/",
+ "profile": "https://bme.usc.edu/directory/faculty/profile/?lname=Loeb&fname=Gerald",
+ "photo": "https://viterbi.usc.edu/directory/images/377a3f2ae70bef245d6169c254c1579a.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/gerald-loeb.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Dynamical modeling & control"
+  },
+  "topics": [
+   {
+    "topic": "Neuroscience and Neural Engineering",
+    "share": 0.144
+   },
+   {
+    "topic": "Muscle activation and electromyography studies",
+    "share": 0.14
+   },
+   {
+    "topic": "Motor Control and Adaptation",
+    "share": 0.139
+   },
+   {
+    "topic": "Cardiac pacing and defibrillation studies",
+    "share": 0.069
+   },
+   {
+    "topic": "Robot Manipulation and Learning",
+    "share": 0.052
+   }
+  ],
+  "terms": [
+   "muscle",
+   "tactile",
+   "pacemaker",
+   "prosthetic",
+   "motor",
+   "tactile sensor",
+   "control",
+   "electrical stimulation",
+   "sensorimotor",
+   "percutaneous",
+   "muscles",
+   "functional electrical",
+   "biomimetic",
+   "robotic",
+   "sensing",
+   "musculoskeletal",
+   "implants",
+   "implantable",
+   "neuromuscular",
+   "prosthetics"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Robotics and motion analysis",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.298,
+   "papers": 82,
+   "of_papers": 316,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "IntelliMan_WP5_Grasping, Manipulation and Arm-Hand Coordination_T5.1_Data fusion and sensing technology_Sciencerobotics2023",
+    "year": 2026,
+    "venue": "Science Robotics",
+    "url": "https://doi.org/10.5281/zenodo.18789758"
+   }
+  },
+  {
+   "method": "Microfluidics, sensors and devices",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.145,
+   "papers": 38,
+   "of_papers": 316,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Turning Neural Prosthetics Into Viable Products",
+    "year": 2021,
+    "venue": "Frontiers in Robotics and AI",
+    "url": "https://doi.org/10.3389/frobt.2021.754114"
+   }
+  },
+  {
+   "method": "Physics-based simulation",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.092,
+   "papers": 29,
+   "of_papers": 316,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Musculoskeletal Mechanics and Modeling",
+    "year": 2016,
+    "venue": "Scholarpedia",
+    "url": "https://doi.org/10.4249/scholarpedia.12389"
+   }
+  },
+  {
+   "method": "Dynamical systems and differential equations",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.026,
+   "papers": 7,
+   "of_papers": 316,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Major remaining gaps in models of sensorimotor systems",
+    "year": 2015,
+    "venue": "Frontiers in Computational Neuroscience",
+    "url": "https://doi.org/10.3389/fncom.2015.00070"
+   }
+  },
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.009,
+   "papers": 5,
+   "of_papers": 316,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Preventing Ischial Pressure Ulcers: III. Clinical Pilot Study of Chronic Neuromuscular Electrical Stimulation",
+    "year": 2011,
+    "venue": "Applied Bionics and Biomechanics",
+    "url": "https://doi.org/10.1155/2011/536583"
+   }
+  },
+  {
+   "method": "Control, optimization and system identification",
+   "family": "Mathematical modeling",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 316,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  },
+  {
+   "method": "Software, databases and curation",
+   "family": "Engineering",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 316,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 316,
+  "h_index": 67,
+  "citations": 14995,
+  "first_paper_year": 1972,
+  "papers_per_year": {
+   "2017": 6,
+   "2018": 5,
+   "2019": 1,
+   "2020": 2,
+   "2021": 8,
+   "2022": 6,
+   "2023": 6,
+   "2024": 3,
+   "2025": 4,
+   "2026": 3
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "IntelliMan_WP5_Grasping, Manipulation and Arm-Hand Coordination_T5.1_Data fusion and sensing technology_Sciencerobotics2023",
+   "year": 2026,
+   "venue": "Science Robotics",
+   "url": "https://doi.org/10.5281/zenodo.18789758"
+  },
+  {
+   "title": "Computational Phenotypes for Temporomandibular and Orofacial Pain Disorders",
+   "year": 2026,
+   "venue": "medRxiv",
+   "url": "https://doi.org/10.64898/2026.09.04.26351324"
+  },
+  {
+   "title": "Artificial intelligence algorithm for real-time diagnostic assist in orofacial pain",
+   "year": 2025,
+   "venue": "The Journal of the American Dental Association",
+   "url": "https://doi.org/10.1016/j.adaj.2025.05.002"
+  },
+  {
+   "title": "Did Down‐Regulated Instincts Enable Human Gene‐Culture Coevolution?",
+   "year": 2025,
+   "venue": "Evolutionary Anthropology Issues News and Reviews",
+   "url": "https://doi.org/10.1002/evan.70015"
+  },
+  {
+   "title": "A leadless pericardial pacemaker",
+   "year": 2025,
+   "venue": "Heart Rhythm",
+   "url": "https://doi.org/10.1016/j.hrthm.2025.01.036"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "francisco-valero-cuevas",
+   "name": "Francisco Valero-Cuevas",
+   "shared_papers": 4,
+   "strength": 1.333,
+   "years": [
+    2011,
+    2021
+   ]
+  },
+  {
+   "id": "vasilis-marmarelis",
+   "name": "Vasilis Marmarelis",
+   "shared_papers": 1,
+   "strength": 0.167,
+   "years": [
+    2008,
+    2008
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "francisco-valero-cuevas",
+    "name": "Francisco Valero-Cuevas"
+   },
+   {
+    "id": "vasileios-christopoulos",
+    "name": "Vasileios N. Christopoulos"
+   },
+   {
+    "id": "s-hires",
+    "name": "S. Andrew Hires"
+   },
+   {
+    "id": "jeffrey-moore",
+    "name": "Jeffrey Moore"
+   },
+   {
+    "id": "ellis-meng",
+    "name": "Ellis Fan-Chuin Meng"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "francisco-valero-cuevas",
+    "name": "Francisco Valero-Cuevas"
+   },
+   {
+    "id": "eva-kanso",
+    "name": "Eva Kanso"
+   },
+   {
+    "id": "ellis-meng",
+    "name": "Ellis Fan-Chuin Meng"
+   },
+   {
+    "id": "vasilis-marmarelis",
+    "name": "Vasilis Marmarelis"
+   },
+   {
+    "id": "jean-bouteiller",
+    "name": "Jean Marie Charles Bouteiller"
+   }
+  ]
+ }
+}

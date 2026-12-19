@@ -1,0 +1,290 @@
+{
+ "id": "lindsay-renfro",
+ "name": "Lindsay Anne Renfro",
+ "title": null,
+ "department": "Biostatistics and Health Data Science",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": null,
+ "profile": "https://keck.usc.edu/faculty-search/lindsay-a-renfro/",
+ "photo": "https://researcherprofiles.org/profile/Modules/CustomViewPersonGeneralInfo/PhotoHandler.ashx?NodeID=17246223&cachekey=4beeccbb-44a7-4100-9bb2-d1b7998265c8",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/lindsay-renfro.html",
+ "research": {
+  "areas": {
+   "all/field": "Cancer & clinical research",
+   "all/technique": "Clinical trials & biostatistics"
+  },
+  "topics": [
+   {
+    "topic": "Statistical Methods in Clinical Trials",
+    "share": 0.283
+   },
+   {
+    "topic": "Renal and related cancers",
+    "share": 0.202
+   },
+   {
+    "topic": "Colorectal Cancer Treatments and Studies",
+    "share": 0.133
+   },
+   {
+    "topic": "Lymphoma Diagnosis and Treatment",
+    "share": 0.118
+   },
+   {
+    "topic": "Colorectal Cancer Surgical Treatments",
+    "share": 0.076
+   }
+  ],
+  "terms": [
+   "oncology",
+   "hodgkin lymphoma",
+   "cancer",
+   "trials",
+   "children oncology",
+   "trial",
+   "pediatric",
+   "patients",
+   "oncology group",
+   "clinical",
+   "colon cancer",
+   "reply",
+   "survival",
+   "wilms",
+   "wilms tumor",
+   "therapy",
+   "surrogate endpoints",
+   "trial design",
+   "overall survival",
+   "chemotherapy"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.507,
+   "papers": 55,
+   "of_papers": 117,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Associations of Patient Age, Tumor Nephrectomy Weight, and Tumor Diameter With Event-free and Overall Survival in Stage I or II Favorable Histology Wilms Tumor",
+    "year": 2025,
+    "venue": "Annals of Surgery",
+    "url": "https://doi.org/10.1097/sla.0000000000006726"
+   }
+  },
+  {
+   "method": "Bayesian modeling",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.129,
+   "papers": 11,
+   "of_papers": 117,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Bayesian Adaptive Enrichment Design for Continuous Biomarkers",
+    "year": 2025,
+    "venue": "Statistics in Medicine",
+    "url": "https://doi.org/10.1002/sim.70262"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.18,
+   "papers": 19,
+   "of_papers": 117,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Associations of Patient Age, Tumor Nephrectomy Weight, and Tumor Diameter With Event-free and Overall Survival in Stage I or II Favorable Histology Wilms Tumor",
+    "year": 2025,
+    "venue": "Annals of Surgery",
+    "url": "https://doi.org/10.1097/sla.0000000000006726"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 117,
+  "h_index": 26,
+  "citations": 4188,
+  "first_paper_year": 2011,
+  "papers_per_year": {
+   "2017": 8,
+   "2018": 3,
+   "2019": 2,
+   "2020": 2,
+   "2021": 2,
+   "2022": 4,
+   "2023": 8,
+   "2024": 12,
+   "2025": 27,
+   "2026": 6
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Associations of Patient Age, Tumor Nephrectomy Weight, and Tumor Diameter With Event-free and Overall Survival in Stage I or II Favorable Histology Wilms Tumor",
+   "year": 2025,
+   "venue": "Annals of Surgery",
+   "url": "https://doi.org/10.1097/sla.0000000000006726"
+  },
+  {
+   "title": "Bayesian Adaptive Enrichment Design for Continuous Biomarkers",
+   "year": 2025,
+   "venue": "Statistics in Medicine",
+   "url": "https://doi.org/10.1002/sim.70262"
+  },
+  {
+   "title": "Considerations for Pediatric Oncology Trials",
+   "year": 2025,
+   "venue": "Chapman & Hall/CRC eBooks",
+   "url": "https://doi.org/10.1201/9781003456247-21"
+  },
+  {
+   "title": "Latest Developments in “Adaptive Enrichment” Clinical Trial Designs in Oncology",
+   "year": 2024,
+   "venue": "Therapeutic Innovation & Regulatory Science",
+   "url": "https://doi.org/10.1007/s43441-024-00698-3"
+  },
+  {
+   "title": "Biomarker-driven basket trial designs: origins and new methodological developments",
+   "year": 2024,
+   "venue": "Journal of Biopharmaceutical Statistics",
+   "url": "https://doi.org/10.1080/10543406.2024.2358806"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "todd-alonzo",
+   "name": "Todd A. Alonzo",
+   "shared_papers": 3,
+   "strength": 1.222,
+   "years": [
+    2019,
+    2025
+   ]
+  },
+  {
+   "id": "wendy-mack",
+   "name": "Wendy Jean Mack",
+   "shared_papers": 3,
+   "strength": 0.733,
+   "years": [
+    2024,
+    2026
+   ]
+  },
+  {
+   "id": "michelle-nuno",
+   "name": "Michelle Nuno",
+   "shared_papers": 3,
+   "strength": 0.459,
+   "years": [
+    2024,
+    2026
+   ]
+  },
+  {
+   "id": "trevor-pickering",
+   "name": "Trevor Pickering",
+   "shared_papers": 2,
+   "strength": 0.4,
+   "years": [
+    2024,
+    2026
+   ]
+  },
+  {
+   "id": "jin-piao",
+   "name": "Jin Piao",
+   "shared_papers": 1,
+   "strength": 0.2,
+   "years": [
+    2019,
+    2019
+   ]
+  },
+  {
+   "id": "lingyun-ji",
+   "name": "Lingyun Ji",
+   "shared_papers": 1,
+   "strength": 0.2,
+   "years": [
+    2019,
+    2019
+   ]
+  },
+  {
+   "id": "natalie-delrocco",
+   "name": "Natalie Delrocco",
+   "shared_papers": 1,
+   "strength": 0.059,
+   "years": [
+    2025,
+    2025
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "lingyun-ji",
+    "name": "Lingyun Ji"
+   },
+   {
+    "id": "jin-piao",
+    "name": "Jin Piao"
+   },
+   {
+    "id": "natalie-delrocco",
+    "name": "Natalie Delrocco"
+   },
+   {
+    "id": "donald-barkauskas",
+    "name": "Donald A. Barkauskas"
+   },
+   {
+    "id": "todd-alonzo",
+    "name": "Todd A. Alonzo"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "jin-piao",
+    "name": "Jin Piao"
+   },
+   {
+    "id": "michelle-nuno",
+    "name": "Michelle Nuno"
+   },
+   {
+    "id": "natalie-delrocco",
+    "name": "Natalie Delrocco"
+   },
+   {
+    "id": "todd-alonzo",
+    "name": "Todd A. Alonzo"
+   },
+   {
+    "id": "lingyun-ji",
+    "name": "Lingyun Ji"
+   }
+  ]
+ }
+}

@@ -1,0 +1,296 @@
+{
+ "id": "sandrah-eckel",
+ "name": "Sandrah Proctor Eckel",
+ "title": null,
+ "department": "Biostatistics and Health Data Science",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": null,
+ "profile": "https://keck.usc.edu/faculty-search/sandrah-proctor-eckel/",
+ "photo": "https://researcherprofiles.org/profile/Modules/CustomViewPersonGeneralInfo/PhotoHandler.ashx?NodeID=178396&cachekey=ae1fba9e-a440-4e62-b8d1-c44ba06923c5",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/sandrah-eckel.html",
+ "research": {
+  "areas": {
+   "all/field": "Cancer & clinical research",
+   "all/technique": "Clinical trials & biostatistics"
+  },
+  "topics": [
+   {
+    "topic": "Air Quality and Health Impacts",
+    "share": 0.278
+   },
+   {
+    "topic": "Per- and polyfluoroalkyl substances research",
+    "share": 0.105
+   },
+   {
+    "topic": "Asthma and respiratory diseases",
+    "share": 0.086
+   },
+   {
+    "topic": "Smoking Behavior and Cessation",
+    "share": 0.057
+   },
+   {
+    "topic": "Climate Change and Health Impacts",
+    "share": 0.051
+   }
+  ],
+  "terms": [
+   "air pollution",
+   "pfas",
+   "exposure",
+   "polyfluoroalkyl",
+   "polyfluoroalkyl substances",
+   "pregnancy",
+   "madres",
+   "nitric",
+   "nitric oxide",
+   "cohort",
+   "exhaled",
+   "children",
+   "prenatal",
+   "feno",
+   "pm2",
+   "maternal",
+   "health",
+   "particulate matter",
+   "california",
+   "exposures"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.121,
+   "papers": 32,
+   "of_papers": 276,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Zero-emissions vehicle adoption and satellite-measured NO2 air pollution in California, USA, from 2019 to 2023: a longitudinal observational study",
+    "year": 2026,
+    "venue": "The Lancet Planetary Health",
+    "url": "https://doi.org/10.1016/j.lanplh.2025.101379"
+   }
+  },
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.066,
+   "papers": 19,
+   "of_papers": 276,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Information fraction estimation based on the number of events within the standard treatment regimen",
+    "year": 2020,
+    "venue": "Biometrical Journal",
+    "url": "https://doi.org/10.1002/bimj.201900236"
+   }
+  },
+  {
+   "method": "Bayesian modeling",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.063,
+   "papers": 15,
+   "of_papers": 276,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Longitudinal hierarchical Bayesian models of covariate effects on airway and alveolar nitric oxide",
+    "year": 2023,
+    "venue": "Scientific Reports",
+    "url": "https://doi.org/10.1038/s41598-023-31774-7"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.056,
+   "papers": 12,
+   "of_papers": 276,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Predicting the climate impact of healthcare facilities using gradient boosting machines",
+    "year": 2023,
+    "venue": "Cleaner Environmental Systems",
+    "url": "https://doi.org/10.1016/j.cesys.2023.100155"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 276,
+  "h_index": 41,
+  "citations": 5255,
+  "first_paper_year": 2007,
+  "papers_per_year": {
+   "2017": 8,
+   "2018": 12,
+   "2019": 13,
+   "2020": 18,
+   "2021": 36,
+   "2022": 35,
+   "2023": 31,
+   "2024": 39,
+   "2025": 27,
+   "2026": 21
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Zero-emissions vehicle adoption and satellite-measured NO2 air pollution in California, USA, from 2019 to 2023: a longitudinal observational study",
+   "year": 2026,
+   "venue": "The Lancet Planetary Health",
+   "url": "https://doi.org/10.1016/j.lanplh.2025.101379"
+  },
+  {
+   "title": "Efficiency of case-crossover versus time-series study designs for extreme heat exposures",
+   "year": 2025,
+   "venue": "Environmental Epidemiology",
+   "url": "https://doi.org/10.1097/ee9.0000000000000370"
+  },
+  {
+   "title": "Efficiency of case crossover vs time series designs for extreme heat exposures",
+   "year": 2024,
+   "venue": "ISEE Conference Abstracts",
+   "url": "https://doi.org/10.1289/isee.2024.1220"
+  },
+  {
+   "title": "California's early transition to electric vehicles: Observed health and air quality co-benefits",
+   "year": 2023,
+   "venue": "The Science of The Total Environment",
+   "url": "https://doi.org/10.1016/j.scitotenv.2023.161761"
+  },
+  {
+   "title": "Predicting the climate impact of healthcare facilities using gradient boosting machines",
+   "year": 2023,
+   "venue": "Cleaner Environmental Systems",
+   "url": "https://doi.org/10.1016/j.cesys.2023.100155"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "william-gauderman",
+   "name": "William Gauderman",
+   "shared_papers": 11,
+   "strength": 1.427,
+   "years": [
+    2013,
+    2025
+   ]
+  },
+  {
+   "id": "juan-lewinger",
+   "name": "Juan Pablo Lewinger",
+   "shared_papers": 4,
+   "strength": 0.5,
+   "years": [
+    2022,
+    2026
+   ]
+  },
+  {
+   "id": "todd-alonzo",
+   "name": "Todd A. Alonzo",
+   "shared_papers": 1,
+   "strength": 0.2,
+   "years": [
+    2020,
+    2020
+   ]
+  },
+  {
+   "id": "wendy-mack",
+   "name": "Wendy Jean Mack",
+   "shared_papers": 1,
+   "strength": 0.2,
+   "years": [
+    2020,
+    2020
+   ]
+  },
+  {
+   "id": "john-monterosso",
+   "name": "John Monterosso",
+   "shared_papers": 1,
+   "strength": 0.143,
+   "years": [
+    2020,
+    2020
+   ]
+  },
+  {
+   "id": "jonas-kaplan",
+   "name": "Jonas Kaplan",
+   "shared_papers": 1,
+   "strength": 0.143,
+   "years": [
+    2020,
+    2020
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "william-gauderman",
+    "name": "William Gauderman"
+   },
+   {
+    "id": "trevor-pickering",
+    "name": "Trevor Pickering"
+   },
+   {
+    "id": "chang-shu",
+    "name": "Chang (April) Shu"
+   },
+   {
+    "id": "wendy-mack",
+    "name": "Wendy Jean Mack"
+   },
+   {
+    "id": "juan-lewinger",
+    "name": "Juan Pablo Lewinger"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "wendy-mack",
+    "name": "Wendy Jean Mack"
+   },
+   {
+    "id": "trevor-pickering",
+    "name": "Trevor Pickering"
+   },
+   {
+    "id": "joshua-millstein",
+    "name": "Joshua Millstein"
+   },
+   {
+    "id": "michelle-nuno",
+    "name": "Michelle Nuno"
+   },
+   {
+    "id": "juan-lewinger",
+    "name": "Juan Pablo Lewinger"
+   }
+  ]
+ }
+}

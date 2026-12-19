@@ -1,0 +1,296 @@
+{
+ "id": "douglas-capone",
+ "name": "Douglas Capone",
+ "title": "William and Julie Wrigley Chair in Environmental Studies and Professor of Marine and Environmental Biology",
+ "department": "Marine and Environmental Biology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "capone@usc.edu",
+ "website": null,
+ "profile": "https://dornsife.usc.edu/profile/douglas-capone/",
+ "photo": "https://dornsife.usc.edu/meb/wp-content/uploads/sites/117/2023/04/Image-Doug-768x432.jpeg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/douglas-capone.html",
+ "research": {
+  "areas": {
+   "all/field": "Ocean & microbial ecology",
+   "all/technique": "Microbiome & marine omics"
+  },
+  "topics": [
+   {
+    "topic": "Marine Plankton and Biogeochemistry",
+    "share": 0.67
+   },
+   {
+    "topic": "Microbial Community Ecology and Physiology",
+    "share": 0.078
+   },
+   {
+    "topic": "Polar Research and Ecology",
+    "share": 0.061
+   },
+   {
+    "topic": "Marine and coastal plant biology",
+    "share": 0.047
+   },
+   {
+    "topic": "Metalloenzymes and iron-sulfur proteins",
+    "share": 0.035
+   }
+  ],
+  "terms": [
+   "nitrogen",
+   "nitrogen fixation",
+   "marine",
+   "nitrogen-fixing",
+   "nitrogen-fixing bacteria",
+   "ocean",
+   "trichodesmium",
+   "nitrogenase",
+   "nitrogen cycle",
+   "cyanobacteria",
+   "tropical",
+   "carbon",
+   "nitrogen cycling",
+   "atlantic",
+   "diazotrophs",
+   "microbial",
+   "pacific",
+   "waters",
+   "sediment",
+   "south pacific"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Metagenomics and microbiome analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.121,
+   "papers": 16,
+   "of_papers": 167,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Unsolved mysteries in marine nitrogen fixation",
+    "year": 2023,
+    "venue": "Trends in Microbiology",
+    "url": "https://doi.org/10.1016/j.tim.2023.08.004"
+   }
+  },
+  {
+   "method": "Spatial statistics and geospatial data",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.079,
+   "papers": 11,
+   "of_papers": 167,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Regional oceanographic controls on water column nitrogen fixation in northern Australian waters",
+    "year": 2026,
+    "venue": "Frontiers in Marine Science",
+    "url": "https://doi.org/10.3389/fmars.2026.1899585"
+   }
+  },
+  {
+   "method": "Ecosystem and biogeochemical modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.041,
+   "papers": 6,
+   "of_papers": 167,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "The marine nitrogen cycle: new developments and global change",
+    "year": 2022,
+    "venue": "Nature Reviews Microbiology",
+    "url": "https://doi.org/10.1038/s41579-022-00687-z"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.042,
+   "papers": 5,
+   "of_papers": 167,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Regional oceanographic controls on water column nitrogen fixation in northern Australian waters",
+    "year": 2026,
+    "venue": "Frontiers in Marine Science",
+    "url": "https://doi.org/10.3389/fmars.2026.1899585"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 167,
+  "h_index": 72,
+  "citations": 24560,
+  "first_paper_year": 1979,
+  "papers_per_year": {
+   "2017": 2,
+   "2018": 3,
+   "2019": 3,
+   "2020": 5,
+   "2021": 13,
+   "2022": 1,
+   "2023": 3,
+   "2024": 1,
+   "2025": 2,
+   "2026": 1
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Regional oceanographic controls on water column nitrogen fixation in northern Australian waters",
+   "year": 2026,
+   "venue": "Frontiers in Marine Science",
+   "url": "https://doi.org/10.3389/fmars.2026.1899585"
+  },
+  {
+   "title": "Autochthonous carbon loading of macroalgae stimulates benthic biological nitrogen fixation rates in shallow coastal marine sediments",
+   "year": 2024,
+   "venue": "Frontiers in Microbiology",
+   "url": "https://doi.org/10.3389/fmicb.2023.1312843"
+  },
+  {
+   "title": "Unsolved mysteries in marine nitrogen fixation",
+   "year": 2023,
+   "venue": "Trends in Microbiology",
+   "url": "https://doi.org/10.1016/j.tim.2023.08.004"
+  },
+  {
+   "title": "The marine nitrogen cycle: new developments and global change",
+   "year": 2022,
+   "venue": "Nature Reviews Microbiology",
+   "url": "https://doi.org/10.1038/s41579-022-00687-z"
+  },
+  {
+   "title": "Macroalgal detrital systems: an overlooked ecological niche for heterotrophic nitrogen fixation",
+   "year": 2021,
+   "venue": "Environmental Microbiology",
+   "url": "https://doi.org/10.1111/1462-2920.15622"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "jed-fuhrman",
+   "name": "Jed Fuhrman",
+   "shared_papers": 8,
+   "strength": 3.95,
+   "years": [
+    1990,
+    2015
+   ]
+  },
+  {
+   "id": "david-hutchins",
+   "name": "David Hutchins",
+   "shared_papers": 6,
+   "strength": 2.597,
+   "years": [
+    2001,
+    2022
+   ]
+  },
+  {
+   "id": "sergio-sanudo-wilhelmy",
+   "name": "Sergio Sanudo-Wilhelmy",
+   "shared_papers": 11,
+   "strength": 2.13,
+   "years": [
+    2001,
+    2013
+   ]
+  },
+  {
+   "id": "eric-webb",
+   "name": "Eric Webb",
+   "shared_papers": 4,
+   "strength": 0.921,
+   "years": [
+    2010,
+    2013
+   ]
+  },
+  {
+   "id": "dale-kiefer",
+   "name": "Dale Kiefer",
+   "shared_papers": 1,
+   "strength": 0.333,
+   "years": [
+    2011,
+    2011
+   ]
+  },
+  {
+   "id": "eva-kanso",
+   "name": "Eva Kanso",
+   "shared_papers": 1,
+   "strength": 0.111,
+   "years": [
+    2017,
+    2017
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "david-hutchins",
+    "name": "David Hutchins"
+   },
+   {
+    "id": "david-caron",
+    "name": "David Caron"
+   },
+   {
+    "id": "noelle-held",
+    "name": "Noelle Held"
+   },
+   {
+    "id": "eric-webb",
+    "name": "Eric Webb"
+   },
+   {
+    "id": "sergio-sanudo-wilhelmy",
+    "name": "Sergio Sanudo-Wilhelmy"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "james-moffett",
+    "name": "James Moffett"
+   },
+   {
+    "id": "jed-fuhrman",
+    "name": "Jed Fuhrman"
+   },
+   {
+    "id": "david-hutchins",
+    "name": "David Hutchins"
+   },
+   {
+    "id": "naomi-levine",
+    "name": "Naomi Levine"
+   },
+   {
+    "id": "david-caron",
+    "name": "David Caron"
+   }
+  ]
+ }
+}

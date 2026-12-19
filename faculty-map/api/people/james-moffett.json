@@ -1,0 +1,218 @@
+{
+ "id": "james-moffett",
+ "name": "James Moffett",
+ "title": "Professor of Marine and Environmental Biology and Civil and Environmental Engineering",
+ "department": "Marine and Environmental Biology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "jmoffett@usc.edu",
+ "website": "http://earth.usc.edu/labs/moffett/projects.html",
+ "profile": "https://dornsife.usc.edu/profile/james-moffett/",
+ "photo": "https://dornsife.usc.edu/meb/wp-content/uploads/sites/117/2023/03/IMG_3945-768x432.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/james-moffett.html",
+ "research": {
+  "areas": {
+   "all/field": "Ocean & microbial ecology",
+   "all/technique": "Microbiome & marine omics"
+  },
+  "topics": [
+   {
+    "topic": "Marine Plankton and Biogeochemistry",
+    "share": 0.689
+   },
+   {
+    "topic": "Geochemistry and Elemental Analysis",
+    "share": 0.1
+   },
+   {
+    "topic": "Paleontology and Stratigraphy of Fossils",
+    "share": 0.063
+   },
+   {
+    "topic": "Microbial Community Ecology and Physiology",
+    "share": 0.039
+   },
+   {
+    "topic": "Wastewater Treatment and Nitrogen Removal",
+    "share": 0.015
+   }
+  ],
+  "terms": [
+   "iron",
+   "pacific",
+   "ocean",
+   "dissolved",
+   "eastern",
+   "eastern tropical",
+   "speciation",
+   "copper",
+   "oxygen deficient",
+   "geotraces",
+   "redox",
+   "cycling",
+   "north pacific",
+   "shelf",
+   "oxygen minimum",
+   "arabian sea",
+   "upwelling",
+   "iron transport",
+   "minimum zone",
+   "deficient zones"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Ecosystem and biogeochemical modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.046,
+   "papers": 3,
+   "of_papers": 154,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Iron supply from the Oregon margin to the ocean dominated by hypoxia-dependent particles",
+    "year": 2026,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "url": "https://doi.org/10.1073/pnas.2532929123"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 154,
+  "h_index": 63,
+  "citations": 12293,
+  "first_paper_year": 1983,
+  "papers_per_year": {
+   "2017": 7,
+   "2018": 5,
+   "2019": 2,
+   "2020": 8,
+   "2021": 7,
+   "2022": 4,
+   "2023": 8,
+   "2024": 5,
+   "2025": 2,
+   "2026": 5
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Iron supply from the Oregon margin to the ocean dominated by hypoxia-dependent particles",
+   "year": 2026,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.2532929123"
+  },
+  {
+   "title": "Contrasting contributions of lithogenic particles to cross-shelf iron transport in eastern boundary upwelling regimes",
+   "year": 2026,
+   "venue": "Goldschmidt Abstracts",
+   "url": "https://doi.org/10.46427/gold2026.35781"
+  },
+  {
+   "title": "Processes control the shelf-to-basin transport of particulate and dissolved iron in the Pacific Ocean",
+   "year": 2025,
+   "venue": "Goldschmidt Abstracts",
+   "url": "https://doi.org/10.7185/gold2025.31926"
+  },
+  {
+   "title": "More Than Deoxygenation: Linking Iodate Reduction to Nitrogen, Iron, and Sulfur Chemistry in Reducing Regimes",
+   "year": 2024,
+   "venue": "Journal of Geophysical Research Oceans",
+   "url": "https://doi.org/10.1029/2024jc021013"
+  },
+  {
+   "title": "Iron Oxidation in the Nitrogenous Oxygen Deficient Zone of the Eastern Tropical North Pacific Ocean",
+   "year": 2024,
+   "venue": "Journal of Geophysical Research Oceans",
+   "url": "https://doi.org/10.1029/2024jc021681"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "eric-webb",
+   "name": "Eric Webb",
+   "shared_papers": 8,
+   "strength": 2.56,
+   "years": [
+    2001,
+    2015
+   ]
+  },
+  {
+   "id": "andrew-gracey",
+   "name": "Andrew Gracey",
+   "shared_papers": 1,
+   "strength": 0.5,
+   "years": [
+    2020,
+    2020
+   ]
+  },
+  {
+   "id": "david-caron",
+   "name": "David Caron",
+   "shared_papers": 1,
+   "strength": 0.25,
+   "years": [
+    1996,
+    1996
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "sergio-sanudo-wilhelmy",
+    "name": "Sergio Sanudo-Wilhelmy"
+   },
+   {
+    "id": "david-hutchins",
+    "name": "David Hutchins"
+   },
+   {
+    "id": "douglas-capone",
+    "name": "Douglas Capone"
+   },
+   {
+    "id": "karen-lloyd",
+    "name": "Karen Lloyd"
+   },
+   {
+    "id": "david-caron",
+    "name": "David Caron"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "david-hutchins",
+    "name": "David Hutchins"
+   },
+   {
+    "id": "naomi-levine",
+    "name": "Naomi Levine"
+   },
+   {
+    "id": "douglas-capone",
+    "name": "Douglas Capone"
+   },
+   {
+    "id": "jed-fuhrman",
+    "name": "Jed Fuhrman"
+   },
+   {
+    "id": "david-caron",
+    "name": "David Caron"
+   }
+  ]
+ }
+}

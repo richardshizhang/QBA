@@ -1,0 +1,447 @@
+{
+ "id": "steven-gazal",
+ "name": "Steven Gazal",
+ "title": "Assistant Professor of Population and Public Health Sciences, and Quantitative and Computational Biology",
+ "department": "Population and Public Health Sciences",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "gazal@usc.edu",
+ "website": "https://gazal-lab.org",
+ "profile": "https://keck.usc.edu/faculty-search/steven-gazal/",
+ "photo": "https://static.wixstatic.com/media/be55f0_847c95625fc94a1da95840818da796c7~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_847c95625fc94a1da95840818da796c7~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/steven-gazal.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Genomics & statistical genetics",
+   "qcb/technique": "Genomics & statistical genetics",
+   "all/field": "Genomics & statistical genetics",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Genetic Associations and Epidemiology",
+    "share": 0.518
+   },
+   {
+    "topic": "Interstitial Lung Diseases and Idiopathic Pulmonary Fibrosis",
+    "share": 0.072
+   },
+   {
+    "topic": "Forensic and Genetic Research",
+    "share": 0.053
+   },
+   {
+    "topic": "Genomics and Chromatin Dynamics",
+    "share": 0.037
+   },
+   {
+    "topic": "Single-cell and spatial transcriptomics",
+    "share": 0.036
+   }
+  ],
+  "terms": [
+   "heritability",
+   "traits",
+   "genetic",
+   "disease",
+   "rheumatoid",
+   "complex traits",
+   "biobank",
+   "functional enrichment",
+   "arthritis",
+   "variants",
+   "risk",
+   "gwas",
+   "linkage",
+   "genes",
+   "polygenic",
+   "lung disease",
+   "linkage disequilibrium",
+   "snps",
+   "inbreeding",
+   "gene"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.672,
+   "papers": 70,
+   "of_papers": 118,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Identifying independent causal cell types for human diseases and risk variants",
+    "year": 2026,
+    "venue": "Cell Genomics",
+    "url": "https://doi.org/10.1016/j.xgen.2026.101325"
+   }
+  },
+  {
+   "method": "Population genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.222,
+   "papers": 21,
+   "of_papers": 118,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Evaluating genetic ancestry inference from single-cell transcriptomic datasets",
+    "year": 2026,
+    "venue": "Human Genetics and Genomics Advances",
+    "url": "https://doi.org/10.1016/j.xhgg.2026.100564"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.126,
+   "papers": 9,
+   "of_papers": 118,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Evaluating genetic ancestry inference from single-cell transcriptomic datasets",
+    "year": 2026,
+    "venue": "Human Genetics and Genomics Advances",
+    "url": "https://doi.org/10.1016/j.xhgg.2026.100564"
+   }
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.123,
+   "papers": 9,
+   "of_papers": 118,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Evaluating genetic ancestry inference from single-cell transcriptomic datasets",
+    "year": 2026,
+    "venue": "Human Genetics and Genomics Advances",
+    "url": "https://doi.org/10.1016/j.xhgg.2026.100564"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.076,
+   "papers": 10,
+   "of_papers": 118,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Evaluating genetic ancestry inference from single-cell transcriptomic datasets",
+    "year": 2026,
+    "venue": "Human Genetics and Genomics Advances",
+    "url": "https://doi.org/10.1016/j.xhgg.2026.100564"
+   }
+  },
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.071,
+   "papers": 10,
+   "of_papers": 118,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Annotation-Based Gene-Peak Links Improve Regulatory Network Prediction of Gene Expression in Human Kidney Multi-Omics",
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.06.12.731741"
+   }
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.042,
+   "papers": 6,
+   "of_papers": 118,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "The largest-ever cross-ancestry meta-analysis GWAS for SLE identifies novel biology and potential treatment targets",
+    "year": 2026,
+    "venue": "Research Square",
+    "url": "https://doi.org/10.21203/rs.3.rs-8931928/v1"
+   }
+  }
+ ],
+ "lab": {
+  "members": 9,
+  "members_source": "website",
+  "members_page": "https://gazal-lab.org/lab-members",
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 118,
+  "h_index": 50,
+  "citations": 12200,
+  "first_paper_year": 2011,
+  "papers_per_year": {
+   "2017": 6,
+   "2018": 15,
+   "2019": 10,
+   "2020": 8,
+   "2021": 6,
+   "2022": 8,
+   "2023": 17,
+   "2024": 11,
+   "2025": 3,
+   "2026": 11
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Identifying independent causal cell types for human diseases and risk variants",
+   "year": 2026,
+   "venue": "Cell Genomics",
+   "url": "https://doi.org/10.1016/j.xgen.2026.101325"
+  },
+  {
+   "title": "Evaluating genetic ancestry inference from single-cell transcriptomic datasets",
+   "year": 2026,
+   "venue": "Human Genetics and Genomics Advances",
+   "url": "https://doi.org/10.1016/j.xhgg.2026.100564"
+  },
+  {
+   "title": "Efficient count-based models improve power and robustness for large-scale single-cell eQTL mapping",
+   "year": 2025,
+   "venue": "medRxiv",
+   "url": "https://doi.org/10.1101/2025.01.18.25320755"
+  },
+  {
+   "title": "A machine-learning framework to characterize functional disease architectures and prioritize disease variants",
+   "year": 2025,
+   "venue": "medRxiv",
+   "url": "https://doi.org/10.1101/2025.10.23.25338598"
+  },
+  {
+   "title": "Genes with differential expression across ancestries are enriched in ancestry-specific disease effects likely due to gene-by-environment interactions",
+   "year": 2024,
+   "venue": "The American Journal of Human Genetics",
+   "url": "https://doi.org/10.1016/j.ajhg.2024.07.021"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R35",
+   "title": "Characterizing genetic signatures of natural selection to understand human diseases",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2022,
+   "end_date": "2027-07-31",
+   "url": "https://reporter.nih.gov/project-details/11372270",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NHGRI",
+   "kind": "R00",
+   "title": "From common to rare variant functional architectures of human diseases",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2020,
+   "end_date": "2023-05-31",
+   "url": "https://reporter.nih.gov/project-details/10408102",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NHGRI",
+   "kind": "K99",
+   "title": "From common to rare variant functional architectures of human diseases",
+   "role": "PI",
+   "institution": "Harvard School of Public Health",
+   "start_year": 2018,
+   "end_date": "2020-06-30",
+   "url": "https://reporter.nih.gov/project-details/9780548",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "nicholas-mancuso",
+   "name": "Nicholas Mancuso",
+   "shared_papers": 11,
+   "strength": 1.379,
+   "years": [
+    2022,
+    2026
+   ]
+  },
+  {
+   "id": "arun-durvasula",
+   "name": "Arun Durvasula",
+   "shared_papers": 5,
+   "strength": 0.393,
+   "years": [
+    2023,
+    2026
+   ]
+  },
+  {
+   "id": "charleston-chiang",
+   "name": "Charleston Chiang",
+   "shared_papers": 3,
+   "strength": 0.223,
+   "years": [
+    2022,
+    2026
+   ]
+  },
+  {
+   "id": "huaiyu-mi",
+   "name": "Huaiyu Mi",
+   "shared_papers": 1,
+   "strength": 0.111,
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  {
+   "id": "kimberly-siegmund",
+   "name": "Kimberly Siegmund",
+   "shared_papers": 1,
+   "strength": 0.111,
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  {
+   "id": "daniel-stram",
+   "name": "Daniel Oscar Stram",
+   "shared_papers": 1,
+   "strength": 0.071,
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  {
+   "id": "chang-shu",
+   "name": "Chang (April) Shu",
+   "shared_papers": 1,
+   "strength": 0.01,
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  {
+   "id": "william-gauderman",
+   "name": "William Gauderman",
+   "shared_papers": 1,
+   "strength": 0.01,
+   "years": [
+    2020,
+    2020
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   },
+   {
+    "id": "arun-durvasula",
+    "name": "Arun Durvasula"
+   },
+   {
+    "id": "michael-edge",
+    "name": "Michael \"Doc\" Edge"
+   },
+   {
+    "id": "liang-chen",
+    "name": "Liang Chen"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "michael-edge",
+    "name": "Michael \"Doc\" Edge"
+   },
+   {
+    "id": "arun-durvasula",
+    "name": "Arun Durvasula"
+   },
+   {
+    "id": "chang-shu",
+    "name": "Chang (April) Shu"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   },
+   {
+    "id": "arun-durvasula",
+    "name": "Arun Durvasula"
+   },
+   {
+    "id": "chun-li",
+    "name": "Chun Li"
+   },
+   {
+    "id": "michael-edge",
+    "name": "Michael \"Doc\" Edge"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "michael-edge",
+    "name": "Michael \"Doc\" Edge"
+   },
+   {
+    "id": "arun-durvasula",
+    "name": "Arun Durvasula"
+   },
+   {
+    "id": "sergey-nuzhdin",
+    "name": "Sergey Nuzhdin"
+   }
+  ]
+ }
+}

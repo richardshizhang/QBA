@@ -1,0 +1,628 @@
+{
+ "id": "steve-kay",
+ "name": "Steve Kay",
+ "title": "University Professor; David L. Lee-Simon Ramo Chair in Health Sciences and Technology; Provost Professor of Neurology, Biomedical Engineering, and Quantitative and Computational Biology",
+ "department": "Quantitative and Computational Biology",
+ "group": "core",
+ "group_name": "Core QCB faculty",
+ "institution": "University of Southern California",
+ "email": "stevekay@usc.edu",
+ "website": "https://kaylab.usc.edu/",
+ "profile": "https://keck.usc.edu/faculty-search/steve-kay/",
+ "photo": "https://static.wixstatic.com/media/be55f0_677e831ef9134f2d8da4a30353b76734~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_677e831ef9134f2d8da4a30353b76734~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/steve-kay.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Cells, development & imaging",
+   "qcb/technique": "Systems biology & single cells",
+   "all/field": "DNA, chromatin & protein structure",
+   "all/technique": "Dynamical modeling & control"
+  },
+  "topics": [
+   {
+    "topic": "Circadian rhythm and melatonin",
+    "share": 0.455
+   },
+   {
+    "topic": "Light effects on plants",
+    "share": 0.216
+   },
+   {
+    "topic": "Plant Molecular Biology Research",
+    "share": 0.16
+   },
+   {
+    "topic": "Glioma Diagnosis and Treatment",
+    "share": 0.039
+   },
+   {
+    "topic": "Plant nutrient uptake and metabolism",
+    "share": 0.012
+   }
+  ],
+  "terms": [
+   "circadian",
+   "circadian clock",
+   "arabidopsis",
+   "thaliana",
+   "circadian rhythm",
+   "plant",
+   "gene",
+   "flowering",
+   "rhythms",
+   "clock genes",
+   "regulation",
+   "plants",
+   "transcriptional",
+   "transcription",
+   "bmal1",
+   "expression",
+   "light",
+   "clocks",
+   "cryptochrome",
+   "signaling"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.045,
+   "papers": 7,
+   "of_papers": 308,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Advancing clinical response against glioblastoma: Evaluating SHP1705 CRY2 activator efficacy in preclinical models and safety in phase I trials",
+    "year": 2025,
+    "venue": "Neuro-Oncology",
+    "url": "https://doi.org/10.1093/neuonc/noaf089"
+   }
+  },
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.044,
+   "papers": 7,
+   "of_papers": 308,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Targeting circadian transcriptional programs through a cis-regulatory mechanism in triple negative breast cancer",
+    "year": 2024,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.1101/2024.04.26.590360"
+   }
+  },
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "potential",
+   "share_of_papers": 0.045,
+   "papers": 5,
+   "of_papers": 308,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Advancing clinical response against glioblastoma: Evaluating SHP1705 CRY2 activator efficacy in preclinical models and safety in phase I trials",
+    "year": 2025,
+    "venue": "Neuro-Oncology",
+    "url": "https://doi.org/10.1093/neuonc/noaf089"
+   }
+  },
+  {
+   "method": "Metabolomics and metabolic modeling",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 308,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  },
+  {
+   "method": "Dynamical systems and differential equations",
+   "family": "Mathematical modeling",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 308,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  },
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 308,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": 6,
+  "members_source": "website",
+  "members_page": "https://kaylab.usc.edu/about-ussteve-a-kay-ph-d-d-sc/staff/",
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 308,
+  "h_index": 119,
+  "citations": 56951,
+  "first_paper_year": 1983,
+  "papers_per_year": {
+   "2017": 8,
+   "2018": 4,
+   "2019": 9,
+   "2020": 10,
+   "2021": 4,
+   "2022": 5,
+   "2023": 11,
+   "2024": 6,
+   "2025": 3,
+   "2026": 4
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Time matters: circadian genetics and the molecular logic of human health and disease",
+   "year": 2026,
+   "venue": "Nature Reviews Genetics",
+   "url": "https://doi.org/10.1038/s41576-026-00962-2"
+  },
+  {
+   "title": "Advancing clinical response against glioblastoma: Evaluating SHP1705 CRY2 activator efficacy in preclinical models and safety in phase I trials",
+   "year": 2025,
+   "venue": "Neuro-Oncology",
+   "url": "https://doi.org/10.1093/neuonc/noaf089"
+  },
+  {
+   "title": "The interplay between the circadian clock and abiotic stress responses mediated by ABF3 and CCA1/LHY",
+   "year": 2024,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.2316825121"
+  },
+  {
+   "title": "The clock‐associated LUX ARRHYTHMO regulates high‐affinity nitrate transport in Arabidopsis roots",
+   "year": 2024,
+   "venue": "The Plant Journal",
+   "url": "https://doi.org/10.1111/tpj.17080"
+  },
+  {
+   "title": "Targeting circadian transcriptional programs through a cis-regulatory mechanism in triple negative breast cancer",
+   "year": 2024,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.1101/2024.04.26.590360"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NCI",
+   "kind": "R01",
+   "title": "Discovery of novel small molecules targeting a circadian regulatory complex for cancer therapeutics",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2026,
+   "end_date": "2029-05-31",
+   "url": "https://reporter.nih.gov/project-details/11440396",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R37",
+   "title": "Molecular Mechanisms in the Arabidopsis Circadian Clock",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2003,
+   "end_date": "2027-12-31",
+   "url": "https://reporter.nih.gov/project-details/11261525",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NCI",
+   "kind": "R01",
+   "title": "Targeting the Circadian Rhythm in Glioblastoma Stem Cells (R01CA238662)",
+   "role": "multi-PI",
+   "institution": "University of Pittsburgh",
+   "start_year": 2019,
+   "end_date": "2024-11-30",
+   "url": "https://reporter.nih.gov/project-details/10745292",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIDDK",
+   "kind": "R01",
+   "title": "The Role of Cryptochromes in Circadian Regulation of Metabolism",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2016,
+   "end_date": "2020-06-30",
+   "url": "https://reporter.nih.gov/project-details/9520021",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R01",
+   "title": "Genetic Analysis of Circadian Rhythms in Arabidopsis",
+   "role": "multi-PI",
+   "institution": "Scripps Research",
+   "start_year": 1996,
+   "end_date": "2017-10-31",
+   "url": "https://reporter.nih.gov/project-details/9042852",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R01",
+   "title": "Molecular Mechanisms in the Arabidopsis Circadian Clock",
+   "role": "PI",
+   "institution": "Scripps Research",
+   "start_year": 2003,
+   "end_date": "2016-12-31",
+   "url": "https://reporter.nih.gov/project-details/9204276",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R01",
+   "title": "Role of Ror proteins in the mammalian circadian clock",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2006,
+   "end_date": "2016-06-30",
+   "url": "https://reporter.nih.gov/project-details/8726995",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "MCB",
+   "kind": null,
+   "title": "Salt-stress regulation of spatiotemporal gene expression patterns in the Arabidopsis root",
+   "role": "PI",
+   "institution": "UC San Diego",
+   "start_year": 2012,
+   "end_date": "2015-05-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1158254",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "R01",
+   "title": "Cell Biology of Circadian Signaling Mechanisms",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 1994,
+   "end_date": "2015-03-31",
+   "url": "https://reporter.nih.gov/project-details/8400903",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "FIC",
+   "kind": "R03",
+   "title": "Circadian control of structural plasticity in Drosophila",
+   "role": "multi-PI",
+   "institution": "Fundacion Instituto Leloir",
+   "start_year": 2010,
+   "end_date": "2013-03-31",
+   "url": "https://reporter.nih.gov/project-details/8250791",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "RC2",
+   "title": "The Arabidopsis Transcription Factor ORFeome and downstream genomic application",
+   "role": "multi-PI",
+   "institution": "UC San Diego",
+   "start_year": 2009,
+   "end_date": "2011-12-31",
+   "url": "https://reporter.nih.gov/project-details/7939663",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "IOS",
+   "kind": null,
+   "title": "Comparative genomic analysis of diurnal and circadian gene expression regulation",
+   "role": "co-PI",
+   "institution": "Oregon State University",
+   "start_year": 2006,
+   "end_date": "2010-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0605240",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "IOS",
+   "kind": null,
+   "title": "Meeting: Keystone Symposia meeting on Plant Sensing, Response and Adaptation to the Environment January 11-16, 2009 Big Sky Resort, CO",
+   "role": "co-PI",
+   "institution": "Keystone Symposia",
+   "start_year": 2008,
+   "end_date": "2009-06-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0818072",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "FIC",
+   "kind": "R03",
+   "title": "Circadian control of behavior in Drosophila",
+   "role": "PI",
+   "institution": "Scripps Research",
+   "start_year": 2002,
+   "end_date": "2006-06-30",
+   "url": "https://reporter.nih.gov/project-details/6749485",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "MCB",
+   "kind": null,
+   "title": "Circadian Clock- Regulated Transcription in Arabidopsis Thaliana",
+   "role": "PI",
+   "institution": "Scripps Research",
+   "start_year": 1997,
+   "end_date": "2003-07-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9724120",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCRR",
+   "kind": "S10",
+   "title": "Acquisition of genechip instrumentation for DNA arrays",
+   "role": "PI",
+   "institution": "Scripps Research",
+   "start_year": 2000,
+   "end_date": "2001-05-14",
+   "url": "https://reporter.nih.gov/project-details/6054243",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCRR",
+   "kind": "S10",
+   "title": "Acquisition of a digital microscopy resource",
+   "role": "PI",
+   "institution": "Scripps Research",
+   "start_year": 1998,
+   "end_date": "1999-03-31",
+   "url": "https://reporter.nih.gov/project-details/2488361",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "MCB",
+   "kind": null,
+   "title": "Circadian Clock - Regulated Transcription in Arabidopsis Thaliana",
+   "role": "PI",
+   "institution": "Scripps Research",
+   "start_year": 1996,
+   "end_date": "1997-08-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9696255",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": null,
+   "title": "Acquisition of an Integrated Imaging Resource",
+   "role": "PI",
+   "institution": "University of Virginia",
+   "start_year": 1995,
+   "end_date": "1997-06-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9512321",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "MCB",
+   "kind": null,
+   "title": "Circadian Clock - Regulated Transcription in Arabidopsis Thaliana",
+   "role": "PI",
+   "institution": "University of Virginia",
+   "start_year": 1994,
+   "end_date": "1997-05-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9316756",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "OIA",
+   "kind": null,
+   "title": "Center for Biological Timing Laboratory Renovation Project.",
+   "role": "co-PI",
+   "institution": "University of Virginia",
+   "start_year": 1993,
+   "end_date": "1995-02-28",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9214426",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "MCB",
+   "kind": null,
+   "title": "Cirdcadian Clock-Regulated Transcription in Arabidopsis Thaliana",
+   "role": "PI",
+   "institution": "University of Virginia",
+   "start_year": 1992,
+   "end_date": "1994-05-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9216399",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R55",
+   "title": "In vivo structure-function analysis of phytochrome",
+   "role": "PI",
+   "institution": "University of Virginia",
+   "start_year": 1991,
+   "end_date": "1993-09-29",
+   "url": "https://reporter.nih.gov/project-details/3509787",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "MCB",
+   "kind": null,
+   "title": "Circadian Clock-Regulated Transcription in Arabidopsis Thaliana",
+   "role": "PI",
+   "institution": "Rockefeller University",
+   "start_year": 1991,
+   "end_date": "1992-07-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9017898",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "joshua-millstein",
+   "name": "Joshua Millstein",
+   "shared_papers": 2,
+   "strength": 0.093,
+   "years": [
+    2024,
+    2026
+   ]
+  },
+  {
+   "id": "scott-fraser",
+   "name": "Scott Fraser",
+   "shared_papers": 1,
+   "strength": 0.091,
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  {
+   "id": "remo-rohs",
+   "name": "Remo Rohs",
+   "shared_papers": 1,
+   "strength": 0.077,
+   "years": [
+    2024,
+    2024
+   ]
+  },
+  {
+   "id": "tsu-pei-chiu",
+   "name": "Tsu-Pei Chiu",
+   "shared_papers": 1,
+   "strength": 0.077,
+   "years": [
+    2024,
+    2024
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "andrew-mcmahon",
+    "name": "Andrew McMahon"
+   },
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   },
+   {
+    "id": "don-b-arnold",
+    "name": "Don B. Arnold"
+   },
+   {
+    "id": "liang-chen",
+    "name": "Liang Chen"
+   },
+   {
+    "id": "rory-spence",
+    "name": "Rory Spence"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "stacey-finley",
+    "name": "Stacey Finley"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "andrew-mcmahon",
+    "name": "Andrew McMahon"
+   },
+   {
+    "id": "simon-tavare",
+    "name": "Simon Tavaré"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "john-tower",
+    "name": "John Tower"
+   },
+   {
+    "id": "oscar-aparicio",
+    "name": "Oscar Aparicio"
+   },
+   {
+    "id": "matthew-michael",
+    "name": "Matt Michael"
+   },
+   {
+    "id": "susan-forsburg",
+    "name": "Susan L Forsburg"
+   },
+   {
+    "id": "sergey-nuzhdin",
+    "name": "Sergey Nuzhdin"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "stacey-finley",
+    "name": "Stacey Finley"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "huaiyu-mi",
+    "name": "Huaiyu Mi"
+   },
+   {
+    "id": "john-tower",
+    "name": "John Tower"
+   },
+   {
+    "id": "berenice-benayoun",
+    "name": "Berenice Benayoun"
+   }
+  ]
+ }
+}

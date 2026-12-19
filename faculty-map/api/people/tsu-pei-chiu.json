@@ -1,0 +1,386 @@
+{
+ "id": "tsu-pei-chiu",
+ "name": "Tsu-Pei Chiu",
+ "title": "Assistant Professor (Teaching) of Quantitative and Computational Biology",
+ "department": "Quantitative and Computational Biology",
+ "group": "core",
+ "group_name": "Core QCB faculty",
+ "institution": "University of Southern California",
+ "email": "tsupeich@usc.edu",
+ "website": null,
+ "profile": "https://dornsife.usc.edu/profile/tsu-pei-chiu/",
+ "photo": "https://static.wixstatic.com/media/be55f0_2dfb93e666bb4198b9e9d491bc91a44e~mv2.png/v1/fill/w_240,h_300,al_c,q_85/be55f0_2dfb93e666bb4198b9e9d491bc91a44e~mv2.png",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/tsu-pei-chiu.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Gene regulation & genome structure",
+   "qcb/technique": "Structure & molecular simulation",
+   "all/field": "DNA, chromatin & protein structure",
+   "all/technique": "Structure & molecular simulation"
+  },
+  "topics": [
+   {
+    "topic": "Genomics and Chromatin Dynamics",
+    "share": 0.542
+   },
+   {
+    "topic": "DNA and Nucleic Acid Chemistry",
+    "share": 0.136
+   },
+   {
+    "topic": "Protein Structure and Dynamics",
+    "share": 0.091
+   },
+   {
+    "topic": "Diffusion and Search Dynamics",
+    "share": 0.052
+   },
+   {
+    "topic": "Circadian rhythm and melatonin",
+    "share": 0.036
+   }
+  ],
+  "terms": [
+   "dna",
+   "dna shape",
+   "binding",
+   "factor binding",
+   "transcription",
+   "protein-dna",
+   "breathing",
+   "binding sites",
+   "sequence",
+   "tfs",
+   "shape features",
+   "conformational",
+   "chip-seq",
+   "groove",
+   "binding specificity",
+   "minor groove",
+   "conformational flexibility",
+   "bubbles",
+   "factors tfs",
+   "factor-dna binding"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Structural bioinformatics",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.786,
+   "papers": 21,
+   "of_papers": 27,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "DNA Breathing and Transcription Factor Binding",
+    "year": 2026,
+    "venue": null,
+    "url": "https://doi.org/10.17605/osf.io/uahbj"
+   }
+  },
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.684,
+   "papers": 17,
+   "of_papers": 27,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "DNA Breathing and Transcription Factor Binding",
+    "year": 2026,
+    "venue": null,
+    "url": "https://doi.org/10.17605/osf.io/uahbj"
+   }
+  },
+  {
+   "method": "Structure determination",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.194,
+   "papers": 6,
+   "of_papers": 27,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Physicochemical models of protein–DNA binding with standard and modified base pairs",
+    "year": 2023,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "url": "https://doi.org/10.1073/pnas.2205796120"
+   }
+  },
+  {
+   "method": "Deep learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.143,
+   "papers": 4,
+   "of_papers": 27,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Sequence-based modeling of low-affinity transcription factor–DNA binding through deep learning",
+    "year": 2026,
+    "venue": "NAR Genomics and Bioinformatics",
+    "url": "https://doi.org/10.1093/nargab/lqag027"
+   }
+  },
+  {
+   "method": "Software, databases and curation",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.121,
+   "papers": 4,
+   "of_papers": 27,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "DNAshapeR: an R/Bioconductor package for DNA shape prediction and feature encoding",
+    "year": 2015,
+    "venue": "Bioinformatics",
+    "url": "https://doi.org/10.1093/bioinformatics/btv735"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.098,
+   "papers": 3,
+   "of_papers": 27,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "28 GBshape: a genome browser database for DNA shape annotations",
+    "year": 2015,
+    "venue": "Journal of Biomolecular Structure and Dynamics",
+    "url": "https://doi.org/10.1080/07391102.2015.1032568"
+   }
+  },
+  {
+   "method": "Molecular simulation",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.09,
+   "papers": 3,
+   "of_papers": 27,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Readout of intrinsic and induced DNA shape by homeodomain transcription factor complexes",
+    "year": 2026,
+    "venue": "Biophysical Journal",
+    "url": "https://doi.org/10.1016/j.bpj.2026.03.036"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.088,
+   "papers": 3,
+   "of_papers": 27,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "DNAshapeR: an R/Bioconductor package for DNA shape prediction and feature encoding",
+    "year": 2015,
+    "venue": "Bioinformatics",
+    "url": "https://doi.org/10.1093/bioinformatics/btv735"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 27,
+  "h_index": 15,
+  "citations": 1142,
+  "first_paper_year": 2014,
+  "papers_per_year": {
+   "2017": 2,
+   "2018": 2,
+   "2019": 1,
+   "2020": 1,
+   "2021": 0,
+   "2022": 3,
+   "2023": 2,
+   "2024": 4,
+   "2025": 2,
+   "2026": 5
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "DNA Breathing and Transcription Factor Binding",
+   "year": 2026,
+   "venue": null,
+   "url": "https://doi.org/10.17605/osf.io/uahbj"
+  },
+  {
+   "title": "DNA breathing and shape encode distinct mechanisms of transcription factor binding",
+   "year": 2026,
+   "venue": "Bioinformatics Advances",
+   "url": "https://doi.org/10.1093/bioadv/vbag287"
+  },
+  {
+   "title": "Physicochemical models of protein–DNA binding with standard and modified base pairs",
+   "year": 2023,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.2205796120"
+  },
+  {
+   "title": "It is in the flanks: Conformational flexibility of transcription factor binding sites",
+   "year": 2022,
+   "venue": "Biophysical Journal",
+   "url": "https://doi.org/10.1016/j.bpj.2022.09.020"
+  },
+  {
+   "title": "TFBSshape: an expanded motif database for DNA shape features of transcription factor binding sites",
+   "year": 2019,
+   "venue": "Nucleic Acids Research",
+   "url": "https://doi.org/10.1093/nar/gkz970"
+  }
+ ],
+ "grants": [],
+ "collaborators_at_usc": [
+  {
+   "id": "remo-rohs",
+   "name": "Remo Rohs",
+   "shared_papers": 25,
+   "strength": 5.334,
+   "years": [
+    2014,
+    2026
+   ]
+  },
+  {
+   "id": "judith-kribelbauer",
+   "name": "Judith Kribelbauer",
+   "shared_papers": 3,
+   "strength": 0.425,
+   "years": [
+    2018,
+    2026
+   ]
+  },
+  {
+   "id": "sergey-nuzhdin",
+   "name": "Sergey Nuzhdin",
+   "shared_papers": 2,
+   "strength": 0.286,
+   "years": [
+    2014,
+    2015
+   ]
+  },
+  {
+   "id": "steve-kay",
+   "name": "Steve Kay",
+   "shared_papers": 1,
+   "strength": 0.077,
+   "years": [
+    2024,
+    2024
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "remo-rohs",
+    "name": "Remo Rohs"
+   },
+   {
+    "id": "judith-kribelbauer",
+    "name": "Judith Kribelbauer"
+   },
+   {
+    "id": "geoffrey-fudenberg",
+    "name": "Geoffrey Fudenberg"
+   },
+   {
+    "id": "andrew-smith",
+    "name": "Andrew Smith"
+   },
+   {
+    "id": "helen-berman",
+    "name": "Helen Berman"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "remo-rohs",
+    "name": "Remo Rohs"
+   },
+   {
+    "id": "judith-kribelbauer",
+    "name": "Judith Kribelbauer"
+   },
+   {
+    "id": "helen-berman",
+    "name": "Helen Berman"
+   },
+   {
+    "id": "geoffrey-fudenberg",
+    "name": "Geoffrey Fudenberg"
+   },
+   {
+    "id": "rosa-di-felice",
+    "name": "Rosa Di Felice"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "remo-rohs",
+    "name": "Remo Rohs"
+   },
+   {
+    "id": "judith-kribelbauer",
+    "name": "Judith Kribelbauer"
+   },
+   {
+    "id": "geoffrey-fudenberg",
+    "name": "Geoffrey Fudenberg"
+   },
+   {
+    "id": "andrew-smith",
+    "name": "Andrew Smith"
+   },
+   {
+    "id": "xiaojiang-chen",
+    "name": "Xiaojiang Chen"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "remo-rohs",
+    "name": "Remo Rohs"
+   },
+   {
+    "id": "oscar-aparicio",
+    "name": "Oscar Aparicio"
+   },
+   {
+    "id": "judith-kribelbauer",
+    "name": "Judith Kribelbauer"
+   },
+   {
+    "id": "helen-berman",
+    "name": "Helen Berman"
+   },
+   {
+    "id": "myron-goodman",
+    "name": "Myron Goodman"
+   }
+  ]
+ }
+}

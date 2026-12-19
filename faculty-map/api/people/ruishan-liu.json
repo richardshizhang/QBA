@@ -1,0 +1,364 @@
+{
+ "id": "ruishan-liu",
+ "name": "Ruishan Liu",
+ "title": "Gabilan Assistant Professor of Computer Science and Quantitative and Computational Biology",
+ "department": "Computer Science",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "ruishanl@usc.edu",
+ "website": "https://viterbi-web.usc.edu/~ruishanl/",
+ "profile": "https://viterbi.usc.edu/directory/faculty/Liu/Ruishan",
+ "photo": "https://static.wixstatic.com/media/be55f0_23f208471e76405c80c6e6f50875adf0~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_23f208471e76405c80c6e6f50875adf0~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/ruishan-liu.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Machine learning & optimization",
+   "qcb/technique": "Machine learning & health data",
+   "all/field": "Machine learning & optimization",
+   "all/technique": "Language models & health data"
+  },
+  "topics": [
+   {
+    "topic": "Artificial Intelligence in Healthcare and Education",
+    "share": 0.2
+   },
+   {
+    "topic": "Cancer Genomics and Diagnostics",
+    "share": 0.082
+   },
+   {
+    "topic": "Genomics and Phylogenetic Studies",
+    "share": 0.075
+   },
+   {
+    "topic": "Single-cell and spatial transcriptomics",
+    "share": 0.069
+   },
+   {
+    "topic": "Machine Learning in Bioinformatics",
+    "share": 0.055
+   }
+  ],
+  "terms": [
+   "differential privacy",
+   "electronic health",
+   "real-world",
+   "health records",
+   "medical",
+   "learning",
+   "patient",
+   "cancer",
+   "llms",
+   "privacy-utility",
+   "privacy-utility trade-off",
+   "vision-language models",
+   "survival",
+   "privacy-preserving",
+   "survival prediction",
+   "large language",
+   "model",
+   "treatment",
+   "question answering",
+   "llm"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Health informatics",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.247,
+   "papers": 7,
+   "of_papers": 31,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Benchmarking computational methods for multi-omics biomarker discovery in cancer",
+    "year": 2026,
+    "venue": "Briefings in Bioinformatics",
+    "url": "https://doi.org/10.1093/bib/bbag200"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.221,
+   "papers": 6,
+   "of_papers": 31,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Benchmarking computational methods for multi-omics biomarker discovery in cancer",
+    "year": 2026,
+    "venue": "Briefings in Bioinformatics",
+    "url": "https://doi.org/10.1093/bib/bbag200"
+   }
+  },
+  {
+   "method": "Language models and text analysis",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.197,
+   "papers": 5,
+   "of_papers": 31,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Fairness or Fluency? An Investigation into Language Bias of Pairwise LLM-as-a-Judge",
+    "year": 2026,
+    "venue": "arXiv (Cornell University)",
+    "url": "https://doi.org/10.48550/arxiv.2601.13649"
+   }
+  },
+  {
+   "method": "Deep learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.181,
+   "papers": 5,
+   "of_papers": 31,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Benchmarking computational methods for multi-omics biomarker discovery in cancer",
+    "year": 2026,
+    "venue": "Briefings in Bioinformatics",
+    "url": "https://doi.org/10.1093/bib/bbag200"
+   }
+  },
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.105,
+   "papers": 4,
+   "of_papers": 31,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Causal Survival Forests with Negative Controls",
+    "year": 2026,
+    "venue": "arXiv (Cornell University)",
+    "url": "https://doi.org/10.48550/arxiv.2608.19749"
+   }
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.089,
+   "papers": 3,
+   "of_papers": 31,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Dynamical Systems Model of RNA Velocity Improves Inference of Single-cell Trajectory, Pseudo-time and Gene Regulation",
+    "year": 2022,
+    "venue": "Journal of Molecular Biology",
+    "url": "https://doi.org/10.1016/j.jmb.2022.167606"
+   }
+  },
+  {
+   "method": "Metagenomics and microbiome analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.064,
+   "papers": 3,
+   "of_papers": 31,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "mBatchNet: an interactive web server for diagnosis, correction, and benchmarking of batch effects in microbiome data",
+    "year": 2026,
+    "venue": "Bioinformatics",
+    "url": "https://doi.org/10.1093/bioinformatics/btag538"
+   }
+  }
+ ],
+ "lab": {
+  "members": 10,
+  "members_source": "estimate",
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 31,
+  "h_index": 8,
+  "citations": 629,
+  "first_paper_year": 2018,
+  "papers_per_year": {
+   "2018": 1,
+   "2019": 2,
+   "2020": 0,
+   "2021": 1,
+   "2022": 4,
+   "2023": 2,
+   "2024": 3,
+   "2025": 6,
+   "2026": 12
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Benchmarking computational methods for multi-omics biomarker discovery in cancer",
+   "year": 2026,
+   "venue": "Briefings in Bioinformatics",
+   "url": "https://doi.org/10.1093/bib/bbag200"
+  },
+  {
+   "title": "Fairness or Fluency? An Investigation into Language Bias of Pairwise LLM-as-a-Judge",
+   "year": 2026,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2601.13649"
+  },
+  {
+   "title": "CounselReflect: Opportunities and Challenges for Designing Tools to Support Self-Reflection on Mental Health and Well-Being Conversations with AI",
+   "year": 2026,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2603.29429"
+  },
+  {
+   "title": "Beyond Idealized Patients: Evaluating LLMs under Challenging Patient Behaviors in Medical Consultations",
+   "year": 2026,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2603.29373"
+  },
+  {
+   "title": "MedExAgent: Training LLM Agents to Ask, Examine, and Diagnose in Noisy Clinical Environments",
+   "year": 2026,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2605.07058"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NSF",
+   "funder": "OAC",
+   "kind": null,
+   "title": "CICI: UCSS: FILOLI: Auditable and Side-Channel-Resilient Confidential Computing Infrastructure",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2026,
+   "end_date": "2029-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613950",
+   "active": true
+  },
+  {
+   "source": "NSF",
+   "funder": "OAC",
+   "kind": null,
+   "title": "CICI: IPAAI: A Traceable, Cost-Aware, and End-to-End Data Curation Framework for Medical AI",
+   "role": "co-PI",
+   "institution": "Virginia Tech",
+   "start_year": 2026,
+   "end_date": "2029-06-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613761",
+   "active": true
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "yan-liu",
+   "name": "Yan Liu",
+   "shared_papers": 2,
+   "strength": 0.5,
+   "years": [
+    2025,
+    2026
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "yan-liu",
+    "name": "Yan Liu"
+   },
+   {
+    "id": "meisam-razaviyayn",
+    "name": "Meisam Razaviyayn"
+   },
+   {
+    "id": "jerry-s-h-lee",
+    "name": "Jerry S.H. Lee"
+   },
+   {
+    "id": "fengzhu-sun",
+    "name": "Fengzhu Sun"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "yan-liu",
+    "name": "Yan Liu"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "jerry-s-h-lee",
+    "name": "Jerry S.H. Lee"
+   },
+   {
+    "id": "fengzhu-sun",
+    "name": "Fengzhu Sun"
+   },
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "yan-liu",
+    "name": "Yan Liu"
+   },
+   {
+    "id": "eric-kawaguchi",
+    "name": "Eric Kawaguchi"
+   },
+   {
+    "id": "morteza-dehghani",
+    "name": "Morteza Dehghani"
+   },
+   {
+    "id": "meisam-razaviyayn",
+    "name": "Meisam Razaviyayn"
+   },
+   {
+    "id": "jerry-s-h-lee",
+    "name": "Jerry S.H. Lee"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "yan-liu",
+    "name": "Yan Liu"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "jerry-s-h-lee",
+    "name": "Jerry S.H. Lee"
+   },
+   {
+    "id": "morteza-dehghani",
+    "name": "Morteza Dehghani"
+   },
+   {
+    "id": "eric-kawaguchi",
+    "name": "Eric Kawaguchi"
+   }
+  ]
+ }
+}

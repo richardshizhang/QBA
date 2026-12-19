@@ -1,0 +1,280 @@
+{
+ "id": "michelle-nuno",
+ "name": "Michelle Nuno",
+ "title": null,
+ "department": "Biostatistics and Health Data Science",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": null,
+ "profile": "https://keck.usc.edu/faculty-search/michelle-nuno/",
+ "photo": "https://researcherprofiles.org/profile/Modules/CustomViewPersonGeneralInfo/PhotoHandler.ashx?NodeID=100798357&cachekey=1ca6075c-9184-4a05-a3e8-d129d7bbec54",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/michelle-nuno.html",
+ "research": {
+  "areas": {
+   "all/field": "Cancer & clinical research",
+   "all/technique": "Clinical trials & biostatistics"
+  },
+  "topics": [
+   {
+    "topic": "Testicular diseases and treatments",
+    "share": 0.183
+   },
+   {
+    "topic": "Dementia and Cognitive Impairment Research",
+    "share": 0.124
+   },
+   {
+    "topic": "MicroRNA in disease regulation",
+    "share": 0.113
+   },
+   {
+    "topic": "Ethics in Clinical Research",
+    "share": 0.087
+   },
+   {
+    "topic": "Statistical Methods in Clinical Trials",
+    "share": 0.081
+   }
+  ],
+  "terms": [
+   "germ cell",
+   "mir-371a-3p",
+   "cell tumors",
+   "malignant germ",
+   "alzheimer disease",
+   "circulating micrornas",
+   "trials",
+   "oncology",
+   "trial",
+   "participants",
+   "clinical",
+   "pediatric",
+   "patients",
+   "children oncology",
+   "oncology group",
+   "tumor",
+   "droplet digital",
+   "gct",
+   "digital pcr",
+   "pediatric adolescent"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.273,
+   "papers": 12,
+   "of_papers": 50,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Characterizing Lymphovascular Invasion in Pediatric and Adolescent Malignant Ovarian Nongerminomatous Germ Cell Tumors: A Report from the Children's Oncology Group",
+    "year": 2023,
+    "venue": "Journal of Pediatric Surgery",
+    "url": "https://doi.org/10.1016/j.jpedsurg.2023.08.008"
+   }
+  },
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.086,
+   "papers": 4,
+   "of_papers": 50,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "On the design of early-phase Alzheimer’s disease clinical trials with cerebrospinal fluid tau outcomes",
+    "year": 2021,
+    "venue": "Clinical Trials",
+    "url": "https://doi.org/10.1177/17407745211034497"
+   }
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "potential",
+   "share_of_papers": 0.133,
+   "papers": 6,
+   "of_papers": 50,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Robust estimation in the nested case‐control design under a misspecified covariate functional form",
+    "year": 2020,
+    "venue": "Statistics in Medicine",
+    "url": "https://doi.org/10.1002/sim.8775"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 50,
+  "h_index": 9,
+  "citations": 295,
+  "first_paper_year": 2016,
+  "papers_per_year": {
+   "2017": 2,
+   "2018": 0,
+   "2019": 3,
+   "2020": 3,
+   "2021": 3,
+   "2022": 7,
+   "2023": 7,
+   "2024": 8,
+   "2025": 11,
+   "2026": 5
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Droplet Digital PCR and Quantitative RT-PCR Comparison for Circulating miR-371a-3p in Malignant Germ Cell Tumors",
+   "year": 2026,
+   "venue": "Journal of Molecular Diagnostics",
+   "url": "https://doi.org/10.1016/j.jmoldx.2026.02.003"
+  },
+  {
+   "title": "On the use of external controls in clinical trials",
+   "year": 2025,
+   "venue": "JNCI Monographs",
+   "url": "https://doi.org/10.1093/jncimonographs/lgae046"
+  },
+  {
+   "title": "Characterizing Lymphovascular Invasion in Pediatric and Adolescent Malignant Ovarian Nongerminomatous Germ Cell Tumors: A Report from the Children's Oncology Group",
+   "year": 2023,
+   "venue": "Journal of Pediatric Surgery",
+   "url": "https://doi.org/10.1016/j.jpedsurg.2023.08.008"
+  },
+  {
+   "title": "MP33-15 COMPARISON OF SERUM miR-371a-3p ASSAY PERFORMANCE BY DIGITAL DROPLET PCR AND REVERSE TRANSCRIPTASE QUANTITATIVE PCR IN MALIGNANT GERM CELL TUMOR PATIENTS",
+   "year": 2023,
+   "venue": "The Journal of Urology",
+   "url": "https://doi.org/10.1097/ju.0000000000003266.15"
+  },
+  {
+   "title": "Retention of Participant and Study Partner Dyads in Alzheimer’s Disease Clinical Trials",
+   "year": 2022,
+   "venue": "Alzheimer s & Dementia",
+   "url": "https://doi.org/10.1002/alz.065189"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "jin-piao",
+   "name": "Jin Piao",
+   "shared_papers": 8,
+   "strength": 0.688,
+   "years": [
+    2021,
+    2025
+   ]
+  },
+  {
+   "id": "lindsay-renfro",
+   "name": "Lindsay Anne Renfro",
+   "shared_papers": 3,
+   "strength": 0.459,
+   "years": [
+    2024,
+    2026
+   ]
+  },
+  {
+   "id": "trevor-pickering",
+   "name": "Trevor Pickering",
+   "shared_papers": 2,
+   "strength": 0.4,
+   "years": [
+    2024,
+    2026
+   ]
+  },
+  {
+   "id": "wendy-mack",
+   "name": "Wendy Jean Mack",
+   "shared_papers": 2,
+   "strength": 0.4,
+   "years": [
+    2024,
+    2026
+   ]
+  },
+  {
+   "id": "lingyun-ji",
+   "name": "Lingyun Ji",
+   "shared_papers": 1,
+   "strength": 0.2,
+   "years": [
+    2025,
+    2025
+   ]
+  },
+  {
+   "id": "natalie-delrocco",
+   "name": "Natalie Delrocco",
+   "shared_papers": 1,
+   "strength": 0.059,
+   "years": [
+    2025,
+    2025
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "lingyun-ji",
+    "name": "Lingyun Ji"
+   },
+   {
+    "id": "jin-piao",
+    "name": "Jin Piao"
+   },
+   {
+    "id": "lindsay-renfro",
+    "name": "Lindsay Anne Renfro"
+   },
+   {
+    "id": "natalie-delrocco",
+    "name": "Natalie Delrocco"
+   },
+   {
+    "id": "donald-barkauskas",
+    "name": "Donald A. Barkauskas"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "natalie-delrocco",
+    "name": "Natalie Delrocco"
+   },
+   {
+    "id": "lindsay-renfro",
+    "name": "Lindsay Anne Renfro"
+   },
+   {
+    "id": "jin-piao",
+    "name": "Jin Piao"
+   },
+   {
+    "id": "lingyun-ji",
+    "name": "Lingyun Ji"
+   },
+   {
+    "id": "wendy-mack",
+    "name": "Wendy Jean Mack"
+   }
+  ]
+ }
+}

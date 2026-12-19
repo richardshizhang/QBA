@@ -1,0 +1,310 @@
+{
+ "id": "david-hutchins",
+ "name": "David Hutchins",
+ "title": "George and Louise Kawamoto Chair in Biological Sciences and Professor of Marine and Environmental Biology",
+ "department": "Biological Sciences",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "dahutch@usc.edu",
+ "website": null,
+ "profile": "https://dornsife.usc.edu/profile/david-hutchins/",
+ "photo": "https://dornsife.usc.edu/meb/wp-content/uploads/sites/117/2023/03/Hutchins-David-768x432.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/david-hutchins.html",
+ "research": {
+  "areas": {
+   "all/field": "Ocean & microbial ecology",
+   "all/technique": "Microbiome & marine omics"
+  },
+  "topics": [
+   {
+    "topic": "Marine Plankton and Biogeochemistry",
+    "share": 0.591
+   },
+   {
+    "topic": "Ocean Acidification Effects and Responses",
+    "share": 0.139
+   },
+   {
+    "topic": "Marine Toxins and Detection Methods",
+    "share": 0.047
+   },
+   {
+    "topic": "Microbial Community Ecology and Physiology",
+    "share": 0.037
+   },
+   {
+    "topic": "Evolution and Genetic Dynamics",
+    "share": 0.021
+   }
+  ],
+  "terms": [
+   "ocean",
+   "phytoplankton",
+   "marine",
+   "iron",
+   "ocean acidification",
+   "warming",
+   "nitrogen",
+   "co2",
+   "carbon",
+   "iron limitation",
+   "diatoms",
+   "trichodesmium",
+   "nutrient",
+   "fixation",
+   "phosphorus",
+   "cyanobacteria",
+   "diatom",
+   "temperature",
+   "biogeochemical",
+   "elevated co2"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Metagenomics and microbiome analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.082,
+   "papers": 17,
+   "of_papers": 255,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Importance of mobile genetic element immunity in numerically abundant Trichodesmium clades",
+    "year": 2023,
+    "venue": "ISME Communications",
+    "url": "https://doi.org/10.1038/s43705-023-00214-y"
+   }
+  },
+  {
+   "method": "Proteomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.069,
+   "papers": 10,
+   "of_papers": 255,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Ocean warming enhances iron use efficiencies of marine ammonia-oxidizing archaea",
+    "year": 2026,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "url": "https://doi.org/10.1073/pnas.2531032123"
+   }
+  },
+  {
+   "method": "Ecosystem and biogeochemical modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.04,
+   "papers": 6,
+   "of_papers": 255,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Ocean warming enhances iron use efficiencies of marine ammonia-oxidizing archaea",
+    "year": 2026,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "url": "https://doi.org/10.1073/pnas.2531032123"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 255,
+  "h_index": 80,
+  "citations": 24733,
+  "first_paper_year": 1991,
+  "papers_per_year": {
+   "2017": 15,
+   "2018": 14,
+   "2019": 11,
+   "2020": 9,
+   "2021": 13,
+   "2022": 11,
+   "2023": 10,
+   "2024": 7,
+   "2025": 5,
+   "2026": 7
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Ocean warming enhances iron use efficiencies of marine ammonia-oxidizing archaea",
+   "year": 2026,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.2531032123"
+  },
+  {
+   "title": "Feedbacks between phytoplankton and nutrient cycles in a warming ocean",
+   "year": 2024,
+   "venue": "Nature Geoscience",
+   "url": "https://doi.org/10.1038/s41561-024-01454-w"
+  },
+  {
+   "title": "Proteomics analysis reveals differential acclimation of coastal and oceanic Synechococcus to climate warming and iron limitation",
+   "year": 2024,
+   "venue": "Frontiers in Microbiology",
+   "url": "https://doi.org/10.3389/fmicb.2024.1323499"
+  },
+  {
+   "title": "Responses of globally important phytoplankton species to olivine dissolution products and implications for carbon dioxide removal via ocean alkalinity enhancement",
+   "year": 2023,
+   "venue": "Biogeosciences",
+   "url": "https://doi.org/10.5194/bg-20-4669-2023"
+  },
+  {
+   "title": "Dual thermal ecotypes coexist within a nearly genetically identical population of the unicellular marine cyanobacterium Synechococcus",
+   "year": 2023,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.2315701120"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "sergio-sanudo-wilhelmy",
+   "name": "Sergio Sanudo-Wilhelmy",
+   "shared_papers": 19,
+   "strength": 4.015,
+   "years": [
+    1997,
+    2021
+   ]
+  },
+  {
+   "id": "eric-webb",
+   "name": "Eric Webb",
+   "shared_papers": 24,
+   "strength": 3.726,
+   "years": [
+    2013,
+    2025
+   ]
+  },
+  {
+   "id": "douglas-capone",
+   "name": "Douglas Capone",
+   "shared_papers": 6,
+   "strength": 2.597,
+   "years": [
+    2001,
+    2022
+   ]
+  },
+  {
+   "id": "david-caron",
+   "name": "David Caron",
+   "shared_papers": 5,
+   "strength": 1.583,
+   "years": [
+    2011,
+    2017
+   ]
+  },
+  {
+   "id": "noelle-held",
+   "name": "Noelle Held",
+   "shared_papers": 4,
+   "strength": 0.478,
+   "years": [
+    2017,
+    2023
+   ]
+  },
+  {
+   "id": "naomi-levine",
+   "name": "Naomi Levine",
+   "shared_papers": 3,
+   "strength": 0.354,
+   "years": [
+    2017,
+    2021
+   ]
+  },
+  {
+   "id": "andrew-smith",
+   "name": "Andrew Smith",
+   "shared_papers": 2,
+   "strength": 0.333,
+   "years": [
+    2017,
+    2020
+   ]
+  },
+  {
+   "id": "jed-fuhrman",
+   "name": "Jed Fuhrman",
+   "shared_papers": 2,
+   "strength": 0.325,
+   "years": [
+    2008,
+    2010
+   ]
+  },
+  {
+   "id": "john-heidelberg",
+   "name": "John Heidelberg",
+   "shared_papers": 1,
+   "strength": 0.071,
+   "years": [
+    2015,
+    2015
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "douglas-capone",
+    "name": "Douglas Capone"
+   },
+   {
+    "id": "noelle-held",
+    "name": "Noelle Held"
+   },
+   {
+    "id": "eric-webb",
+    "name": "Eric Webb"
+   },
+   {
+    "id": "sergio-sanudo-wilhelmy",
+    "name": "Sergio Sanudo-Wilhelmy"
+   },
+   {
+    "id": "naomi-levine",
+    "name": "Naomi Levine"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "james-moffett",
+    "name": "James Moffett"
+   },
+   {
+    "id": "naomi-levine",
+    "name": "Naomi Levine"
+   },
+   {
+    "id": "jed-fuhrman",
+    "name": "Jed Fuhrman"
+   },
+   {
+    "id": "douglas-capone",
+    "name": "Douglas Capone"
+   },
+   {
+    "id": "eric-webb",
+    "name": "Eric Webb"
+   }
+  ]
+ }
+}

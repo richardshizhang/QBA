@@ -1,0 +1,390 @@
+{
+ "id": "huaiyu-mi",
+ "name": "Huaiyu Mi",
+ "title": null,
+ "department": "Biostatistics and Health Data Science",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": null,
+ "profile": "https://keck.usc.edu/faculty-search/huaiyu-mi/",
+ "photo": "https://researcherprofiles.org/profile/Modules/CustomViewPersonGeneralInfo/PhotoHandler.ashx?NodeID=178461&cachekey=56d23240-6eb2-4325-88fb-5facc37914e2",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/huaiyu-mi.html",
+ "research": {
+  "areas": {
+   "all/field": "Genomics & statistical genetics",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Bioinformatics and Genomic Networks",
+    "share": 0.366
+   },
+   {
+    "topic": "Genomics and Phylogenetic Studies",
+    "share": 0.195
+   },
+   {
+    "topic": "Gene Regulatory Network Analysis",
+    "share": 0.095
+   },
+   {
+    "topic": "Genomics and Chromatin Dynamics",
+    "share": 0.069
+   },
+   {
+    "topic": "Biomedical Text Mining and Ontologies",
+    "share": 0.062
+   }
+  ],
+  "terms": [
+   "panther",
+   "sbgn",
+   "ontology",
+   "gene ontology",
+   "interpro",
+   "annotation",
+   "notation",
+   "systems biology",
+   "gene function",
+   "graphical",
+   "pathway",
+   "biological",
+   "activity flow",
+   "phylogenetic",
+   "protein",
+   "protein families",
+   "pathways",
+   "genes",
+   "annotations",
+   "phylogenetic tree"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Software, databases and curation",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.524,
+   "papers": 41,
+   "of_papers": 81,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "SNPWay: streamlined SNP-to-function and pathway over-representation analysis",
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.05.03.722523"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.236,
+   "papers": 17,
+   "of_papers": 81,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "PANTHER : Making genome‐scale phylogenetics accessible to all",
+    "year": 2021,
+    "venue": "Protein Science",
+    "url": "https://doi.org/10.1002/pro.4218"
+   }
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.232,
+   "papers": 10,
+   "of_papers": 81,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "From SNPs to pathways: a genome-wide benchmark of annotation discrepancies and their impact on protein- and pathway-level inference",
+    "year": 2026,
+    "venue": "BMC Genomics",
+    "url": "https://doi.org/10.1186/s12864-026-12824-6"
+   }
+  },
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.222,
+   "papers": 24,
+   "of_papers": 81,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Systems biology graphical notation: process description language level 1 version 2.1",
+    "year": 2026,
+    "venue": "Berichte aus der medizinischen Informatik und Bioinformatik/Journal of integrative bioinformatics",
+    "url": "https://doi.org/10.1515/jib-2025-0018"
+   }
+  },
+  {
+   "method": "Stochastic and agent-based modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.082,
+   "papers": 6,
+   "of_papers": 81,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Protocol Update for large-scale genome and gene function analysis with the PANTHER classification system (v.14.0)",
+    "year": 2019,
+    "venue": "Nature Protocols",
+    "url": "https://doi.org/10.1038/s41596-019-0128-8"
+   }
+  },
+  {
+   "method": "Metabolomics and metabolic modeling",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.064,
+   "papers": 6,
+   "of_papers": 81,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Visualising Metabolic Pathways and Networks: Past, Present, Future",
+    "year": 2021,
+    "venue": "Springer eBooks",
+    "url": "https://doi.org/10.1007/978-981-16-6795-4_12"
+   }
+  },
+  {
+   "method": "Proteomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.051,
+   "papers": 4,
+   "of_papers": 81,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "InterPro: the protein sequence classification resource in 2027",
+    "year": 2026,
+    "venue": "Nucleic Acids Research",
+    "url": "https://doi.org/10.1093/nar/gkag1114"
+   }
+  },
+  {
+   "method": "Structural bioinformatics",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.045,
+   "papers": 3,
+   "of_papers": 81,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "InterPro: the protein sequence classification resource in 2027",
+    "year": 2026,
+    "venue": "Nucleic Acids Research",
+    "url": "https://doi.org/10.1093/nar/gkag1114"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 81,
+  "h_index": 39,
+  "citations": 53081,
+  "first_paper_year": 2001,
+  "papers_per_year": {
+   "2017": 0,
+   "2018": 6,
+   "2019": 4,
+   "2020": 6,
+   "2021": 4,
+   "2022": 2,
+   "2023": 2,
+   "2024": 2,
+   "2025": 3,
+   "2026": 9
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "From SNPs to pathways: a genome-wide benchmark of annotation discrepancies and their impact on protein- and pathway-level inference",
+   "year": 2026,
+   "venue": "BMC Genomics",
+   "url": "https://doi.org/10.1186/s12864-026-12824-6"
+  },
+  {
+   "title": "SNPWay: streamlined SNP-to-function and pathway over-representation analysis",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.05.03.722523"
+  },
+  {
+   "title": "Beyond Pathway Boundaries: A Degree-Aware Network Clustering Test for Gene Sets",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.05.04.722765"
+  },
+  {
+   "title": "Pathway polygenic risk scores (pPRS) for the analysis of gene-environment interaction",
+   "year": 2025,
+   "venue": "PLoS Genetics",
+   "url": "https://doi.org/10.1371/journal.pgen.1011543"
+  },
+  {
+   "title": "PEACOCK: a machine learning approach to assess the validity of cell type-specific enhancer-gene regulatory relationships",
+   "year": 2023,
+   "venue": "npj Systems Biology and Applications",
+   "url": "https://doi.org/10.1038/s41540-023-00270-z"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "paul-thomas",
+   "name": "Paul Thomas",
+   "shared_papers": 45,
+   "strength": 8.658,
+   "years": [
+    2001,
+    2026
+   ]
+  },
+  {
+   "id": "juan-lewinger",
+   "name": "Juan Pablo Lewinger",
+   "shared_papers": 6,
+   "strength": 0.696,
+   "years": [
+    2020,
+    2026
+   ]
+  },
+  {
+   "id": "william-gauderman",
+   "name": "William Gauderman",
+   "shared_papers": 3,
+   "strength": 0.277,
+   "years": [
+    2024,
+    2026
+   ]
+  },
+  {
+   "id": "kimberly-siegmund",
+   "name": "Kimberly Siegmund",
+   "shared_papers": 2,
+   "strength": 0.183,
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  {
+   "id": "joshua-millstein",
+   "name": "Joshua Millstein",
+   "shared_papers": 1,
+   "strength": 0.143,
+   "years": [
+    2018,
+    2018
+   ]
+  },
+  {
+   "id": "eric-kawaguchi",
+   "name": "Eric Kawaguchi",
+   "shared_papers": 3,
+   "strength": 0.124,
+   "years": [
+    2024,
+    2026
+   ]
+  },
+  {
+   "id": "steven-gazal",
+   "name": "Steven Gazal",
+   "shared_papers": 1,
+   "strength": 0.111,
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  {
+   "id": "chang-shu",
+   "name": "Chang (April) Shu",
+   "shared_papers": 1,
+   "strength": 0.071,
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  {
+   "id": "arthur-toga",
+   "name": "Arthur Toga",
+   "shared_papers": 1,
+   "strength": 0.042,
+   "years": [
+    2018,
+    2018
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "paul-thomas",
+    "name": "Paul Thomas"
+   },
+   {
+    "id": "fengzhu-sun",
+    "name": "Fengzhu Sun"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "michael-waterman",
+    "name": "Michael Waterman"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "paul-thomas",
+    "name": "Paul Thomas"
+   },
+   {
+    "id": "michael-waterman",
+    "name": "Michael Waterman"
+   },
+   {
+    "id": "andrew-smith",
+    "name": "Andrew Smith"
+   },
+   {
+    "id": "sergey-nuzhdin",
+    "name": "Sergey Nuzhdin"
+   },
+   {
+    "id": "simon-tavare",
+    "name": "Simon Tavaré"
+   }
+  ]
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "id": "mary-immordino-yang",
+ "name": "Mary Helen Immordino-Yang",
+ "title": "Fahmy and Donna Attallah Chair in Humanistic Psychology, USC Rossier",
+ "department": "Psychology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": null,
+ "profile": "https://rossier.usc.edu/faculty-research/directory/maryhelen-immordinoyang",
+ "photo": null,
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/mary-immordino-yang.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Neuroimaging analysis"
+  },
+  "topics": [
+   {
+    "topic": "Neuroscience, Education and Cognitive Function",
+    "share": 0.287
+   },
+   {
+    "topic": "Functional Brain Connectivity Studies",
+    "share": 0.107
+   },
+   {
+    "topic": "Cultural Differences and Values",
+    "share": 0.072
+   },
+   {
+    "topic": "Religion, Spirituality, and Psychology",
+    "share": 0.043
+   },
+   {
+    "topic": "Neural and Behavioral Psychology Studies",
+    "share": 0.036
+   }
+  ],
+  "terms": [
+   "transcendent",
+   "brain",
+   "social",
+   "thinking",
+   "adolescent",
+   "neuroscience",
+   "meaning-making",
+   "emotions",
+   "emotion",
+   "mind",
+   "development",
+   "cultural",
+   "education",
+   "cognition",
+   "emotional",
+   "learning",
+   "social-emotional",
+   "affective",
+   "creativity",
+   "educational"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.297,
+   "papers": 21,
+   "of_papers": 78,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Multiscale Complexity as a Basis for Functional Brain Network Construction",
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.03.28.715014"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 78,
+  "h_index": 31,
+  "citations": 5348,
+  "first_paper_year": 2007,
+  "papers_per_year": {
+   "2017": 5,
+   "2018": 4,
+   "2019": 3,
+   "2020": 4,
+   "2021": 4,
+   "2022": 2,
+   "2023": 4,
+   "2024": 4,
+   "2025": 5,
+   "2026": 3
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Multiscale Complexity as a Basis for Functional Brain Network Construction",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.03.28.715014"
+  },
+  {
+   "title": "Network-Level Associations in Nonlinear Brain Dynamics Predict Transcendent Thinking in a Diverse Adolescent Sample",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.04.05.716550"
+  },
+  {
+   "title": "Teaching is social, emotional work: Neural correlates of secondary teachers’ grading and student feedback",
+   "year": 2026,
+   "venue": "Research Square",
+   "url": "https://doi.org/10.21203/rs.3.rs-9716683/v1"
+  },
+  {
+   "title": "Intersecting effects of social circumstances and transcendent thinking on mid-adolescents’ longitudinal functional connectome development",
+   "year": 2025,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.1101/2025.05.20.654735"
+  },
+  {
+   "title": "The power of the adolescent mind",
+   "year": 2025,
+   "venue": "Phi Delta Kappan",
+   "url": "https://doi.org/10.1177/00317217251342371"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "xiao-fei-yang",
+   "name": "Xiao-Fei Yang",
+   "shared_papers": 18,
+   "strength": 8.117,
+   "years": [
+    2012,
+    2026
+   ]
+  },
+  {
+   "id": "antonio-damasio",
+   "name": "Antonio Damasio",
+   "shared_papers": 4,
+   "strength": 1.544,
+   "years": [
+    2007,
+    2017
+   ]
+  },
+  {
+   "id": "hanna-damasio",
+   "name": "Hanna Damasio",
+   "shared_papers": 4,
+   "strength": 1.444,
+   "years": [
+    2009,
+    2016
+   ]
+  },
+  {
+   "id": "jonas-kaplan",
+   "name": "Jonas Kaplan",
+   "shared_papers": 5,
+   "strength": 0.836,
+   "years": [
+    2013,
+    2017
+   ]
+  },
+  {
+   "id": "morteza-dehghani",
+   "name": "Morteza Dehghani",
+   "shared_papers": 3,
+   "strength": 0.336,
+   "years": [
+    2013,
+    2017
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "xiao-fei-yang",
+    "name": "Xiao-Fei Yang"
+   },
+   {
+    "id": "jonas-kaplan",
+    "name": "Jonas Kaplan"
+   },
+   {
+    "id": "antonio-damasio",
+    "name": "Antonio Damasio"
+   },
+   {
+    "id": "hanna-damasio",
+    "name": "Hanna Damasio"
+   },
+   {
+    "id": "lisa-aziz-zadeh",
+    "name": "Lisa Aziz-Zadeh"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "xiao-fei-yang",
+    "name": "Xiao-Fei Yang"
+   },
+   {
+    "id": "antoine-bechara",
+    "name": "Antoine Bechara"
+   },
+   {
+    "id": "larry-swanson",
+    "name": "Larry Swanson"
+   },
+   {
+    "id": "antonio-damasio",
+    "name": "Antonio Damasio"
+   },
+   {
+    "id": "john-monterosso",
+    "name": "John Monterosso"
+   }
+  ]
+ }
+}

@@ -1,0 +1,350 @@
+{
+ "id": "qifa-zhou",
+ "name": "Qifa Zhou",
+ "title": "Zohrab A. Kaprielian Professor in Engineering, Biomedical Engineering, and Ophthalmology",
+ "department": "Biomedical Engineering",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "qifazhou@usc.edu",
+ "website": "http://ibt.usc.edu/research-faculty/qifa-zhou-phd/",
+ "profile": "https://bme.usc.edu/directory/faculty/profile/?lname=Zhou&fname=Qifa",
+ "photo": "https://viterbi.usc.edu/directory/images/16ee0b1c081c635634b801a8adbdbe71.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/qifa-zhou.html",
+ "research": {
+  "areas": {
+   "all/field": "Imaging & biophysics",
+   "all/technique": "Imaging physics & devices"
+  },
+  "topics": [
+   {
+    "topic": "Photoacoustic and Ultrasonic Imaging",
+    "share": 0.207
+   },
+   {
+    "topic": "Ultrasonics and Acoustic Wave Propagation",
+    "share": 0.127
+   },
+   {
+    "topic": "Ferroelectric and Piezoelectric Materials",
+    "share": 0.124
+   },
+   {
+    "topic": "Ultrasound Imaging and Elastography",
+    "share": 0.115
+   },
+   {
+    "topic": "Optical Coherence Tomography Applications",
+    "share": 0.081
+   }
+  ],
+  "terms": [
+   "ultrasound",
+   "ultrasonic",
+   "piezoelectric",
+   "transducer",
+   "transducers",
+   "photoacoustic",
+   "imaging",
+   "elastography",
+   "acoustic",
+   "mhz",
+   "optical coherence",
+   "intravascular",
+   "high-frequency",
+   "photoacoustic microscopy",
+   "printing",
+   "dielectric",
+   "biomechanics",
+   "bandwidth",
+   "titanate",
+   "films"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Imaging physics and reconstruction",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.37,
+   "papers": 194,
+   "of_papers": 567,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Ultrasound elastography system for quantifying Age-Related biomechanical changes in ocular tissues",
+    "year": 2026,
+    "venue": "Ultrasonics",
+    "url": "https://doi.org/10.1016/j.ultras.2026.108059"
+   }
+  },
+  {
+   "method": "Physics-based simulation",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.128,
+   "papers": 51,
+   "of_papers": 567,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Ultrasound elastography system for quantifying Age-Related biomechanical changes in ocular tissues",
+    "year": 2026,
+    "venue": "Ultrasonics",
+    "url": "https://doi.org/10.1016/j.ultras.2026.108059"
+   }
+  },
+  {
+   "method": "Microfluidics, sensors and devices",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.06,
+   "papers": 25,
+   "of_papers": 567,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Ferroelectric polymer-based flexible and transparent transducers for biomedical ultrasound and photoacoustic imaging",
+    "year": 2026,
+    "venue": "Photoacoustics",
+    "url": "https://doi.org/10.1016/j.pacs.2026.100899"
+   }
+  },
+  {
+   "method": "Robotics and motion analysis",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.047,
+   "papers": 16,
+   "of_papers": 567,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Noninvasive imaging-guided ultrasonic neurostimulation with arbitrary 2D patterns and its application for high-quality vision restoration",
+    "year": 2024,
+    "venue": "Nature Communications",
+    "url": "https://doi.org/10.1038/s41467-024-48683-6"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.214,
+   "papers": 126,
+   "of_papers": 567,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Multiscale analysis of equatorial sclera anisotropy: Revealing discrepancies in fiber orientation and mechanical properties",
+    "year": 2025,
+    "venue": "Science Advances",
+    "url": "https://doi.org/10.1126/sciadv.adp8631"
+   }
+  },
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "potential",
+   "share_of_papers": 0.012,
+   "papers": 5,
+   "of_papers": 567,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "High resolution optical coherence elastography of retina under prosthetic electrode",
+    "year": 2020,
+    "venue": "Quantitative Imaging in Medicine and Surgery",
+    "url": "https://doi.org/10.21037/qims-20-1137"
+   }
+  },
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 567,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  },
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 567,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 567,
+  "h_index": 72,
+  "citations": 20590,
+  "first_paper_year": 1992,
+  "papers_per_year": {
+   "2017": 39,
+   "2018": 42,
+   "2019": 31,
+   "2020": 26,
+   "2021": 15,
+   "2022": 23,
+   "2023": 23,
+   "2024": 23,
+   "2025": 23,
+   "2026": 17
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Ultrasound elastography system for quantifying Age-Related biomechanical changes in ocular tissues",
+   "year": 2026,
+   "venue": "Ultrasonics",
+   "url": "https://doi.org/10.1016/j.ultras.2026.108059"
+  },
+  {
+   "title": "Four-Dimensional Sequential Elastography for Ocular Tissue Using 2D Matrix Array",
+   "year": 2026,
+   "venue": "BME Frontiers",
+   "url": "https://doi.org/10.34133/bmef.0307"
+  },
+  {
+   "title": "Ferroelectric polymer-based flexible and transparent transducers for biomedical ultrasound and photoacoustic imaging",
+   "year": 2026,
+   "venue": "Photoacoustics",
+   "url": "https://doi.org/10.1016/j.pacs.2026.100899"
+  },
+  {
+   "title": "A programmable and self-adaptive ultrasonic wireless implant for personalized chronic pain management",
+   "year": 2025,
+   "venue": "Nature Electronics",
+   "url": "https://doi.org/10.1038/s41928-025-01374-6"
+  },
+  {
+   "title": "Multiscale analysis of equatorial sclera anisotropy: Revealing discrepancies in fiber orientation and mechanical properties",
+   "year": 2025,
+   "venue": "Science Advances",
+   "url": "https://doi.org/10.1126/sciadv.adp8631"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "vasilis-marmarelis",
+   "name": "Vasilis Marmarelis",
+   "shared_papers": 3,
+   "strength": 0.733,
+   "years": [
+    2004,
+    2005
+   ]
+  },
+  {
+   "id": "jesse-yen",
+   "name": "Jesse Tong-Pin Yen",
+   "shared_papers": 5,
+   "strength": 0.729,
+   "years": [
+    2006,
+    2025
+   ]
+  },
+  {
+   "id": "yaoheng-yang",
+   "name": "Yaoheng (Mack) Yang",
+   "shared_papers": 4,
+   "strength": 0.455,
+   "years": [
+    2017,
+    2026
+   ]
+  },
+  {
+   "id": "peter-yingxiao-wang",
+   "name": "Peter Yingxiao Wang",
+   "shared_papers": 5,
+   "strength": 0.429,
+   "years": [
+    2024,
+    2026
+   ]
+  },
+  {
+   "id": "zhengchang-kou",
+   "name": "Zhengchang Kou",
+   "shared_papers": 2,
+   "strength": 0.211,
+   "years": [
+    2025,
+    2025
+   ]
+  },
+  {
+   "id": "andrei-irimia",
+   "name": "Andrei Irimia",
+   "shared_papers": 1,
+   "strength": 0.059,
+   "years": [
+    2023,
+    2023
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "jesse-yen",
+    "name": "Jesse Tong-Pin Yen"
+   },
+   {
+    "id": "zhengchang-kou",
+    "name": "Zhengchang Kou"
+   },
+   {
+    "id": "yaoheng-yang",
+    "name": "Yaoheng (Mack) Yang"
+   },
+   {
+    "id": "ellis-meng",
+    "name": "Ellis Fan-Chuin Meng"
+   },
+   {
+    "id": "gerald-loeb",
+    "name": "Gerald E. Loeb"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "yaoheng-yang",
+    "name": "Yaoheng (Mack) Yang"
+   },
+   {
+    "id": "zhengchang-kou",
+    "name": "Zhengchang Kou"
+   },
+   {
+    "id": "jesse-yen",
+    "name": "Jesse Tong-Pin Yen"
+   },
+   {
+    "id": "peter-yingxiao-wang",
+    "name": "Peter Yingxiao Wang"
+   },
+   {
+    "id": "fabien-pinaud",
+    "name": "Fabien Pinaud"
+   }
+  ]
+ }
+}

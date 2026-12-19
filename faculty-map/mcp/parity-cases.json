@@ -1,0 +1,273 @@
+{
+ "about": "Rankings the live page showed for these queries (captured by typing them into the map in a browser, every group shown). mcp/parity.py checks the Python port against them.",
+ "cases": [
+  {
+   "scope": "qcb",
+   "query": "single-cell RNA-seq of the immune system",
+   "names": [
+    "Liang Chen",
+    "Adam MacLean",
+    "Sheng Li",
+    "Andrew Smith",
+    "Steven Gazal",
+    "Stacey Finley",
+    "Nicholas Mancuso",
+    "Rory Spence"
+   ]
+  },
+  {
+   "scope": "qcb",
+   "query": "I don't want cancer, interested in population genetics",
+   "names": [
+    "Simon Tavaré",
+    "Arun Durvasula",
+    "Charleston Chiang",
+    "Bodour Salhia",
+    "Jazlyn Mooney",
+    "Michael \"Doc\" Edge",
+    "Steven Gazal",
+    "Jerry S.H. Lee"
+   ]
+  },
+  {
+   "scope": "qcb",
+   "query": "deep learning for medical images",
+   "names": [
+    "Paul Thompson",
+    "Arthur Toga",
+    "Yan Liu",
+    "Andrei Irimia",
+    "Meisam Razaviyayn",
+    "Ruishan Liu",
+    "Krishna Garikipati",
+    "Scott Fraser"
+   ]
+  },
+  {
+   "scope": "qcb",
+   "query": "ocean microbes and climate",
+   "names": [
+    "Naomi Levine",
+    "Julia Schwartzman",
+    "Eva Kanso",
+    "Fengzhu Sun",
+    "Steve Kay",
+    "Aiichiro Nakano",
+    "Geoffrey Fudenberg",
+    "Andrew Smith"
+   ]
+  },
+  {
+   "scope": "qcb",
+   "query": "brain MRI and Alzheimer's disease",
+   "names": [
+    "Paul Thompson",
+    "Arthur Toga",
+    "Andrei Irimia",
+    "Rory Spence",
+    "Chang (April) Shu",
+    "Don B. Arnold",
+    "Scott Fraser",
+    "Liang Chen"
+   ]
+  },
+  {
+   "scope": "qcb",
+   "query": "statistical genetics of complex traits",
+   "names": [
+    "Michael \"Doc\" Edge",
+    "Steven Gazal",
+    "Nicholas Mancuso",
+    "Charleston Chiang",
+    "Arun Durvasula",
+    "Jazlyn Mooney",
+    "Simon Tavaré",
+    "Fengzhu Sun"
+   ]
+  },
+  {
+   "scope": "qcb",
+   "query": "molecular dynamics simulations of membrane proteins",
+   "names": [
+    "Christoph Haselwandter",
+    "Aiichiro Nakano",
+    "Arieh Warshel",
+    "Rosa Di Felice",
+    "Helen Berman",
+    "Vsevolod \"Seva\" Katritch",
+    "Remo Rohs",
+    "Paul Thomas"
+   ]
+  },
+  {
+   "scope": "qcb",
+   "query": "gene regulation, chromatin and 3D genome",
+   "names": [
+    "Geoffrey Fudenberg",
+    "Judith Kribelbauer",
+    "Remo Rohs",
+    "Steve Kay",
+    "Mark Chaisson",
+    "Tsu-Pei Chiu",
+    "Liang Chen",
+    "Andrew Smith"
+   ]
+  },
+  {
+   "scope": "qcb",
+   "query": "wet lab and dry lab",
+   "names": [
+    "Aiichiro Nakano",
+    "Naomi Levine",
+    "Krishna Garikipati",
+    "Rosa Di Felice",
+    "Scott Fraser",
+    "Eva Kanso",
+    "Christoph Haselwandter",
+    "Peter Foster"
+   ]
+  },
+  {
+   "scope": "qcb",
+   "query": "evolution of bacteria antibiotic resistance",
+   "names": [
+    "Julia Schwartzman",
+    "Fengzhu Sun",
+    "Naomi Levine",
+    "Paul Thomas",
+    "Simon Tavaré",
+    "Krishna Garikipati",
+    "Arieh Warshel",
+    "Arun Durvasula"
+   ]
+  },
+  {
+   "scope": "qcb",
+   "query": "cooking jazz stock market",
+   "names": [
+    "Yan Liu",
+    "Meisam Razaviyayn",
+    "Eva Kanso",
+    "Naomi Levine",
+    "Paul Newton",
+    "Arieh Warshel",
+    "Steve Kay",
+    "Peter Foster"
+   ],
+   "weak": "chance"
+  },
+  {
+   "scope": "qcb",
+   "query": "mathematical models of cell signaling",
+   "names": [
+    "Stacey Finley",
+    "Adam MacLean",
+    "Paul Newton",
+    "Peter Yingxiao Wang",
+    "Krishna Garikipati",
+    "Eva Kanso",
+    "Scott Fraser",
+    "Yan Liu"
+   ]
+  },
+  {
+   "scope": "qcb",
+   "query": "CRISPR screens in stem cells",
+   "names": [
+    "Andrew McMahon",
+    "Steve Kay",
+    "Adam MacLean",
+    "Peter Yingxiao Wang",
+    "Rosa Di Felice",
+    "Sheng Li",
+    "Scott Fraser",
+    "Remo Rohs"
+   ]
+  },
+  {
+   "scope": "qcb",
+   "query": "Bayesian statistics, causal inference, epidemiology",
+   "names": [
+    "Charleston Chiang",
+    "Nicholas Mancuso",
+    "Yan Liu",
+    "Michael \"Doc\" Edge",
+    "Simon Tavaré",
+    "Fengzhu Sun",
+    "Jerry S.H. Lee",
+    "Steven Gazal"
+   ]
+  },
+  {
+   "scope": "qcb",
+   "query": "protein engineering and machine learning, I know Python",
+   "names": [
+    "Helen Berman",
+    "Judith Kribelbauer",
+    "Nicholas Mancuso",
+    "Yan Liu",
+    "Ruishan Liu",
+    "Geoffrey Fudenberg",
+    "Arieh Warshel",
+    "Meisam Razaviyayn"
+   ]
+  },
+  {
+   "scope": "all",
+   "query": "aging and longevity in mice",
+   "names": [
+    "Berenice Benayoun",
+    "John Tower",
+    "Suzanne Edmands",
+    "Matt Dean",
+    "Andrei Irimia",
+    "Paul Thompson",
+    "Chang (April) Shu",
+    "Wendy Jean Mack"
+   ]
+  },
+  {
+   "scope": "all",
+   "query": "clinical trials and survival analysis",
+   "names": [
+    "Eric Kawaguchi",
+    "Lindsay Anne Renfro",
+    "Stacey Finley",
+    "Todd A. Alonzo",
+    "Jin Piao",
+    "Yan Liu",
+    "Lingyun Ji",
+    "Chun Li"
+   ]
+  },
+  {
+   "scope": "all",
+   "query": "neural circuits and behavior, optogenetics",
+   "names": [
+    "Don B. Arnold",
+    "Larry Swanson",
+    "S. Andrew Hires",
+    "Peter Yingxiao Wang",
+    "Joel Hahn",
+    "Antoine Bechara",
+    "Bruce Herring",
+    "Sarah Bottjer"
+   ]
+  },
+  {
+   "scope": "all",
+   "query": "cooking jazz stock market",
+   "names": [
+    "Juan Pablo Lewinger",
+    "Todd A. Alonzo",
+    "Kimberly Siegmund",
+    "Lingyun Ji",
+    "Sandrah Proctor Eckel",
+    "Yan Liu",
+    "John Monterosso",
+    "Antoine Bechara"
+   ],
+   "weak": ""
+  }
+ ]
+}

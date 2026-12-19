@@ -1,0 +1,560 @@
+{
+ "id": "fengzhu-sun",
+ "name": "Fengzhu Sun",
+ "title": "Professor of Quantitative and Computational Biology and Mathematics",
+ "department": "Quantitative and Computational Biology",
+ "group": "core",
+ "group_name": "Core QCB faculty",
+ "institution": "University of Southern California",
+ "email": "fsun@usc.edu",
+ "website": "https://dornsife.usc.edu/fsun/",
+ "profile": "https://dornsife.usc.edu/profile/fengzhu-sun/",
+ "photo": "https://static.wixstatic.com/media/be55f0_175826e3fabd45dc82ce3f7aa505425a~mv2.avif/v1/fill/w_240,h_300,al_c,q_85/be55f0_175826e3fabd45dc82ce3f7aa505425a~mv2.avif",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/fengzhu-sun.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Genomics & statistical genetics",
+   "qcb/technique": "Genomics & statistical genetics",
+   "all/field": "Genomics & statistical genetics",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Genomics and Phylogenetic Studies",
+    "share": 0.329
+   },
+   {
+    "topic": "Genetic Associations and Epidemiology",
+    "share": 0.09
+   },
+   {
+    "topic": "Bacteriophages and microbial interactions",
+    "share": 0.087
+   },
+   {
+    "topic": "Bioinformatics and Genomic Networks",
+    "share": 0.084
+   },
+   {
+    "topic": "Gut microbiota and health",
+    "share": 0.051
+   }
+  ],
+  "terms": [
+   "metagenomic",
+   "microbial",
+   "binning",
+   "alignment-free",
+   "metagenomics",
+   "microbial communities",
+   "viruses",
+   "metagenome",
+   "sequencing",
+   "alignment-free sequence",
+   "viral",
+   "sequences",
+   "microbial community",
+   "contigs",
+   "gut",
+   "genomes",
+   "sequence comparison",
+   "gene",
+   "bioinformatics",
+   "metagenome-assembled"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Metagenomics and microbiome analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.473,
+   "papers": 73,
+   "of_papers": 232,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Metagenomic Hi‑C Protocols for Viral Genome Binning, Taxonomic Annotation, and Interaction Network Visualization",
+    "year": 2026,
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "url": "https://doi.org/10.5281/zenodo.18461834"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.148,
+   "papers": 30,
+   "of_papers": 232,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Imputing Metagenomic Hi-C Contacts Facilitates the Integrative Contig Binning Through Constrained Random Walk with Restart",
+    "year": 2024,
+    "venue": "Journal of Computational Biology",
+    "url": "https://doi.org/10.1089/cmb.2024.0663"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.143,
+   "papers": 24,
+   "of_papers": 232,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "DeepLINK-T: deep learning inference for time series data using knockoffs and LSTM",
+    "year": 2024,
+    "venue": "arXiv (Cornell University)",
+    "url": "https://doi.org/10.48550/arxiv.2404.04317"
+   }
+  },
+  {
+   "method": "Deep learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.105,
+   "papers": 14,
+   "of_papers": 232,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "DeepDeconUQ estimates malignant cell fraction prediction intervals in bulk RNA-seq tissue",
+    "year": 2025,
+    "venue": "PLoS Computational Biology",
+    "url": "https://doi.org/10.1371/journal.pcbi.1013133"
+   }
+  },
+  {
+   "method": "Stochastic and agent-based modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.078,
+   "papers": 21,
+   "of_papers": 232,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Quantifying microbial interactions based on compositional data using an iterative approach for solving generalized Lotka-Volterra equations",
+    "year": 2025,
+    "venue": "PLoS Computational Biology",
+    "url": "https://doi.org/10.1371/journal.pcbi.1013691"
+   }
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.067,
+   "papers": 27,
+   "of_papers": 232,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "TWAS-CTL: A robust and efficient method for multi-tissue transcriptome-wide association studies using cross-tissue learners",
+    "year": 2025,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.1101/2025.10.25.684514"
+   }
+  },
+  {
+   "method": "Software, databases and curation",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.06,
+   "papers": 15,
+   "of_papers": 232,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Increasing prediction performance of colorectal cancer disease status using random forests classification based on metagenomic shotgun sequencing data",
+    "year": 2022,
+    "venue": "Synthetic and Systems Biotechnology",
+    "url": "https://doi.org/10.1016/j.synbio.2022.01.005"
+   }
+  },
+  {
+   "method": "High-dimensional statistics",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.052,
+   "papers": 10,
+   "of_papers": 232,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "DeepLINK-T: deep learning inference for time series data using knockoffs and LSTM",
+    "year": 2024,
+    "venue": "arXiv (Cornell University)",
+    "url": "https://doi.org/10.48550/arxiv.2404.04317"
+   }
+  },
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.086,
+   "papers": 11,
+   "of_papers": 232,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "ImputeCC Enhances Integrative Hi-C-Based Metagenomic Binning Through Constrained Random-Walk-Based Imputation",
+    "year": 2024,
+    "venue": "Lecture notes in computer science",
+    "url": "https://doi.org/10.1007/978-1-0716-3989-4_7"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.077,
+   "papers": 18,
+   "of_papers": 232,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "DeepDeconUQ estimates malignant cell fraction prediction intervals in bulk RNA-seq tissue",
+    "year": 2025,
+    "venue": "PLoS Computational Biology",
+    "url": "https://doi.org/10.1371/journal.pcbi.1013133"
+   }
+  },
+  {
+   "method": "Dynamical systems and differential equations",
+   "family": "Mathematical modeling",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 232,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": 8,
+  "members_source": "website",
+  "members_page": "https://dornsife.usc.edu/fsun/people/",
+  "note": null,
+  "qcb_phd_students": 7
+ },
+ "stats": {
+  "papers": 232,
+  "h_index": 62,
+  "citations": 14271,
+  "first_paper_year": 1992,
+  "papers_per_year": {
+   "2017": 10,
+   "2018": 12,
+   "2019": 10,
+   "2020": 11,
+   "2021": 11,
+   "2022": 18,
+   "2023": 8,
+   "2024": 10,
+   "2025": 10,
+   "2026": 3
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Metagenomic Hi‑C Protocols for Viral Genome Binning, Taxonomic Annotation, and Interaction Network Visualization",
+   "year": 2026,
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.18461834"
+  },
+  {
+   "title": "Quantifying microbial interactions based on compositional data using an iterative approach for solving generalized Lotka-Volterra equations",
+   "year": 2025,
+   "venue": "PLoS Computational Biology",
+   "url": "https://doi.org/10.1371/journal.pcbi.1013691"
+  },
+  {
+   "title": "Bidirectional subsethood of shared marker profiles enables accurate virus classification",
+   "year": 2025,
+   "venue": "Microbiome",
+   "url": "https://doi.org/10.1186/s40168-025-02159-x"
+  },
+  {
+   "title": "DeepDeconUQ estimates malignant cell fraction prediction intervals in bulk RNA-seq tissue",
+   "year": 2025,
+   "venue": "PLoS Computational Biology",
+   "url": "https://doi.org/10.1371/journal.pcbi.1013133"
+  },
+  {
+   "title": "DeepMicroClass sorts metagenomic contigs into prokaryotes, eukaryotes and viruses",
+   "year": 2024,
+   "venue": "NAR Genomics and Bioinformatics",
+   "url": "https://doi.org/10.1093/nargab/lqae044"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NSF",
+   "funder": "BCP",
+   "kind": null,
+   "title": "MIM: Machine Learning, Systems Modeling, and Experimental Approaches to Understand the Universal Rules of Life of Microbiota Using Marine Time Series Data",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2022,
+   "end_date": "2027-09-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2125142",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R01",
+   "title": "Computational Studies of Virus-host Interactions Using Metagenomics Data and Applications",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2017,
+   "end_date": "2022-03-31",
+   "url": "https://reporter.nih.gov/project-details/9992596",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMS",
+   "kind": null,
+   "title": "Inference of Markovian Properties of Molecular Sequences Using Shotgun Reads and Applications",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2015,
+   "end_date": "2019-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1518001",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "OCE",
+   "kind": null,
+   "title": "Dimensions: Pattern and Process in Marine Bacterial, Archaeal, and Protistan Biodiversity, and Effects of Human Impacts",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2011,
+   "end_date": "2017-03-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1136818",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMS",
+   "kind": null,
+   "title": "ATD: Computational Analysis of Metagenomic Sequencing Data",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2011,
+   "end_date": "2016-01-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1043075",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NHGRI",
+   "kind": "R21",
+   "title": "Molecular Sequence Analysis Using Word Counts: Statistics Power and Applications",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2011,
+   "end_date": "2015-04-30",
+   "url": "https://reporter.nih.gov/project-details/8305462",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "R21",
+   "title": "Computational and Statistical Studies for Multiple Molecular Networks",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2008,
+   "end_date": "2011-07-31",
+   "url": "https://reporter.nih.gov/project-details/7662378",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NHGRI",
+   "kind": "P50",
+   "title": "Implications of haplotype structure in the human genome",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2003,
+   "end_date": "2009-08-31",
+   "url": "https://reporter.nih.gov/project-details/7285280",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMS",
+   "kind": null,
+   "title": "Computational and Mathematical Study in Protein Interactions and Functions",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2003,
+   "end_date": "2008-06-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0241102",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIDDK",
+   "kind": "R29",
+   "title": "Statistical studies of mtdna involvement in diseases",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 1998,
+   "end_date": "2003-12-31",
+   "url": "https://reporter.nih.gov/project-details/6489701",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "michael-waterman",
+   "name": "Michael Waterman",
+   "shared_papers": 24,
+   "strength": 7.072,
+   "years": [
+    1995,
+    2019
+   ]
+  },
+  {
+   "id": "jed-fuhrman",
+   "name": "Jed Fuhrman",
+   "shared_papers": 25,
+   "strength": 5.641,
+   "years": [
+    2006,
+    2026
+   ]
+  },
+  {
+   "id": "arthur-toga",
+   "name": "Arthur Toga",
+   "shared_papers": 5,
+   "strength": 0.952,
+   "years": [
+    2018,
+    2021
+   ]
+  },
+  {
+   "id": "peter-calabrese",
+   "name": "Peter Calabrese",
+   "shared_papers": 1,
+   "strength": 0.333,
+   "years": [
+    2002,
+    2002
+   ]
+  },
+  {
+   "id": "david-caron",
+   "name": "David Caron",
+   "shared_papers": 1,
+   "strength": 0.067,
+   "years": [
+    2011,
+    2011
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "michael-waterman",
+    "name": "Michael Waterman"
+   },
+   {
+    "id": "paul-thomas",
+    "name": "Paul Thomas"
+   },
+   {
+    "id": "mark-chaisson",
+    "name": "Mark Chaisson"
+   },
+   {
+    "id": "andrew-smith",
+    "name": "Andrew Smith"
+   },
+   {
+    "id": "julia-schwartzman",
+    "name": "Julia Schwartzman"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "michael-waterman",
+    "name": "Michael Waterman"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "simon-tavare",
+    "name": "Simon Tavaré"
+   },
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "michael-waterman",
+    "name": "Michael Waterman"
+   },
+   {
+    "id": "mark-chaisson",
+    "name": "Mark Chaisson"
+   },
+   {
+    "id": "paul-thomas",
+    "name": "Paul Thomas"
+   },
+   {
+    "id": "andrew-smith",
+    "name": "Andrew Smith"
+   },
+   {
+    "id": "huaiyu-mi",
+    "name": "Huaiyu Mi"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "sergey-nuzhdin",
+    "name": "Sergey Nuzhdin"
+   },
+   {
+    "id": "john-tower",
+    "name": "John Tower"
+   },
+   {
+    "id": "karen-lloyd",
+    "name": "Karen Lloyd"
+   },
+   {
+    "id": "andrew-steen",
+    "name": "Andrew Steen"
+   },
+   {
+    "id": "eric-webb",
+    "name": "Eric Webb"
+   }
+  ]
+ }
+}

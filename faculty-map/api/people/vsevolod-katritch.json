@@ -1,0 +1,584 @@
+{
+ "id": "vsevolod-katritch",
+ "name": "Vsevolod \"Seva\" Katritch",
+ "title": "Professor of Quantitative and Computational Biology, Chemistry, and Pharmacology and Pharmaceutical Sciences",
+ "department": "Quantitative and Computational Biology",
+ "group": "core",
+ "group_name": "Core QCB faculty",
+ "institution": "University of Southern California",
+ "email": "katritch@usc.edu",
+ "website": "http://katritch.usc.edu/",
+ "profile": "https://dornsife.usc.edu/profile/vsevolod-katritch/",
+ "photo": "https://static.wixstatic.com/media/be55f0_9350d86a10c24625bc9279e91b32e942~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_9350d86a10c24625bc9279e91b32e942~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/vsevolod-katritch.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Protein structure & drug design",
+   "qcb/technique": "Structure & molecular simulation",
+   "all/field": "DNA, chromatin & protein structure",
+   "all/technique": "Structure & molecular simulation"
+  },
+  "topics": [
+   {
+    "topic": "Receptor Mechanisms and Signaling",
+    "share": 0.528
+   },
+   {
+    "topic": "Computational Drug Discovery Methods",
+    "share": 0.181
+   },
+   {
+    "topic": "Cannabis and Cannabinoid Research",
+    "share": 0.032
+   },
+   {
+    "topic": "Renin-Angiotensin System Studies",
+    "share": 0.027
+   },
+   {
+    "topic": "Photochromic and Fluorescence Chemistry",
+    "share": 0.021
+   }
+  ],
+  "terms": [
+   "receptor",
+   "receptors",
+   "opioid",
+   "protein-coupled",
+   "gpcr",
+   "gpcrs",
+   "agonists",
+   "binding",
+   "selectivity",
+   "allosteric",
+   "structure-based",
+   "ligand",
+   "structure",
+   "crystal",
+   "drug",
+   "ligands",
+   "agonist",
+   "class gpcrs",
+   "kappa opioid",
+   "pocket"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Structure determination",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.404,
+   "papers": 86,
+   "of_papers": 195,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "It all clicks together: In silico drug discovery becoming mainstream",
+    "year": 2022,
+    "venue": "Clinical and Translational Medicine",
+    "url": "https://doi.org/10.1002/ctm2.766"
+   }
+  },
+  {
+   "method": "Docking and computational drug design",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.356,
+   "papers": 53,
+   "of_papers": 195,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "V-SYNTHES2—the next generation tool for structure-based virtual screening of giga-scale chemical spaces",
+    "year": 2026,
+    "venue": "npj Drug Discovery.",
+    "url": "https://doi.org/10.1038/s44386-026-00053-6"
+   }
+  },
+  {
+   "method": "Molecular simulation",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.068,
+   "papers": 14,
+   "of_papers": 195,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Structural insights into the mechanism of activation and inhibition of the prostaglandin D2 receptor 1",
+    "year": 2025,
+    "venue": "Nature Communications",
+    "url": "https://doi.org/10.1038/s41467-025-64002-z"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.044,
+   "papers": 4,
+   "of_papers": 195,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "PLATE-VS: a web server for protein–ligand assay curation and cross-target virtual screening datasets",
+    "year": 2026,
+    "venue": "Nucleic Acids Research",
+    "url": "https://doi.org/10.1093/nar/gkag509"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.066,
+   "papers": 11,
+   "of_papers": 195,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "It all clicks together: In silico drug discovery becoming mainstream",
+    "year": 2022,
+    "venue": "Clinical and Translational Medicine",
+    "url": "https://doi.org/10.1002/ctm2.766"
+   }
+  },
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 195,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": 11,
+  "members_source": "website",
+  "members_page": "https://katritch.usc.edu/people.html",
+  "note": null,
+  "qcb_phd_students": 2
+ },
+ "stats": {
+  "papers": 195,
+  "h_index": 77,
+  "citations": 29161,
+  "first_paper_year": 1995,
+  "papers_per_year": {
+   "2017": 9,
+   "2018": 13,
+   "2019": 11,
+   "2020": 7,
+   "2021": 8,
+   "2022": 11,
+   "2023": 11,
+   "2024": 16,
+   "2025": 10,
+   "2026": 14
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "V-SYNTHES2—the next generation tool for structure-based virtual screening of giga-scale chemical spaces",
+   "year": 2026,
+   "venue": "npj Drug Discovery.",
+   "url": "https://doi.org/10.1038/s44386-026-00053-6"
+  },
+  {
+   "title": "PLATE-VS: a web server for protein–ligand assay curation and cross-target virtual screening datasets",
+   "year": 2026,
+   "venue": "Nucleic Acids Research",
+   "url": "https://doi.org/10.1093/nar/gkag509"
+  },
+  {
+   "title": "Phosphorylation site topology governs the functional dynamics of arrestin recruitment to GPCRs",
+   "year": 2026,
+   "venue": "Research Square",
+   "url": "https://doi.org/10.21203/rs.3.rs-9071664/v1"
+  },
+  {
+   "title": "Multiparadigm Benchmark of Molecular Docking: From Physics to Co-Folding and Hybrid Models",
+   "year": 2026,
+   "venue": "Journal of Chemical Information and Modeling",
+   "url": "https://doi.org/10.1021/acs.jcim.6c01293"
+  },
+  {
+   "title": "When DL-Based Prescreening Meets Synthon-Based Docking: Target-Adapting PharmacoNet via MEL-Steered Correction",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.09.02.748684"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "U01",
+   "title": "Drug Development for Alzheimer's neuroinflammation",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2025,
+   "end_date": "2030-07-31",
+   "url": "https://reporter.nih.gov/project-details/11382180",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NINDS",
+   "kind": "R01",
+   "title": "Structure-guided discovery of positive allosteric modulators for the D2 dopamine receptor",
+   "role": "multi-PI",
+   "institution": "UT Southwestern Medical Center",
+   "start_year": 2026,
+   "end_date": "2030-05-31",
+   "url": "https://reporter.nih.gov/project-details/11318749",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R35",
+   "title": "Computational approaches to discover ligands with new chemotypes and functional properties",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2024,
+   "end_date": "2029-08-31",
+   "url": "https://reporter.nih.gov/project-details/11395505",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NINDS",
+   "kind": "UH3",
+   "title": "Development of Angiotensin AT2 inhibitors for neuropathic pain relief",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2025,
+   "end_date": "2029-05-31",
+   "url": "https://reporter.nih.gov/project-details/11605741",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIDA",
+   "kind": "R01",
+   "title": "Targeting the allosteric sodium site with novel probes for delta opioid receptor",
+   "role": "multi-PI",
+   "institution": "Washington University",
+   "start_year": 2023,
+   "end_date": "2028-04-30",
+   "url": "https://reporter.nih.gov/project-details/11326283",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NINDS",
+   "kind": "R61",
+   "title": "Development of PAC1 receptor antagonists for the treatment of Headache Disorders",
+   "role": "multi-PI",
+   "institution": "Washington University",
+   "start_year": 2024,
+   "end_date": "2026-06-30",
+   "url": "https://reporter.nih.gov/project-details/10864662",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R01",
+   "title": "Efficient synthon-based modular screening of Giga-to-Terra-scale virtual libraries",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2022,
+   "end_date": "2026-06-30",
+   "url": "https://reporter.nih.gov/project-details/10875654",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NINDS",
+   "kind": "UG3",
+   "title": "Development of Angiotensin AT2 inhibitors for neuropathic pain relief",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2025,
+   "end_date": "2026-05-31",
+   "url": "https://reporter.nih.gov/project-details/11139279",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NINDS",
+   "kind": "UH3",
+   "title": "Non-addictive Angiotensin AT2 inhibitors for neuropathic pain relief",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2020,
+   "end_date": "2025-05-31",
+   "url": "https://reporter.nih.gov/project-details/10645104",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIDA",
+   "kind": "R01",
+   "title": "Structure and Function of CB2 Receptor",
+   "role": "multi-PI",
+   "institution": "Northeastern University",
+   "start_year": 2017,
+   "end_date": "2023-08-31",
+   "url": "https://reporter.nih.gov/project-details/10245042",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIDA",
+   "kind": "R01",
+   "title": "Structure Function of CB1 Cannabinoid Receptor",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2016,
+   "end_date": "2022-06-30",
+   "url": "https://reporter.nih.gov/project-details/10001488",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NINDS",
+   "kind": "UG3",
+   "title": "Non-addictive Angiotensin AT2 inhibitors for neuropathic pain relief",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2020,
+   "end_date": "2021-05-31",
+   "url": "https://reporter.nih.gov/project-details/9993914",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIDA",
+   "kind": "R33",
+   "title": "Rational discovery of new DOR chemotypes to prevent addiction and overdose",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2017,
+   "end_date": "2021-01-31",
+   "url": "https://reporter.nih.gov/project-details/9560698",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIDA",
+   "kind": "P01",
+   "title": "Structure-Based Discovery Opioid Receptor Ligands and Molecules, p. 83",
+   "role": "center project",
+   "institution": "USC",
+   "start_year": null,
+   "end_date": "2020-03-31",
+   "url": "https://reporter.nih.gov/project-details/9451259",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NEI",
+   "kind": "R21",
+   "title": "Structure guided design of photoselectable channelrhodopsins",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2016,
+   "end_date": "2018-07-31",
+   "url": "https://reporter.nih.gov/project-details/9360611",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIDA",
+   "kind": "R21",
+   "title": "Rational discovery of new DOR chemotypes to prevent addiction and overdose",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2015,
+   "end_date": "2017-03-31",
+   "url": "https://reporter.nih.gov/project-details/9033099",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIAID",
+   "kind": "R43",
+   "title": "Rational Anthrax Vaccine with Structural Epitopes on VLP",
+   "role": "PI",
+   "institution": "Plexus Vaccine",
+   "start_year": 2002,
+   "end_date": "2003-08-30",
+   "url": "https://reporter.nih.gov/project-details/6555409",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "aiichiro-nakano",
+   "name": "Aiichiro Nakano",
+   "shared_papers": 3,
+   "strength": 1.167,
+   "years": [
+    2024,
+    2026
+   ]
+  },
+  {
+   "id": "bruce-herring",
+   "name": "Bruce Herring",
+   "shared_papers": 4,
+   "strength": 0.761,
+   "years": [
+    2017,
+    2024
+   ]
+  },
+  {
+   "id": "cornelius-gati",
+   "name": "Cornelius Gati",
+   "shared_papers": 13,
+   "strength": 0.707,
+   "years": [
+    2013,
+    2026
+   ]
+  },
+  {
+   "id": "peter-kuhn",
+   "name": "Peter Kuhn",
+   "shared_papers": 2,
+   "strength": 0.238,
+   "years": [
+    2010,
+    2012
+   ]
+  },
+  {
+   "id": "emily-liman",
+   "name": "Emily Liman",
+   "shared_papers": 1,
+   "strength": 0.2,
+   "years": [
+    2018,
+    2018
+   ]
+  },
+  {
+   "id": "peter-calabrese",
+   "name": "Peter Calabrese",
+   "shared_papers": 1,
+   "strength": 0.167,
+   "years": [
+    2022,
+    2022
+   ]
+  },
+  {
+   "id": "yan-liu",
+   "name": "Yan Liu",
+   "shared_papers": 1,
+   "strength": 0.125,
+   "years": [
+    2026,
+    2026
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "arieh-warshel",
+    "name": "Arieh Warshel"
+   },
+   {
+    "id": "helen-berman",
+    "name": "Helen Berman"
+   },
+   {
+    "id": "don-b-arnold",
+    "name": "Don B. Arnold"
+   },
+   {
+    "id": "rosa-di-felice",
+    "name": "Rosa Di Felice"
+   },
+   {
+    "id": "peter-yingxiao-wang",
+    "name": "Peter Yingxiao Wang"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "rosa-di-felice",
+    "name": "Rosa Di Felice"
+   },
+   {
+    "id": "remo-rohs",
+    "name": "Remo Rohs"
+   },
+   {
+    "id": "arieh-warshel",
+    "name": "Arieh Warshel"
+   },
+   {
+    "id": "helen-berman",
+    "name": "Helen Berman"
+   },
+   {
+    "id": "aiichiro-nakano",
+    "name": "Aiichiro Nakano"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "cornelius-gati",
+    "name": "Cornelius Gati"
+   },
+   {
+    "id": "lin-chen",
+    "name": "Lin Chen"
+   },
+   {
+    "id": "arieh-warshel",
+    "name": "Arieh Warshel"
+   },
+   {
+    "id": "michael-quick",
+    "name": "Michael Quick"
+   },
+   {
+    "id": "david-mckemy",
+    "name": "David McKemy"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "lin-chen",
+    "name": "Lin Chen"
+   },
+   {
+    "id": "cornelius-gati",
+    "name": "Cornelius Gati"
+   },
+   {
+    "id": "rosa-di-felice",
+    "name": "Rosa Di Felice"
+   },
+   {
+    "id": "xiaojiang-chen",
+    "name": "Xiaojiang Chen"
+   },
+   {
+    "id": "emily-liman",
+    "name": "Emily Liman"
+   }
+  ]
+ }
+}

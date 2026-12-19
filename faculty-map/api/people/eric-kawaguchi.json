@@ -1,0 +1,276 @@
+{
+ "id": "eric-kawaguchi",
+ "name": "Eric Kawaguchi",
+ "title": null,
+ "department": "Biostatistics and Health Data Science",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": null,
+ "profile": "https://keck.usc.edu/faculty-search/eric-kawaguchi/",
+ "photo": "https://keck.usc.edu/biostatistics/wp-content/themes/usc-ksom/placeholder-images/placeholder-headshot.svg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/eric-kawaguchi.html",
+ "research": {
+  "areas": {
+   "all/field": "Cancer & clinical research",
+   "all/technique": "Clinical trials & biostatistics"
+  },
+  "topics": [
+   {
+    "topic": "Genetic Associations and Epidemiology",
+    "share": 0.183
+   },
+   {
+    "topic": "Statistical Methods and Inference",
+    "share": 0.161
+   },
+   {
+    "topic": "Transplantation: Methods and Outcomes",
+    "share": 0.127
+   },
+   {
+    "topic": "Vaccine Coverage and Hesitancy",
+    "share": 0.06
+   },
+   {
+    "topic": "SARS-CoV-2 and COVID-19 Research",
+    "share": 0.052
+   }
+  ],
+  "terms": [
+   "unos",
+   "heart transplantation",
+   "cancer",
+   "waitlist",
+   "competing risks",
+   "post-transplant",
+   "survival",
+   "covid-19",
+   "regression",
+   "cox",
+   "coordinate descent",
+   "risk",
+   "policy change",
+   "outcomes",
+   "patients",
+   "pandemic",
+   "time-to-event",
+   "hazards",
+   "death deterioration",
+   "colorectal cancer"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.365,
+   "papers": 19,
+   "of_papers": 63,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A regularized Cox hierarchical model for incorporating annotation information in predictive omic studies",
+    "year": 2024,
+    "venue": "BioData Mining",
+    "url": "https://doi.org/10.1186/s13040-024-00398-6"
+   }
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.247,
+   "papers": 19,
+   "of_papers": 63,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Two‐step hypothesis testing to detect gene‐environment interactions in a genome‐wide scan with a survival endpoint",
+    "year": 2022,
+    "venue": "Statistics in Medicine",
+    "url": "https://doi.org/10.1002/sim.9319"
+   }
+  },
+  {
+   "method": "High-dimensional statistics",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.112,
+   "papers": 5,
+   "of_papers": 63,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A regularized Cox hierarchical model for incorporating annotation information in predictive omic studies",
+    "year": 2024,
+    "venue": "BioData Mining",
+    "url": "https://doi.org/10.1186/s13040-024-00398-6"
+   }
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "potential",
+   "share_of_papers": 0.094,
+   "papers": 7,
+   "of_papers": 63,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract 5049: Prospective evaluation of dietary intake of essential metals and pancreatic cancer risk: The Multiethnic Cohort Study",
+    "year": 2026,
+    "venue": "Cancer Research",
+    "url": "https://doi.org/10.1158/1538-7445.am2026-5049"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 63,
+  "h_index": 13,
+  "citations": 412,
+  "first_paper_year": 2017,
+  "papers_per_year": {
+   "2017": 1,
+   "2018": 0,
+   "2019": 2,
+   "2020": 2,
+   "2021": 5,
+   "2022": 7,
+   "2023": 16,
+   "2024": 11,
+   "2025": 9,
+   "2026": 10
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Addressing errors in multiple variables using generalized raking and cumulative probability models",
+   "year": 2026,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2605.31567"
+  },
+  {
+   "title": "A regularized Cox hierarchical model for incorporating annotation information in predictive omic studies",
+   "year": 2024,
+   "venue": "BioData Mining",
+   "url": "https://doi.org/10.1186/s13040-024-00398-6"
+  },
+  {
+   "title": "Probability-scale residuals for event-time data",
+   "year": 2024,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2409.11385"
+  },
+  {
+   "title": "Improved two‐step testing of genome‐wide gene–environment interactions",
+   "year": 2022,
+   "venue": "Genetic Epidemiology",
+   "url": "https://doi.org/10.1002/gepi.22509"
+  },
+  {
+   "title": "Two‐step hypothesis testing to detect gene‐environment interactions in a genome‐wide scan with a survival endpoint",
+   "year": 2022,
+   "venue": "Statistics in Medicine",
+   "url": "https://doi.org/10.1002/sim.9319"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "juan-lewinger",
+   "name": "Juan Pablo Lewinger",
+   "shared_papers": 22,
+   "strength": 2.629,
+   "years": [
+    2021,
+    2026
+   ]
+  },
+  {
+   "id": "william-gauderman",
+   "name": "William Gauderman",
+   "shared_papers": 10,
+   "strength": 1.674,
+   "years": [
+    2020,
+    2026
+   ]
+  },
+  {
+   "id": "chun-li",
+   "name": "Chun Li",
+   "shared_papers": 2,
+   "strength": 0.7,
+   "years": [
+    2024,
+    2026
+   ]
+  },
+  {
+   "id": "huaiyu-mi",
+   "name": "Huaiyu Mi",
+   "shared_papers": 3,
+   "strength": 0.124,
+   "years": [
+    2024,
+    2026
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "juan-lewinger",
+    "name": "Juan Pablo Lewinger"
+   },
+   {
+    "id": "chun-li",
+    "name": "Chun Li"
+   },
+   {
+    "id": "trevor-pickering",
+    "name": "Trevor Pickering"
+   },
+   {
+    "id": "daniel-stram",
+    "name": "Daniel Oscar Stram"
+   },
+   {
+    "id": "michelle-nuno",
+    "name": "Michelle Nuno"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "juan-lewinger",
+    "name": "Juan Pablo Lewinger"
+   },
+   {
+    "id": "joshua-millstein",
+    "name": "Joshua Millstein"
+   },
+   {
+    "id": "todd-alonzo",
+    "name": "Todd A. Alonzo"
+   },
+   {
+    "id": "daniel-stram",
+    "name": "Daniel Oscar Stram"
+   },
+   {
+    "id": "natalie-delrocco",
+    "name": "Natalie Delrocco"
+   }
+  ]
+ }
+}

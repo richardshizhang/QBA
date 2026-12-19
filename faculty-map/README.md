@@ -16,6 +16,7 @@ An interactive map of USC's Quantitative and Computational Biology faculty (core
 - **Search** by name or topic, such as "cancer" or "MRI", to light up who works on it. A PhD student's name finds their lab.
 - **Filter** by core, joint and emeritus faculty, and show all collaborations, the closest only, or none.
 - **Find your place on the map.** Type your interests and experience and a "You" dot flies in, with lines to your closest faculty labeled with shared keywords. Or throw a dot: flick it from the corner, or drag it anywhere, to see who works near that spot and what the area is about. It all runs in the browser, so nothing typed is sent anywhere.
+- **For AI assistants and agents.** A plain-text [faculty directory](directory/) and [`llms.txt`](llms.txt) let ChatGPT or Claude read the map from a pasted link, and a button under your matches copies a ready-made prompt. A JSON API (`api/`) and an [MCP server](mcp/) let agents search faculty with the same matcher.
 
 Open `index.html` in a browser. It's a static page with no build step and no dependencies beyond a Google Font and the GoatCounter visit counter.
 
@@ -45,6 +46,11 @@ Emeriti are included. The adjunct member (UCLA) is left out.
 | `match-data-extended.js` | The same table for all 161 people (`window.QCB_MATCH_EXTENDED`), about 4 MB, or 2 MB as sent, loaded the first time someone matches text on the expanded map. |
 | `scripts/build_map_data.py` | Combines the layouts, rosters, edges, features, papers and methods into `map-data.js` and `map-data-extended.js`. |
 | `scripts/build_match_data.py` | Builds `match-data.js` and `match-data-extended.js`. Needs the `.venv`, as it runs SPECTER2 on every term. With `--evaluate`, also measures accuracy on held-out papers. |
+| `scripts/build_api.py` | Writes the copies for agents and chat assistants from `map-data.js` and `map-data-extended.js`: `api/`, `directory/` and `llms.txt`. `build_map_data.py` runs it at the end. |
+| `api/` | Generated JSON: `index.json` (everyone, with research areas and top topics), `people/<id>.json` (one person's full record), `clusters.json` and `methods.json`. PhD students appear only as a count per lab. Don't edit by hand. |
+| `directory/` | Generated plain HTML: `index.html` has every QCB faculty member in full and one line for each person in a related field, and `<id>.html` has one person each. It's what a chat assistant reads, since the map needs JavaScript. |
+| `llms.txt` | Generated guide for AI agents: what the map is, its caveats, and where the data is. |
+| `mcp/` | The MCP server (`server.py`), how to add it (`README.md`), and `parity.py`, which checks its matcher against rankings captured from the page in `parity-cases.json`. |
 | `scripts/stamp_page.py` | Puts a version of the data files on `index.html`'s data URLs, so a browser can't pair the page with an old cached copy. Both build scripts run it. |
 | `scripts/fetch_keywords.py` | Downloads OpenAlex's 30,000 most used keywords into `data/raw/openalex-keywords.json`, for `build_match_data.py`. |
 | `scripts/build_layouts_3d.py` | Works out a 3D twin of every flat layout into `data/layouts-3d.json`, with the same method and settings. |
@@ -225,6 +231,14 @@ Each term stores only the people it points at most, 10 on the QCB map and 16 on 
 **Where the dot goes.** t-SNE and UMAP have no exact way to add a new point, so the dot sits at the weighted average of its closest matches, nudged off any mark it would cover. That's an estimate of where it belongs. A thrown dot works in reverse: it blends the people nearest where it lands, and is compared with everyone by cosine similarity using the faculty similarity matrix.
 
 **Percentages** compare each person with the dot's closest match, who is always 100%. A typed dot's scores come from word matches and a thrown dot's from cosine similarity, so the two aren't comparable with each other.
+
+### For AI assistants and agents
+
+Many students paste a link into ChatGPT or Claude rather than use the map. Those assistants fetch the page's HTML without running its JavaScript, so on the map they'd see only the intro. The intro and the footer therefore link to `directory/`, a plain HTML page with every QCB faculty member's research area, topics, methods, lab size, active grants, co-authors and contact, and the head links it and `llms.txt` as alternates. Under typed matches, "Copy prompt for ChatGPT or Claude" copies the student's words, their top matches and the directory's address for them to paste. It only copies, so nothing typed leaves the page or goes in a URL.
+
+Agents get the same facts as JSON in `api/`, and `mcp/server.py` serves them as MCP tools. Its `search_faculty` is a port of the page's matcher, and `mcp/parity.py` checks it against 19 queries captured from the page (QCB and expanded), which must rank identically.
+
+What the bulk files leave out: PhD students' names and papers (only a count per lab, though the map still lists them), photos (JSON only), and anything gitignored. Faculty emails are kept, as contacting labs is the point.
 
 ### 3D
 

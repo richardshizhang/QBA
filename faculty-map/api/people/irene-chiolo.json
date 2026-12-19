@@ -1,0 +1,181 @@
+{
+ "id": "irene-chiolo",
+ "name": "Irene Chiolo",
+ "title": "Professor of Molecular and Cellular Biosciences and Gerontology",
+ "department": "Molecular and Cellular Biosciences",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "chiolo@usc.edu",
+ "website": null,
+ "profile": "https://dornsife.usc.edu/profile/irene-chiolo/",
+ "photo": "https://dornsife.usc.edu/wp-content/uploads/2023/04/photo_1043597-500x700.jpg?v=1793917775",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/irene-chiolo.html",
+ "research": {
+  "areas": {
+   "all/field": "DNA, chromatin & protein structure",
+   "all/technique": "Genome folding"
+  },
+  "topics": [
+   {
+    "topic": "DNA Repair Mechanisms",
+    "share": 0.802
+   },
+   {
+    "topic": "Epigenetics and DNA Methylation",
+    "share": 0.069
+   },
+   {
+    "topic": "Nuclear Structure and Function",
+    "share": 0.067
+   },
+   {
+    "topic": "Genomics and Chromatin Dynamics",
+    "share": 0.038
+   },
+   {
+    "topic": "Microtubule and mitosis dynamics",
+    "share": 0.019
+   }
+  ],
+  "terms": [
+   "heterochromatin",
+   "repair",
+   "homologous recombination",
+   "double-strand",
+   "pericentromeric heterochromatin",
+   "nuclear",
+   "dna double-strand",
+   "nuclear periphery",
+   "heterochromatic",
+   "double-strand break",
+   "nuclear dynamics",
+   "nuclear actin",
+   "rad51",
+   "breaks",
+   "relocalization",
+   "drosophila",
+   "chromatin dynamics",
+   "genome stability",
+   "repair sites",
+   "phase separation"
+  ]
+ },
+ "methods": [],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 36,
+  "h_index": 22,
+  "citations": 3297,
+  "first_paper_year": 2003,
+  "papers_per_year": {
+   "2017": 3,
+   "2018": 2,
+   "2019": 6,
+   "2020": 1,
+   "2021": 3,
+   "2022": 1,
+   "2023": 3,
+   "2024": 4,
+   "2025": 1,
+   "2026": 0
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Nuclear and genome dynamics underlying DNA double-strand break repair",
+   "year": 2025,
+   "venue": "Zurich Open Repository and Archive (University of Zurich)",
+   "url": "https://doi.org/10.5167/uzh-279783"
+  },
+  {
+   "title": "Nup153 is not required for anchoring heterochromatic DSBs to the nuclear periphery",
+   "year": 2024,
+   "venue": "PubMed Central",
+   "url": "https://doi.org/10.17912/micropub.biology.001176"
+  },
+  {
+   "title": "Sustained inactivation of the Polycomb PRC1 complex induces DNA repair defects and genomic instability in epigenetic tumors",
+   "year": 2024,
+   "venue": "Histochemistry and Cell Biology",
+   "url": "https://doi.org/10.1007/s00418-024-02302-z"
+  },
+  {
+   "title": "Replication forks associated with long nuclear actin filaments in mild stress conditions display increased dynamics",
+   "year": 2024,
+   "venue": "PubMed Central",
+   "url": "https://doi.org/10.17912/micropub.biology.001259"
+  },
+  {
+   "title": "Off-pore Nup98 condensates mobilize heterochromatic breaks and exclude Rad51",
+   "year": 2023,
+   "venue": "Molecular Cell",
+   "url": "https://doi.org/10.1016/j.molcel.2025.05.012"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "oscar-aparicio",
+   "name": "Oscar Aparicio",
+   "shared_papers": 1,
+   "strength": 0.2,
+   "years": [
+    2019,
+    2019
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "susan-forsburg",
+    "name": "Susan L Forsburg"
+   },
+   {
+    "id": "matthew-michael",
+    "name": "Matt Michael"
+   },
+   {
+    "id": "oscar-aparicio",
+    "name": "Oscar Aparicio"
+   },
+   {
+    "id": "michael-lieber",
+    "name": "Michael Lieber"
+   },
+   {
+    "id": "geoffrey-fudenberg",
+    "name": "Geoffrey Fudenberg"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "geoffrey-fudenberg",
+    "name": "Geoffrey Fudenberg"
+   },
+   {
+    "id": "le-trinh",
+    "name": "Le Trinh"
+   },
+   {
+    "id": "eun-chung",
+    "name": "Eun Ji Chung"
+   },
+   {
+    "id": "kimberly-siegmund",
+    "name": "Kimberly Siegmund"
+   },
+   {
+    "id": "andrew-smith",
+    "name": "Andrew Smith"
+   }
+  ]
+ }
+}

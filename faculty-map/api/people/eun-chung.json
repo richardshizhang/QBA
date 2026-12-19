@@ -1,0 +1,282 @@
+{
+ "id": "eun-chung",
+ "name": "Eun Ji Chung",
+ "title": "The Dr. Karl Jacob Jr. and Karl Jacob III Early-Career Chair and Associate Professor of Biomedical Engineering and Chemical Engineering and Materials Science",
+ "department": "Biomedical Engineering",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "eunchung@usc.edu",
+ "website": "http://biomaterials.usc.edu/",
+ "profile": "https://bme.usc.edu/directory/faculty/profile/?lname=Chung&fname=Eun-Ji",
+ "photo": "https://viterbi.usc.edu/directory/images/9faba0bd936d0424e56f4479a644d8b7.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/eun-chung.html",
+ "research": {
+  "areas": {
+   "all/field": "Imaging & biophysics",
+   "all/technique": "Clinical trials & biostatistics"
+  },
+  "topics": [
+   {
+    "topic": "Nanoparticle-Based Drug Delivery",
+    "share": 0.274
+   },
+   {
+    "topic": "RNA Interference and Gene Delivery",
+    "share": 0.158
+   },
+   {
+    "topic": "Extracellular vesicles in disease",
+    "share": 0.119
+   },
+   {
+    "topic": "Atherosclerosis and Cardiovascular Diseases",
+    "share": 0.081
+   },
+   {
+    "topic": "Genetic and Kidney Cyst Diseases",
+    "share": 0.046
+   }
+  ],
+  "terms": [
+   "micelles",
+   "nanoparticles",
+   "drug delivery",
+   "nanoparticle",
+   "atherosclerosis",
+   "kidney disease",
+   "polycystic kidney",
+   "peptide",
+   "biomaterials",
+   "extracellular vesicles",
+   "targeting",
+   "renal",
+   "cells",
+   "cyst",
+   "therapeutic",
+   "nanomedicine",
+   "vascular",
+   "vascular smooth",
+   "dominant polycystic",
+   "atherosclerotic"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.061,
+   "papers": 7,
+   "of_papers": 96,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "MRI Detection of Lymph Node Metastasis through Molecular Targeting of C–C Chemokine Receptor Type 2 and Monocyte Hitchhiking",
+    "year": 2024,
+    "venue": "ACS Nano",
+    "url": "https://doi.org/10.1021/acsnano.3c09201"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.085,
+   "papers": 10,
+   "of_papers": 96,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Collagenase‐Cleavable Peptide Amphiphile Micelles as a Novel Theranostic Strategy in Atherosclerosis",
+    "year": 2020,
+    "venue": "Advanced Therapeutics",
+    "url": "https://doi.org/10.1002/adtp.201900196"
+   }
+  },
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "potential",
+   "share_of_papers": 0.058,
+   "papers": 5,
+   "of_papers": 96,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Investigation of Basolateral Targeting Micelles for Drug Delivery Applications in Polycystic Kidney Disease",
+    "year": 2024,
+    "venue": "Biomacromolecules",
+    "url": "https://doi.org/10.1021/acs.biomac.3c01397"
+   }
+  },
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.054,
+   "papers": 5,
+   "of_papers": 96,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "MRI Detection of Lymph Node Metastasis through Molecular Targeting of C–C Chemokine Receptor Type 2 and Monocyte Hitchhiking",
+    "year": 2024,
+    "venue": "ACS Nano",
+    "url": "https://doi.org/10.1021/acsnano.3c09201"
+   }
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.046,
+   "papers": 4,
+   "of_papers": 96,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Investigation of Urinary Extracellular Vesicles as Novel and Safe Therapeutics for Autosomal Recessive Polycystic Kidney Disease ( ARPKD )",
+    "year": 2026,
+    "venue": "Journal of Biomedical Materials Research Part A",
+    "url": "https://doi.org/10.1002/jbma.70047"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 96,
+  "h_index": 34,
+  "citations": 3358,
+  "first_paper_year": 2007,
+  "papers_per_year": {
+   "2017": 5,
+   "2018": 6,
+   "2019": 7,
+   "2020": 8,
+   "2021": 7,
+   "2022": 9,
+   "2023": 6,
+   "2024": 10,
+   "2025": 9,
+   "2026": 5
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Recent advances in biomaterials and cell engineering as tools and combinations for tendon regeneration",
+   "year": 2026,
+   "venue": "Cell Biomaterials",
+   "url": "https://doi.org/10.1016/j.celbio.2026.100494"
+  },
+  {
+   "title": "Investigation of Urinary Extracellular Vesicles as Novel and Safe Therapeutics for Autosomal Recessive Polycystic Kidney Disease ( ARPKD )",
+   "year": 2026,
+   "venue": "Journal of Biomedical Materials Research Part A",
+   "url": "https://doi.org/10.1002/jbma.70047"
+  },
+  {
+   "title": "Collecting Duct-Targeted Lipid Nanoparticles Deliver Pkd2 mRNA to Restore Polycystin-2 and Attenuate ADPKD",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.06.02.728835"
+  },
+  {
+   "title": "Combination siRNA delivery as a therapeutic strategy for ADPKD",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.07.20.739663"
+  },
+  {
+   "title": "Developing Therapeutically Enhanced Extracellular Vesicles for Atherosclerosis Therapy",
+   "year": 2025,
+   "venue": "Advanced Healthcare Materials",
+   "url": "https://doi.org/10.1002/adhm.202404398"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "cristina-zavaleta",
+   "name": "Cristina Zavaleta",
+   "shared_papers": 1,
+   "strength": 0.5,
+   "years": [
+    2017,
+    2017
+   ]
+  },
+  {
+   "id": "maral-mousavi",
+   "name": "Maral Mousavi",
+   "shared_papers": 1,
+   "strength": 0.143,
+   "years": [
+    2025,
+    2025
+   ]
+  },
+  {
+   "id": "keyue-shen",
+   "name": "Keyue Shen",
+   "shared_papers": 1,
+   "strength": 0.083,
+   "years": [
+    2020,
+    2020
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "cristina-zavaleta",
+    "name": "Cristina Zavaleta"
+   },
+   {
+    "id": "keyue-shen",
+    "name": "Keyue Shen"
+   },
+   {
+    "id": "fabien-pinaud",
+    "name": "Fabien Pinaud"
+   },
+   {
+    "id": "peter-yingxiao-wang",
+    "name": "Peter Yingxiao Wang"
+   },
+   {
+    "id": "paula-cannon",
+    "name": "Paula Cannon"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "andrew-mcmahon",
+    "name": "Andrew McMahon"
+   },
+   {
+    "id": "arthur-toga",
+    "name": "Arthur Toga"
+   },
+   {
+    "id": "kelly-street",
+    "name": "Kelly N. Street"
+   },
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   }
+  ]
+ }
+}

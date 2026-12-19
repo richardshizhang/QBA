@@ -1,0 +1,170 @@
+{
+ "id": "carolyn-phillips",
+ "name": "Carolyn Phillips",
+ "title": "Associate Professor of Molecular and Cellular Biosciences",
+ "department": "Molecular and Cellular Biosciences",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "cphil@usc.edu",
+ "website": "https://dornsife.usc.edu/phillips/",
+ "profile": "https://dornsife.usc.edu/profile/carolyn-phillips/",
+ "photo": "https://dornsife.usc.edu/wp-content/uploads/2023/04/photo_1058459-500x700.jpg?v=1793917797",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/carolyn-phillips.html",
+ "research": {
+  "areas": {
+   "all/field": "DNA, chromatin & protein structure",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "RNA Interference and Gene Delivery",
+    "share": 0.562
+   },
+   {
+    "topic": "RNA Research and Splicing",
+    "share": 0.177
+   },
+   {
+    "topic": "Chromosomal and Genetic Variations",
+    "share": 0.088
+   },
+   {
+    "topic": "Bacterial Genetics and Biotechnology",
+    "share": 0.043
+   },
+   {
+    "topic": "Developmental Biology and Gene Regulation",
+    "share": 0.037
+   }
+  ],
+  "terms": [
+   "elegans",
+   "caenorhabditis",
+   "small rna",
+   "granules",
+   "argonaute",
+   "germ",
+   "small rnas",
+   "argonaute proteins",
+   "germline",
+   "rnai",
+   "rnai pathway",
+   "silencing",
+   "sirna",
+   "rna interference",
+   "sirnas",
+   "foci",
+   "biogenesis",
+   "mutator",
+   "germ cells",
+   "pirna"
+  ]
+ },
+ "methods": [],
+ "lab": {
+  "members": 13,
+  "members_source": "website",
+  "members_page": "https://dornsife.usc.edu/phillips/people/",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 34,
+  "h_index": 19,
+  "citations": 1438,
+  "first_paper_year": 2002,
+  "papers_per_year": {
+   "2017": 1,
+   "2018": 2,
+   "2019": 3,
+   "2020": 6,
+   "2021": 2,
+   "2022": 2,
+   "2023": 1,
+   "2024": 4,
+   "2025": 3,
+   "2026": 4
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "The ubiquitin-proteasome pathway mediates selective degradation of unloaded Argonaute proteins in C. elegans",
+   "year": 2026,
+   "venue": "Genetics",
+   "url": "https://doi.org/10.1093/genetics/iyag007"
+  },
+  {
+   "title": "Systematic identification of germ granule proteins reveals specialized roles in RNAi and small RNA inheritance",
+   "year": 2026,
+   "venue": "Genes & Development",
+   "url": "https://doi.org/10.1101/gad.353482.125"
+  },
+  {
+   "title": "Similar small RNAs, different biological outcomes",
+   "year": 2026,
+   "venue": "Nature Reviews Molecular Cell Biology",
+   "url": "https://doi.org/10.1038/s41580-026-01046-z"
+  },
+  {
+   "title": "RG motifs promote piRNA-mediated gene silencing in C. elegans",
+   "year": 2025,
+   "venue": "Nucleic Acids Research",
+   "url": "https://doi.org/10.1093/nar/gkaf1331"
+  },
+  {
+   "title": "Decoding Argonaute specificity: insights from C. elegans and beyond",
+   "year": 2025,
+   "venue": "RNA",
+   "url": "https://doi.org/10.1261/rna.080816.125"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "matthew-michael",
+    "name": "Matt Michael"
+   },
+   {
+    "id": "susan-forsburg",
+    "name": "Susan L Forsburg"
+   },
+   {
+    "id": "irene-chiolo",
+    "name": "Irene Chiolo"
+   },
+   {
+    "id": "john-tower",
+    "name": "John Tower"
+   },
+   {
+    "id": "oscar-aparicio",
+    "name": "Oscar Aparicio"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "matt-dean",
+    "name": "Matt Dean"
+   },
+   {
+    "id": "mark-chaisson",
+    "name": "Mark Chaisson"
+   },
+   {
+    "id": "noelle-held",
+    "name": "Noelle Held"
+   },
+   {
+    "id": "james-hicks",
+    "name": "James Hicks"
+   },
+   {
+    "id": "michael-waterman",
+    "name": "Michael Waterman"
+   }
+  ]
+ }
+}

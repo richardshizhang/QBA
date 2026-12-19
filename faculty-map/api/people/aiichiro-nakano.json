@@ -1,0 +1,537 @@
+{
+ "id": "aiichiro-nakano",
+ "name": "Aiichiro Nakano",
+ "title": "Professor of Computer Science, Physics and Astronomy, and Quantitative and Computational Biology",
+ "department": "Computer Science",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "anakano@usc.edu",
+ "website": "https://cacs.usc.edu/",
+ "profile": "https://viterbi.usc.edu/directory/faculty/Nakano/Aiichiro",
+ "photo": "https://static.wixstatic.com/media/be55f0_b0b93772a4114e828a8f0a22b81cce58~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_b0b93772a4114e828a8f0a22b81cce58~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/aiichiro-nakano.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Physical modeling & simulation",
+   "qcb/technique": "Structure & molecular simulation",
+   "all/field": "Physical modeling & simulation",
+   "all/technique": "Structure & molecular simulation"
+  },
+  "topics": [
+   {
+    "topic": "2D Materials and Applications",
+    "share": 0.134
+   },
+   {
+    "topic": "Machine Learning in Materials Science",
+    "share": 0.096
+   },
+   {
+    "topic": "Parallel Computing and Optimization Techniques",
+    "share": 0.083
+   },
+   {
+    "topic": "Energetic Materials and Combustion",
+    "share": 0.066
+   },
+   {
+    "topic": "Advanced Chemical Physics Studies",
+    "share": 0.032
+   }
+  ],
+  "terms": [
+   "molecular dynamics",
+   "materials",
+   "crack",
+   "quantum",
+   "simulation",
+   "simulations",
+   "monolayer",
+   "water",
+   "atomistic",
+   "two-dimensional",
+   "silicon",
+   "transition metal",
+   "fracture",
+   "mos",
+   "parallel",
+   "reactive",
+   "aluminum",
+   "amorphous",
+   "deformation",
+   "computing"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Molecular simulation",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.56,
+   "papers": 364,
+   "of_papers": 580,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Multiscale Light-Matter Dynamics in Quantum Materials: From Electrons to Topological Superlattices",
+    "year": 2025,
+    "venue": "2012 International Conference for High Performance Computing, Networking, Storage and Analysis",
+    "url": "https://doi.org/10.1145/3712285.3771785"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.083,
+   "papers": 30,
+   "of_papers": 580,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Synthetic crack generation using dynamic programming and elastic deformation to enhance segmentation of concrete and pavement defects",
+    "year": 2026,
+    "venue": "Innovative Infrastructure Solutions",
+    "url": "https://doi.org/10.1007/s41062-026-02792-x"
+   }
+  },
+  {
+   "method": "Deep learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.064,
+   "papers": 23,
+   "of_papers": 580,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "VLA-SMILES: Variable-Length-Array SMILES Descriptors in Neural Network-Based QSAR Modeling",
+    "year": 2022,
+    "venue": "Machine Learning and Knowledge Extraction",
+    "url": "https://doi.org/10.3390/make4030034"
+   }
+  }
+ ],
+ "lab": {
+  "members": 11,
+  "members_source": "website",
+  "members_page": "https://www.cacs.usc.edu/postdocs-and-students/",
+  "note": "This is CACS, a center shared by four faculty.",
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 580,
+  "h_index": 63,
+  "citations": 12790,
+  "first_paper_year": 1987,
+  "papers_per_year": {
+   "2017": 32,
+   "2018": 45,
+   "2019": 34,
+   "2020": 22,
+   "2021": 24,
+   "2022": 21,
+   "2023": 12,
+   "2024": 19,
+   "2025": 9,
+   "2026": 13
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "A Multi-Paradigm Benchmark of Molecular Docking: From Physics to Co-folding and Hybrid Models",
+   "year": 2026,
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.19560203"
+  },
+  {
+   "title": "Graph-based synthetic crack generation via Dijkstra path tracing for concrete and pavement crack segmentation",
+   "year": 2026,
+   "venue": "Automation in Construction",
+   "url": "https://doi.org/10.1016/j.autcon.2026.107122"
+  },
+  {
+   "title": "Synthetic crack generation using dynamic programming and elastic deformation to enhance segmentation of concrete and pavement defects",
+   "year": 2026,
+   "venue": "Innovative Infrastructure Solutions",
+   "url": "https://doi.org/10.1007/s41062-026-02792-x"
+  },
+  {
+   "title": "Toward Exascale AI for Science: A Scalable AI Skill for Autonomous Microkinetics Discovery",
+   "year": 2026,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2606.29100"
+  },
+  {
+   "title": "Synthetic Crack Generation Using Dynamic Programming and Elastic Deformation for Concrete and Pavement Crack Segmentation",
+   "year": 2026,
+   "venue": null,
+   "url": "https://doi.org/10.13140/rg.2.2.13679.60329"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NSF",
+   "funder": "CMMI",
+   "kind": null,
+   "title": "FMRG: Artificial Intelligence Driven Cybermanufacturing of Quantum Material Architectures",
+   "role": "co-PI",
+   "institution": "Princeton University",
+   "start_year": 2022,
+   "end_date": "2026-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2240407",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "OAC",
+   "kind": null,
+   "title": "CyberTraining: Implementation: Medium: Cyber Training on Materials Genome Innovation for Computational Software (CyberMAGICS)",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2021,
+   "end_date": "2026-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2118061",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "CMMI",
+   "kind": null,
+   "title": "FMRG: Artificial Intelligence Driven Cybermanufacturing of Quantum Material Architectures",
+   "role": "co-PI",
+   "institution": "Harvard University",
+   "start_year": 2020,
+   "end_date": "2022-09-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2036359",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "OAC",
+   "kind": null,
+   "title": "CDS&E: In Situ Data Analysis and Scalable Machine Learning for Exascale Scientific Simulations",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2015,
+   "end_date": "2016-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1508131",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "IOS",
+   "kind": null,
+   "title": "CDI-Type II: Probing Complex Dynamics of Small Interfering RNA (siRNA) Transfection by Petascale Simulations and Network Analysis",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2011,
+   "end_date": "2016-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1125317",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "OAC",
+   "kind": null,
+   "title": "Petascale Hierarchical Simulations Of Biopolymer Translocation Through Silicon Nitride And Silica Nanopores And Nanofluidic Channels",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2007,
+   "end_date": "2013-09-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0749360",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "CCF",
+   "kind": null,
+   "title": "EMT/BSSE: Petascale Simulations of DNA Dynamics and Self-Assembly",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2008,
+   "end_date": "2012-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0829815",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "CNS",
+   "kind": null,
+   "title": "II-NEW: A Dedicated Computing Platform for Large Spatiotemporal-scale Atomistic Simulations of DNA Translocation and Self-Assembly",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2009,
+   "end_date": "2011-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0855274",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMR",
+   "kind": null,
+   "title": "ITR-ASE-Sim: Collaborative Research: De Novo Hierarchical Simulations of Stress Corrosion Cracking in Materials",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2004,
+   "end_date": "2010-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0427188",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "CNS",
+   "kind": null,
+   "title": "CSR---AES: Collaborative Research: Intelligent Optimization of Parallel and Distributed Applications (WP2)",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2006,
+   "end_date": "2010-01-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0615412",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "CNS",
+   "kind": null,
+   "title": "CSR---AES: Collaborative Research: Intelligent Design and Optimization of Parallel and Distributed Applications",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2005,
+   "end_date": "2006-12-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0509517",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "CCF",
+   "kind": null,
+   "title": "ALGORITHMS: Hierarchical Computational-space Decomposition: A Framework for Scalable Scientific Computing Beyond Teraflop",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2002,
+   "end_date": "2006-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0243898",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMR",
+   "kind": null,
+   "title": "FRG: Multiscale Simulation of Atomistic Processes in Nanostructured Materials",
+   "role": "co-PI",
+   "institution": "Louisiana State University",
+   "start_year": 2000,
+   "end_date": "2003-05-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0085344",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "OAC",
+   "kind": null,
+   "title": "ALGORITHMS: Hierarchical Computational-space Decomposition: A Framework for Scalable Scientific Computing Beyond Teraflop",
+   "role": "PI",
+   "institution": "Louisiana State University",
+   "start_year": 2002,
+   "end_date": "2002-10-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0203363",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMR",
+   "kind": null,
+   "title": "ITR/AP(DMR): Billion-Atom Multiscale Simulations of Nanosystems on a Grid",
+   "role": "co-PI",
+   "institution": "Louisiana State University",
+   "start_year": 2001,
+   "end_date": "2002-10-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0113761",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "CBET",
+   "kind": null,
+   "title": "SGER: Multiscale Simulation of Nanostructures: Nanocrystal Quantum Dots, Rods, and Tetrapods",
+   "role": "co-PI",
+   "institution": "Louisiana State University",
+   "start_year": 2001,
+   "end_date": "2002-10-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0124365",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "OAC",
+   "kind": "CAREER",
+   "title": "Large-Scope Atomistic Simulations of Multiscale Material Phenomena: A Multidisciplinary Computational Approach",
+   "role": "PI",
+   "institution": "Louisiana State University",
+   "start_year": 1997,
+   "end_date": "2002-03-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9701504",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "EEC",
+   "kind": null,
+   "title": "Sintering of multilayered ceramic films: large-scale molecular dynamics simulations on parallel computers",
+   "role": "co-PI",
+   "institution": "Louisiana State University",
+   "start_year": 2000,
+   "end_date": "2001-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0086508",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "OISE",
+   "kind": null,
+   "title": "U.S.-Japan Cooperative Science: Molecular Dynamics Simulations of Synthetic Functional Materials on Parallel Computers",
+   "role": "co-PI",
+   "institution": "Louisiana State University",
+   "start_year": 1997,
+   "end_date": "2001-05-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9603264",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "OAC",
+   "kind": null,
+   "title": "Simulation of Nanostructures on Parallel Architectures",
+   "role": "co-PI",
+   "institution": "Louisiana State University",
+   "start_year": 1991,
+   "end_date": "1994-02-28",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9109906",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "vsevolod-katritch",
+   "name": "Vsevolod \"Seva\" Katritch",
+   "shared_papers": 3,
+   "strength": 1.167,
+   "years": [
+    2024,
+    2026
+   ]
+  },
+  {
+   "id": "moh-el-naggar",
+   "name": "Moh El-Naggar",
+   "shared_papers": 3,
+   "strength": 0.667,
+   "years": [
+    2014,
+    2017
+   ]
+  },
+  {
+   "id": "rosa-di-felice",
+   "name": "Rosa Di Felice",
+   "shared_papers": 2,
+   "strength": 0.533,
+   "years": [
+    2024,
+    2026
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "rosa-di-felice",
+    "name": "Rosa Di Felice"
+   },
+   {
+    "id": "krishna-garikipati",
+    "name": "Krishna Garikipati"
+   },
+   {
+    "id": "arieh-warshel",
+    "name": "Arieh Warshel"
+   },
+   {
+    "id": "christoph-haselwandter",
+    "name": "Christoph Haselwandter"
+   },
+   {
+    "id": "eva-kanso",
+    "name": "Eva Kanso"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "arieh-warshel",
+    "name": "Arieh Warshel"
+   },
+   {
+    "id": "rosa-di-felice",
+    "name": "Rosa Di Felice"
+   },
+   {
+    "id": "vsevolod-katritch",
+    "name": "Vsevolod \"Seva\" Katritch"
+   },
+   {
+    "id": "remo-rohs",
+    "name": "Remo Rohs"
+   },
+   {
+    "id": "peter-foster",
+    "name": "Peter Foster"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "rosa-di-felice",
+    "name": "Rosa Di Felice"
+   },
+   {
+    "id": "krishna-garikipati",
+    "name": "Krishna Garikipati"
+   },
+   {
+    "id": "arieh-warshel",
+    "name": "Arieh Warshel"
+   },
+   {
+    "id": "christoph-haselwandter",
+    "name": "Christoph Haselwandter"
+   },
+   {
+    "id": "fabien-pinaud",
+    "name": "Fabien Pinaud"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "arieh-warshel",
+    "name": "Arieh Warshel"
+   },
+   {
+    "id": "rosa-di-felice",
+    "name": "Rosa Di Felice"
+   },
+   {
+    "id": "myron-goodman",
+    "name": "Myron Goodman"
+   },
+   {
+    "id": "vsevolod-katritch",
+    "name": "Vsevolod \"Seva\" Katritch"
+   },
+   {
+    "id": "cornelius-gati",
+    "name": "Cornelius Gati"
+   }
+  ]
+ }
+}

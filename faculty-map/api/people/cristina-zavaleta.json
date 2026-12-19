@@ -1,0 +1,338 @@
+{
+ "id": "cristina-zavaleta",
+ "name": "Cristina Zavaleta",
+ "title": "Associate Professor of Biomedical Engineering",
+ "department": "Biomedical Engineering",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "czavalet@usc.edu",
+ "website": "http://www.zavaleta-lab.com",
+ "profile": "https://bme.usc.edu/directory/faculty/profile/?lname=Zavaleta&fname=Cristina",
+ "photo": "https://viterbi.usc.edu/directory/images/5da6d408e424c379b55614b12809d9ef.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/cristina-zavaleta.html",
+ "research": {
+  "areas": {
+   "all/field": "Imaging & biophysics",
+   "all/technique": "Imaging physics & devices"
+  },
+  "topics": [
+   {
+    "topic": "Gold and Silver Nanoparticles Synthesis and Applications",
+    "share": 0.363
+   },
+   {
+    "topic": "Spectroscopy Techniques in Biomedical and Chemical Research",
+    "share": 0.194
+   },
+   {
+    "topic": "Nanoplatforms for cancer theranostics",
+    "share": 0.092
+   },
+   {
+    "topic": "Nanoparticle-Based Drug Delivery",
+    "share": 0.054
+   },
+   {
+    "topic": "Advanced Fluorescence Microscopy Techniques",
+    "share": 0.045
+   }
+  ],
+  "terms": [
+   "raman",
+   "nanoparticles",
+   "sers",
+   "nanoparticle",
+   "imaging",
+   "surface-enhanced",
+   "contrast agents",
+   "multiplexed",
+   "biodistribution",
+   "raman spectroscopy",
+   "nps",
+   "raman scattering",
+   "tumor",
+   "cancer",
+   "nanomaterial",
+   "unmixing",
+   "gold nanoparticles",
+   "cancer detection",
+   "multiplexing",
+   "aunps"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Molecular simulation",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.085,
+   "papers": 4,
+   "of_papers": 72,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "DFT calculations can guide chemical design of plasmonic nanoparticles",
+    "year": 2022,
+    "venue": null,
+    "url": "https://doi.org/10.1117/12.2612380"
+   }
+  },
+  {
+   "method": "Proteomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.023,
+   "papers": 1,
+   "of_papers": 72,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Expanding the Multiplexing Capabilities of Raman Imaging to Reveal Highly Specific Molecular Expression and Enable Spatial Profiling",
+    "year": 2022,
+    "venue": "ACS Nano",
+    "url": "https://doi.org/10.1021/acsnano.2c00353"
+   }
+  },
+  {
+   "method": "Imaging physics and reconstruction",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.02,
+   "papers": 4,
+   "of_papers": 72,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A brain tumor molecular imaging strategy using a new triple-modality MRI-photoacoustic-Raman nanoparticle",
+    "year": 2012,
+    "venue": "Nature Medicine",
+    "url": "https://doi.org/10.1038/nm.2721"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.31,
+   "papers": 22,
+   "of_papers": 72,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Multimodal optical imaging strategy to evaluate the microscopic biodistribution of SERS gold nanoparticles across histology sections",
+    "year": 2026,
+    "venue": "Biophotonics discovery.",
+    "url": "https://doi.org/10.1117/1.bios.3.4.043104"
+   }
+  },
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.076,
+   "papers": 8,
+   "of_papers": 72,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Multimodal assessment of SERS nanoparticle biodistribution post ingestion reveals new potential for clinical translation of Raman imaging",
+    "year": 2017,
+    "venue": "Biomaterials",
+    "url": "https://doi.org/10.1016/j.biomaterials.2017.04.045"
+   }
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.069,
+   "papers": 4,
+   "of_papers": 72,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A Permeabilization Workflow To Enable Specific Multiplexed Profiling Using SERS Nanoparticles",
+    "year": 2025,
+    "venue": "ACS Applied Materials & Interfaces",
+    "url": "https://doi.org/10.1021/acsami.5c08079"
+   }
+  }
+ ],
+ "lab": {
+  "members": 8,
+  "members_source": "website",
+  "members_page": "https://www.zavaletalab.com/people",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 72,
+  "h_index": 30,
+  "citations": 6713,
+  "first_paper_year": 2005,
+  "papers_per_year": {
+   "2017": 3,
+   "2018": 1,
+   "2019": 2,
+   "2020": 3,
+   "2021": 3,
+   "2022": 5,
+   "2023": 6,
+   "2024": 4,
+   "2025": 3,
+   "2026": 5
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Optimization of Biodegradable Nanoparticles for Fluorescent Imaging with Drug and Cosmetic Coloring Dye Green 8",
+   "year": 2026,
+   "venue": "ACS Nano Medicine",
+   "url": "https://doi.org/10.1021/acsnanomed.5c00082"
+  },
+  {
+   "title": "Multimodal optical imaging strategy to evaluate the microscopic biodistribution of SERS gold nanoparticles across histology sections",
+   "year": 2026,
+   "venue": "Biophotonics discovery.",
+   "url": "https://doi.org/10.1117/1.bios.3.4.043104"
+  },
+  {
+   "title": "Feasibility of label-free multiphoton luminescence imaging to track the fate of inhaled gold nanoparticles in ex vivo lung tissue",
+   "year": 2026,
+   "venue": "Biophotonics discovery.",
+   "url": "https://doi.org/10.1117/1.bios.3.4.043105"
+  },
+  {
+   "title": "Multiphoton Luminescence Imaging: A Label-Free Tool for Visualizing the Long-Term Fate of Gold Nanoparticles in Tissue",
+   "year": 2025,
+   "venue": "ACS Nano",
+   "url": "https://doi.org/10.1021/acsnano.5c05069"
+  },
+  {
+   "title": "A Permeabilization Workflow To Enable Specific Multiplexed Profiling Using SERS Nanoparticles",
+   "year": 2025,
+   "venue": "ACS Applied Materials & Interfaces",
+   "url": "https://doi.org/10.1021/acsami.5c08079"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "eun-chung",
+   "name": "Eun Ji Chung",
+   "shared_papers": 1,
+   "strength": 0.5,
+   "years": [
+    2017,
+    2017
+   ]
+  },
+  {
+   "id": "scott-fraser",
+   "name": "Scott Fraser",
+   "shared_papers": 2,
+   "strength": 0.325,
+   "years": [
+    2020,
+    2023
+   ]
+  },
+  {
+   "id": "joshua-millstein",
+   "name": "Joshua Millstein",
+   "shared_papers": 1,
+   "strength": 0.25,
+   "years": [
+    2025,
+    2025
+   ]
+  },
+  {
+   "id": "francesco-cutrale",
+   "name": "Francesco Cutrale",
+   "shared_papers": 1,
+   "strength": 0.125,
+   "years": [
+    2023,
+    2023
+   ]
+  },
+  {
+   "id": "le-trinh",
+   "name": "Le Trinh",
+   "shared_papers": 1,
+   "strength": 0.125,
+   "years": [
+    2023,
+    2023
+   ]
+  },
+  {
+   "id": "peter-kuhn",
+   "name": "Peter Kuhn",
+   "shared_papers": 1,
+   "strength": 0.125,
+   "years": [
+    2024,
+    2024
+   ]
+  },
+  {
+   "id": "maral-mousavi",
+   "name": "Maral Mousavi",
+   "shared_papers": 1,
+   "strength": 0.091,
+   "years": [
+    2025,
+    2025
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "eun-chung",
+    "name": "Eun Ji Chung"
+   },
+   {
+    "id": "francesco-cutrale",
+    "name": "Francesco Cutrale"
+   },
+   {
+    "id": "yaoheng-yang",
+    "name": "Yaoheng (Mack) Yang"
+   },
+   {
+    "id": "fabien-pinaud",
+    "name": "Fabien Pinaud"
+   },
+   {
+    "id": "qifa-zhou",
+    "name": "Qifa Zhou"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "fabien-pinaud",
+    "name": "Fabien Pinaud"
+   },
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   },
+   {
+    "id": "justin-haldar",
+    "name": "Justin Haldar"
+   },
+   {
+    "id": "zhengchang-kou",
+    "name": "Zhengchang Kou"
+   },
+   {
+    "id": "le-trinh",
+    "name": "Le Trinh"
+   }
+  ]
+ }
+}

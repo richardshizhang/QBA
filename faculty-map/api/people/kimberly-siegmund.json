@@ -1,0 +1,408 @@
+{
+ "id": "kimberly-siegmund",
+ "name": "Kimberly Siegmund",
+ "title": null,
+ "department": "Biostatistics and Health Data Science",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": null,
+ "profile": "https://keck.usc.edu/faculty-search/kimberly-siegmund/",
+ "photo": "https://researcherprofiles.org/profile/Modules/CustomViewPersonGeneralInfo/PhotoHandler.ashx?NodeID=191625&cachekey=6f06ee8e-aaee-4b46-91ab-e608a001ee60",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/kimberly-siegmund.html",
+ "research": {
+  "areas": {
+   "all/field": "Genomics & statistical genetics",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Epigenetics and DNA Methylation",
+    "share": 0.4
+   },
+   {
+    "topic": "Cancer Genomics and Diagnostics",
+    "share": 0.123
+   },
+   {
+    "topic": "Genetic Associations and Epidemiology",
+    "share": 0.066
+   },
+   {
+    "topic": "Genetic factors in colorectal cancer",
+    "share": 0.051
+   },
+   {
+    "topic": "Gene expression and cancer classification",
+    "share": 0.032
+   }
+  ],
+  "terms": [
+   "methylation",
+   "dna methylation",
+   "needle biopsy",
+   "cancer",
+   "cpg",
+   "smoking",
+   "epigenetic",
+   "tumor",
+   "risk",
+   "colorectal",
+   "bladder cancer",
+   "mutational signatures",
+   "genes",
+   "gene",
+   "epigenome-wide",
+   "cpg sites",
+   "epigenetics",
+   "mutations",
+   "cigarette",
+   "cell"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.185,
+   "papers": 35,
+   "of_papers": 185,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Genetic complexity at expression quantitative trait loci",
+    "year": 2016,
+    "venue": "BMC Proceedings",
+    "url": "https://doi.org/10.1186/s12919-016-0010-4"
+   }
+  },
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.1,
+   "papers": 14,
+   "of_papers": 185,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Beta regression improves the detection of differential DNA methylation for epigenetic epidemiology",
+    "year": 2016,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.1101/054643"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.069,
+   "papers": 9,
+   "of_papers": 185,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract 1950: Integrated transcriptomic and epigenomic analysis to study the mechanism by which smoke-induced hypomethylation of cg05575921 increases lung cancer risk.",
+    "year": 2026,
+    "venue": "Cancer Research",
+    "url": "https://doi.org/10.1158/1538-7445.am2026-1950"
+   }
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.067,
+   "papers": 9,
+   "of_papers": 185,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Comprehensive meta-analysis reveals association between multiple imprinting disorders and conception by assisted reproductive technology",
+    "year": 2018,
+    "venue": "Journal of Assisted Reproduction and Genetics",
+    "url": "https://doi.org/10.1007/s10815-018-1173-x"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.062,
+   "papers": 9,
+   "of_papers": 185,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Improving needle biopsy accuracy in small renal mass using tumor-specific DNA methylation markers",
+    "year": 2016,
+    "venue": "Oncotarget",
+    "url": "https://doi.org/10.18632/oncotarget.12276"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.043,
+   "papers": 10,
+   "of_papers": 185,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Understanding incidence and outcomes of testicular and ovarian germ cell tumors from 2000–2017 using population-based cancer registries.",
+    "year": 2025,
+    "venue": "Journal of Clinical Oncology",
+    "url": "https://doi.org/10.1200/jco.2025.43.5_suppl.649"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 185,
+  "h_index": 57,
+  "citations": 13400,
+  "first_paper_year": 1997,
+  "papers_per_year": {
+   "2017": 4,
+   "2018": 8,
+   "2019": 10,
+   "2020": 6,
+   "2021": 5,
+   "2022": 2,
+   "2023": 3,
+   "2024": 3,
+   "2025": 3,
+   "2026": 9
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "iMutSig: a web application to identify the most similar mutational signature using shiny",
+   "year": 2020,
+   "venue": "F1000Research",
+   "url": "https://doi.org/10.12688/f1000research.24435.1"
+  },
+  {
+   "title": "HiLDA: a statistical approach to investigate differences in mutational signatures",
+   "year": 2019,
+   "venue": "PeerJ",
+   "url": "https://doi.org/10.7717/peerj.7557"
+  },
+  {
+   "title": "Mutational signatures in colon cancer",
+   "year": 2019,
+   "venue": "BMC Research Notes",
+   "url": "https://doi.org/10.1186/s13104-019-4820-0"
+  },
+  {
+   "title": "HiLDA for mutational signatures",
+   "year": 2019,
+   "venue": null,
+   "url": "https://openalex.org/W2990559946"
+  },
+  {
+   "title": "Comprehensive meta-analysis reveals association between multiple imprinting disorders and conception by assisted reproductive technology",
+   "year": 2018,
+   "venue": "Journal of Assisted Reproduction and Genetics",
+   "url": "https://doi.org/10.1007/s10815-018-1173-x"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "simon-tavare",
+   "name": "Simon Tavaré",
+   "shared_papers": 7,
+   "strength": 1.926,
+   "years": [
+    2005,
+    2011
+   ]
+  },
+  {
+   "id": "joshua-millstein",
+   "name": "Joshua Millstein",
+   "shared_papers": 7,
+   "strength": 1.516,
+   "years": [
+    2005,
+    2018
+   ]
+  },
+  {
+   "id": "william-gauderman",
+   "name": "William Gauderman",
+   "shared_papers": 4,
+   "strength": 1.5,
+   "years": [
+    1999,
+    2005
+   ]
+  },
+  {
+   "id": "todd-alonzo",
+   "name": "Todd A. Alonzo",
+   "shared_papers": 1,
+   "strength": 1.0,
+   "years": [
+    2007,
+    2007
+   ]
+  },
+  {
+   "id": "juan-lewinger",
+   "name": "Juan Pablo Lewinger",
+   "shared_papers": 4,
+   "strength": 0.559,
+   "years": [
+    2013,
+    2026
+   ]
+  },
+  {
+   "id": "bodour-salhia",
+   "name": "Bodour Salhia",
+   "shared_papers": 4,
+   "strength": 0.484,
+   "years": [
+    2019,
+    2026
+   ]
+  },
+  {
+   "id": "daniel-stram",
+   "name": "Daniel Oscar Stram",
+   "shared_papers": 6,
+   "strength": 0.457,
+   "years": [
+    2018,
+    2026
+   ]
+  },
+  {
+   "id": "kelly-street",
+   "name": "Kelly N. Street",
+   "shared_papers": 1,
+   "strength": 0.333,
+   "years": [
+    2025,
+    2025
+   ]
+  },
+  {
+   "id": "huaiyu-mi",
+   "name": "Huaiyu Mi",
+   "shared_papers": 2,
+   "strength": 0.183,
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  {
+   "id": "richard-watanabe",
+   "name": "Richard M. Watanabe",
+   "shared_papers": 1,
+   "strength": 0.167,
+   "years": [
+    2025,
+    2025
+   ]
+  },
+  {
+   "id": "chun-li",
+   "name": "Chun Li",
+   "shared_papers": 1,
+   "strength": 0.125,
+   "years": [
+    2021,
+    2021
+   ]
+  },
+  {
+   "id": "steven-gazal",
+   "name": "Steven Gazal",
+   "shared_papers": 1,
+   "strength": 0.111,
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  {
+   "id": "wendy-mack",
+   "name": "Wendy Jean Mack",
+   "shared_papers": 1,
+   "strength": 0.1,
+   "years": [
+    2016,
+    2016
+   ]
+  },
+  {
+   "id": "chang-shu",
+   "name": "Chang (April) Shu",
+   "shared_papers": 1,
+   "strength": 0.071,
+   "years": [
+    2026,
+    2026
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "daniel-stram",
+    "name": "Daniel Oscar Stram"
+   },
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "juan-lewinger",
+    "name": "Juan Pablo Lewinger"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "joshua-millstein",
+    "name": "Joshua Millstein"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "chang-shu",
+    "name": "Chang (April) Shu"
+   },
+   {
+    "id": "juan-lewinger",
+    "name": "Juan Pablo Lewinger"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "william-gauderman",
+    "name": "William Gauderman"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   }
+  ]
+ }
+}

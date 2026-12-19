@@ -1,0 +1,218 @@
+{
+ "id": "bruce-herring",
+ "name": "Bruce Herring",
+ "title": "Associate Professor of Neurobiology",
+ "department": "Neurobiology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "bherring@usc.edu",
+ "website": "https://herringlab.org/",
+ "profile": "https://dornsife.usc.edu/profile/bruce-herring/",
+ "photo": "https://dornsife.usc.edu/neurobiology/wp-content/uploads/sites/171/2023/01/Bruce-Herring-2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/bruce-herring.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Neural data & computation"
+  },
+  "topics": [
+   {
+    "topic": "Neuroscience and Neuropharmacology Research",
+    "share": 0.669
+   },
+   {
+    "topic": "Genetics and Neurodevelopmental Disorders",
+    "share": 0.179
+   },
+   {
+    "topic": "Advanced Glycation End Products research",
+    "share": 0.042
+   },
+   {
+    "topic": "Cellular transport and secretion",
+    "share": 0.034
+   },
+   {
+    "topic": "Genetic and Kidney Cyst Diseases",
+    "share": 0.022
+   }
+  ],
+  "terms": [
+   "synaptic",
+   "glutamatergic",
+   "ampa",
+   "synapses",
+   "rhogef",
+   "glutamatergic synapse",
+   "trio",
+   "ca1 pyramidal",
+   "synaptic transmission",
+   "excitatory",
+   "synapse function",
+   "ampa receptors",
+   "neurons",
+   "postsynaptic",
+   "camkii",
+   "neurotransmission",
+   "hippocampus",
+   "ampa receptor",
+   "perforant",
+   "dentate"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Neural data analysis",
+   "family": "Neural data",
+   "level": "potential",
+   "share_of_papers": 0.28,
+   "papers": 5,
+   "of_papers": 27,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Detection of autism spectrum disorder-related pathogenic trio variants by a novel structure-based approach",
+    "year": 2024,
+    "venue": "Molecular Autism",
+    "url": "https://doi.org/10.1186/s13229-024-00590-9"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 27,
+  "h_index": 21,
+  "citations": 1851,
+  "first_paper_year": 2006,
+  "papers_per_year": {
+   "2017": 1,
+   "2018": 1,
+   "2019": 3,
+   "2020": 1,
+   "2021": 2,
+   "2022": 1,
+   "2023": 1,
+   "2024": 2,
+   "2025": 1,
+   "2026": 1
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Detection of autism spectrum disorder-related pathogenic trio variants by a novel structure-based approach",
+   "year": 2024,
+   "venue": "Molecular Autism",
+   "url": "https://doi.org/10.1186/s13229-024-00590-9"
+  },
+  {
+   "title": "RhoGEF Tiam2 Regulates Glutamatergic Synaptic Transmission in Hippocampal CA1 Pyramidal Neurons",
+   "year": 2024,
+   "venue": "eNeuro",
+   "url": "https://doi.org/10.1523/eneuro.0500-21.2024"
+  },
+  {
+   "title": "Protein 4.1N Plays a Cell Type-Specific Role in Hippocampal Glutamatergic Synapse Regulation",
+   "year": 2023,
+   "venue": "Journal of Neuroscience",
+   "url": "https://doi.org/10.1523/jneurosci.0185-23.2023"
+  },
+  {
+   "title": "Schizophrenia-associated SAP97 mutations increase glutamatergic synapse strength in the dentate gyrus and impair contextual episodic memory in rats",
+   "year": 2022,
+   "venue": "Nature Communications",
+   "url": "https://doi.org/10.1038/s41467-022-28430-5"
+  },
+  {
+   "title": "Autism Spectrum Disorder/Intellectual Disability-Associated Mutations in Trio Disrupt Neuroligin 1-Mediated Synaptogenesis",
+   "year": 2021,
+   "venue": "Journal of Neuroscience",
+   "url": "https://doi.org/10.1523/jneurosci.3148-20.2021"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "vsevolod-katritch",
+   "name": "Vsevolod \"Seva\" Katritch",
+   "shared_papers": 4,
+   "strength": 0.761,
+   "years": [
+    2017,
+    2024
+   ]
+  },
+  {
+   "id": "don-b-arnold",
+   "name": "Don B. Arnold",
+   "shared_papers": 1,
+   "strength": 0.059,
+   "years": [
+    2025,
+    2025
+   ]
+  },
+  {
+   "id": "cornelius-gati",
+   "name": "Cornelius Gati",
+   "shared_papers": 1,
+   "strength": 0.036,
+   "years": [
+    2026,
+    2026
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "don-b-arnold",
+    "name": "Don B. Arnold"
+   },
+   {
+    "id": "dion-dickman",
+    "name": "Dion Dickman"
+   },
+   {
+    "id": "michael-quick",
+    "name": "Michael Quick"
+   },
+   {
+    "id": "jean-bouteiller",
+    "name": "Jean Marie Charles Bouteiller"
+   },
+   {
+    "id": "lauren-mcelvain",
+    "name": "Lauren McElvain"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "don-b-arnold",
+    "name": "Don B. Arnold"
+   },
+   {
+    "id": "sarah-bottjer",
+    "name": "Sarah Bottjer"
+   },
+   {
+    "id": "judith-hirsch",
+    "name": "Judith Hirsch"
+   },
+   {
+    "id": "dion-dickman",
+    "name": "Dion Dickman"
+   },
+   {
+    "id": "eric-webb",
+    "name": "Eric Webb"
+   }
+  ]
+ }
+}

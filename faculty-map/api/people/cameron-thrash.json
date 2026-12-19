@@ -1,0 +1,286 @@
+{
+ "id": "cameron-thrash",
+ "name": "Cameron Thrash",
+ "title": "Professor of Marine and Environmental Biology and Earth Sciences",
+ "department": "Marine and Environmental Biology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "thrash@usc.edu",
+ "website": "https://thethrashlab.com",
+ "profile": "https://dornsife.usc.edu/profile/cameron-thrash/",
+ "photo": "https://dornsife.usc.edu/meb/wp-content/uploads/sites/117/2023/03/IMG_1155-768x432.jpeg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/cameron-thrash.html",
+ "research": {
+  "areas": {
+   "all/field": "Ocean & microbial ecology",
+   "all/technique": "Microbiome & marine omics"
+  },
+  "topics": [
+   {
+    "topic": "Microbial Community Ecology and Physiology",
+    "share": 0.493
+   },
+   {
+    "topic": "Genomics and Phylogenetic Studies",
+    "share": 0.15
+   },
+   {
+    "topic": "Science Education and Pedagogy",
+    "share": 0.04
+   },
+   {
+    "topic": "Molecular Biology Techniques and Applications",
+    "share": 0.035
+   },
+   {
+    "topic": "Bacterial Genetics and Biotechnology",
+    "share": 0.034
+   }
+  ],
+  "terms": [
+   "marine",
+   "microbial",
+   "genome sequence",
+   "draft genome",
+   "bacteria",
+   "gulf mexico",
+   "cultivation",
+   "sar11",
+   "strain",
+   "metagenome-assembled",
+   "microorganisms",
+   "microbial community",
+   "culturing",
+   "dna extraction",
+   "gammaproteobacteria",
+   "genomic dna",
+   "genomes",
+   "bacterioplankton",
+   "bacterial",
+   "coastal"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Metagenomics and microbiome analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.455,
+   "papers": 46,
+   "of_papers": 94,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Culture-supported ecophysiology of the SAR116 clade demonstrates metabolic and spatial niche partitioning",
+    "year": 2025,
+    "venue": "The ISME Journal",
+    "url": "https://doi.org/10.1093/ismejo/wraf124"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.215,
+   "papers": 22,
+   "of_papers": 94,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Polyhydroxybutyrate production by freshwater SAR11 (LD12)",
+    "year": 2025,
+    "venue": "The ISME Journal",
+    "url": "https://doi.org/10.1093/ismejo/wraf087"
+   }
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.06,
+   "papers": 4,
+   "of_papers": 94,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Detergent-based separation of microbes from marine particles",
+    "year": 2025,
+    "venue": "Applied and Environmental Microbiology",
+    "url": "https://doi.org/10.1128/aem.01426-25"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.004,
+   "papers": 1,
+   "of_papers": 94,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Humic Acid-Oxidizing, Nitrate-Reducing Bacteria in Agricultural Soils",
+    "year": 2011,
+    "venue": "mBio",
+    "url": "https://doi.org/10.1128/mbio.00044-11"
+   }
+  }
+ ],
+ "lab": {
+  "members": 17,
+  "members_source": "website",
+  "members_page": "https://thethrashlab.com/#Team",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 94,
+  "h_index": 34,
+  "citations": 6817,
+  "first_paper_year": 2007,
+  "papers_per_year": {
+   "2017": 5,
+   "2018": 5,
+   "2019": 5,
+   "2020": 14,
+   "2021": 3,
+   "2022": 7,
+   "2023": 6,
+   "2024": 3,
+   "2025": 4,
+   "2026": 4
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Cell cycle dysregulation of globally important SAR11 bacteria resulting from environmental perturbation",
+   "year": 2026,
+   "venue": "Nature Microbiology",
+   "url": "https://doi.org/10.1038/s41564-025-02237-8"
+  },
+  {
+   "title": "Enrichment of polyphenol metabolism within the ubiquitous SAR116 Puniceispirillales bacterioplankton",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.07.17.739263"
+  },
+  {
+   "title": "Culture-supported ecophysiology of the SAR116 clade demonstrates metabolic and spatial niche partitioning",
+   "year": 2025,
+   "venue": "The ISME Journal",
+   "url": "https://doi.org/10.1093/ismejo/wraf124"
+  },
+  {
+   "title": "Polyhydroxybutyrate production by freshwater SAR11 (LD12)",
+   "year": 2025,
+   "venue": "The ISME Journal",
+   "url": "https://doi.org/10.1093/ismejo/wraf087"
+  },
+  {
+   "title": "Complete genome sequences of two Pseudoalteromonas undina strains isolated from a marine nematode (Oncholaimidae) collected at Tybee Island",
+   "year": 2025,
+   "venue": "Microbiology Resource Announcements",
+   "url": "https://doi.org/10.1128/mra.00419-25"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "eric-webb",
+   "name": "Eric Webb",
+   "shared_papers": 6,
+   "strength": 1.9,
+   "years": [
+    2020,
+    2023
+   ]
+  },
+  {
+   "id": "andrew-steen",
+   "name": "Andrew Steen",
+   "shared_papers": 2,
+   "strength": 0.182,
+   "years": [
+    2019,
+    2020
+   ]
+  },
+  {
+   "id": "karen-lloyd",
+   "name": "Karen Lloyd",
+   "shared_papers": 2,
+   "strength": 0.182,
+   "years": [
+    2019,
+    2020
+   ]
+  },
+  {
+   "id": "naomi-levine",
+   "name": "Naomi Levine",
+   "shared_papers": 1,
+   "strength": 0.167,
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  {
+   "id": "sergio-sanudo-wilhelmy",
+   "name": "Sergio Sanudo-Wilhelmy",
+   "shared_papers": 1,
+   "strength": 0.125,
+   "years": [
+    2014,
+    2014
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "john-heidelberg",
+    "name": "John Heidelberg"
+   },
+   {
+    "id": "jed-fuhrman",
+    "name": "Jed Fuhrman"
+   },
+   {
+    "id": "andrew-steen",
+    "name": "Andrew Steen"
+   },
+   {
+    "id": "karen-lloyd",
+    "name": "Karen Lloyd"
+   },
+   {
+    "id": "david-caron",
+    "name": "David Caron"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "karen-lloyd",
+    "name": "Karen Lloyd"
+   },
+   {
+    "id": "john-heidelberg",
+    "name": "John Heidelberg"
+   },
+   {
+    "id": "eric-webb",
+    "name": "Eric Webb"
+   },
+   {
+    "id": "jed-fuhrman",
+    "name": "Jed Fuhrman"
+   },
+   {
+    "id": "sergio-sanudo-wilhelmy",
+    "name": "Sergio Sanudo-Wilhelmy"
+   }
+  ]
+ }
+}

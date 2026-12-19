@@ -1,0 +1,254 @@
+{
+ "id": "david-mckemy",
+ "name": "David McKemy",
+ "title": "Professor of Neurobiology",
+ "department": "Neurobiology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "mckemy@usc.edu",
+ "website": "https://dornsife.usc.edu/mckemy/",
+ "profile": "https://dornsife.usc.edu/profile/david-mckemy/",
+ "photo": "https://dornsife.usc.edu/neurobiology/wp-content/uploads/sites/171/2023/01/David-McKemy-2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/david-mckemy.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Structure & molecular simulation"
+  },
+  "topics": [
+   {
+    "topic": "Ion Channels and Receptors",
+    "share": 0.78
+   },
+   {
+    "topic": "Migraine and Headache Studies",
+    "share": 0.077
+   },
+   {
+    "topic": "Pain Mechanisms and Treatments",
+    "share": 0.043
+   },
+   {
+    "topic": "Monoclonal and Polyclonal Antibodies Research",
+    "share": 0.018
+   },
+   {
+    "topic": "Nerve injury and regeneration",
+    "share": 0.018
+   }
+  ],
+  "terms": [
+   "trpm8",
+   "cold",
+   "channels",
+   "thermosensation",
+   "cold pain",
+   "menthol",
+   "cold sensitivity",
+   "cold sensation",
+   "trpv1",
+   "neurons",
+   "cold receptors",
+   "trp channels",
+   "trpa1",
+   "sensory",
+   "ion channels",
+   "transient receptor",
+   "allodynia",
+   "nociceptors",
+   "channel",
+   "cation"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Structure determination",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.132,
+   "papers": 7,
+   "of_papers": 58,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Transient Receptor Potential channels (TRP) in GtoPdb v.2025.1",
+    "year": 2025,
+    "venue": "IUPHAR/BPS Guide to Pharmacology CITE",
+    "url": "https://doi.org/10.2218/gtopdb/f78/2025.1"
+   }
+  },
+  {
+   "method": "Neural data analysis",
+   "family": "Neural data",
+   "level": "potential",
+   "share_of_papers": 0.022,
+   "papers": 2,
+   "of_papers": 58,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Pharmacological Blockade of TRPM8 Ion Channels Alters Cold and Cold Pain Responses in Mice",
+    "year": 2011,
+    "venue": "PLoS ONE",
+    "url": "https://doi.org/10.1371/journal.pone.0025894"
+   }
+  }
+ ],
+ "lab": {
+  "members": 4,
+  "members_source": "website",
+  "members_page": "https://dornsife.usc.edu/mckemy/people/",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 58,
+  "h_index": 30,
+  "citations": 8749,
+  "first_paper_year": 2001,
+  "papers_per_year": {
+   "2017": 1,
+   "2018": 2,
+   "2019": 2,
+   "2020": 1,
+   "2021": 1,
+   "2022": 3,
+   "2023": 5,
+   "2024": 2,
+   "2025": 1,
+   "2026": 1
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "The neurotrophic factor artemin and its receptor GFRα3 mediate migraine-like pain via the ion channel TRPM8",
+   "year": 2024,
+   "venue": "Cephalalgia",
+   "url": "https://doi.org/10.1177/03331024241297679"
+  },
+  {
+   "title": "Opening remarks: What makes TRP channels attractive therapeutic targets?",
+   "year": 2024,
+   "venue": "Elsevier eBooks",
+   "url": "https://doi.org/10.1016/b978-0-443-18653-0.00018-6"
+  },
+  {
+   "title": "Endogenous Inflammatory Mediators Produced by Injury Activate TRPV1 and TRPA1 Nociceptors to Induce Sexually Dimorphic Cold Pain That Is Dependent on TRPM8 and GFRα3",
+   "year": 2023,
+   "venue": "Journal of Neuroscience",
+   "url": "https://doi.org/10.1523/jneurosci.2303-22.2023"
+  },
+  {
+   "title": "TRPM Channels",
+   "year": 2023,
+   "venue": "CRC Press eBooks",
+   "url": "https://doi.org/10.1201/9781003096276-23"
+  },
+  {
+   "title": "Transient receptor potential melastatin 8 is required for nitroglycerin- and calcitonin gene-related peptide–induced migraine-like pain behaviors in mice",
+   "year": 2022,
+   "venue": "Pain",
+   "url": "https://doi.org/10.1097/j.pain.0000000000002635"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "emily-liman",
+   "name": "Emily Liman",
+   "shared_papers": 2,
+   "strength": 0.45,
+   "years": [
+    2007,
+    2008
+   ]
+  },
+  {
+   "id": "alan-watts",
+   "name": "Alan Watts",
+   "shared_papers": 1,
+   "strength": 0.2,
+   "years": [
+    2013,
+    2013
+   ]
+  },
+  {
+   "id": "michael-lieber",
+   "name": "Michael Lieber",
+   "shared_papers": 1,
+   "strength": 0.143,
+   "years": [
+    2022,
+    2022
+   ]
+  },
+  {
+   "id": "myron-goodman",
+   "name": "Myron Goodman",
+   "shared_papers": 1,
+   "strength": 0.143,
+   "years": [
+    2022,
+    2022
+   ]
+  },
+  {
+   "id": "phuong-pham",
+   "name": "Phuong Pham",
+   "shared_papers": 1,
+   "strength": 0.143,
+   "years": [
+    2022,
+    2022
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "emily-liman",
+    "name": "Emily Liman"
+   },
+   {
+    "id": "michael-quick",
+    "name": "Michael Quick"
+   },
+   {
+    "id": "vsevolod-katritch",
+    "name": "Vsevolod \"Seva\" Katritch"
+   },
+   {
+    "id": "bruce-herring",
+    "name": "Bruce Herring"
+   },
+   {
+    "id": "s-hires",
+    "name": "S. Andrew Hires"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "cornelius-gati",
+    "name": "Cornelius Gati"
+   },
+   {
+    "id": "xiaojiang-chen",
+    "name": "Xiaojiang Chen"
+   },
+   {
+    "id": "s-hires",
+    "name": "S. Andrew Hires"
+   },
+   {
+    "id": "emily-liman",
+    "name": "Emily Liman"
+   },
+   {
+    "id": "lin-chen",
+    "name": "Lin Chen"
+   }
+  ]
+ }
+}

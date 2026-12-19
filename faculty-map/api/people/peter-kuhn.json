@@ -1,0 +1,355 @@
+{
+ "id": "peter-kuhn",
+ "name": "Peter Kuhn",
+ "title": "University Professor, Dean's Professor of Biological Sciences and Professor of Molecular and Cellular Biosciences, Medicine, Biomedical Engineering, Aerospace and Mechanical Engineering and Urology",
+ "department": "Biological Sciences",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "kuhn42@usc.edu",
+ "website": "https://dornsife.usc.edu/kuhn/",
+ "profile": "https://dornsife.usc.edu/profile/peter-kuhn/",
+ "photo": "https://viterbi.usc.edu/directory/images/ff1199c4528d22a8e3a674404ae27da3.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/peter-kuhn.html",
+ "research": {
+  "areas": {
+   "all/field": "Cancer & clinical research",
+   "all/technique": "Single-cell analysis"
+  },
+  "topics": [
+   {
+    "topic": "Cancer Genomics and Diagnostics",
+    "share": 0.267
+   },
+   {
+    "topic": "Prostate Cancer Treatment and Research",
+    "share": 0.078
+   },
+   {
+    "topic": "Ocular Oncology and Treatments",
+    "share": 0.074
+   },
+   {
+    "topic": "Enzyme Structure and Function",
+    "share": 0.069
+   },
+   {
+    "topic": "Multiple Myeloma Research and Treatments",
+    "share": 0.048
+   }
+  ],
+  "terms": [
+   "liquid biopsy",
+   "tumor",
+   "circulating tumor",
+   "cancer",
+   "tumor cells",
+   "ctcs",
+   "patients",
+   "ctc",
+   "metastatic",
+   "blood",
+   "cell",
+   "aqueous humor",
+   "prostate",
+   "lung cancer",
+   "clinical",
+   "copy number",
+   "breast",
+   "metastasis",
+   "retinoblastoma",
+   "peripheral blood"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.13,
+   "papers": 35,
+   "of_papers": 405,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract 2296: Liquid biopsy of cerebrospinal fluid in breast to brain metastases",
+    "year": 2024,
+    "venue": "Cancer Research",
+    "url": "https://doi.org/10.1158/1538-7445.am2024-2296"
+   }
+  },
+  {
+   "method": "Proteomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.118,
+   "papers": 28,
+   "of_papers": 405,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "OpenIMC: an open-source platform for analyzing single-cell and spatial proteomics by imaging mass cytometry",
+    "year": 2026,
+    "venue": "BMC Bioinformatics",
+    "url": "https://doi.org/10.1186/s12859-026-06547-4"
+   }
+  },
+  {
+   "method": "Structure determination",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.098,
+   "papers": 98,
+   "of_papers": 405,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Modeling botulinum neurotoxin type A using 3D printing technology",
+    "year": 2010,
+    "venue": "The FASEB Journal",
+    "url": "https://doi.org/10.1096/fasebj.24.1_supplement.lb125"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.044,
+   "papers": 11,
+   "of_papers": 405,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Characterizing circulating rare cells in peripheral blood for detecting and monitoring multiple myeloma and precursor states",
+    "year": 2025,
+    "venue": "npj Precision Oncology",
+    "url": "https://doi.org/10.1038/s41698-025-01175-2"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.09,
+   "papers": 33,
+   "of_papers": 405,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract 1434: Scalable, unsupervised deep learning frameworks for rare event detection and single cell phenotyping in enrichment free liquid biopsies.",
+    "year": 2026,
+    "venue": "Cancer Research",
+    "url": "https://doi.org/10.1158/1538-7445.am2026-1434"
+   }
+  },
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "potential",
+   "share_of_papers": 0.089,
+   "papers": 31,
+   "of_papers": 405,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract 3746: Single-cell liquid biopsy profiling in mCRPC receiving PSCA-targeted CAR-T cell therapy",
+    "year": 2026,
+    "venue": "Cancer Research",
+    "url": "https://doi.org/10.1158/1538-7445.am2026-3746"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.052,
+   "papers": 16,
+   "of_papers": 405,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "The Landscape of Tumor Dissemination in Leptomeningeal Disease: Mapping CTC Plasticity and Regional Heterogeneity Across Blood and CSF Compartments",
+    "year": 2026,
+    "venue": "Cancers",
+    "url": "https://doi.org/10.3390/cancers18193124"
+   }
+  },
+  {
+   "method": "Dynamical systems and differential equations",
+   "family": "Mathematical modeling",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 405,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": 33,
+  "members_source": "website",
+  "members_page": "https://dornsife.usc.edu/kuhn/about/people/",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 405,
+  "h_index": 71,
+  "citations": 25024,
+  "first_paper_year": 1994,
+  "papers_per_year": {
+   "2017": 18,
+   "2018": 15,
+   "2019": 21,
+   "2020": 18,
+   "2021": 15,
+   "2022": 19,
+   "2023": 23,
+   "2024": 26,
+   "2025": 19,
+   "2026": 14
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "OpenIMC: an open-source platform for analyzing single-cell and spatial proteomics by imaging mass cytometry",
+   "year": 2026,
+   "venue": "BMC Bioinformatics",
+   "url": "https://doi.org/10.1186/s12859-026-06547-4"
+  },
+  {
+   "title": "Enrichment-Free Rare Cell Profiling in Pediatric Osteosarcoma Reveals a Circulating Cell Population Associated with Relapse-Free Survival",
+   "year": 2026,
+   "venue": "Cancers",
+   "url": "https://doi.org/10.3390/cancers18193123"
+  },
+  {
+   "title": "The Landscape of Tumor Dissemination in Leptomeningeal Disease: Mapping CTC Plasticity and Regional Heterogeneity Across Blood and CSF Compartments",
+   "year": 2026,
+   "venue": "Cancers",
+   "url": "https://doi.org/10.3390/cancers18193124"
+  },
+  {
+   "title": "Current landscape and future directions of breast cancer screening and early detection of disease: A literature review and experts’ perspective.",
+   "year": 2026,
+   "venue": "Journal of Clinical Oncology",
+   "url": "https://doi.org/10.1200/jco.2026.44.16_suppl.e22553"
+  },
+  {
+   "title": "Single-cell proteomic analysis reveals Multiple Myeloma heterogeneity and the dynamics of the tumor immune microenvironment in precursor and advanced states",
+   "year": 2025,
+   "venue": "Neoplasia",
+   "url": "https://doi.org/10.1016/j.neo.2025.101189"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "james-hicks",
+   "name": "James Hicks",
+   "shared_papers": 103,
+   "strength": 12.321,
+   "years": [
+    2013,
+    2026
+   ]
+  },
+  {
+   "id": "paul-newton",
+   "name": "Paul Newton",
+   "shared_papers": 22,
+   "strength": 3.258,
+   "years": [
+    2011,
+    2021
+   ]
+  },
+  {
+   "id": "jerry-s-h-lee",
+   "name": "Jerry S.H. Lee",
+   "shared_papers": 11,
+   "strength": 0.631,
+   "years": [
+    2018,
+    2025
+   ]
+  },
+  {
+   "id": "vsevolod-katritch",
+   "name": "Vsevolod \"Seva\" Katritch",
+   "shared_papers": 2,
+   "strength": 0.238,
+   "years": [
+    2010,
+    2012
+   ]
+  },
+  {
+   "id": "eva-kanso",
+   "name": "Eva Kanso",
+   "shared_papers": 1,
+   "strength": 0.167,
+   "years": [
+    2012,
+    2012
+   ]
+  },
+  {
+   "id": "cristina-zavaleta",
+   "name": "Cristina Zavaleta",
+   "shared_papers": 1,
+   "strength": 0.125,
+   "years": [
+    2024,
+    2024
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "james-hicks",
+    "name": "James Hicks"
+   },
+   {
+    "id": "jerry-s-h-lee",
+    "name": "Jerry S.H. Lee"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "donald-barkauskas",
+    "name": "Donald A. Barkauskas"
+   },
+   {
+    "id": "jin-piao",
+    "name": "Jin Piao"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "jerry-s-h-lee",
+    "name": "Jerry S.H. Lee"
+   },
+   {
+    "id": "james-hicks",
+    "name": "James Hicks"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "todd-alonzo",
+    "name": "Todd A. Alonzo"
+   },
+   {
+    "id": "michael-lieber",
+    "name": "Michael Lieber"
+   }
+  ]
+ }
+}

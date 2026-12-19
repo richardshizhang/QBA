@@ -1,0 +1,346 @@
+{
+ "id": "daniel-stram",
+ "name": "Daniel Oscar Stram",
+ "title": null,
+ "department": "Biostatistics and Health Data Science",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": null,
+ "profile": "https://keck.usc.edu/faculty-search/daniel-oscar-stram/",
+ "photo": "https://researcherprofiles.org/profile/Modules/CustomViewPersonGeneralInfo/PhotoHandler.ashx?NodeID=192227",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/daniel-stram.html",
+ "research": {
+  "areas": {
+   "all/field": "Genomics & statistical genetics",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Genetic Associations and Epidemiology",
+    "share": 0.252
+   },
+   {
+    "topic": "Air Quality and Health Impacts",
+    "share": 0.099
+   },
+   {
+    "topic": "Smoking Behavior and Cessation",
+    "share": 0.045
+   },
+   {
+    "topic": "Effects of Radiation Exposure",
+    "share": 0.042
+   },
+   {
+    "topic": "Hematopoietic Stem Cell Transplantation",
+    "share": 0.042
+   }
+  ],
+  "terms": [
+   "cancer",
+   "risk",
+   "multiethnic",
+   "multiethnic cohort",
+   "americans",
+   "genetic",
+   "african",
+   "breast",
+   "ethnic",
+   "smoking",
+   "japanese",
+   "lung cancer",
+   "women",
+   "variants",
+   "smokers",
+   "susceptibility",
+   "snps",
+   "racial",
+   "cancer incidence",
+   "air pollution"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.358,
+   "papers": 187,
+   "of_papers": 525,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract C048: Multiethnic polygenic risk scores and smoking interactions for chronic obstructive lung disease",
+    "year": 2020,
+    "venue": "Cancer Epidemiology Biomarkers & Prevention",
+    "url": "https://doi.org/10.1158/1538-7755.disp19-c048"
+   }
+  },
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.179,
+   "papers": 80,
+   "of_papers": 525,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract C048: Multiethnic polygenic risk scores and smoking interactions for chronic obstructive lung disease",
+    "year": 2020,
+    "venue": "Cancer Epidemiology Biomarkers & Prevention",
+    "url": "https://doi.org/10.1158/1538-7755.disp19-c048"
+   }
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.067,
+   "papers": 39,
+   "of_papers": 525,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Racial and ethnic differences in the impact of air pollution on the risk of Alzheimer’s disease and related dementias in the Multiethnic Cohort Study",
+    "year": 2026,
+    "venue": "Environment International",
+    "url": "https://doi.org/10.1016/j.envint.2026.110169"
+   }
+  },
+  {
+   "method": "Population genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.065,
+   "papers": 34,
+   "of_papers": 525,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Pharmacogenetic Associations with ADME Variants and Virologic Response to an Initial HAART Regimen in HIV-Infected Women",
+    "year": 2017,
+    "venue": "International Journal of HIV/AIDS and Research",
+    "url": "https://doi.org/10.19070/2379-1586-1700031"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 525,
+  "h_index": 106,
+  "citations": 43269,
+  "first_paper_year": 1986,
+  "papers_per_year": {
+   "2017": 23,
+   "2018": 19,
+   "2019": 13,
+   "2020": 29,
+   "2021": 17,
+   "2022": 12,
+   "2023": 11,
+   "2024": 15,
+   "2025": 9,
+   "2026": 12
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Lung Cancer in the Mayak Workers Cohort: Risk Estimation and Uncertainty Analysis",
+   "year": 2021,
+   "venue": "Radiation Research",
+   "url": "https://doi.org/10.1667/rade-20-00094.1"
+  },
+  {
+   "title": "Issues in Interpreting Epidemiologic Studies of Populations Exposed to Low-Dose, High-Energy Photon Radiation",
+   "year": 2020,
+   "venue": "JNCI Monographs",
+   "url": "https://doi.org/10.1093/jncimonographs/lgaa004"
+  },
+  {
+   "title": "Racial/Ethnic Differences in Lung Cancer Incidence in the Multiethnic Cohort Study: An Update",
+   "year": 2018,
+   "venue": "JNCI Journal of the National Cancer Institute",
+   "url": "https://doi.org/10.1093/jnci/djy206"
+  },
+  {
+   "title": "THE GROWTH OF BIOSTATISTICS AND ESTIMATION OF CANCER RISK ESTIMATES: PAST, CURRENT, AND FUTURE CHALLENGES",
+   "year": 2017,
+   "venue": "Radiation Protection Dosimetry",
+   "url": "https://doi.org/10.1093/rpd/ncw319"
+  },
+  {
+   "title": "Pharmacogenetic Associations with ADME Variants and Virologic Response to an Initial HAART Regimen in HIV-Infected Women",
+   "year": 2017,
+   "venue": "International Journal of HIV/AIDS and Research",
+   "url": "https://doi.org/10.19070/2379-1586-1700031"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "william-gauderman",
+   "name": "William Gauderman",
+   "shared_papers": 4,
+   "strength": 0.684,
+   "years": [
+    2002,
+    2014
+   ]
+  },
+  {
+   "id": "kimberly-siegmund",
+   "name": "Kimberly Siegmund",
+   "shared_papers": 6,
+   "strength": 0.457,
+   "years": [
+    2018,
+    2026
+   ]
+  },
+  {
+   "id": "juan-lewinger",
+   "name": "Juan Pablo Lewinger",
+   "shared_papers": 2,
+   "strength": 0.3,
+   "years": [
+    2009,
+    2013
+   ]
+  },
+  {
+   "id": "richard-watanabe",
+   "name": "Richard M. Watanabe",
+   "shared_papers": 1,
+   "strength": 0.25,
+   "years": [
+    2014,
+    2014
+   ]
+  },
+  {
+   "id": "charleston-chiang",
+   "name": "Charleston Chiang",
+   "shared_papers": 3,
+   "strength": 0.177,
+   "years": [
+    2025,
+    2026
+   ]
+  },
+  {
+   "id": "nicholas-mancuso",
+   "name": "Nicholas Mancuso",
+   "shared_papers": 3,
+   "strength": 0.13,
+   "years": [
+    2015,
+    2025
+   ]
+  },
+  {
+   "id": "steven-gazal",
+   "name": "Steven Gazal",
+   "shared_papers": 1,
+   "strength": 0.071,
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  {
+   "id": "bodour-salhia",
+   "name": "Bodour Salhia",
+   "shared_papers": 1,
+   "strength": 0.056,
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  {
+   "id": "michael-lieber",
+   "name": "Michael Lieber",
+   "shared_papers": 2,
+   "strength": 0.031,
+   "years": [
+    2015,
+    2016
+   ]
+  },
+  {
+   "id": "chun-li",
+   "name": "Chun Li",
+   "shared_papers": 1,
+   "strength": 0.014,
+   "years": [
+    2013,
+    2013
+   ]
+  },
+  {
+   "id": "donald-barkauskas",
+   "name": "Donald A. Barkauskas",
+   "shared_papers": 1,
+   "strength": 0.01,
+   "years": [
+    2012,
+    2012
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "juan-lewinger",
+    "name": "Juan Pablo Lewinger"
+   },
+   {
+    "id": "kimberly-siegmund",
+    "name": "Kimberly Siegmund"
+   },
+   {
+    "id": "william-gauderman",
+    "name": "William Gauderman"
+   },
+   {
+    "id": "chun-li",
+    "name": "Chun Li"
+   },
+   {
+    "id": "joshua-millstein",
+    "name": "Joshua Millstein"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "william-gauderman",
+    "name": "William Gauderman"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "chun-li",
+    "name": "Chun Li"
+   },
+   {
+    "id": "juan-lewinger",
+    "name": "Juan Pablo Lewinger"
+   },
+   {
+    "id": "richard-watanabe",
+    "name": "Richard M. Watanabe"
+   }
+  ]
+ }
+}

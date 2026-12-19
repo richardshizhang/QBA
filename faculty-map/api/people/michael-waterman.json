@@ -1,0 +1,434 @@
+{
+ "id": "michael-waterman",
+ "name": "Michael Waterman",
+ "title": "University Professor Emeritus; Professor Emeritus of Quantitative and Computational Biology, Mathematics, and Computer Science",
+ "department": "Quantitative and Computational Biology",
+ "group": "emeritus",
+ "group_name": "Emeritus QCB faculty",
+ "institution": "University of Southern California",
+ "email": "msw@usc.edu",
+ "website": "https://dornsife.usc.edu/msw/",
+ "profile": "https://dornsife.usc.edu/profile/michael-waterman/",
+ "photo": "https://static.wixstatic.com/media/be55f0_4bb5459797ab4a7b9181b8733930d175~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_4bb5459797ab4a7b9181b8733930d175~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/michael-waterman.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Genomics & statistical genetics",
+   "qcb/technique": "Genomics & statistical genetics",
+   "all/field": "Genomics & statistical genetics",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Genomics and Phylogenetic Studies",
+    "share": 0.397
+   },
+   {
+    "topic": "Algorithms and Data Compression",
+    "share": 0.146
+   },
+   {
+    "topic": "RNA and protein synthesis mechanisms",
+    "share": 0.082
+   },
+   {
+    "topic": "Fractal and DNA sequence analysis",
+    "share": 0.056
+   },
+   {
+    "topic": "Genome Rearrangement Algorithms",
+    "share": 0.034
+   }
+  ],
+  "terms": [
+   "sequence",
+   "sequence comparison",
+   "rna secondary",
+   "alignment",
+   "sequences",
+   "restriction",
+   "dna",
+   "genome",
+   "biology",
+   "dynamic programming",
+   "computational",
+   "molecular biology",
+   "recomb",
+   "secondary structure",
+   "sequencing",
+   "secondary structures",
+   "algorithms",
+   "enumeration",
+   "restriction map",
+   "combinatorics"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.362,
+   "papers": 75,
+   "of_papers": 244,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Sequence information signal processor for local and global string comparisons",
+    "year": 2023,
+    "venue": "NASA Technical Reports Server (NASA)",
+    "url": "https://openalex.org/W4307577493"
+   }
+  },
+  {
+   "method": "Stochastic and agent-based modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.049,
+   "papers": 12,
+   "of_papers": 244,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Sequence Assembly",
+    "year": 2018,
+    "venue": "Chapman & Hall/CRC eBooks",
+    "url": "https://doi.org/10.1201/9780203750131-8"
+   }
+  },
+  {
+   "method": "Software, databases and curation",
+   "family": "Engineering",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 244,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 244,
+  "h_index": 71,
+  "citations": 30878,
+  "first_paper_year": 1966,
+  "papers_per_year": {
+   "2017": 3,
+   "2018": 8,
+   "2019": 2,
+   "2020": 2,
+   "2021": 1,
+   "2022": 0,
+   "2023": 2,
+   "2024": 1,
+   "2025": 0,
+   "2026": 0
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Exact enumeration of RNA secondary structures by helices and loops",
+   "year": 2024,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2407.06220"
+  },
+  {
+   "title": "RNA Secondary Structures with Given Motif Specification: Combinatorics and Algorithms",
+   "year": 2023,
+   "venue": "Bulletin of Mathematical Biology",
+   "url": "https://doi.org/10.1007/s11538-023-01128-5"
+  },
+  {
+   "title": "Sequence information signal processor for local and global string comparisons",
+   "year": 2023,
+   "venue": "NASA Technical Reports Server (NASA)",
+   "url": "https://openalex.org/W4307577493"
+  },
+  {
+   "title": "The Human Genome Project: the Beginning of the Beginning",
+   "year": 2021,
+   "venue": "Quantitative Biology",
+   "url": "https://doi.org/10.15302/j-qb-021-0243"
+  },
+  {
+   "title": "RNA Secondary Structure",
+   "year": 2018,
+   "venue": "Chapman & Hall/CRC eBooks",
+   "url": "https://doi.org/10.1201/9780203750131-14"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NSF",
+   "funder": "DMS",
+   "kind": null,
+   "title": "Inference of Markovian Properties of Molecular Sequences Using Shotgun Reads and Applications",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2015,
+   "end_date": "2019-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1518001",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NHGRI",
+   "kind": "P50",
+   "title": "Implications of haplotype structure in the human genome",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2003,
+   "end_date": "2008-08-31",
+   "url": "https://reporter.nih.gov/project-details/7119252",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": null,
+   "title": "Conference: Computational Biology Support - RECOMB 2001, 2002 and 2003",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2001,
+   "end_date": "2005-05-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0100748",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": null,
+   "title": "Statistical and Computational Problems in Genetics and Molecular Biology",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 1995,
+   "end_date": "2002-07-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9504393",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R01",
+   "title": "Pattern recognition for analysis of molecular sequences",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 1986,
+   "end_date": "1999-12-31",
+   "url": "https://reporter.nih.gov/project-details/2634657",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMS",
+   "kind": null,
+   "title": "Mathematical Sciences: Group Project in Probability, Statistics and Computational Molecular Biology",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 1990,
+   "end_date": "1996-06-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9005833",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMS",
+   "kind": null,
+   "title": "Mathematical Sciences: Workshop on Statistical Methods in Molecular Biology; Berkeley, California; March 30 - April 3,1992",
+   "role": "co-PI",
+   "institution": "Mathematical Sciences Research Institute",
+   "start_year": 1986,
+   "end_date": "1993-09-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=8505550",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": null,
+   "title": "Conference: INTERNATIONAL CONFERENCE ON MOLECULAR BIOINFORMATICS, in Wadern, Germany, September 7-11, 1992",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 1992,
+   "end_date": "1993-07-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9211454",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": null,
+   "title": "Center for Computational Study of Macromolecular Structure- Function",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 1988,
+   "end_date": "1992-02-29",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=8714251",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMS",
+   "kind": null,
+   "title": "Mathematical Sciences: Mathematical Tools for Molecular Sequence Analysis",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 1988,
+   "end_date": "1990-12-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=8815106",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "CCF",
+   "kind": null,
+   "title": "A Study of Greatest Common Divisor and Lehmer Algorithms ForSeveral Integers",
+   "role": "PI",
+   "institution": "Idaho State University",
+   "start_year": 1975,
+   "end_date": "1976-10-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=7507070",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "fengzhu-sun",
+   "name": "Fengzhu Sun",
+   "shared_papers": 24,
+   "strength": 7.072,
+   "years": [
+    1995,
+    2019
+   ]
+  },
+  {
+   "id": "simon-tavare",
+   "name": "Simon Tavaré",
+   "shared_papers": 2,
+   "strength": 0.833,
+   "years": [
+    1991,
+    2005
+   ]
+  },
+  {
+   "id": "andrew-smith",
+   "name": "Andrew Smith",
+   "shared_papers": 1,
+   "strength": 0.5,
+   "years": [
+    2013,
+    2013
+   ]
+  },
+  {
+   "id": "jed-fuhrman",
+   "name": "Jed Fuhrman",
+   "shared_papers": 1,
+   "strength": 0.2,
+   "years": [
+    2017,
+    2017
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "fengzhu-sun",
+    "name": "Fengzhu Sun"
+   },
+   {
+    "id": "paul-thomas",
+    "name": "Paul Thomas"
+   },
+   {
+    "id": "helen-berman",
+    "name": "Helen Berman"
+   },
+   {
+    "id": "mark-chaisson",
+    "name": "Mark Chaisson"
+   },
+   {
+    "id": "simon-tavare",
+    "name": "Simon Tavaré"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "paul-thomas",
+    "name": "Paul Thomas"
+   },
+   {
+    "id": "mark-chaisson",
+    "name": "Mark Chaisson"
+   },
+   {
+    "id": "andrew-smith",
+    "name": "Andrew Smith"
+   },
+   {
+    "id": "simon-tavare",
+    "name": "Simon Tavaré"
+   },
+   {
+    "id": "fengzhu-sun",
+    "name": "Fengzhu Sun"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "fengzhu-sun",
+    "name": "Fengzhu Sun"
+   },
+   {
+    "id": "paul-thomas",
+    "name": "Paul Thomas"
+   },
+   {
+    "id": "mark-chaisson",
+    "name": "Mark Chaisson"
+   },
+   {
+    "id": "simon-tavare",
+    "name": "Simon Tavaré"
+   },
+   {
+    "id": "helen-berman",
+    "name": "Helen Berman"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "paul-thomas",
+    "name": "Paul Thomas"
+   },
+   {
+    "id": "mark-chaisson",
+    "name": "Mark Chaisson"
+   },
+   {
+    "id": "huaiyu-mi",
+    "name": "Huaiyu Mi"
+   },
+   {
+    "id": "andrew-smith",
+    "name": "Andrew Smith"
+   },
+   {
+    "id": "simon-tavare",
+    "name": "Simon Tavaré"
+   }
+  ]
+ }
+}

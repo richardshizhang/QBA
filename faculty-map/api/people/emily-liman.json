@@ -1,0 +1,238 @@
+{
+ "id": "emily-liman",
+ "name": "Emily Liman",
+ "title": "Harold Dornsife Chair in Neurosciences and Professor of Neurobiology and Molecular and Cellular Biosciences",
+ "department": "Neuroscience",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "Liman@usc.edu",
+ "website": "https://dornsife.usc.edu/limanlab/",
+ "profile": "https://dornsife.usc.edu/profile/emily-liman/",
+ "photo": "https://dornsife.usc.edu/neurobiology/wp-content/uploads/sites/171/2023/01/Emily-Liman.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/emily-liman.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Structure & molecular simulation"
+  },
+  "topics": [
+   {
+    "topic": "Biochemical Analysis and Sensing Techniques",
+    "share": 0.356
+   },
+   {
+    "topic": "Ion Channels and Receptors",
+    "share": 0.307
+   },
+   {
+    "topic": "Ion channel regulation and function",
+    "share": 0.183
+   },
+   {
+    "topic": "Olfactory and Sensory Function Studies",
+    "share": 0.071
+   },
+   {
+    "topic": "Neurobiology and Insect Physiology Research",
+    "share": 0.037
+   }
+  ],
+  "terms": [
+   "taste",
+   "sour",
+   "proton",
+   "channel",
+   "taste cells",
+   "channels",
+   "neurobiology",
+   "gating",
+   "ion channels",
+   "transduction",
+   "trpm5",
+   "otopetrin",
+   "olfactory",
+   "receptors",
+   "olfaction",
+   "protons",
+   "gustatory",
+   "intracellular",
+   "channel structure",
+   "subtype-specific"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Neural data analysis",
+   "family": "Neural data",
+   "level": "potential",
+   "share_of_papers": 0.098,
+   "papers": 7,
+   "of_papers": 74,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Structural motifs for subtype-specific pH-sensitive gating of vertebrate otopetrin proton channels",
+    "year": 2022,
+    "venue": "eLife",
+    "url": "https://doi.org/10.7554/elife.77946"
+   }
+  }
+ ],
+ "lab": {
+  "members": 7,
+  "members_source": "website",
+  "members_page": "https://limanlab.com/lab-members/",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 74,
+  "h_index": 39,
+  "citations": 7527,
+  "first_paper_year": 1983,
+  "papers_per_year": {
+   "2017": 0,
+   "2018": 2,
+   "2019": 2,
+   "2020": 3,
+   "2021": 4,
+   "2022": 3,
+   "2023": 5,
+   "2024": 2,
+   "2025": 1,
+   "2026": 0
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Epitope Tagging with Genome Editing in Mice Reveals That the Proton Channel OTOP1 Is Apically Localized and Not Restricted to Type III “Sour” Taste Receptor Cells",
+   "year": 2024,
+   "venue": "Journal of Neuroscience",
+   "url": "https://doi.org/10.1523/jneurosci.1560-24.2024"
+  },
+  {
+   "title": "Activation of the proton channel OTOP1 by ammonium chloride as a mechanism for taste transduction",
+   "year": 2024,
+   "venue": "Biophysical Journal",
+   "url": "https://doi.org/10.1016/j.bpj.2023.11.266"
+  },
+  {
+   "title": "The proton channel OTOP1 is a sensor for the taste of ammonium chloride",
+   "year": 2023,
+   "venue": "Nature Communications",
+   "url": "https://doi.org/10.1038/s41467-023-41637-4"
+  },
+  {
+   "title": "Zinc activation of OTOP proton channels identifies structural elements of the gating apparatus",
+   "year": 2023,
+   "venue": "eLife",
+   "url": "https://doi.org/10.7554/elife.85317"
+  },
+  {
+   "title": "Proton Channels",
+   "year": 2023,
+   "venue": "CRC Press eBooks",
+   "url": "https://doi.org/10.1201/9781003096276-28"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "david-mckemy",
+   "name": "David McKemy",
+   "shared_papers": 2,
+   "strength": 0.45,
+   "years": [
+    2007,
+    2008
+   ]
+  },
+  {
+   "id": "don-b-arnold",
+   "name": "Don B. Arnold",
+   "shared_papers": 2,
+   "strength": 0.341,
+   "years": [
+    2003,
+    2013
+   ]
+  },
+  {
+   "id": "michael-quick",
+   "name": "Michael Quick",
+   "shared_papers": 1,
+   "strength": 0.25,
+   "years": [
+    2003,
+    2003
+   ]
+  },
+  {
+   "id": "vsevolod-katritch",
+   "name": "Vsevolod \"Seva\" Katritch",
+   "shared_papers": 1,
+   "strength": 0.2,
+   "years": [
+    2018,
+    2018
+   ]
+  },
+  {
+   "id": "andrew-smith",
+   "name": "Andrew Smith",
+   "shared_papers": 1,
+   "strength": 0.111,
+   "years": [
+    2018,
+    2018
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "david-mckemy",
+    "name": "David McKemy"
+   },
+   {
+    "id": "michael-quick",
+    "name": "Michael Quick"
+   },
+   {
+    "id": "lauren-mcelvain",
+    "name": "Lauren McElvain"
+   },
+   {
+    "id": "s-hires",
+    "name": "S. Andrew Hires"
+   },
+   {
+    "id": "dion-dickman",
+    "name": "Dion Dickman"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "vsevolod-katritch",
+    "name": "Vsevolod \"Seva\" Katritch"
+   },
+   {
+    "id": "michael-lieber",
+    "name": "Michael Lieber"
+   },
+   {
+    "id": "xiaojiang-chen",
+    "name": "Xiaojiang Chen"
+   },
+   {
+    "id": "cornelius-gati",
+    "name": "Cornelius Gati"
+   },
+   {
+    "id": "s-hires",
+    "name": "S. Andrew Hires"
+   }
+  ]
+ }
+}

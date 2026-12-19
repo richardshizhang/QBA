@@ -1,0 +1,308 @@
+{
+ "id": "hanna-damasio",
+ "name": "Hanna Damasio",
+ "title": "University Professor, Professor of Psychology and Neurology, and Dana Dornsife Chair in Neuroscience",
+ "department": "Psychology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "hdamasio@college.usc.edu",
+ "website": null,
+ "profile": "https://dornsife.usc.edu/profile/hanna-damasio/",
+ "photo": null,
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/hanna-damasio.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Neuroimaging analysis"
+  },
+  "topics": [
+   {
+    "topic": "Neurobiology of Language and Bilingualism",
+    "share": 0.153
+   },
+   {
+    "topic": "Philosophy and Theoretical Science",
+    "share": 0.116
+   },
+   {
+    "topic": "Neuroscience and Music Perception",
+    "share": 0.097
+   },
+   {
+    "topic": "Neural and Behavioral Psychology Studies",
+    "share": 0.078
+   },
+   {
+    "topic": "Medical Image Segmentation Techniques",
+    "share": 0.056
+   }
+  ],
+  "terms": [
+   "consciousness",
+   "brain",
+   "neurobiology",
+   "cortex",
+   "feelings",
+   "language",
+   "damasio",
+   "social",
+   "antonio damasio",
+   "music",
+   "social conduct",
+   "neuroscience",
+   "education",
+   "subjectivity",
+   "social behavior",
+   "aphasia",
+   "cortical",
+   "emotional",
+   "auditory",
+   "emotion"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.222,
+   "papers": 33,
+   "of_papers": 183,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Changes in auditory cortical thickness following music training in children: converging longitudinal and cross-sectional results",
+    "year": 2020,
+    "venue": "Brain Structure and Function",
+    "url": "https://doi.org/10.1007/s00429-020-02135-1"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 183,
+  "h_index": 78,
+  "citations": 47898,
+  "first_paper_year": 1974,
+  "papers_per_year": {
+   "2017": 5,
+   "2018": 4,
+   "2019": 1,
+   "2020": 2,
+   "2021": 2,
+   "2022": 3,
+   "2023": 2,
+   "2024": 2,
+   "2025": 1,
+   "2026": 0
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Advances in the Neuroanatomical Correlates of Aphasia and the Understanding of the Neural Substrates of Language",
+   "year": 2025,
+   "venue": "Routledge eBooks",
+   "url": "https://doi.org/10.4324/9781003629610-8"
+  },
+  {
+   "title": "Homeostatic Feelings and the Emergence of Consciousness",
+   "year": 2024,
+   "venue": "Journal of Cognitive Neuroscience",
+   "url": "https://doi.org/10.1162/jocn_a_02119"
+  },
+  {
+   "title": "Sensing, feeling and consciousness",
+   "year": 2024,
+   "venue": "Philosophical Transactions of the Royal Society B Biological Sciences",
+   "url": "https://doi.org/10.1098/rstb.2023.0243"
+  },
+  {
+   "title": "Sensing is a far cry from sentience",
+   "year": 2023,
+   "venue": "Animal Sentience",
+   "url": "https://doi.org/10.51291/2377-7478.1805"
+  },
+  {
+   "title": "Hanna and Antonio Damasio",
+   "year": 2023,
+   "venue": "Neuron",
+   "url": "https://doi.org/10.1016/j.neuron.2023.09.026"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "antonio-damasio",
+   "name": "Antonio Damasio",
+   "shared_papers": 87,
+   "strength": 46.789,
+   "years": [
+    1975,
+    2025
+   ]
+  },
+  {
+   "id": "antoine-bechara",
+   "name": "Antoine Bechara",
+   "shared_papers": 21,
+   "strength": 7.126,
+   "years": [
+    1994,
+    2012
+   ]
+  },
+  {
+   "id": "assal-habibi",
+   "name": "Assal Habibi",
+   "shared_papers": 8,
+   "strength": 2.444,
+   "years": [
+    2014,
+    2021
+   ]
+  },
+  {
+   "id": "jonas-kaplan",
+   "name": "Jonas Kaplan",
+   "shared_papers": 9,
+   "strength": 2.228,
+   "years": [
+    2010,
+    2017
+   ]
+  },
+  {
+   "id": "anand-joshi",
+   "name": "Anand Joshi",
+   "shared_papers": 11,
+   "strength": 1.698,
+   "years": [
+    2009,
+    2020
+   ]
+  },
+  {
+   "id": "mary-immordino-yang",
+   "name": "Mary Helen Immordino-Yang",
+   "shared_papers": 4,
+   "strength": 1.444,
+   "years": [
+    2009,
+    2016
+   ]
+  },
+  {
+   "id": "xiao-fei-yang",
+   "name": "Xiao-Fei Yang",
+   "shared_papers": 2,
+   "strength": 1.0,
+   "years": [
+    2014,
+    2016
+   ]
+  },
+  {
+   "id": "lisa-aziz-zadeh",
+   "name": "Lisa Aziz-Zadeh",
+   "shared_papers": 4,
+   "strength": 0.75,
+   "years": [
+    2011,
+    2018
+   ]
+  },
+  {
+   "id": "justin-haldar",
+   "name": "Justin Haldar",
+   "shared_papers": 4,
+   "strength": 0.452,
+   "years": [
+    2014,
+    2020
+   ]
+  },
+  {
+   "id": "paul-thompson",
+   "name": "Paul Thompson",
+   "shared_papers": 2,
+   "strength": 0.254,
+   "years": [
+    2012,
+    2013
+   ]
+  },
+  {
+   "id": "arthur-toga",
+   "name": "Arthur Toga",
+   "shared_papers": 1,
+   "strength": 0.167,
+   "years": [
+    2010,
+    2010
+   ]
+  },
+  {
+   "id": "morteza-dehghani",
+   "name": "Morteza Dehghani",
+   "shared_papers": 1,
+   "strength": 0.111,
+   "years": [
+    2016,
+    2016
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "antonio-damasio",
+    "name": "Antonio Damasio"
+   },
+   {
+    "id": "jonas-kaplan",
+    "name": "Jonas Kaplan"
+   },
+   {
+    "id": "lisa-aziz-zadeh",
+    "name": "Lisa Aziz-Zadeh"
+   },
+   {
+    "id": "mary-immordino-yang",
+    "name": "Mary Helen Immordino-Yang"
+   },
+   {
+    "id": "xiao-fei-yang",
+    "name": "Xiao-Fei Yang"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "xiao-fei-yang",
+    "name": "Xiao-Fei Yang"
+   },
+   {
+    "id": "joel-hahn",
+    "name": "Joel Hahn"
+   },
+   {
+    "id": "larry-swanson",
+    "name": "Larry Swanson"
+   },
+   {
+    "id": "jonas-kaplan",
+    "name": "Jonas Kaplan"
+   },
+   {
+    "id": "paul-thompson",
+    "name": "Paul Thompson"
+   }
+  ]
+ }
+}

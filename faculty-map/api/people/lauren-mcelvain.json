@@ -1,0 +1,220 @@
+{
+ "id": "lauren-mcelvain",
+ "name": "Lauren McElvain",
+ "title": "Gabilan Assistant Professor of Neurobiology",
+ "department": "Neurobiology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "mcelvain@usc.edu",
+ "website": "https://www.mcelvainlab.org/",
+ "profile": "https://dornsife.usc.edu/profile/lauren-mcelvain/",
+ "photo": "https://dornsife.usc.edu/neurobiology/wp-content/uploads/sites/171/2023/01/Lauren-McElvain-2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/lauren-mcelvain.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Single-cell analysis"
+  },
+  "topics": [
+   {
+    "topic": "Neuroscience and Neuropharmacology Research",
+    "share": 0.362
+   },
+   {
+    "topic": "Vestibular and auditory disorders",
+    "share": 0.181
+   },
+   {
+    "topic": "Cleft Lip and Palate Research",
+    "share": 0.168
+   },
+   {
+    "topic": "Ion channel regulation and function",
+    "share": 0.128
+   },
+   {
+    "topic": "Neuroendocrine regulation and behavior",
+    "share": 0.101
+   }
+  ],
+  "terms": [
+   "vestibular",
+   "nerve",
+   "synaptic",
+   "synapses",
+   "release sites",
+   "short-term plasticity",
+   "depression",
+   "sensory",
+   "presynaptic",
+   "ultrastructure",
+   "firing",
+   "neurons",
+   "oropharyngeal",
+   "coordinated",
+   "central",
+   "postsynaptic",
+   "central amygdala",
+   "long-term potentiation",
+   "linear",
+   "gain control"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Neural data analysis",
+   "family": "Neural data",
+   "level": "potential",
+   "share_of_papers": 0.064,
+   "papers": 1,
+   "of_papers": 8,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Diverse Precerebellar Neurons Share Similar Intrinsic Excitability",
+    "year": 2011,
+    "venue": "Journal of Neuroscience",
+    "url": "https://doi.org/10.1523/jneurosci.3314-11.2011"
+   }
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 8,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  },
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 8,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": 6,
+  "members_source": "website",
+  "members_page": "https://www.mcelvainlab.org/team",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 8,
+  "h_index": 5,
+  "citations": 269,
+  "first_paper_year": 2008,
+  "papers_per_year": {
+   "2017": 0,
+   "2018": 0,
+   "2019": 1,
+   "2020": 0,
+   "2021": 0,
+   "2022": 0,
+   "2023": 0,
+   "2024": 0,
+   "2025": 1,
+   "2026": 1
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Implementation of Linear Sensory Signaling via Multiple Coordinated Mechanisms at Central Vestibular Nerve Synapses",
+   "year": 2015,
+   "venue": "Neuron",
+   "url": "https://doi.org/10.1016/j.neuron.2015.01.017"
+  },
+  {
+   "title": "Bidirectional Plasticity Gated by Hyperpolarization Controls the Gain of Postsynaptic Firing Responses at Central Vestibular Nerve Synapses",
+   "year": 2010,
+   "venue": "Neuron",
+   "url": "https://doi.org/10.1016/j.neuron.2010.09.025"
+  },
+  {
+   "title": "Sensory nerve-derived signaling coordinates oropharyngeal structural organization that supports suckling and vocalization in neonatal mice",
+   "year": 2026,
+   "venue": "Nature Communications",
+   "url": "https://doi.org/10.1038/s41467-026-74959-0"
+  },
+  {
+   "title": "A genetically-defined population of amygdalofugal neurons promotes suckling and early postnatal growth",
+   "year": 2025,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.1101/2025.10.18.683193"
+  },
+  {
+   "title": "Graded Coexpression of Ion Channel, Neurofilament, and Synaptic Genes in Fast-Spiking Vestibular Nucleus Neurons",
+   "year": 2019,
+   "venue": "Journal of Neuroscience",
+   "url": "https://doi.org/10.1523/jneurosci.1500-19.2019"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "jeffrey-moore",
+   "name": "Jeffrey Moore",
+   "shared_papers": 2,
+   "strength": 0.35,
+   "years": [
+    2015,
+    2026
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "jeffrey-moore",
+    "name": "Jeffrey Moore"
+   },
+   {
+    "id": "s-hires",
+    "name": "S. Andrew Hires"
+   },
+   {
+    "id": "sarah-bottjer",
+    "name": "Sarah Bottjer"
+   },
+   {
+    "id": "dion-dickman",
+    "name": "Dion Dickman"
+   },
+   {
+    "id": "don-b-arnold",
+    "name": "Don B. Arnold"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "don-b-arnold",
+    "name": "Don B. Arnold"
+   },
+   {
+    "id": "jeffrey-moore",
+    "name": "Jeffrey Moore"
+   },
+   {
+    "id": "rong-lu",
+    "name": "Rong Lu"
+   },
+   {
+    "id": "bartlett-mel",
+    "name": "Bartlett W. Mel"
+   },
+   {
+    "id": "judith-hirsch",
+    "name": "Judith Hirsch"
+   }
+  ]
+ }
+}

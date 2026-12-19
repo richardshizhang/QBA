@@ -1,0 +1,499 @@
+{
+ "id": "yan-liu",
+ "name": "Yan Liu",
+ "title": "Fletcher Jones Foundation Chair in Computer Science and Professor of Computer Science, Electrical and Computer Engineering, and Quantitative and Computational Biology",
+ "department": "Computer Science",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "yanliu.cs@usc.edu",
+ "website": "https://usc-melady.github.io/melady_website/people/",
+ "profile": "https://viterbi.usc.edu/directory/faculty/Liu/Yan",
+ "photo": "https://static.wixstatic.com/media/be55f0_4d82f7b530314266a1d187077322b1f7~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_4d82f7b530314266a1d187077322b1f7~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/yan-liu.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Machine learning & optimization",
+   "qcb/technique": "Machine learning & health data",
+   "all/field": "Machine learning & optimization",
+   "all/technique": "Language models & health data"
+  },
+  "topics": [
+   {
+    "topic": "Time Series Analysis and Forecasting",
+    "share": 0.114
+   },
+   {
+    "topic": "Misinformation and Its Impacts",
+    "share": 0.09
+   },
+   {
+    "topic": "Machine Learning in Healthcare",
+    "share": 0.054
+   },
+   {
+    "topic": "Explainable Artificial Intelligence (XAI)",
+    "share": 0.049
+   },
+   {
+    "topic": "Traffic Prediction and Management Techniques",
+    "share": 0.04
+   }
+  ],
+  "terms": [
+   "learning",
+   "time series",
+   "models",
+   "model",
+   "forecasting",
+   "social media",
+   "misinformation",
+   "prediction",
+   "neural",
+   "large language",
+   "deep",
+   "tasks",
+   "mining",
+   "networks",
+   "graph",
+   "real-world",
+   "temporal",
+   "llms",
+   "news",
+   "datasets"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Deep learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.355,
+   "papers": 89,
+   "of_papers": 307,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Speaking Numbers to LLMs: Multi-Wavelet Number Embeddings for Time Series Forecasting",
+    "year": 2026,
+    "venue": "International Joint Conference on Artificial Intelligence",
+    "url": "https://doi.org/10.24963/ijcai.2026/464"
+   }
+  },
+  {
+   "method": "Language models and text analysis",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.275,
+   "papers": 71,
+   "of_papers": 307,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "De-conflating Preference and Qualification: Constrained Dual-Perspective Reasoning for Job Recommendation with Large Language Models",
+    "year": 2026,
+    "venue": "arXiv (Cornell University)",
+    "url": "https://doi.org/10.48550/arxiv.2602.03097"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.209,
+   "papers": 69,
+   "of_papers": 307,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "When physics meets machine learning: a survey of physics-informed machine learning",
+    "year": 2025,
+    "venue": "Machine learning for computational science and engineering",
+    "url": "https://doi.org/10.1007/s44379-025-00016-0"
+   }
+  },
+  {
+   "method": "Health informatics",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.092,
+   "papers": 25,
+   "of_papers": 307,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Sample-Level Prototypical Federated Learning",
+    "year": 2025,
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "url": "https://doi.org/10.1109/tpami.2025.3612302"
+   }
+  },
+  {
+   "method": "Robotics and motion analysis",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.06,
+   "papers": 18,
+   "of_papers": 307,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Differentiable Approximations for Multi-resource Spatial Coverage Problems",
+    "year": 2021,
+    "venue": null,
+    "url": "https://openalex.org/W3130107745"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.055,
+   "papers": 20,
+   "of_papers": 307,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Sample-Level Prototypical Federated Learning",
+    "year": 2025,
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "url": "https://doi.org/10.1109/tpami.2025.3612302"
+   }
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.051,
+   "papers": 15,
+   "of_papers": 307,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "An Empirical Examination of Balancing Strategy for Counterfactual Estimation on Time Series",
+    "year": 2024,
+    "venue": "arXiv (Cornell University)",
+    "url": "https://doi.org/10.48550/arxiv.2408.08815"
+   }
+  },
+  {
+   "method": "Stochastic and agent-based modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.042,
+   "papers": 13,
+   "of_papers": 307,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "The Second Workshop on SciSoc Agents & LLMs: Agentic AI for Scientific and Societal Advances",
+    "year": 2026,
+    "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+    "url": "https://doi.org/10.1145/3770855.3818253"
+   }
+  }
+ ],
+ "lab": {
+  "members": 19,
+  "members_source": "estimate",
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 307,
+  "h_index": 57,
+  "citations": 18637,
+  "first_paper_year": 1998,
+  "papers_per_year": {
+   "2017": 18,
+   "2018": 24,
+   "2019": 17,
+   "2020": 17,
+   "2021": 27,
+   "2022": 16,
+   "2023": 14,
+   "2024": 16,
+   "2025": 18,
+   "2026": 23
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "TemporalBench: A Benchmark for Evaluating LLM-Based Agents on Contextual and Event-Informed Time Series Tasks",
+   "year": 2026,
+   "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+   "url": "https://doi.org/10.1145/3770855.3817485"
+  },
+  {
+   "title": "Deep Time-Series Forecasting in 10 Years: A Survey",
+   "year": 2026,
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "url": "https://doi.org/10.1109/tpami.2026.3742172"
+  },
+  {
+   "title": "Trustworthy Protein-Ligand Binding Affinity Prediction via Reliability-Aware Multi-Engine Fusion",
+   "year": 2026,
+   "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+   "url": "https://doi.org/10.1145/3770855.3818966"
+  },
+  {
+   "title": "De-conflating Preference and Qualification: Constrained Dual-Perspective Reasoning for Job Recommendation with Large Language Models",
+   "year": 2026,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2602.03097"
+  },
+  {
+   "title": "Adaptive Collaboration with Humans: Metacognitive Policy Optimization for Multi-Agent LLMs with Continual Learning",
+   "year": 2026,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2603.07972"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NSF",
+   "funder": "GCP",
+   "kind": null,
+   "title": "IUCRC Phase I University of Southern California: Center for CO2 Storage Modeling, Analytics, and Risk Reduction Technologies (CO2-SMART)",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2024,
+   "end_date": "2030-09-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2413417",
+   "active": true
+  },
+  {
+   "source": "NSF",
+   "funder": "GCP",
+   "kind": null,
+   "title": "CAIG: Advancing Subsurface Flow and Transport Modeling with Physics-Informed Causal Deep Learning Models",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2024,
+   "end_date": "2027-11-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2425919",
+   "active": true
+  },
+  {
+   "source": "NSF",
+   "funder": "BCP",
+   "kind": null,
+   "title": "MIM: Machine Learning, Systems Modeling, and Experimental Approaches to Understand the Universal Rules of Life of Microbiota Using Marine Time Series Data",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2022,
+   "end_date": "2027-09-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2125142",
+   "active": true
+  },
+  {
+   "source": "NSF",
+   "funder": "IIS",
+   "kind": null,
+   "title": "III:Small: A novel machine learning framework for combating misinformation in real life",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2022,
+   "end_date": "2025-04-18",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2226087",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "CCF",
+   "kind": null,
+   "title": "FMitF: A Novel Framework for Learning Formal Abstractions and Causal Relations from Temporal Behaviors",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2018,
+   "end_date": "2024-09-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1837131",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "RISE",
+   "kind": null,
+   "title": "IUCRC Planning Grant University of Southern California: Center for CO2 Storage Modeling, Analytics, and Risk Reduction Technologies (CO2-Smart)",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2023,
+   "end_date": "2023-12-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2231665",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "IIS",
+   "kind": "CAREER",
+   "title": "A Novel Framework for Knowledge Discovery from Time Series Data in Biology and Climate Science",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2013,
+   "end_date": "2021-02-28",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1254206",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "IIS",
+   "kind": null,
+   "title": "III: Small: Robustness in Social Network Analysis: Models, Inference, and Algorithms",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2016,
+   "end_date": "2020-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1619458",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "CCF",
+   "kind": null,
+   "title": "CyberSEES: Type 1: A Novel Machine Learning Framework for Urban Heat Island Causal Analysis: a Fusion of Observations and Physical Models",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2015,
+   "end_date": "2019-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1539608",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "IIS",
+   "kind": null,
+   "title": "III: Small: Uncovering the Myths of Unlikelihood: Granger Graphical Models for Anomaly Detection in Multivariate Time-Series Data",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2011,
+   "end_date": "2016-07-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1117740",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "IIS",
+   "kind": null,
+   "title": "Funding Support for US Students Attending KDD 2011",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2011,
+   "end_date": "2012-03-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1134990",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "ruishan-liu",
+   "name": "Ruishan Liu",
+   "shared_papers": 2,
+   "strength": 0.5,
+   "years": [
+    2025,
+    2026
+   ]
+  },
+  {
+   "id": "vsevolod-katritch",
+   "name": "Vsevolod \"Seva\" Katritch",
+   "shared_papers": 1,
+   "strength": 0.125,
+   "years": [
+    2026,
+    2026
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "meisam-razaviyayn",
+    "name": "Meisam Razaviyayn"
+   },
+   {
+    "id": "ruishan-liu",
+    "name": "Ruishan Liu"
+   },
+   {
+    "id": "krishna-garikipati",
+    "name": "Krishna Garikipati"
+   },
+   {
+    "id": "paul-newton",
+    "name": "Paul Newton"
+   },
+   {
+    "id": "paul-thompson",
+    "name": "Paul Thompson"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "ruishan-liu",
+    "name": "Ruishan Liu"
+   },
+   {
+    "id": "krishna-garikipati",
+    "name": "Krishna Garikipati"
+   },
+   {
+    "id": "meisam-razaviyayn",
+    "name": "Meisam Razaviyayn"
+   },
+   {
+    "id": "paul-newton",
+    "name": "Paul Newton"
+   },
+   {
+    "id": "jerry-s-h-lee",
+    "name": "Jerry S.H. Lee"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "meisam-razaviyayn",
+    "name": "Meisam Razaviyayn"
+   },
+   {
+    "id": "ruishan-liu",
+    "name": "Ruishan Liu"
+   },
+   {
+    "id": "morteza-dehghani",
+    "name": "Morteza Dehghani"
+   },
+   {
+    "id": "lu-zhang",
+    "name": "Lu Zhang"
+   },
+   {
+    "id": "jonas-kaplan",
+    "name": "Jonas Kaplan"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "ruishan-liu",
+    "name": "Ruishan Liu"
+   },
+   {
+    "id": "morteza-dehghani",
+    "name": "Morteza Dehghani"
+   },
+   {
+    "id": "krishna-garikipati",
+    "name": "Krishna Garikipati"
+   },
+   {
+    "id": "meisam-razaviyayn",
+    "name": "Meisam Razaviyayn"
+   },
+   {
+    "id": "antonio-damasio",
+    "name": "Antonio Damasio"
+   }
+  ]
+ }
+}

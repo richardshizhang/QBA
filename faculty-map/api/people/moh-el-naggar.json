@@ -1,0 +1,287 @@
+{
+ "id": "moh-el-naggar",
+ "name": "Moh El-Naggar",
+ "title": "Dean's Professor of Physics and Astronomy and Professor of Physics and Astronomy, Chemistry and Molecular and Cellular Biosciences",
+ "department": "Physics and Astronomy",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "mnaggar@usc.edu",
+ "website": "http://www.elnaggarlab.org",
+ "profile": "https://dornsife.usc.edu/profile/moh-el-naggar/",
+ "photo": "https://dornsife.usc.edu/wp-content/uploads/2023/04/photo_1013055-1-500x700.jpg?v=1793917779",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/moh-el-naggar.html",
+ "research": {
+  "areas": {
+   "all/field": "Ocean & microbial ecology",
+   "all/technique": "Microbiome & marine omics"
+  },
+  "topics": [
+   {
+    "topic": "Microbial Fuel Cells and Bioremediation",
+    "share": 0.781
+   },
+   {
+    "topic": "Advanced Electron Microscopy Techniques and Applications",
+    "share": 0.06
+   },
+   {
+    "topic": "Bacterial biofilms and quorum sensing",
+    "share": 0.021
+   },
+   {
+    "topic": "Molecular Junctions and Nanostructures",
+    "share": 0.014
+   },
+   {
+    "topic": "Calcium Carbonate Crystallization and Inhibition",
+    "share": 0.011
+   }
+  ],
+  "terms": [
+   "electron",
+   "extracellular electron",
+   "oneidensis",
+   "electron transfer",
+   "shewanella",
+   "mr-1",
+   "microbial",
+   "electron transport",
+   "nanowires",
+   "cytochromes",
+   "bacterial nanowires",
+   "biofilm",
+   "biofilms",
+   "redox",
+   "bacteria",
+   "multiheme",
+   "bioelectrocatalysis",
+   "conduction",
+   "eet",
+   "conductive"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.153,
+   "papers": 15,
+   "of_papers": 106,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Light-directed biofilm formation reveals the functional contributions of periplasmic cytochromes to the electrochemical activity of Shewanella oneidensis",
+    "year": 2026,
+    "venue": "mBio",
+    "url": "https://doi.org/10.1128/mbio.01264-26"
+   }
+  },
+  {
+   "method": "Metagenomics and microbiome analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.054,
+   "papers": 4,
+   "of_papers": 106,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Metagenome-assembled genome sequence of Candidatus Electrothrix sp. NPCB-01 from Southern California marine sediments",
+    "year": 2026,
+    "venue": "Microbiology Resource Announcements",
+    "url": "https://doi.org/10.1128/mra.00025-26"
+   }
+  },
+  {
+   "method": "Structure determination",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.052,
+   "papers": 5,
+   "of_papers": 106,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A 3D Soft X-Ray Structural Atlas of Multicellular Cable Bacteria",
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.09.16.752168"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.279,
+   "papers": 28,
+   "of_papers": 106,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A 3D Soft X-Ray Structural Atlas of Multicellular Cable Bacteria",
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.09.16.752168"
+   }
+  },
+  {
+   "method": "Computational neuroscience",
+   "family": "Neural data",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 106,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 106,
+  "h_index": 35,
+  "citations": 5592,
+  "first_paper_year": 2008,
+  "papers_per_year": {
+   "2017": 3,
+   "2018": 11,
+   "2019": 9,
+   "2020": 8,
+   "2021": 7,
+   "2022": 3,
+   "2023": 4,
+   "2024": 3,
+   "2025": 2,
+   "2026": 8
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Light-directed biofilm formation reveals the functional contributions of periplasmic cytochromes to the electrochemical activity of Shewanella oneidensis",
+   "year": 2026,
+   "venue": "mBio",
+   "url": "https://doi.org/10.1128/mbio.01264-26"
+  },
+  {
+   "title": "Metagenome-assembled genome sequence of Candidatus Electrothrix sp. NPCB-01 from Southern California marine sediments",
+   "year": 2026,
+   "venue": "Microbiology Resource Announcements",
+   "url": "https://doi.org/10.1128/mra.00025-26"
+  },
+  {
+   "title": "Living electronic transistors with tunable conductivity",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.09.01.748419"
+  },
+  {
+   "title": "Spin-Dependent Extracellular Respiration",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.05.29.728850"
+  },
+  {
+   "title": "A 3D Soft X-Ray Structural Atlas of Multicellular Cable Bacteria",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.09.16.752168"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "james-boedicker",
+   "name": "James Boedicker",
+   "shared_papers": 10,
+   "strength": 2.102,
+   "years": [
+    2015,
+    2026
+   ]
+  },
+  {
+   "id": "aiichiro-nakano",
+   "name": "Aiichiro Nakano",
+   "shared_papers": 3,
+   "strength": 0.667,
+   "years": [
+    2014,
+    2017
+   ]
+  },
+  {
+   "id": "steven-finkel",
+   "name": "Steven Finkel",
+   "shared_papers": 2,
+   "strength": 0.5,
+   "years": [
+    2012,
+    2017
+   ]
+  },
+  {
+   "id": "fabien-pinaud",
+   "name": "Fabien Pinaud",
+   "shared_papers": 1,
+   "strength": 0.2,
+   "years": [
+    2022,
+    2022
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "james-boedicker",
+    "name": "James Boedicker"
+   },
+   {
+    "id": "steven-finkel",
+    "name": "Steven Finkel"
+   },
+   {
+    "id": "john-heidelberg",
+    "name": "John Heidelberg"
+   },
+   {
+    "id": "julia-schwartzman",
+    "name": "Julia Schwartzman"
+   },
+   {
+    "id": "cameron-thrash",
+    "name": "Cameron Thrash"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "james-boedicker",
+    "name": "James Boedicker"
+   },
+   {
+    "id": "s-hires",
+    "name": "S. Andrew Hires"
+   },
+   {
+    "id": "julia-schwartzman",
+    "name": "Julia Schwartzman"
+   },
+   {
+    "id": "steven-finkel",
+    "name": "Steven Finkel"
+   },
+   {
+    "id": "susan-forsburg",
+    "name": "Susan L Forsburg"
+   }
+  ]
+ }
+}

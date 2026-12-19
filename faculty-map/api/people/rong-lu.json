@@ -1,0 +1,235 @@
+{
+ "id": "rong-lu",
+ "name": "Rong Lu",
+ "title": "Professor, Stem Cell Biology and Regenerative Medicine, Biomedical Engineering, Medicine, Gerontology; Leukemia & Lymphoma Society Scholar",
+ "department": "Stem Cell Biology and Regenerative Medicine",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "ronglu@usc.edu",
+ "website": "https://ronglulab.usc.edu/",
+ "profile": "https://bme.usc.edu/directory/faculty/profile/?lname=Lu&fname=Rong",
+ "photo": "https://viterbi.usc.edu/directory/images/c6764798b0ed01c2d39cd8f8c8ac47db.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/rong-lu.html",
+ "research": {
+  "areas": {
+   "all/field": "Cancer & clinical research",
+   "all/technique": "Single-cell analysis"
+  },
+  "topics": [
+   {
+    "topic": "Hematopoietic Stem Cell Transplantation",
+    "share": 0.638
+   },
+   {
+    "topic": "Single-cell and spatial transcriptomics",
+    "share": 0.117
+   },
+   {
+    "topic": "Cytokine Signaling Pathways and Interactions",
+    "share": 0.043
+   },
+   {
+    "topic": "Acute Myeloid Leukemia Research",
+    "share": 0.036
+   },
+   {
+    "topic": "Gout, Hyperuricemia, Uric Acid",
+    "share": 0.035
+   }
+  ],
+  "terms": [
+   "hematopoietic",
+   "hematopoietic stem",
+   "hematopoiesis",
+   "hsc",
+   "clonal",
+   "clonal tracking",
+   "stem cells",
+   "transplantation",
+   "hscs",
+   "cell",
+   "marrow",
+   "bone marrow",
+   "molecular networks",
+   "intercellular",
+   "barcoding",
+   "clones",
+   "intercellular signaling",
+   "blood",
+   "differentiation",
+   "wnt1"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.419,
+   "papers": 10,
+   "of_papers": 28,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Quantitative association between gene expression and blood cell production of individual hematopoietic stem cells in mice",
+    "year": 2024,
+    "venue": "Science Advances",
+    "url": "https://doi.org/10.1126/sciadv.adk2132"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.16,
+   "papers": 3,
+   "of_papers": 28,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Quantitative association between gene expression and blood cell production of individual hematopoietic stem cells in mice",
+    "year": 2024,
+    "venue": "Science Advances",
+    "url": "https://doi.org/10.1126/sciadv.adk2132"
+   }
+  },
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 28,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": 16,
+  "members_source": "website",
+  "members_page": "https://ronglulab.usc.edu/lab-members/",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 28,
+  "h_index": 16,
+  "citations": 1510,
+  "first_paper_year": 1996,
+  "papers_per_year": {
+   "2017": 3,
+   "2018": 3,
+   "2019": 3,
+   "2020": 2,
+   "2021": 2,
+   "2022": 0,
+   "2023": 3,
+   "2024": 3,
+   "2025": 0,
+   "2026": 1
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Quantitative association between gene expression and blood cell production of individual hematopoietic stem cells in mice",
+   "year": 2024,
+   "venue": "Science Advances",
+   "url": "https://doi.org/10.1126/sciadv.adk2132"
+  },
+  {
+   "title": "3176 – CELLULAR AND MOLECULAR NETWORKS OF INTERCELLULAR SIGNALING IN BONE MARROW HEMATOPOIESIS",
+   "year": 2024,
+   "venue": "Experimental Hematology",
+   "url": "https://doi.org/10.1016/j.exphem.2024.104496"
+  },
+  {
+   "title": "Lineage tracking to reveal the fate of hematopoietic stem cells influenced by Flk2− multipotent progenitors after transplantation",
+   "year": 2023,
+   "venue": "Experimental & Molecular Medicine",
+   "url": "https://doi.org/10.1038/s12276-022-00922-w"
+  },
+  {
+   "title": "Deciphering intratumoral heterogeneity using integrated clonal tracking and single-cell transcriptome analyses",
+   "year": 2021,
+   "venue": "Nature Communications",
+   "url": "https://doi.org/10.1038/s41467-021-26771-1"
+  },
+  {
+   "title": "Clonal tracking using embedded viral barcoding and high-throughput sequencing",
+   "year": 2020,
+   "venue": "Nature Protocols",
+   "url": "https://doi.org/10.1038/s41596-019-0290-z"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "keyue-shen",
+   "name": "Keyue Shen",
+   "shared_papers": 2,
+   "strength": 0.25,
+   "years": [
+    2020,
+    2021
+   ]
+  },
+  {
+   "id": "scott-fraser",
+   "name": "Scott Fraser",
+   "shared_papers": 1,
+   "strength": 0.125,
+   "years": [
+    2020,
+    2020
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "adam-maclean",
+    "name": "Adam MacLean"
+   },
+   {
+    "id": "kelly-street",
+    "name": "Kelly N. Street"
+   },
+   {
+    "id": "andrew-mcmahon",
+    "name": "Andrew McMahon"
+   },
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "jonathan-buckley",
+    "name": "Jonathan David Buckley"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "andrew-mcmahon",
+    "name": "Andrew McMahon"
+   },
+   {
+    "id": "francesca-mariani",
+    "name": "Francesca Mariani"
+   },
+   {
+    "id": "kelly-street",
+    "name": "Kelly N. Street"
+   },
+   {
+    "id": "jeffrey-moore",
+    "name": "Jeffrey Moore"
+   },
+   {
+    "id": "lauren-mcelvain",
+    "name": "Lauren McElvain"
+   }
+  ]
+ }
+}

@@ -1,0 +1,250 @@
+{
+ "id": "fabien-pinaud",
+ "name": "Fabien Pinaud",
+ "title": "Associate Professor of Molecular and Cellular Biosciences and Physics and Astronomy",
+ "department": "Molecular and Cellular Biosciences",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "pinaud@usc.edu",
+ "website": "https://dornsife.usc.edu/smbg/",
+ "profile": "https://dornsife.usc.edu/profile/fabien-pinaud/",
+ "photo": "https://dornsife.usc.edu/wp-content/uploads/2023/04/photo_1038347-500x700.jpg?v=1793917798",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/fabien-pinaud.html",
+ "research": {
+  "areas": {
+   "all/field": "Imaging & biophysics",
+   "all/technique": "Imaging physics & devices"
+  },
+  "topics": [
+   {
+    "topic": "Nuclear Structure and Function",
+    "share": 0.231
+   },
+   {
+    "topic": "Advanced Fluorescence Microscopy Techniques",
+    "share": 0.211
+   },
+   {
+    "topic": "Quantum Dots Synthesis And Properties",
+    "share": 0.161
+   },
+   {
+    "topic": "Gold and Silver Nanoparticles Synthesis and Applications",
+    "share": 0.109
+   },
+   {
+    "topic": "Caveolin-1 and cellular processes",
+    "share": 0.055
+   }
+  ],
+  "terms": [
+   "emerin",
+   "single-molecule",
+   "muscular dystrophy",
+   "nuclear envelope",
+   "emery-dreifuss muscular",
+   "linc",
+   "imaging",
+   "quantum dots",
+   "nanoclusters",
+   "nanoscale",
+   "mechanics",
+   "protein",
+   "mechanotransduction",
+   "nanodomains",
+   "tracking",
+   "bps2025",
+   "membrane",
+   "endoplasmic reticulum",
+   "split",
+   "protein diffusion"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.098,
+   "papers": 7,
+   "of_papers": 68,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Cell-Shaping Micropatterns for Quantitative Super-Resolution Microscopy Imaging of Membrane Mechanosensing Proteins",
+    "year": 2017,
+    "venue": "ACS Applied Materials & Interfaces",
+    "url": "https://doi.org/10.1021/acsami.7b09743"
+   }
+  },
+  {
+   "method": "Imaging physics and reconstruction",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.024,
+   "papers": 1,
+   "of_papers": 68,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Cellular imaging by targeted assembly of hot-spot SERS and photoacoustic nanoprobes using split-fluorescent protein scaffolds",
+    "year": 2018,
+    "venue": "Nature Communications",
+    "url": "https://doi.org/10.1038/s41467-018-03046-w"
+   }
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.034,
+   "papers": 3,
+   "of_papers": 68,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Cellular imaging by targeted assembly of hot-spot SERS and photoacoustic nanoprobes using split-fluorescent protein scaffolds",
+    "year": 2018,
+    "venue": "Nature Communications",
+    "url": "https://doi.org/10.1038/s41467-018-03046-w"
+   }
+  }
+ ],
+ "lab": {
+  "members": 6,
+  "members_source": "website",
+  "members_page": "https://dornsife.usc.edu/smbg/lab-members-single-molecule-biophotonics-group/",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 68,
+  "h_index": 30,
+  "citations": 13438,
+  "first_paper_year": 2000,
+  "papers_per_year": {
+   "2017": 2,
+   "2018": 3,
+   "2019": 3,
+   "2020": 4,
+   "2021": 1,
+   "2022": 3,
+   "2023": 1,
+   "2024": 0,
+   "2025": 3,
+   "2026": 1
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "The nanoscale mobility of calcium channels is driven by readily releasable synaptic vesicles to support precise neurotransmission in live C. elegans",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.03.29.715107"
+  },
+  {
+   "title": "Bioactivation of particles",
+   "year": 2023,
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "url": "https://openalex.org/W4307619851"
+  },
+  {
+   "title": "Emerin self-assembly and nucleoskeletal coupling regulate nuclear envelope mechanics against stress",
+   "year": 2022,
+   "venue": "Journal of Cell Science",
+   "url": "https://doi.org/10.1242/jcs.258969"
+  },
+  {
+   "title": "In Vivo Single-Molecule Tracking of Voltage-Gated Calcium Channels with Split-Fluorescent Proteins in CRISPR-Engineered C. elegans",
+   "year": 2020,
+   "venue": "Neuromethods",
+   "url": "https://doi.org/10.1007/978-1-0716-0532-5_2"
+  },
+  {
+   "title": "Mapping the Emerin Interactome by Apex Proximity Labeling",
+   "year": 2020,
+   "venue": "Biophysical Journal",
+   "url": "https://doi.org/10.1016/j.bpj.2019.11.1208"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "christoph-haselwandter",
+   "name": "Christoph Haselwandter",
+   "shared_papers": 2,
+   "strength": 0.833,
+   "years": [
+    2021,
+    2025
+   ]
+  },
+  {
+   "id": "myron-goodman",
+   "name": "Myron Goodman",
+   "shared_papers": 2,
+   "strength": 0.211,
+   "years": [
+    2019,
+    2022
+   ]
+  },
+  {
+   "id": "moh-el-naggar",
+   "name": "Moh El-Naggar",
+   "shared_papers": 1,
+   "strength": 0.2,
+   "years": [
+    2022,
+    2022
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "peter-yingxiao-wang",
+    "name": "Peter Yingxiao Wang"
+   },
+   {
+    "id": "christoph-haselwandter",
+    "name": "Christoph Haselwandter"
+   },
+   {
+    "id": "cornelius-gati",
+    "name": "Cornelius Gati"
+   },
+   {
+    "id": "cristina-zavaleta",
+    "name": "Cristina Zavaleta"
+   },
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "le-trinh",
+    "name": "Le Trinh"
+   },
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   },
+   {
+    "id": "zhengchang-kou",
+    "name": "Zhengchang Kou"
+   },
+   {
+    "id": "yaoheng-yang",
+    "name": "Yaoheng (Mack) Yang"
+   },
+   {
+    "id": "jesse-yen",
+    "name": "Jesse Tong-Pin Yen"
+   }
+  ]
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "id": "judith-hirsch",
+ "name": "Judith Hirsch",
+ "title": "Professor of Neurobiology",
+ "department": "Neurobiology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "jhirsch@usc.edu",
+ "website": null,
+ "profile": "https://dornsife.usc.edu/profile/judith-hirsch/",
+ "photo": "https://dornsife.usc.edu/neurobiology/wp-content/uploads/sites/171/2023/01/Judith-Hirsch.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/judith-hirsch.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Neural data & computation"
+  },
+  "topics": [
+   {
+    "topic": "Visual perception and processing mechanisms",
+    "share": 0.88
+   },
+   {
+    "topic": "Neural dynamics and brain function",
+    "share": 0.055
+   },
+   {
+    "topic": "Neuroscience and Neuropharmacology Research",
+    "share": 0.043
+   },
+   {
+    "topic": "Cell Image Analysis Techniques",
+    "share": 0.022
+   },
+   {
+    "topic": "Consumer Attitudes and Food Labeling",
+    "share": 0.0
+   }
+  ],
+  "terms": [
+   "receptive",
+   "receptive fields",
+   "thalamic",
+   "visual",
+   "relay",
+   "thalamus",
+   "geniculate",
+   "geniculate nucleus",
+   "lateral geniculate",
+   "retinal",
+   "visual cortex",
+   "cells",
+   "visual processing",
+   "interneurons",
+   "receptive field",
+   "cat visual",
+   "ganglion cells",
+   "inhibitory",
+   "thalamocortical",
+   "simple cells"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Neural data analysis",
+   "family": "Neural data",
+   "level": "potential",
+   "share_of_papers": 0.223,
+   "papers": 5,
+   "of_papers": 24,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Local interneurons in the murine visual thalamus have diverse receptive fields and can provide feature selective inhibition to relay cells",
+    "year": 2023,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.1101/2023.08.10.549394"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 24,
+  "h_index": 20,
+  "citations": 2110,
+  "first_paper_year": 1995,
+  "papers_per_year": {
+   "2017": 1,
+   "2018": 0,
+   "2019": 0,
+   "2020": 1,
+   "2021": 0,
+   "2022": 0,
+   "2023": 2,
+   "2024": 0,
+   "2025": 0,
+   "2026": 0
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Local interneurons in the murine visual thalamus have diverse receptive fields and can provide feature selective inhibition to relay cells",
+   "year": 2023,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.1101/2023.08.10.549394"
+  },
+  {
+   "title": "How the LGN Forwards Retinal Information to the Cortex",
+   "year": 2023,
+   "venue": "Oxford University Press eBooks",
+   "url": "https://doi.org/10.1093/med/9780197676158.003.0063"
+  },
+  {
+   "title": "Visual Information Processing in the Ventral Division of the Mouse Lateral Geniculate Nucleus of the Thalamus",
+   "year": 2020,
+   "venue": "Journal of Neuroscience",
+   "url": "https://doi.org/10.1523/jneurosci.2602-19.2020"
+  },
+  {
+   "title": "Spatial scale of receptive fields in the visual sector of the cat thalamic reticular nucleus",
+   "year": 2017,
+   "venue": "Nature Communications",
+   "url": "https://doi.org/10.1038/s41467-017-00762-7"
+  },
+  {
+   "title": "Synaptic Contributions to Receptive Field Structure and Response Properties in the Rodent Lateral Geniculate Nucleus of the Thalamus",
+   "year": 2016,
+   "venue": "Journal of Neuroscience",
+   "url": "https://doi.org/10.1523/jneurosci.1045-16.2016"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "bartlett-mel",
+    "name": "Bartlett W. Mel"
+   },
+   {
+    "id": "s-hires",
+    "name": "S. Andrew Hires"
+   },
+   {
+    "id": "lauren-mcelvain",
+    "name": "Lauren McElvain"
+   },
+   {
+    "id": "jeffrey-moore",
+    "name": "Jeffrey Moore"
+   },
+   {
+    "id": "vasileios-christopoulos",
+    "name": "Vasileios N. Christopoulos"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "sarah-bottjer",
+    "name": "Sarah Bottjer"
+   },
+   {
+    "id": "bartlett-mel",
+    "name": "Bartlett W. Mel"
+   },
+   {
+    "id": "don-b-arnold",
+    "name": "Don B. Arnold"
+   },
+   {
+    "id": "bruce-herring",
+    "name": "Bruce Herring"
+   },
+   {
+    "id": "lauren-mcelvain",
+    "name": "Lauren McElvain"
+   }
+  ]
+ }
+}

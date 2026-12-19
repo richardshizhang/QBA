@@ -1,0 +1,326 @@
+{
+ "id": "jazlyn-mooney",
+ "name": "Jazlyn Mooney",
+ "title": "Gabilan Assistant Professor of Quantitative and Computational Biology",
+ "department": "Quantitative and Computational Biology",
+ "group": "core",
+ "group_name": "Core QCB faculty",
+ "institution": "University of Southern California",
+ "email": "jazlynmo@usc.edu",
+ "website": "https://mooney-lab.github.io/",
+ "profile": "https://dornsife.usc.edu/profile/jazlyn-mooney/",
+ "photo": "https://static.wixstatic.com/media/be55f0_6143a00f41de42d89033b2fd6a8349ba~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_6143a00f41de42d89033b2fd6a8349ba~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/jazlyn-mooney.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Genomics & statistical genetics",
+   "qcb/technique": "Genomics & statistical genetics",
+   "all/field": "Genomics & statistical genetics",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Genetic diversity and population structure",
+    "share": 0.281
+   },
+   {
+    "topic": "Forensic and Genetic Research",
+    "share": 0.231
+   },
+   {
+    "topic": "Evolution and Genetic Dynamics",
+    "share": 0.129
+   },
+   {
+    "topic": "Genetic and phenotypic traits in livestock",
+    "share": 0.112
+   },
+   {
+    "topic": "Race, Genetics, and Society",
+    "share": 0.08
+   }
+  ],
+  "terms": [
+   "population",
+   "dogs",
+   "admixture",
+   "genetic",
+   "non-model",
+   "fox",
+   "deleterious",
+   "inbreeding",
+   "snp",
+   "effective population",
+   "diversity",
+   "population size",
+   "reference genome",
+   "african-american",
+   "populations",
+   "homozygosity",
+   "snp selection",
+   "deleterious mutations",
+   "gray",
+   "population bottleneck"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Population genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.527,
+   "papers": 11,
+   "of_papers": 22,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Analytical expectations for ancestry junction accumulation in admixed genomes",
+    "year": 2026,
+    "venue": "Genetics",
+    "url": "https://doi.org/10.1093/genetics/iyag062"
+   }
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.101,
+   "papers": 2,
+   "of_papers": 22,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Parameter Scaling in Population Genetics Simulations may Introduce Unintended Background Selection: Considerations for Scaled Simulation Design",
+    "year": 2025,
+    "venue": "Genome Biology and Evolution",
+    "url": "https://doi.org/10.1093/gbe/evaf097"
+   }
+  },
+  {
+   "method": "Dynamical systems and differential equations",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.088,
+   "papers": 2,
+   "of_papers": 22,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "On the number of genealogical ancestors tracing to the source groups of an admixed population",
+    "year": 2023,
+    "venue": "Genetics",
+    "url": "https://doi.org/10.1093/genetics/iyad079"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.12,
+   "papers": 3,
+   "of_papers": 22,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Long-term Small Population Size, Deleterious Variation, and Altitude Adaptation in the Ethiopian Wolf, a Severely Endangered Canid",
+    "year": 2022,
+    "venue": "Molecular Biology and Evolution",
+    "url": "https://doi.org/10.1093/molbev/msac277"
+   }
+  }
+ ],
+ "lab": {
+  "members": 8,
+  "members_source": "website",
+  "members_page": "https://mooney-lab.github.io/",
+  "note": null,
+  "qcb_phd_students": 4
+ },
+ "stats": {
+  "papers": 22,
+  "h_index": 8,
+  "citations": 277,
+  "first_paper_year": 2018,
+  "papers_per_year": {
+   "2018": 1,
+   "2019": 1,
+   "2020": 2,
+   "2021": 1,
+   "2022": 1,
+   "2023": 1,
+   "2024": 7,
+   "2025": 5,
+   "2026": 3
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Analytical expectations for ancestry junction accumulation in admixed genomes",
+   "year": 2026,
+   "venue": "Genetics",
+   "url": "https://doi.org/10.1093/genetics/iyag062"
+  },
+  {
+   "title": "Reference genome choice compromises population genetic analyses",
+   "year": 2025,
+   "venue": "Cell",
+   "url": "https://doi.org/10.1016/j.cell.2025.08.034"
+  },
+  {
+   "title": "Parameter Scaling in Population Genetics Simulations may Introduce Unintended Background Selection: Considerations for Scaled Simulation Design",
+   "year": 2025,
+   "venue": "Genome Biology and Evolution",
+   "url": "https://doi.org/10.1093/gbe/evaf097"
+  },
+  {
+   "title": "Echoes of eugenics: confronting its effects in indigenous genomics",
+   "year": 2025,
+   "venue": "Genetics",
+   "url": "https://doi.org/10.1093/genetics/iyaf127"
+  },
+  {
+   "title": "A Pipeline and Recommendations for Population and Individual Diagnostic SNP Selection in Non‐Model Species",
+   "year": 2024,
+   "venue": "Molecular Ecology Resources",
+   "url": "https://doi.org/10.1111/1755-0998.14048"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R35",
+   "title": "Population Genomics Across Global Populations: Flexible Methods for Inference and Detecting Rare Recessive Variation",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2025,
+   "end_date": "2030-08-31",
+   "url": "https://reporter.nih.gov/project-details/11401237",
+   "active": true
+  },
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": "fellowship",
+   "title": "NSF Postdoctoral Fellowship in Biology FY 2021: Understanding the Demographic History of Populations using Identity-by-Descent",
+   "role": "fellowship",
+   "institution": "USC",
+   "start_year": 2021,
+   "end_date": "2022-06-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2109515",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "adam-maclean",
+   "name": "Adam MacLean",
+   "shared_papers": 1,
+   "strength": 0.333,
+   "years": [
+    2024,
+    2024
+   ]
+  },
+  {
+   "id": "charleston-chiang",
+   "name": "Charleston Chiang",
+   "shared_papers": 1,
+   "strength": 0.025,
+   "years": [
+    2026,
+    2026
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "michael-edge",
+    "name": "Michael \"Doc\" Edge"
+   },
+   {
+    "id": "arun-durvasula",
+    "name": "Arun Durvasula"
+   },
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   },
+   {
+    "id": "peter-calabrese",
+    "name": "Peter Calabrese"
+   },
+   {
+    "id": "mark-chaisson",
+    "name": "Mark Chaisson"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "michael-edge",
+    "name": "Michael \"Doc\" Edge"
+   },
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   },
+   {
+    "id": "arun-durvasula",
+    "name": "Arun Durvasula"
+   },
+   {
+    "id": "peter-calabrese",
+    "name": "Peter Calabrese"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "arun-durvasula",
+    "name": "Arun Durvasula"
+   },
+   {
+    "id": "michael-edge",
+    "name": "Michael \"Doc\" Edge"
+   },
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   },
+   {
+    "id": "peter-calabrese",
+    "name": "Peter Calabrese"
+   },
+   {
+    "id": "mark-chaisson",
+    "name": "Mark Chaisson"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "michael-edge",
+    "name": "Michael \"Doc\" Edge"
+   },
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   },
+   {
+    "id": "arun-durvasula",
+    "name": "Arun Durvasula"
+   },
+   {
+    "id": "peter-calabrese",
+    "name": "Peter Calabrese"
+   },
+   {
+    "id": "suzanne-edmands",
+    "name": "Suzanne Edmands"
+   }
+  ]
+ }
+}

@@ -1,0 +1,328 @@
+{
+ "id": "assal-habibi",
+ "name": "Assal Habibi",
+ "title": "Associate Professor of Psychology",
+ "department": "Psychology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "ahabibi@usc.edu",
+ "website": "https://dornsife.usc.edu/brainandmusic/",
+ "profile": "https://dornsife.usc.edu/profile/assal-habibi/",
+ "photo": null,
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/assal-habibi.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Neuroimaging analysis"
+  },
+  "topics": [
+   {
+    "topic": "Neuroscience and Music Perception",
+    "share": 0.352
+   },
+   {
+    "topic": "Diverse Music Education Insights",
+    "share": 0.159
+   },
+   {
+    "topic": "Music Therapy and Health",
+    "share": 0.153
+   },
+   {
+    "topic": "Nostalgia and Consumer Behavior",
+    "share": 0.073
+   },
+   {
+    "topic": "Suicide and Self-Harm Studies",
+    "share": 0.051
+   }
+  ],
+  "terms": [
+   "music",
+   "musical",
+   "autobiographical",
+   "musicians",
+   "musical training",
+   "auditory",
+   "children",
+   "music education",
+   "memory",
+   "memories",
+   "cognitive",
+   "skills",
+   "cognition",
+   "perception",
+   "non-musicians",
+   "speech",
+   "listening",
+   "emotion",
+   "development",
+   "research"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.155,
+   "papers": 9,
+   "of_papers": 66,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Tune In or Take the Stage? A Randomized Controlled Trial Comparing After-School Music and Theatre Training with Neuroimaging Outcomes for Youth",
+    "year": 2026,
+    "venue": "medRxiv",
+    "url": "https://doi.org/10.64898/2026.06.03.26354844"
+   }
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.121,
+   "papers": 7,
+   "of_papers": 66,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Neural evidence of disrupted self-referential processing in suicidal depression",
+    "year": 2026,
+    "venue": "Journal of Affective Disorders",
+    "url": "https://doi.org/10.1016/j.jad.2026.121817"
+   }
+  },
+  {
+   "method": "Neural data analysis",
+   "family": "Neural data",
+   "level": "demonstrated",
+   "share_of_papers": 0.071,
+   "papers": 5,
+   "of_papers": 66,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "PRECOG: Comprehensive Experimental Design and Stimuli Protocol for Investigating Depression and Suicidal Ideation",
+    "year": 2025,
+    "venue": null,
+    "url": "https://doi.org/10.31219/osf.io/nxvz5_v1"
+   }
+  },
+  {
+   "method": "Deep learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.053,
+   "papers": 4,
+   "of_papers": 66,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Effects of Music Training on Inhibitory Control and Associated Neural Networks in School-Aged Children: A Longitudinal Study",
+    "year": 2019,
+    "venue": "Frontiers in Neuroscience",
+    "url": "https://doi.org/10.3389/fnins.2019.01080"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.023,
+   "papers": 2,
+   "of_papers": 66,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A Point Process Model of Skin Conductance Responses in a Stroop Task for Predicting Depression and Suicidal Ideation",
+    "year": 2026,
+    "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+    "url": "https://doi.org/10.1109/icassp55912.2026.11460710"
+   }
+  },
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "potential",
+   "share_of_papers": 0.148,
+   "papers": 7,
+   "of_papers": 66,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Tune In or Take the Stage? A Randomized Controlled Trial Comparing After-School Music and Theatre Training with Neuroimaging Outcomes for Youth",
+    "year": 2026,
+    "venue": "medRxiv",
+    "url": "https://doi.org/10.64898/2026.06.03.26354844"
+   }
+  }
+ ],
+ "lab": {
+  "members": 33,
+  "members_source": "website",
+  "members_page": "https://dornsife.usc.edu/brainandmusic/current-members/",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 66,
+  "h_index": 21,
+  "citations": 2268,
+  "first_paper_year": 2007,
+  "papers_per_year": {
+   "2017": 3,
+   "2018": 4,
+   "2019": 6,
+   "2020": 4,
+   "2021": 3,
+   "2022": 6,
+   "2023": 2,
+   "2024": 3,
+   "2025": 13,
+   "2026": 11
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Neural evidence of disrupted self-referential processing in suicidal depression",
+   "year": 2026,
+   "venue": "Journal of Affective Disorders",
+   "url": "https://doi.org/10.1016/j.jad.2026.121817"
+  },
+  {
+   "title": "Tune In or Take the Stage? A Randomized Controlled Trial Comparing After-School Music and Theatre Training with Neuroimaging Outcomes for Youth",
+   "year": 2026,
+   "venue": "medRxiv",
+   "url": "https://doi.org/10.64898/2026.06.03.26354844"
+  },
+  {
+   "title": "Comparing the effects of music and audiobooks on adults with cognitive impairment: a randomized controlled trial (Preprint)",
+   "year": 2026,
+   "venue": null,
+   "url": "https://doi.org/10.2196/preprints.104964"
+  },
+  {
+   "title": "Behavioral and Neural Differences of Cognitive Control in Child Musicians",
+   "year": 2026,
+   "venue": null,
+   "url": "https://doi.org/10.31234/osf.io/t4vpy_v1"
+  },
+  {
+   "title": "Music training and the development of executive functions: a multi-cohort study spanning middle childhood to adolescence",
+   "year": 2026,
+   "venue": "OSF Preprints (OSF Preprints)",
+   "url": "https://openalex.org/W7222907327"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "antonio-damasio",
+   "name": "Antonio Damasio",
+   "shared_papers": 10,
+   "strength": 3.944,
+   "years": [
+    2014,
+    2021
+   ]
+  },
+  {
+   "id": "jonas-kaplan",
+   "name": "Jonas Kaplan",
+   "shared_papers": 10,
+   "strength": 3.367,
+   "years": [
+    2014,
+    2026
+   ]
+  },
+  {
+   "id": "hanna-damasio",
+   "name": "Hanna Damasio",
+   "shared_papers": 8,
+   "strength": 2.444,
+   "years": [
+    2014,
+    2021
+   ]
+  },
+  {
+   "id": "wendy-mack",
+   "name": "Wendy Jean Mack",
+   "shared_papers": 2,
+   "strength": 0.611,
+   "years": [
+    2022,
+    2025
+   ]
+  },
+  {
+   "id": "anand-joshi",
+   "name": "Anand Joshi",
+   "shared_papers": 2,
+   "strength": 0.194,
+   "years": [
+    2014,
+    2017
+   ]
+  },
+  {
+   "id": "justin-haldar",
+   "name": "Justin Haldar",
+   "shared_papers": 2,
+   "strength": 0.194,
+   "years": [
+    2014,
+    2017
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "jonas-kaplan",
+    "name": "Jonas Kaplan"
+   },
+   {
+    "id": "mary-immordino-yang",
+    "name": "Mary Helen Immordino-Yang"
+   },
+   {
+    "id": "hanna-damasio",
+    "name": "Hanna Damasio"
+   },
+   {
+    "id": "lisa-aziz-zadeh",
+    "name": "Lisa Aziz-Zadeh"
+   },
+   {
+    "id": "xiao-fei-yang",
+    "name": "Xiao-Fei Yang"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "anand-joshi",
+    "name": "Anand Joshi"
+   },
+   {
+    "id": "antoine-bechara",
+    "name": "Antoine Bechara"
+   },
+   {
+    "id": "paul-thompson",
+    "name": "Paul Thompson"
+   },
+   {
+    "id": "antonio-damasio",
+    "name": "Antonio Damasio"
+   },
+   {
+    "id": "andrei-irimia",
+    "name": "Andrei Irimia"
+   }
+  ]
+ }
+}

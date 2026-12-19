@@ -1,0 +1,244 @@
+{
+ "id": "richard-watanabe",
+ "name": "Richard M. Watanabe",
+ "title": null,
+ "department": "Biostatistics and Health Data Science",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": null,
+ "profile": "https://keck.usc.edu/faculty-search/richard-m-watanabe/",
+ "photo": "https://researcherprofiles.org/profile/Modules/CustomViewPersonGeneralInfo/PhotoHandler.ashx?NodeID=197523&cachekey=5fe5b6a7-e323-48fe-aa21-a50eb40ac423",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/richard-watanabe.html",
+ "research": {
+  "areas": {
+   "all/field": "Genomics & statistical genetics",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Genetic Associations and Epidemiology",
+    "share": 0.384
+   },
+   {
+    "topic": "Pancreatic function and diabetes",
+    "share": 0.085
+   },
+   {
+    "topic": "Gestational Diabetes Research and Management",
+    "share": 0.075
+   },
+   {
+    "topic": "Diabetes, Cardiovascular Risks, and Lipoproteins",
+    "share": 0.055
+   },
+   {
+    "topic": "Mindfulness and Compassion Interventions",
+    "share": 0.046
+   }
+  ],
+  "terms": [
+   "diabetes",
+   "insulin",
+   "type diabetes",
+   "insulin resistance",
+   "glucose",
+   "insulin sensitivity",
+   "mexican americans",
+   "glucose tolerance",
+   "genetic",
+   "beta-cell",
+   "fasting",
+   "insulin secretion",
+   "mellitus",
+   "tolerance test",
+   "insulin response",
+   "risk",
+   "gestational diabetes",
+   "loci",
+   "glycemic",
+   "fat"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.298,
+   "papers": 45,
+   "of_papers": 147,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Physiologic Interpretation of GWAS Signals for Type 2 Diabetes",
+    "year": 2018,
+    "venue": "Methods in molecular biology",
+    "url": "https://doi.org/10.1007/978-1-4939-7471-9_18"
+   }
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.183,
+   "papers": 16,
+   "of_papers": 147,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Effect of Osteocalcin on Insulin Sensitivity, Insulin Secretion, and β-cell Compensation in Mexican Americans",
+    "year": 2025,
+    "venue": "The Journal of Clinical Endocrinology & Metabolism",
+    "url": "https://doi.org/10.1210/clinem/dgaf460"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 147,
+  "h_index": 64,
+  "citations": 30999,
+  "first_paper_year": 1989,
+  "papers_per_year": {
+   "2017": 6,
+   "2018": 5,
+   "2019": 2,
+   "2020": 2,
+   "2021": 3,
+   "2022": 4,
+   "2023": 2,
+   "2024": 2,
+   "2025": 6,
+   "2026": 1
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "What Is Gestational Diabetes—Really?",
+   "year": 2025,
+   "venue": "Diabetes",
+   "url": "https://doi.org/10.2337/dbi24-0041"
+  },
+  {
+   "title": "Genetic Variations in GCKR and PNPLA3 Regulate Metabolic Balance Across the Liver",
+   "year": 2025,
+   "venue": "Diabetes",
+   "url": "https://doi.org/10.2337/db24-0923"
+  },
+  {
+   "title": "Effect of Osteocalcin on Insulin Sensitivity, Insulin Secretion, and β-cell Compensation in Mexican Americans",
+   "year": 2025,
+   "venue": "The Journal of Clinical Endocrinology & Metabolism",
+   "url": "https://doi.org/10.1210/clinem/dgaf460"
+  },
+  {
+   "title": "Mind- and Body-Based Interventions Improve Glycemic Control in Patients with Type 2 Diabetes: A Systematic Review and Meta-Analysis",
+   "year": 2022,
+   "venue": "Journal of Integrative and Complementary Medicine",
+   "url": "https://doi.org/10.1089/jicm.2022.0586"
+  },
+  {
+   "title": "574-P: Meta-analysis Shows Mind- and Body-Based Interventions Improve Glycemic Control in Patients with Type 2 Diabetes",
+   "year": 2022,
+   "venue": "Diabetes",
+   "url": "https://doi.org/10.2337/db22-574-p"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "chun-li",
+   "name": "Chun Li",
+   "shared_papers": 5,
+   "strength": 0.433,
+   "years": [
+    2000,
+    2007
+   ]
+  },
+  {
+   "id": "daniel-stram",
+   "name": "Daniel Oscar Stram",
+   "shared_papers": 1,
+   "strength": 0.25,
+   "years": [
+    2014,
+    2014
+   ]
+  },
+  {
+   "id": "kimberly-siegmund",
+   "name": "Kimberly Siegmund",
+   "shared_papers": 1,
+   "strength": 0.167,
+   "years": [
+    2025,
+    2025
+   ]
+  },
+  {
+   "id": "wendy-mack",
+   "name": "Wendy Jean Mack",
+   "shared_papers": 1,
+   "strength": 0.091,
+   "years": [
+    2014,
+    2014
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "chun-li",
+    "name": "Chun Li"
+   },
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "juan-lewinger",
+    "name": "Juan Pablo Lewinger"
+   },
+   {
+    "id": "william-gauderman",
+    "name": "William Gauderman"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "william-gauderman",
+    "name": "William Gauderman"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "daniel-stram",
+    "name": "Daniel Oscar Stram"
+   },
+   {
+    "id": "juan-lewinger",
+    "name": "Juan Pablo Lewinger"
+   },
+   {
+    "id": "chun-li",
+    "name": "Chun Li"
+   }
+  ]
+ }
+}

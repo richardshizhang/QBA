@@ -1,0 +1,355 @@
+{
+ "id": "mark-chaisson",
+ "name": "Mark Chaisson",
+ "title": "Associate Professor of Quantitative and Computational Biology",
+ "department": "Quantitative and Computational Biology",
+ "group": "core",
+ "group_name": "Core QCB faculty",
+ "institution": "University of Southern California",
+ "email": "mchaisso@usc.edu",
+ "website": "http://chaissonlab.usc.edu/",
+ "profile": "https://dornsife.usc.edu/profile/mark-chaisson/",
+ "photo": "https://static.wixstatic.com/media/be55f0_c3edeeb49df74b17a58fea090d698175~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_c3edeeb49df74b17a58fea090d698175~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/mark-chaisson.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Genomics & statistical genetics",
+   "qcb/technique": "Genomics & statistical genetics",
+   "all/field": "Genomics & statistical genetics",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Genomics and Phylogenetic Studies",
+    "share": 0.445
+   },
+   {
+    "topic": "Genomic variations and chromosomal abnormalities",
+    "share": 0.277
+   },
+   {
+    "topic": "Genomics and Chromatin Dynamics",
+    "share": 0.074
+   },
+   {
+    "topic": "Chromosomal and Genetic Variations",
+    "share": 0.059
+   },
+   {
+    "topic": "Genetic Associations and Epidemiology",
+    "share": 0.036
+   }
+  ],
+  "terms": [
+   "genome assembly",
+   "high-resolution",
+   "long-read",
+   "sequencing",
+   "tandem repeats",
+   "structural variants",
+   "human",
+   "haplotype-resolved",
+   "variation",
+   "repeat",
+   "human genomes",
+   "vntr",
+   "short-read",
+   "segmental",
+   "reads",
+   "assemblies",
+   "svs",
+   "calling",
+   "segmental duplication",
+   "vntrs"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.873,
+   "papers": 75,
+   "of_papers": 87,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "CLASH (Chromatin Loop Across-sample Score Harmonizer) quantifies the relative contributions of genetic variation, methylation, and CTCF occupancy on chromatin loop strength across individuals",
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.06.01.729143"
+   }
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.077,
+   "papers": 5,
+   "of_papers": 87,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Genotyping sequence-resolved copy number variation using pangenomes reveals paralog-specific global diversity and expression divergence of duplicated genes",
+    "year": 2025,
+    "venue": "Nature Genetics",
+    "url": "https://doi.org/10.1038/s41588-025-02346-4"
+   }
+  },
+  {
+   "method": "Population genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.072,
+   "papers": 8,
+   "of_papers": 87,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Profiling variable-number tandem repeat variation across populations using repeat-pangenome graphs",
+    "year": 2021,
+    "venue": "Nature Communications",
+    "url": "https://doi.org/10.1038/s41467-021-24378-0"
+   }
+  },
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.069,
+   "papers": 4,
+   "of_papers": 87,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "CLASH (Chromatin Loop Across-sample Score Harmonizer) quantifies the relative contributions of genetic variation, methylation, and CTCF occupancy on chromatin loop strength across individuals",
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.06.01.729143"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.067,
+   "papers": 6,
+   "of_papers": 87,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Pangenome-based human genome analysis improves trait association and genomic prediction",
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.07.01.735728"
+   }
+  }
+ ],
+ "lab": {
+  "members": 6,
+  "members_source": "website",
+  "members_page": "https://chaissonlab.usc.edu/members/",
+  "note": null,
+  "qcb_phd_students": 3
+ },
+ "stats": {
+  "papers": 87,
+  "h_index": 40,
+  "citations": 86456,
+  "first_paper_year": 2004,
+  "papers_per_year": {
+   "2017": 3,
+   "2018": 3,
+   "2019": 2,
+   "2020": 3,
+   "2021": 8,
+   "2022": 6,
+   "2023": 18,
+   "2024": 9,
+   "2025": 6,
+   "2026": 11
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "CLASH (Chromatin Loop Across-sample Score Harmonizer) quantifies the relative contributions of genetic variation, methylation, and CTCF occupancy on chromatin loop strength across individuals",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.06.01.729143"
+  },
+  {
+   "title": "Genotyping sequence-resolved copy number variation using pangenomes reveals paralog-specific global diversity and expression divergence of duplicated genes",
+   "year": 2025,
+   "venue": "Nature Genetics",
+   "url": "https://doi.org/10.1038/s41588-025-02346-4"
+  },
+  {
+   "title": "A population-scale map of human tandem repeat composition and mutation dynamics from long-read assemblies",
+   "year": 2024,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.1101/2024.08.07.607105"
+  },
+  {
+   "title": "The motif composition of variable number tandem repeats impacts gene expression",
+   "year": 2023,
+   "venue": "Genome Research",
+   "url": "https://doi.org/10.1101/gr.276768.122"
+  },
+  {
+   "title": "vamos: variable-number tandem repeats annotation using efficient motif sets",
+   "year": 2023,
+   "venue": "Genome biology",
+   "url": "https://doi.org/10.1186/s13059-023-03010-y"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NHGRI",
+   "kind": "R01",
+   "title": "Computational methods to discover, annotate, and genotype complex variation using long-read and biobank data",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2021,
+   "end_date": "2030-06-30",
+   "url": "https://reporter.nih.gov/project-details/11368328",
+   "active": true
+  },
+  {
+   "source": "NSF",
+   "funder": "IFG",
+   "kind": "CAREER",
+   "title": "De novo assembly of duplicated sequences in vertebrate genomes",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2021,
+   "end_date": "2026-07-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2046753",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NHGRI",
+   "kind": "U01",
+   "title": "Representing structural haplotypes and complex genetic variation in pan-genome graphs",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2020,
+   "end_date": "2024-01-31",
+   "url": "https://reporter.nih.gov/project-details/10832934",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "geoffrey-fudenberg",
+   "name": "Geoffrey Fudenberg",
+   "shared_papers": 2,
+   "strength": 0.75,
+   "years": [
+    2023,
+    2026
+   ]
+  },
+  {
+   "id": "nicholas-mancuso",
+   "name": "Nicholas Mancuso",
+   "shared_papers": 1,
+   "strength": 0.25,
+   "years": [
+    2023,
+    2023
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "andrew-smith",
+    "name": "Andrew Smith"
+   },
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "jazlyn-mooney",
+    "name": "Jazlyn Mooney"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "michael-waterman",
+    "name": "Michael Waterman"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "andrew-smith",
+    "name": "Andrew Smith"
+   },
+   {
+    "id": "arun-durvasula",
+    "name": "Arun Durvasula"
+   },
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "andrew-smith",
+    "name": "Andrew Smith"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "fengzhu-sun",
+    "name": "Fengzhu Sun"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "arun-durvasula",
+    "name": "Arun Durvasula"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "michael-waterman",
+    "name": "Michael Waterman"
+   },
+   {
+    "id": "matt-dean",
+    "name": "Matt Dean"
+   },
+   {
+    "id": "suzanne-edmands",
+    "name": "Suzanne Edmands"
+   },
+   {
+    "id": "carolyn-phillips",
+    "name": "Carolyn Phillips"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   }
+  ]
+ }
+}

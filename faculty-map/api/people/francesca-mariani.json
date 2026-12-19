@@ -1,0 +1,214 @@
+{
+ "id": "francesca-mariani",
+ "name": "Francesca Mariani",
+ "title": "Associate Professor, Stem Cell Biology and Regenerative Medicine",
+ "department": "Stem Cell Biology and Regenerative Medicine",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": "https://marianilab.usc.edu/",
+ "profile": "https://stemcell.keck.usc.edu/people/francesca-mariani-phd/",
+ "photo": null,
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/francesca-mariani.html",
+ "research": {
+  "areas": {
+   "all/field": "Development, stem cells & aging",
+   "all/technique": "Single-cell analysis"
+  },
+  "topics": [
+   {
+    "topic": "Developmental Biology and Gene Regulation",
+    "share": 0.344
+   },
+   {
+    "topic": "Hedgehog Signaling Pathway Studies",
+    "share": 0.129
+   },
+   {
+    "topic": "Osteoarthritis Treatment and Mechanisms",
+    "share": 0.096
+   },
+   {
+    "topic": "Advanced Fluorescence Microscopy Techniques",
+    "share": 0.072
+   },
+   {
+    "topic": "Bone Metabolism and Diseases",
+    "share": 0.066
+   }
+  ],
+  "terms": [
+   "cartilage",
+   "skeletal",
+   "limb",
+   "limb development",
+   "limb bud",
+   "bone",
+   "stem cells",
+   "hedgehog",
+   "regeneration",
+   "chondrocytes",
+   "patterning",
+   "apical ectodermal",
+   "ectodermal ridge",
+   "embryonic stem",
+   "signaling",
+   "mouse",
+   "fgf",
+   "repair",
+   "proximal-distal",
+   "cell death"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.155,
+   "papers": 4,
+   "of_papers": 37,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "On the horizon: Hedgehog signaling to heal broken bones",
+    "year": 2022,
+    "venue": "Bone Research",
+    "url": "https://doi.org/10.1038/s41413-021-00184-8"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.154,
+   "papers": 4,
+   "of_papers": 37,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Histological assessment of microtia cartilage, a potential source of autograft tissue in ear reconstruction",
+    "year": 2024,
+    "venue": "Journal of Anatomy",
+    "url": "https://doi.org/10.1111/joa.14044"
+   }
+  }
+ ],
+ "lab": {
+  "members": 16,
+  "members_source": "website",
+  "members_page": "https://marianilab.usc.edu/people/",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 37,
+  "h_index": 20,
+  "citations": 8045,
+  "first_paper_year": 1998,
+  "papers_per_year": {
+   "2017": 1,
+   "2018": 1,
+   "2019": 1,
+   "2020": 2,
+   "2021": 1,
+   "2022": 2,
+   "2023": 0,
+   "2024": 1,
+   "2025": 1,
+   "2026": 3
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Gail R. Martin (1944-2026): genetics, precision and the logic of development",
+   "year": 2026,
+   "venue": "Development",
+   "url": "https://doi.org/10.1242/dev.205795"
+  },
+  {
+   "title": "A scale CUBIC-based clearing protocol preserves fluorescence in mouse rib bone and cartilage",
+   "year": 2026,
+   "venue": "JBMR Plus",
+   "url": "https://doi.org/10.1093/jbmrpl/ziag122"
+  },
+  {
+   "title": "Histological assessment of microtia cartilage, a potential source of autograft tissue in ear reconstruction",
+   "year": 2024,
+   "venue": "Journal of Anatomy",
+   "url": "https://doi.org/10.1111/joa.14044"
+  },
+  {
+   "title": "On the horizon: Hedgehog signaling to heal broken bones",
+   "year": 2022,
+   "venue": "Bone Research",
+   "url": "https://doi.org/10.1038/s41413-021-00184-8"
+  },
+  {
+   "title": "A murine model of large-scale bone regeneration reveals a selective requirement for Sonic Hedgehog",
+   "year": 2022,
+   "venue": "npj Regenerative Medicine",
+   "url": "https://doi.org/10.1038/s41536-022-00225-8"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "andrew-mcmahon",
+   "name": "Andrew McMahon",
+   "shared_papers": 1,
+   "strength": 0.091,
+   "years": [
+    2015,
+    2015
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "andrew-mcmahon",
+    "name": "Andrew McMahon"
+   },
+   {
+    "id": "le-trinh",
+    "name": "Le Trinh"
+   },
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   },
+   {
+    "id": "rong-lu",
+    "name": "Rong Lu"
+   },
+   {
+    "id": "matt-dean",
+    "name": "Matt Dean"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "rong-lu",
+    "name": "Rong Lu"
+   },
+   {
+    "id": "adam-maclean",
+    "name": "Adam MacLean"
+   },
+   {
+    "id": "andrew-mcmahon",
+    "name": "Andrew McMahon"
+   },
+   {
+    "id": "susan-forsburg",
+    "name": "Susan L Forsburg"
+   },
+   {
+    "id": "kelly-street",
+    "name": "Kelly N. Street"
+   }
+  ]
+ }
+}

@@ -1,0 +1,306 @@
+{
+ "id": "lingyun-ji",
+ "name": "Lingyun Ji",
+ "title": null,
+ "department": "Biostatistics and Health Data Science",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": null,
+ "profile": "https://keck.usc.edu/faculty-search/lingyun-ji/",
+ "photo": "https://researcherprofiles.org/profile/Modules/CustomViewPersonGeneralInfo/PhotoHandler.ashx?NodeID=183668&cachekey=cc5e2146-1c84-449c-9a7b-156f4d314a7f",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/lingyun-ji.html",
+ "research": {
+  "areas": {
+   "all/field": "Cancer & clinical research",
+   "all/technique": "Clinical trials & biostatistics"
+  },
+  "topics": [
+   {
+    "topic": "Acute Lymphoblastic Leukemia research",
+    "share": 0.28
+   },
+   {
+    "topic": "Statistical Methods in Clinical Trials",
+    "share": 0.094
+   },
+   {
+    "topic": "Glioma Diagnosis and Treatment",
+    "share": 0.059
+   },
+   {
+    "topic": "Economic and Financial Impacts of Cancer",
+    "share": 0.043
+   },
+   {
+    "topic": "Childhood Cancer Survivors' Quality of Life",
+    "share": 0.039
+   }
+  ],
+  "terms": [
+   "patients",
+   "cancer",
+   "leukemia",
+   "lymphoblastic",
+   "acute lymphoblastic",
+   "oncology",
+   "children",
+   "survival",
+   "pediatric",
+   "oncology group",
+   "chemotherapy",
+   "overall survival",
+   "relapse",
+   "b-all",
+   "trial",
+   "community oncology",
+   "relapsed",
+   "clinical",
+   "therapy",
+   "young"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.277,
+   "papers": 48,
+   "of_papers": 179,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Severe toxicity and poor efficacy of reinduction chemotherapy are associated with overall poor outcomes in relapsed B-cell acute lymphoblastic leukemia: a report from the Children’s Oncology Group AALL1331 trial",
+    "year": 2025,
+    "venue": "Haematologica",
+    "url": "https://doi.org/10.3324/haematol.2025.287386"
+   }
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.064,
+   "papers": 9,
+   "of_papers": 179,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Preexisting or therapy-induced mutations in relapsed acute lymphoblastic leukemia?",
+    "year": 2020,
+    "venue": "Blood",
+    "url": "https://doi.org/10.1182/blood.2020005258"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.051,
+   "papers": 12,
+   "of_papers": 179,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Excellent outcome of young children with nodular desmoplastic medulloblastoma treated on “Head Start” III: a multi-institutional, prospective clinical trial",
+    "year": 2020,
+    "venue": "Neuro-Oncology",
+    "url": "https://doi.org/10.1093/neuonc/noaa102"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.044,
+   "papers": 9,
+   "of_papers": 179,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Uncovering the genomic complexity of PAX5 intragenic tandem multiplication via long-read and short-read sequencing",
+    "year": 2026,
+    "venue": "Blood",
+    "url": "https://doi.org/10.1182/blood.2025031289"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 179,
+  "h_index": 41,
+  "citations": 7350,
+  "first_paper_year": 2006,
+  "papers_per_year": {
+   "2017": 10,
+   "2018": 13,
+   "2019": 13,
+   "2020": 8,
+   "2021": 7,
+   "2022": 5,
+   "2023": 8,
+   "2024": 8,
+   "2025": 14,
+   "2026": 10
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Severe toxicity and poor efficacy of reinduction chemotherapy are associated with overall poor outcomes in relapsed B-cell acute lymphoblastic leukemia: a report from the Children’s Oncology Group AALL1331 trial",
+   "year": 2025,
+   "venue": "Haematologica",
+   "url": "https://doi.org/10.3324/haematol.2025.287386"
+  },
+  {
+   "title": "Using non-inferiority test of proportions in design of randomized non-inferiority trials with time-to-event endpoint with a focus on low-event-rate setting",
+   "year": 2024,
+   "venue": "Clinical Trials",
+   "url": "https://doi.org/10.1177/17407745241284786"
+  },
+  {
+   "title": "Comparison of design methods for a safety run-in phase of a phase II clinical trial",
+   "year": 2023,
+   "venue": "Clinical Trials",
+   "url": "https://doi.org/10.1177/17407745221140913"
+  },
+  {
+   "title": "Inefficiency of two-stage designs in phase II oncology clinical trials with high proportion of inevaluable patients",
+   "year": 2022,
+   "venue": "Contemporary Clinical Trials",
+   "url": "https://doi.org/10.1016/j.cct.2022.106849"
+  },
+  {
+   "title": "Preexisting or therapy-induced mutations in relapsed acute lymphoblastic leukemia?",
+   "year": 2020,
+   "venue": "Blood",
+   "url": "https://doi.org/10.1182/blood.2020005258"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "todd-alonzo",
+   "name": "Todd A. Alonzo",
+   "shared_papers": 5,
+   "strength": 2.61,
+   "years": [
+    2019,
+    2024
+   ]
+  },
+  {
+   "id": "hossein-jadvar",
+   "name": "Hossein Jadvar",
+   "shared_papers": 10,
+   "strength": 1.644,
+   "years": [
+    2012,
+    2020
+   ]
+  },
+  {
+   "id": "jin-piao",
+   "name": "Jin Piao",
+   "shared_papers": 2,
+   "strength": 0.4,
+   "years": [
+    2019,
+    2025
+   ]
+  },
+  {
+   "id": "lindsay-renfro",
+   "name": "Lindsay Anne Renfro",
+   "shared_papers": 1,
+   "strength": 0.2,
+   "years": [
+    2019,
+    2019
+   ]
+  },
+  {
+   "id": "michelle-nuno",
+   "name": "Michelle Nuno",
+   "shared_papers": 1,
+   "strength": 0.2,
+   "years": [
+    2025,
+    2025
+   ]
+  },
+  {
+   "id": "juan-lewinger",
+   "name": "Juan Pablo Lewinger",
+   "shared_papers": 1,
+   "strength": 0.167,
+   "years": [
+    2019,
+    2019
+   ]
+  },
+  {
+   "id": "charleston-chiang",
+   "name": "Charleston Chiang",
+   "shared_papers": 1,
+   "strength": 0.024,
+   "years": [
+    2025,
+    2025
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "lindsay-renfro",
+    "name": "Lindsay Anne Renfro"
+   },
+   {
+    "id": "todd-alonzo",
+    "name": "Todd A. Alonzo"
+   },
+   {
+    "id": "jin-piao",
+    "name": "Jin Piao"
+   },
+   {
+    "id": "natalie-delrocco",
+    "name": "Natalie Delrocco"
+   },
+   {
+    "id": "donald-barkauskas",
+    "name": "Donald A. Barkauskas"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "todd-alonzo",
+    "name": "Todd A. Alonzo"
+   },
+   {
+    "id": "natalie-delrocco",
+    "name": "Natalie Delrocco"
+   },
+   {
+    "id": "donald-barkauskas",
+    "name": "Donald A. Barkauskas"
+   },
+   {
+    "id": "wendy-mack",
+    "name": "Wendy Jean Mack"
+   },
+   {
+    "id": "jin-piao",
+    "name": "Jin Piao"
+   }
+  ]
+ }
+}

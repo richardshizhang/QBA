@@ -1,0 +1,326 @@
+{
+ "id": "francisco-valero-cuevas",
+ "name": "Francisco Valero-Cuevas",
+ "title": "Dean's Professor of Biomedical Engineering, Aerospace and Mechanical Engineering, Electrical and Computer Engineering, Computer Science, and Biokinesiology and Physical Therapy",
+ "department": "Biomedical Engineering",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "valero@usc.edu",
+ "website": "http://valerolab.org",
+ "profile": "https://bme.usc.edu/directory/faculty/profile/?lname=Valero-Cuevas&fname=Francisco",
+ "photo": "https://viterbi.usc.edu/directory/images/67b86ab24fee7464beb4909543c0e309.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/francisco-valero-cuevas.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Dynamical modeling & control"
+  },
+  "topics": [
+   {
+    "topic": "Motor Control and Adaptation",
+    "share": 0.346
+   },
+   {
+    "topic": "Muscle activation and electromyography studies",
+    "share": 0.179
+   },
+   {
+    "topic": "Robotic Locomotion and Control",
+    "share": 0.064
+   },
+   {
+    "topic": "Soft Robotics and Applications",
+    "share": 0.062
+   },
+   {
+    "topic": "Reinforcement Learning in Robotics",
+    "share": 0.059
+   }
+  ],
+  "terms": [
+   "motor control",
+   "muscle",
+   "limb",
+   "tendon-driven",
+   "dexterity",
+   "muscle redundancy",
+   "tendon",
+   "robotic",
+   "neuromechanics",
+   "force",
+   "neural control",
+   "fingertip",
+   "kinematics",
+   "neuromuscular",
+   "muscles",
+   "limbs",
+   "finger",
+   "biomechanics",
+   "hand",
+   "robotics"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Robotics and motion analysis",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.296,
+   "papers": 44,
+   "of_papers": 172,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Perception in action: a robotic system that can teach itself to melodiously play music by ear",
+    "year": 2026,
+    "venue": "Journal of The Royal Society Interface",
+    "url": "https://doi.org/10.1098/rsif.2025.0909"
+   }
+  },
+  {
+   "method": "Physics-based simulation",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.181,
+   "papers": 39,
+   "of_papers": 172,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "“Fine synergies” describe motor adaptation in people with drop foot in a way that supplements traditional “coarse synergies”",
+    "year": 2023,
+    "venue": "Frontiers in Sports and Active Living",
+    "url": "https://doi.org/10.3389/fspor.2023.1080170"
+   }
+  },
+  {
+   "method": "High-dimensional statistics",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.089,
+   "papers": 13,
+   "of_papers": 172,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "“Fine synergies” describe motor adaptation in people with drop foot in a way that supplements traditional “coarse synergies”",
+    "year": 2023,
+    "venue": "Frontiers in Sports and Active Living",
+    "url": "https://doi.org/10.3389/fspor.2023.1080170"
+   }
+  },
+  {
+   "method": "Deep learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.068,
+   "papers": 7,
+   "of_papers": 172,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Curriculum is more influential than haptic feedback when learning object manipulation",
+    "year": 2025,
+    "venue": "Science Advances",
+    "url": "https://doi.org/10.1126/sciadv.adp8407"
+   }
+  },
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.066,
+   "papers": 11,
+   "of_papers": 172,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "NSF DARE—Transforming modeling in neurorehabilitation: Four threads for catalyzing progress",
+    "year": 2024,
+    "venue": "Journal of NeuroEngineering and Rehabilitation",
+    "url": "https://doi.org/10.1186/s12984-024-01324-x"
+   }
+  },
+  {
+   "method": "Stochastic and agent-based modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.044,
+   "papers": 9,
+   "of_papers": 172,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Force variability is mostly not motor noise: Theoretical implications for motor control",
+    "year": 2021,
+    "venue": "PLoS Computational Biology",
+    "url": "https://doi.org/10.1371/journal.pcbi.1008707"
+   }
+  },
+  {
+   "method": "Control, optimization and system identification",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.04,
+   "papers": 9,
+   "of_papers": 172,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A Physical Model Suggests That Hip-Localized Balance Sense in Birds Improves State Estimation in Perching: Implications for Bipedal Robots",
+    "year": 2018,
+    "venue": "Frontiers in Robotics and AI",
+    "url": "https://doi.org/10.3389/frobt.2018.00038"
+   }
+  },
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 172,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 172,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": 11,
+  "members_source": "website",
+  "members_page": "https://valerolab.org/people/",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 172,
+  "h_index": 40,
+  "citations": 6282,
+  "first_paper_year": 1993,
+  "papers_per_year": {
+   "2017": 11,
+   "2018": 7,
+   "2019": 2,
+   "2020": 8,
+   "2021": 4,
+   "2022": 2,
+   "2023": 7,
+   "2024": 9,
+   "2025": 4,
+   "2026": 3
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Intermuscular coherence during arm movement changes significantly with shoulder abduction and age, but not with limb dominance",
+   "year": 2026,
+   "venue": "Frontiers in Physiology",
+   "url": "https://doi.org/10.3389/fphys.2025.1689084"
+  },
+  {
+   "title": "Galvanic vestibular stimulation reveals disruption of ipsilesional brainstem pathways in hemiparetic stroke survivors",
+   "year": 2026,
+   "venue": "Experimental Physiology",
+   "url": "https://doi.org/10.1113/ep093389"
+  },
+  {
+   "title": "Perception in action: a robotic system that can teach itself to melodiously play music by ear",
+   "year": 2026,
+   "venue": "Journal of The Royal Society Interface",
+   "url": "https://doi.org/10.1098/rsif.2025.0909"
+  },
+  {
+   "title": "Vestibular contribution to motor output is also suppressed by voluntary action of the arm",
+   "year": 2025,
+   "venue": "The Journal of Physiology",
+   "url": "https://doi.org/10.1113/jp287077"
+  },
+  {
+   "title": "Curriculum is more influential than haptic feedback when learning object manipulation",
+   "year": 2025,
+   "venue": "Science Advances",
+   "url": "https://doi.org/10.1126/sciadv.adp8407"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "gerald-loeb",
+   "name": "Gerald E. Loeb",
+   "shared_papers": 4,
+   "strength": 1.333,
+   "years": [
+    2011,
+    2021
+   ]
+  },
+  {
+   "id": "eva-kanso",
+   "name": "Eva Kanso",
+   "shared_papers": 1,
+   "strength": 0.5,
+   "years": [
+    2016,
+    2016
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "gerald-loeb",
+    "name": "Gerald E. Loeb"
+   },
+   {
+    "id": "vasileios-christopoulos",
+    "name": "Vasileios N. Christopoulos"
+   },
+   {
+    "id": "jeffrey-moore",
+    "name": "Jeffrey Moore"
+   },
+   {
+    "id": "s-hires",
+    "name": "S. Andrew Hires"
+   },
+   {
+    "id": "vasilis-marmarelis",
+    "name": "Vasilis Marmarelis"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "gerald-loeb",
+    "name": "Gerald E. Loeb"
+   },
+   {
+    "id": "eva-kanso",
+    "name": "Eva Kanso"
+   },
+   {
+    "id": "krishna-garikipati",
+    "name": "Krishna Garikipati"
+   },
+   {
+    "id": "vasilis-marmarelis",
+    "name": "Vasilis Marmarelis"
+   },
+   {
+    "id": "paul-newton",
+    "name": "Paul Newton"
+   }
+  ]
+ }
+}

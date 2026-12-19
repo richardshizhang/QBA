@@ -1,0 +1,218 @@
+{
+ "id": "antoine-bechara",
+ "name": "Antoine Bechara",
+ "title": "Professor of Psychology",
+ "department": "Psychology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "bechara@usc.edu",
+ "website": null,
+ "profile": "https://dornsife.usc.edu/profile/antoine-bechara/",
+ "photo": "https://dornsife.usc.edu/wp-content/uploads/2023/04/photo_1008327-500x700.jpg?v=1793922527",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/antoine-bechara.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Neuroimaging analysis"
+  },
+  "topics": [
+   {
+    "topic": "Neural and Behavioral Psychology Studies",
+    "share": 0.313
+   },
+   {
+    "topic": "Impact of Technology on Adolescents",
+    "share": 0.084
+   },
+   {
+    "topic": "Gambling Behavior and Treatments",
+    "share": 0.081
+   },
+   {
+    "topic": "Decision-Making and Behavioral Economics",
+    "share": 0.079
+   },
+   {
+    "topic": "Substance Abuse Treatment and Outcomes",
+    "share": 0.073
+   }
+  ],
+  "terms": [
+   "gambling",
+   "decision-making",
+   "addiction",
+   "prefrontal",
+   "cortex",
+   "gambling task",
+   "iowa gambling",
+   "insula",
+   "decision making",
+   "impulsivity",
+   "emotional",
+   "ventromedial prefrontal",
+   "cognitive",
+   "brain",
+   "reward",
+   "substance",
+   "neural",
+   "somatic marker",
+   "risky",
+   "gaming"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.153,
+   "papers": 37,
+   "of_papers": 290,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "The role of the insula in internet gaming disorder",
+    "year": 2020,
+    "venue": "Addiction Biology",
+    "url": "https://doi.org/10.1111/adb.12894"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 290,
+  "h_index": 104,
+  "citations": 61863,
+  "first_paper_year": 1994,
+  "papers_per_year": {
+   "2017": 18,
+   "2018": 11,
+   "2019": 10,
+   "2020": 7,
+   "2021": 3,
+   "2022": 2,
+   "2023": 4,
+   "2024": 2,
+   "2025": 1,
+   "2026": 0
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Time to Talk About It: Neurodiversity of Information Systems Users in Leisure Settings",
+   "year": 2024,
+   "venue": "Journal of the Association for Information Systems",
+   "url": "https://doi.org/10.17705/1jais.00877"
+  },
+  {
+   "title": "Physical Exercise to Redynamize Interoception in Substance use Disorders",
+   "year": 2023,
+   "venue": "Current Neuropharmacology",
+   "url": "https://doi.org/10.2174/1570159x21666230314143803"
+  },
+  {
+   "title": "Revisiting the Customer Value Proposition: The Power of Brand Emotion",
+   "year": 2023,
+   "venue": "Psychology Press eBooks",
+   "url": "https://doi.org/10.4324/9781003421320-13"
+  },
+  {
+   "title": "A Triple-System Neural Model of Maladaptive Consumption",
+   "year": 2021,
+   "venue": "Journal of the Association for Consumer Research",
+   "url": "https://doi.org/10.1086/714366"
+  },
+  {
+   "title": "The role of the insula in internet gaming disorder",
+   "year": 2020,
+   "venue": "Addiction Biology",
+   "url": "https://doi.org/10.1111/adb.12894"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "hanna-damasio",
+   "name": "Hanna Damasio",
+   "shared_papers": 21,
+   "strength": 7.126,
+   "years": [
+    1994,
+    2012
+   ]
+  },
+  {
+   "id": "antonio-damasio",
+   "name": "Antonio Damasio",
+   "shared_papers": 19,
+   "strength": 6.267,
+   "years": [
+    1994,
+    2010
+   ]
+  },
+  {
+   "id": "john-monterosso",
+   "name": "John Monterosso",
+   "shared_papers": 2,
+   "strength": 0.341,
+   "years": [
+    2017,
+    2018
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "john-monterosso",
+    "name": "John Monterosso"
+   },
+   {
+    "id": "jonas-kaplan",
+    "name": "Jonas Kaplan"
+   },
+   {
+    "id": "antonio-damasio",
+    "name": "Antonio Damasio"
+   },
+   {
+    "id": "hanna-damasio",
+    "name": "Hanna Damasio"
+   },
+   {
+    "id": "xiao-fei-yang",
+    "name": "Xiao-Fei Yang"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "mary-immordino-yang",
+    "name": "Mary Helen Immordino-Yang"
+   },
+   {
+    "id": "john-monterosso",
+    "name": "John Monterosso"
+   },
+   {
+    "id": "antonio-damasio",
+    "name": "Antonio Damasio"
+   },
+   {
+    "id": "jonas-kaplan",
+    "name": "Jonas Kaplan"
+   },
+   {
+    "id": "paul-thompson",
+    "name": "Paul Thompson"
+   }
+  ]
+ }
+}

@@ -1,0 +1,595 @@
+{
+ "id": "peter-yingxiao-wang",
+ "name": "Peter Yingxiao Wang",
+ "title": "Dwight C. and Hildagarde E. Baum Chair; Professor of Biomedical Engineering, Molecular Microbiology and Immunology, and Stem Cell Biology and Regenerative Medicine",
+ "department": "Biomedical Engineering",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "ywang283@usc.edu",
+ "website": "https://sites.usc.edu/wanglab/",
+ "profile": "https://viterbi.usc.edu/directory/faculty/Wang/Yingxiao",
+ "photo": "https://static.wixstatic.com/media/be55f0_312987c74be04b45b0e0fab2a392472b~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_312987c74be04b45b0e0fab2a392472b~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/peter-yingxiao-wang.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Cells, development & imaging",
+   "qcb/technique": "Systems biology & single cells",
+   "all/field": "Imaging & biophysics",
+   "all/technique": "Imaging physics & devices"
+  },
+  "topics": [
+   {
+    "topic": "Cellular Mechanics and Interactions",
+    "share": 0.233
+   },
+   {
+    "topic": "Advanced Fluorescence Microscopy Techniques",
+    "share": 0.181
+   },
+   {
+    "topic": "CAR-T cell therapy research",
+    "share": 0.139
+   },
+   {
+    "topic": "Ultrasound and Hyperthermia Applications",
+    "share": 0.061
+   },
+   {
+    "topic": "Cell Adhesion Molecules Research",
+    "share": 0.037
+   }
+  ],
+  "terms": [
+   "biosensor",
+   "fret",
+   "cells",
+   "cell",
+   "biosensors",
+   "mechanotransduction",
+   "car",
+   "imaging",
+   "immunotherapy",
+   "kinase",
+   "ultrasound",
+   "mechanical",
+   "live-cell imaging",
+   "car-t",
+   "chimeric antigen",
+   "signaling",
+   "antigen receptor",
+   "fak",
+   "src",
+   "cancer"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Microfluidics, sensors and devices",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.403,
+   "papers": 88,
+   "of_papers": 217,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Cellular and molecular imaging of CAR-T cell-based immunotherapy",
+    "year": 2023,
+    "venue": "Advanced Drug Delivery Reviews",
+    "url": "https://doi.org/10.1016/j.addr.2023.115135"
+   }
+  },
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.094,
+   "papers": 15,
+   "of_papers": 217,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Sonogenetics for Precision Medicine: A Focus on Immunoengineering and Genome Engineering",
+    "year": 2026,
+    "venue": "IEEE Reviews in Biomedical Engineering",
+    "url": "https://doi.org/10.1109/rbme.2026.3675985"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.043,
+   "papers": 11,
+   "of_papers": 217,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Engineering chimeric antigen receptor T cells for solid tumour therapy",
+    "year": 2022,
+    "venue": "Clinical and Translational Medicine",
+    "url": "https://doi.org/10.1002/ctm2.1141"
+   }
+  },
+  {
+   "method": "Imaging physics and reconstruction",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.132,
+   "papers": 21,
+   "of_papers": 217,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Sonogenetics for Precision Medicine: A Focus on Immunoengineering and Genome Engineering",
+    "year": 2026,
+    "venue": "IEEE Reviews in Biomedical Engineering",
+    "url": "https://doi.org/10.1109/rbme.2026.3675985"
+   }
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.097,
+   "papers": 21,
+   "of_papers": 217,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "FRET-Based Ca2+ Biosensor Single Cell Imaging Interrogated by High-Frequency Ultrasound",
+    "year": 2020,
+    "venue": "Sensors",
+    "url": "https://doi.org/10.3390/s20174998"
+   }
+  }
+ ],
+ "lab": {
+  "members": 22,
+  "members_source": "website",
+  "members_page": "https://wanglab.usc.edu/members/",
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 217,
+  "h_index": 49,
+  "citations": 9116,
+  "first_paper_year": 1998,
+  "papers_per_year": {
+   "2017": 8,
+   "2018": 14,
+   "2019": 10,
+   "2020": 14,
+   "2021": 7,
+   "2022": 10,
+   "2023": 8,
+   "2024": 8,
+   "2025": 17,
+   "2026": 11
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Sono‐Mechanogenetics: Linking Ultrasound Physics With Cellular Mechanobiology",
+   "year": 2026,
+   "venue": "Advanced Science",
+   "url": "https://doi.org/10.1002/advs.75167"
+  },
+  {
+   "title": "Sonogenetics for Precision Medicine: A Focus on Immunoengineering and Genome Engineering",
+   "year": 2026,
+   "venue": "IEEE Reviews in Biomedical Engineering",
+   "url": "https://doi.org/10.1109/rbme.2026.3675985"
+  },
+  {
+   "title": "Programmable CAR and antigen pairing for solid tumor immunotherapy",
+   "year": 2026,
+   "venue": "Molecular Therapy Oncology",
+   "url": "https://doi.org/10.1016/j.omton.2026.201296"
+  },
+  {
+   "title": "Ultrasound controllable and antigen-independent killing via cis-activating CAR T cells",
+   "year": 2026,
+   "venue": "Molecular Therapy Oncology",
+   "url": "https://doi.org/10.1016/j.omton.2026.201323"
+  },
+  {
+   "title": "Turning resistance into therapeutic vulnerability: Mechano-reprogramming in cancer",
+   "year": 2026,
+   "venue": "Mechanobiology in Medicine",
+   "url": "https://doi.org/10.1016/j.mbm.2026.100209"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NCI",
+   "kind": "R01",
+   "title": "Controllable solid tumor immunotherapy based on a wireless thermos-activator",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2025,
+   "end_date": "2029-07-31",
+   "url": "https://reporter.nih.gov/project-details/11210312",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NCI",
+   "kind": "R01",
+   "title": "New tools for quantitative non-invasive recording of biochemical signals",
+   "role": "multi-PI",
+   "institution": "UC San Diego",
+   "start_year": 2024,
+   "end_date": "2028-12-31",
+   "url": "https://reporter.nih.gov/project-details/11245763",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NCI",
+   "kind": "R01",
+   "title": "Ultrasensitive kinase biosensors for multiplex imaging of coordinated spatiotemporal signaling in cancer-immune interactions",
+   "role": "multi-PI",
+   "institution": "UC San Diego",
+   "start_year": 2022,
+   "end_date": "2027-06-30",
+   "url": "https://reporter.nih.gov/project-details/11352533",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NHLBI",
+   "kind": "R01",
+   "title": "Integration of single-cell imaging and multi-omics sequencing to study EC mechano-pathophysiology",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2013,
+   "end_date": "2027-06-30",
+   "url": "https://reporter.nih.gov/project-details/11142953",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R35",
+   "title": "Acoustothermogenetics for Cell Engineering",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2021,
+   "end_date": "2027-05-31",
+   "url": "https://reporter.nih.gov/project-details/11093506",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NICHD",
+   "kind": "R01",
+   "title": "Single Cell Tracking of 3D Epigenetic Landscape Evolution During Embryonic Development",
+   "role": "multi-PI",
+   "institution": "UC San Diego",
+   "start_year": 2022,
+   "end_date": "2027-02-28",
+   "url": "https://reporter.nih.gov/project-details/11301018",
+   "active": true
+  },
+  {
+   "source": "NSF",
+   "funder": "CBET",
+   "kind": null,
+   "title": "Conference: 2025 Protein Engineering GRC/GRS",
+   "role": "PI",
+   "institution": "Gordon Research Conferences",
+   "start_year": 2025,
+   "end_date": "2025-11-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2524215",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIBIB",
+   "kind": "R01",
+   "title": "Ultrasound-controlled remote activation of CAR T cells for localized tumor immunotherapy",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2020,
+   "end_date": "2025-05-31",
+   "url": "https://reporter.nih.gov/project-details/10816252",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R01",
+   "title": "Remote-Control Mechano-Genetics and Epigenetics for Live Cell Manipulation",
+   "role": "PI",
+   "institution": "UC San Diego",
+   "start_year": 2018,
+   "end_date": "2022-05-31",
+   "url": "https://reporter.nih.gov/project-details/10145336",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R01",
+   "title": "Locus-specific Imaging of Dynamic Histone Methylations during Reprogramming",
+   "role": "multi-PI",
+   "institution": "UC San Diego",
+   "start_year": 2017,
+   "end_date": "2021-04-30",
+   "url": "https://reporter.nih.gov/project-details/9922921",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCI",
+   "kind": "R33",
+   "title": "Multiplex FRET Imaging of Kinase-Epigenome Interregulations in Live Cancer Cells",
+   "role": "PI",
+   "institution": "UC San Diego",
+   "start_year": 2017,
+   "end_date": "2020-07-31",
+   "url": "https://reporter.nih.gov/project-details/9732468",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCI",
+   "kind": "R21",
+   "title": "Engineering Machinery Molecules to Visualize and Actuate Immunotherapy",
+   "role": "PI",
+   "institution": "UC San Diego",
+   "start_year": 2017,
+   "end_date": "2020-02-29",
+   "url": "https://reporter.nih.gov/project-details/9450490",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMS",
+   "kind": null,
+   "title": "OPT-PDE Analysis and FRET Imaging of Constitutive Connections between Physics and Chemistry in Live Cells",
+   "role": "co-PI",
+   "institution": "UC San Diego",
+   "start_year": 2014,
+   "end_date": "2018-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1361421",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "CBET",
+   "kind": null,
+   "title": "INSPIRE Track 1: Protocells as a Platform for Bottom-up Synthetic Biology",
+   "role": "PI",
+   "institution": "UC San Diego",
+   "start_year": 2013,
+   "end_date": "2018-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1344298",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "CMMI",
+   "kind": null,
+   "title": "Support for Students, Postdoctoral Fellows, and Young Investigators For The Cellular and Molecular Bioengineering (CMBE) Conference; Waimea, Hawaii; January 3-7, 2017",
+   "role": "PI",
+   "institution": "UC San Diego",
+   "start_year": 2017,
+   "end_date": "2017-06-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1719298",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NHLBI",
+   "kind": "K02",
+   "title": "FLIM and FRET for the Visualization of Flow-induced Molecular Hierarchies",
+   "role": "PI",
+   "institution": "UC San Diego",
+   "start_year": 2011,
+   "end_date": "2017-04-30",
+   "url": "https://reporter.nih.gov/project-details/8840314",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "CBET",
+   "kind": null,
+   "title": "Mechanism of alpha catenin tension sensing",
+   "role": "co-PI",
+   "institution": "University of Illinois Urbana-Champaign",
+   "start_year": 2011,
+   "end_date": "2016-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1132116",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NHLBI",
+   "kind": "R01",
+   "title": "FRET Imaging of Molecular Hierarchy at Subcellular Levels in Mechanotransduction",
+   "role": "PI",
+   "institution": "UC San Diego",
+   "start_year": 2010,
+   "end_date": "2016-06-30",
+   "url": "https://reporter.nih.gov/project-details/8596843",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "CBET",
+   "kind": "CAREER",
+   "title": "The Development of Molecular Stress Biosensor to Study Mechanotransduction",
+   "role": "PI",
+   "institution": "UC San Diego",
+   "start_year": 2012,
+   "end_date": "2014-07-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1338534",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R21",
+   "title": "A Systematic Approach to Engineer Fyn Kinase Biosensor",
+   "role": "PI",
+   "institution": "UC San Diego",
+   "start_year": 2012,
+   "end_date": "2014-07-31",
+   "url": "https://reporter.nih.gov/project-details/8728967",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "CBET",
+   "kind": "CAREER",
+   "title": "The Development of Molecular Stress Biosensor to Study Mechanotransduction",
+   "role": "PI",
+   "institution": "University of Illinois Urbana-Champaign",
+   "start_year": 2009,
+   "end_date": "2013-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0846429",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "CMMI",
+   "kind": null,
+   "title": "Understanding Force-Induced Learning and Memory",
+   "role": "co-PI",
+   "institution": "University of Illinois Urbana-Champaign",
+   "start_year": 2008,
+   "end_date": "2013-04-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0800870",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCI",
+   "kind": "R21",
+   "title": "The integration of FLIM with FRET biosensors for the sub-cellular visualization o",
+   "role": "PI",
+   "institution": "University of Illinois Urbana-Champaign",
+   "start_year": 2009,
+   "end_date": "2012-03-30",
+   "url": "https://reporter.nih.gov/project-details/8071452",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "qifa-zhou",
+   "name": "Qifa Zhou",
+   "shared_papers": 5,
+   "strength": 0.429,
+   "years": [
+    2024,
+    2026
+   ]
+  },
+  {
+   "id": "scott-fraser",
+   "name": "Scott Fraser",
+   "shared_papers": 2,
+   "strength": 0.129,
+   "years": [
+    2024,
+    2025
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   },
+   {
+    "id": "peter-foster",
+    "name": "Peter Foster"
+   },
+   {
+    "id": "don-b-arnold",
+    "name": "Don B. Arnold"
+   },
+   {
+    "id": "christoph-haselwandter",
+    "name": "Christoph Haselwandter"
+   },
+   {
+    "id": "stacey-finley",
+    "name": "Stacey Finley"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   },
+   {
+    "id": "andrew-mcmahon",
+    "name": "Andrew McMahon"
+   },
+   {
+    "id": "jerry-s-h-lee",
+    "name": "Jerry S.H. Lee"
+   },
+   {
+    "id": "julia-schwartzman",
+    "name": "Julia Schwartzman"
+   },
+   {
+    "id": "eva-kanso",
+    "name": "Eva Kanso"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "keyue-shen",
+    "name": "Keyue Shen"
+   },
+   {
+    "id": "fabien-pinaud",
+    "name": "Fabien Pinaud"
+   },
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   },
+   {
+    "id": "le-trinh",
+    "name": "Le Trinh"
+   },
+   {
+    "id": "qifa-zhou",
+    "name": "Qifa Zhou"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "keyue-shen",
+    "name": "Keyue Shen"
+   },
+   {
+    "id": "maral-mousavi",
+    "name": "Maral Mousavi"
+   },
+   {
+    "id": "ellis-meng",
+    "name": "Ellis Fan-Chuin Meng"
+   },
+   {
+    "id": "yaoheng-yang",
+    "name": "Yaoheng (Mack) Yang"
+   },
+   {
+    "id": "qifa-zhou",
+    "name": "Qifa Zhou"
+   }
+  ]
+ }
+}

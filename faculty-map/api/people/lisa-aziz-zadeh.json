@@ -1,0 +1,286 @@
+{
+ "id": "lisa-aziz-zadeh",
+ "name": "Lisa Aziz-Zadeh",
+ "title": "Associate Professor of Occupational Science, Psychology and Neurology",
+ "department": "Occupational Science",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "lazizzad@osot.usc.edu",
+ "website": "https://dornsife.usc.edu/cenec/",
+ "profile": "https://dornsife.usc.edu/profile/lisa-aziz-zadeh/",
+ "photo": null,
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/lisa-aziz-zadeh.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Neuroimaging analysis"
+  },
+  "topics": [
+   {
+    "topic": "Autism Spectrum Disorder Research",
+    "share": 0.423
+   },
+   {
+    "topic": "Action Observation and Synchronization",
+    "share": 0.213
+   },
+   {
+    "topic": "Gut microbiota and health",
+    "share": 0.04
+   },
+   {
+    "topic": "Social Robot Interaction and HRI",
+    "share": 0.037
+   },
+   {
+    "topic": "Stroke Rehabilitation and Recovery",
+    "share": 0.032
+   }
+  ],
+  "terms": [
+   "autism",
+   "asd",
+   "spectrum disorder",
+   "motor",
+   "coordination disorder",
+   "developmental coordination",
+   "empathy",
+   "social",
+   "action observation",
+   "mirror",
+   "dcd",
+   "youth",
+   "mirror neuron",
+   "processing",
+   "imitation",
+   "embodied",
+   "alexithymia",
+   "typically developing",
+   "language",
+   "neural"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.396,
+   "papers": 38,
+   "of_papers": 91,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Tryptophan-related Gut Microbes are Linked with Neural and Behavioral Autism Phenotypes",
+    "year": 2026,
+    "venue": "Research Square",
+    "url": "https://doi.org/10.21203/rs.3.rs-8725888/v1"
+   }
+  },
+  {
+   "method": "Metagenomics and microbiome analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.096,
+   "papers": 5,
+   "of_papers": 91,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Sensory Over-Responsivity in Autism: A Bidirectional Brain–Gut–Microbiome Model",
+    "year": 2026,
+    "venue": "Journal of Autism and Developmental Disorders",
+    "url": "https://doi.org/10.1007/s10803-026-07279-3"
+   }
+  },
+  {
+   "method": "Language models and text analysis",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.081,
+   "papers": 5,
+   "of_papers": 91,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Anthropomorphism and Trust in Human-Large Language Model interactions",
+    "year": 2026,
+    "venue": "arXiv (Cornell University)",
+    "url": "https://doi.org/10.48550/arxiv.2604.15316"
+   }
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.05,
+   "papers": 3,
+   "of_papers": 91,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Relationships between brain activity, tryptophan-related gut metabolites, and autism symptomatology",
+    "year": 2025,
+    "venue": "Nature Communications",
+    "url": "https://doi.org/10.1038/s41467-025-58459-1"
+   }
+  }
+ ],
+ "lab": {
+  "members": 20,
+  "members_source": "website",
+  "members_page": "https://dornsife.usc.edu/cenec/content/",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 91,
+  "h_index": 33,
+  "citations": 5447,
+  "first_paper_year": 2001,
+  "papers_per_year": {
+   "2017": 4,
+   "2018": 3,
+   "2019": 5,
+   "2020": 7,
+   "2021": 5,
+   "2022": 6,
+   "2023": 6,
+   "2024": 3,
+   "2025": 5,
+   "2026": 7
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Anthropomorphism and Trust in Human-Large Language Model interactions",
+   "year": 2026,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2604.15316"
+  },
+  {
+   "title": "The Impact of Anthropomorphizing Large Language Models-based Chatbots: A Scoping Review",
+   "year": 2026,
+   "venue": "Research Square",
+   "url": "https://doi.org/10.21203/rs.3.rs-9224936/v1"
+  },
+  {
+   "title": "Sensory Over-Responsivity in Autism: A Bidirectional Brain–Gut–Microbiome Model",
+   "year": 2026,
+   "venue": "Journal of Autism and Developmental Disorders",
+   "url": "https://doi.org/10.1007/s10803-026-07279-3"
+  },
+  {
+   "title": "Tryptophan-related Gut Microbes are Linked with Neural and Behavioral Autism Phenotypes",
+   "year": 2026,
+   "venue": "Research Square",
+   "url": "https://doi.org/10.21203/rs.3.rs-8725888/v1"
+  },
+  {
+   "title": "The Oral-Microbiome-Brain Axis in Autistic Youth: Associations Between the Oral Microbiome, Multimodal Brain Phenotypes, and Behavior",
+   "year": 2026,
+   "venue": "SSRN Electronic Journal",
+   "url": "https://doi.org/10.2139/ssrn.7361093"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "jonas-kaplan",
+   "name": "Jonas Kaplan",
+   "shared_papers": 8,
+   "strength": 1.769,
+   "years": [
+    2008,
+    2026
+   ]
+  },
+  {
+   "id": "antonio-damasio",
+   "name": "Antonio Damasio",
+   "shared_papers": 4,
+   "strength": 1.475,
+   "years": [
+    2008,
+    2026
+   ]
+  },
+  {
+   "id": "hanna-damasio",
+   "name": "Hanna Damasio",
+   "shared_papers": 4,
+   "strength": 0.75,
+   "years": [
+    2011,
+    2018
+   ]
+  },
+  {
+   "id": "john-monterosso",
+   "name": "John Monterosso",
+   "shared_papers": 1,
+   "strength": 0.111,
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  {
+   "id": "paul-thompson",
+   "name": "Paul Thompson",
+   "shared_papers": 2,
+   "strength": 0.069,
+   "years": [
+    2017,
+    2018
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "jonas-kaplan",
+    "name": "Jonas Kaplan"
+   },
+   {
+    "id": "hanna-damasio",
+    "name": "Hanna Damasio"
+   },
+   {
+    "id": "antonio-damasio",
+    "name": "Antonio Damasio"
+   },
+   {
+    "id": "mary-immordino-yang",
+    "name": "Mary Helen Immordino-Yang"
+   },
+   {
+    "id": "xiao-fei-yang",
+    "name": "Xiao-Fei Yang"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "antoine-bechara",
+    "name": "Antoine Bechara"
+   },
+   {
+    "id": "jonas-kaplan",
+    "name": "Jonas Kaplan"
+   },
+   {
+    "id": "john-monterosso",
+    "name": "John Monterosso"
+   },
+   {
+    "id": "mary-immordino-yang",
+    "name": "Mary Helen Immordino-Yang"
+   },
+   {
+    "id": "antonio-damasio",
+    "name": "Antonio Damasio"
+   }
+  ]
+ }
+}

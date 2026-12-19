@@ -1,0 +1,272 @@
+{
+ "id": "keyue-shen",
+ "name": "Keyue Shen",
+ "title": "Associate Professor of Biomedical Engineering",
+ "department": "Biomedical Engineering",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "keyue.shen@usc.edu",
+ "website": "http://shenlab.usc.edu/",
+ "profile": "https://bme.usc.edu/directory/faculty/profile/?lname=Shen&fname=Keyue",
+ "photo": "https://viterbi.usc.edu/directory/images/e3eb0af15437792f71b84c9dbc980f57.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/keyue-shen.html",
+ "research": {
+  "areas": {
+   "all/field": "Imaging & biophysics",
+   "all/technique": "Imaging physics & devices"
+  },
+  "topics": [
+   {
+    "topic": "3D Printing in Biomedical Research",
+    "share": 0.275
+   },
+   {
+    "topic": "Advanced Fluorescence Microscopy Techniques",
+    "share": 0.128
+   },
+   {
+    "topic": "Cellular Mechanics and Interactions",
+    "share": 0.092
+   },
+   {
+    "topic": "Microfluidic and Capillary Electrophoresis Applications",
+    "share": 0.064
+   },
+   {
+    "topic": "Hematopoietic Stem Cell Transplantation",
+    "share": 0.06
+   }
+  ],
+  "terms": [
+   "tumor",
+   "tumor microenvironment",
+   "cells",
+   "cancer",
+   "cell",
+   "mitochondrial membrane",
+   "stromal",
+   "models tumor",
+   "hsc",
+   "tme",
+   "stem",
+   "mcf-7",
+   "tissue engineering",
+   "micropatterning",
+   "lab-on-a-chip",
+   "hypoxia",
+   "tumor microenvironments",
+   "solid tumors",
+   "hematopoietic stem",
+   "vitro"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Microfluidics, sensors and devices",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.227,
+   "papers": 7,
+   "of_papers": 35,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Recapitulating Tumor Hypoxia in a Cleanroom-Free, Liquid-Pinning-Based Microfluidic Tumor Model",
+    "year": 2022,
+    "venue": "ACS Biomaterials Science & Engineering",
+    "url": "https://doi.org/10.1021/acsbiomaterials.2c00207"
+   }
+  },
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 35,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.174,
+   "papers": 5,
+   "of_papers": 35,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Engineering a Vascularized Hypoxic Tumor Model for Therapeutic Assessment",
+    "year": 2021,
+    "venue": "Cells",
+    "url": "https://doi.org/10.3390/cells10092201"
+   }
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.118,
+   "papers": 2,
+   "of_papers": 35,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Microfabricated Organ-Specific Models of Tumor Microenvironments",
+    "year": 2025,
+    "venue": "Annual Review of Biomedical Engineering",
+    "url": "https://doi.org/10.1146/annurev-bioeng-110222-103522"
+   }
+  },
+  {
+   "method": "Physics-based simulation",
+   "family": "Mathematical modeling",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 35,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": 9,
+  "members_source": "website",
+  "members_page": "https://shenlab.usc.edu/people.html",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 35,
+  "h_index": 23,
+  "citations": 2004,
+  "first_paper_year": 2004,
+  "papers_per_year": {
+   "2017": 1,
+   "2018": 0,
+   "2019": 2,
+   "2020": 2,
+   "2021": 5,
+   "2022": 2,
+   "2023": 1,
+   "2024": 1,
+   "2025": 2,
+   "2026": 0
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Microfabricated Organ-Specific Models of Tumor Microenvironments",
+   "year": 2025,
+   "venue": "Annual Review of Biomedical Engineering",
+   "url": "https://doi.org/10.1146/annurev-bioeng-110222-103522"
+  },
+  {
+   "title": "Label-free metabolic optical biomarkers track stem cell fate transition in real time",
+   "year": 2024,
+   "venue": "Science Advances",
+   "url": "https://doi.org/10.1126/sciadv.adi6770"
+  },
+  {
+   "title": "Intracellular and microenvironmental regulation of mitochondrial membrane potential in cancer cells",
+   "year": 2023,
+   "venue": "WIREs Mechanisms of Disease",
+   "url": "https://doi.org/10.1002/wsbm.1595"
+  },
+  {
+   "title": "Recapitulating Tumor Hypoxia in a Cleanroom-Free, Liquid-Pinning-Based Microfluidic Tumor Model",
+   "year": 2022,
+   "venue": "ACS Biomaterials Science & Engineering",
+   "url": "https://doi.org/10.1021/acsbiomaterials.2c00207"
+  },
+  {
+   "title": "Engineered in vitro tumor models for cell-based immunotherapy",
+   "year": 2021,
+   "venue": "Acta Biomaterialia",
+   "url": "https://doi.org/10.1016/j.actbio.2021.03.076"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "rong-lu",
+   "name": "Rong Lu",
+   "shared_papers": 2,
+   "strength": 0.25,
+   "years": [
+    2020,
+    2021
+   ]
+  },
+  {
+   "id": "scott-fraser",
+   "name": "Scott Fraser",
+   "shared_papers": 2,
+   "strength": 0.236,
+   "years": [
+    2020,
+    2024
+   ]
+  },
+  {
+   "id": "eun-chung",
+   "name": "Eun Ji Chung",
+   "shared_papers": 1,
+   "strength": 0.083,
+   "years": [
+    2020,
+    2020
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "peter-yingxiao-wang",
+    "name": "Peter Yingxiao Wang"
+   },
+   {
+    "id": "eun-chung",
+    "name": "Eun Ji Chung"
+   },
+   {
+    "id": "stacey-finley",
+    "name": "Stacey Finley"
+   },
+   {
+    "id": "peter-kuhn",
+    "name": "Peter Kuhn"
+   },
+   {
+    "id": "cristina-zavaleta",
+    "name": "Cristina Zavaleta"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "peter-yingxiao-wang",
+    "name": "Peter Yingxiao Wang"
+   },
+   {
+    "id": "maral-mousavi",
+    "name": "Maral Mousavi"
+   },
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   },
+   {
+    "id": "ellis-meng",
+    "name": "Ellis Fan-Chuin Meng"
+   },
+   {
+    "id": "qifa-zhou",
+    "name": "Qifa Zhou"
+   }
+  ]
+ }
+}

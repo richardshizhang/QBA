@@ -1,0 +1,537 @@
+{
+ "id": "remo-rohs",
+ "name": "Remo Rohs",
+ "title": "Professor of Quantitative and Computational Biology, Chemistry, Physics and Astronomy, Computer Science, Medicine, and Biomedical Engineering",
+ "department": "Quantitative and Computational Biology",
+ "group": "core",
+ "group_name": "Core QCB faculty",
+ "institution": "University of Southern California",
+ "email": "rohs@usc.edu",
+ "website": "https://rohslab.usc.edu/",
+ "profile": "https://dornsife.usc.edu/profile/remo-rohs/",
+ "photo": "https://static.wixstatic.com/media/be55f0_de3750aa19e9460bbf031db92b290a03~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_de3750aa19e9460bbf031db92b290a03~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/remo-rohs.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Gene regulation & genome structure",
+   "qcb/technique": "Structure & molecular simulation",
+   "all/field": "DNA, chromatin & protein structure",
+   "all/technique": "Structure & molecular simulation"
+  },
+  "topics": [
+   {
+    "topic": "Genomics and Chromatin Dynamics",
+    "share": 0.406
+   },
+   {
+    "topic": "DNA and Nucleic Acid Chemistry",
+    "share": 0.133
+   },
+   {
+    "topic": "Protein Structure and Dynamics",
+    "share": 0.117
+   },
+   {
+    "topic": "Computational Drug Discovery Methods",
+    "share": 0.06
+   },
+   {
+    "topic": "Epigenetics and DNA Methylation",
+    "share": 0.045
+   }
+  ],
+  "terms": [
+   "dna",
+   "dna shape",
+   "binding",
+   "protein-dna",
+   "transcription",
+   "binding specificity",
+   "groove",
+   "transcription factor",
+   "recognition",
+   "minor groove",
+   "tfs",
+   "protein-dna interactions",
+   "readout",
+   "binding sites",
+   "protein",
+   "sequence",
+   "transcription factors",
+   "structural",
+   "molecular",
+   "proteins"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Structural bioinformatics",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.682,
+   "papers": 77,
+   "of_papers": 118,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Readout of intrinsic and induced DNA shape by homeodomain transcription factor complexes",
+    "year": 2026,
+    "venue": "Biophysical Journal",
+    "url": "https://doi.org/10.1016/j.bpj.2026.03.036"
+   }
+  },
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.469,
+   "papers": 48,
+   "of_papers": 118,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Sequence-based modeling of low-affinity transcription factor–DNA binding through deep learning",
+    "year": 2026,
+    "venue": "NAR Genomics and Bioinformatics",
+    "url": "https://doi.org/10.1093/nargab/lqag027"
+   }
+  },
+  {
+   "method": "Structure determination",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.17,
+   "papers": 20,
+   "of_papers": 118,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "BPS2025 - Automated structure-based drug design with generative deep learning",
+    "year": 2025,
+    "venue": "Biophysical Journal",
+    "url": "https://doi.org/10.1016/j.bpj.2024.11.1786"
+   }
+  },
+  {
+   "method": "Deep learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.144,
+   "papers": 9,
+   "of_papers": 118,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Sequence-based modeling of low-affinity transcription factor–DNA binding through deep learning",
+    "year": 2026,
+    "venue": "NAR Genomics and Bioinformatics",
+    "url": "https://doi.org/10.1093/nargab/lqag027"
+   }
+  },
+  {
+   "method": "Software, databases and curation",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.113,
+   "papers": 9,
+   "of_papers": 118,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "DNAdesign: feature-aware in silico design of synthetic DNA through mutation",
+    "year": 2025,
+    "venue": "Bioinformatics",
+    "url": "https://doi.org/10.1093/bioinformatics/btaf052"
+   }
+  },
+  {
+   "method": "Molecular simulation",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.102,
+   "papers": 11,
+   "of_papers": 118,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Readout of intrinsic and induced DNA shape by homeodomain transcription factor complexes",
+    "year": 2026,
+    "venue": "Biophysical Journal",
+    "url": "https://doi.org/10.1016/j.bpj.2026.03.036"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.083,
+   "papers": 9,
+   "of_papers": 118,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Artificial intelligence in molecular biology",
+    "year": 2025,
+    "venue": "Molecular Cell",
+    "url": "https://doi.org/10.1016/j.molcel.2024.12.013"
+   }
+  },
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.07,
+   "papers": 6,
+   "of_papers": 118,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "DNAdesign: feature-aware in silico design of synthetic DNA through mutation",
+    "year": 2025,
+    "venue": "Bioinformatics",
+    "url": "https://doi.org/10.1093/bioinformatics/btaf052"
+   }
+  },
+  {
+   "method": "Docking and computational drug design",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.055,
+   "papers": 3,
+   "of_papers": 118,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Circumventing the Synthesizability Problem in Generative Molecular Design",
+    "year": 2026,
+    "venue": "Journal of Chemical Information and Modeling",
+    "url": "https://doi.org/10.1021/acs.jcim.6c00998"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.042,
+   "papers": 6,
+   "of_papers": 118,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Top-Down Crawl: a method for the ultra-rapid and motif-free alignment of sequences with associated binding metrics",
+    "year": 2022,
+    "venue": "Bioinformatics",
+    "url": "https://doi.org/10.1093/bioinformatics/btac653"
+   }
+  }
+ ],
+ "lab": {
+  "members": 14,
+  "members_source": "website",
+  "members_page": "https://www.rohslab.org/team",
+  "note": null,
+  "qcb_phd_students": 5
+ },
+ "stats": {
+  "papers": 118,
+  "h_index": 51,
+  "citations": 9887,
+  "first_paper_year": 1999,
+  "papers_per_year": {
+   "2017": 8,
+   "2018": 7,
+   "2019": 3,
+   "2020": 7,
+   "2021": 2,
+   "2022": 3,
+   "2023": 5,
+   "2024": 9,
+   "2025": 7,
+   "2026": 5
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Readout of intrinsic and induced DNA shape by homeodomain transcription factor complexes",
+   "year": 2026,
+   "venue": "Biophysical Journal",
+   "url": "https://doi.org/10.1016/j.bpj.2026.03.036"
+  },
+  {
+   "title": "Sequence-based modeling of low-affinity transcription factor–DNA binding through deep learning",
+   "year": 2026,
+   "venue": "NAR Genomics and Bioinformatics",
+   "url": "https://doi.org/10.1093/nargab/lqag027"
+  },
+  {
+   "title": "DNA breathing and shape encode distinct mechanisms of transcription factor binding",
+   "year": 2026,
+   "venue": "Bioinformatics Advances",
+   "url": "https://doi.org/10.1093/bioadv/vbag287"
+  },
+  {
+   "title": "Circumventing the Synthesizability Problem in Generative Molecular Design",
+   "year": 2026,
+   "venue": "Journal of Chemical Information and Modeling",
+   "url": "https://doi.org/10.1021/acs.jcim.6c00998"
+  },
+  {
+   "title": "RNAproDB: A Webserver and Interactive Database for Analyzing Protein–RNA Interactions",
+   "year": 2025,
+   "venue": "Journal of Molecular Biology",
+   "url": "https://doi.org/10.1016/j.jmb.2025.169012"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R35",
+   "title": "Quantitative Modeling of Protein-Nucleic Acid Binding",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2019,
+   "end_date": "2031-03-31",
+   "url": "https://reporter.nih.gov/project-details/11331610",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R01",
+   "title": "Genome analysis based on the integration of DNA sequence and shape",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2014,
+   "end_date": "2020-01-31",
+   "url": "https://reporter.nih.gov/project-details/9203633",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "MCB",
+   "kind": null,
+   "title": "Experimental and Computational Studies of DNA Binding by Human Paralogous Transcription Factors",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2014,
+   "end_date": "2017-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1413539",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "U01",
+   "title": "Multi-scale modeling of genetic variation in a developmental network",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2013,
+   "end_date": "2017-06-30",
+   "url": "https://reporter.nih.gov/project-details/9095373",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "tsu-pei-chiu",
+   "name": "Tsu-Pei Chiu",
+   "shared_papers": 25,
+   "strength": 5.334,
+   "years": [
+    2014,
+    2026
+   ]
+  },
+  {
+   "id": "helen-berman",
+   "name": "Helen Berman",
+   "shared_papers": 5,
+   "strength": 1.75,
+   "years": [
+    2015,
+    2025
+   ]
+  },
+  {
+   "id": "rosa-di-felice",
+   "name": "Rosa Di Felice",
+   "shared_papers": 5,
+   "strength": 0.829,
+   "years": [
+    2013,
+    2020
+   ]
+  },
+  {
+   "id": "lin-chen",
+   "name": "Lin Chen",
+   "shared_papers": 6,
+   "strength": 0.823,
+   "years": [
+    2012,
+    2020
+   ]
+  },
+  {
+   "id": "judith-kribelbauer",
+   "name": "Judith Kribelbauer",
+   "shared_papers": 4,
+   "strength": 0.675,
+   "years": [
+    2018,
+    2026
+   ]
+  },
+  {
+   "id": "sergey-nuzhdin",
+   "name": "Sergey Nuzhdin",
+   "shared_papers": 3,
+   "strength": 0.452,
+   "years": [
+    2014,
+    2018
+   ]
+  },
+  {
+   "id": "xiaojiang-chen",
+   "name": "Xiaojiang Chen",
+   "shared_papers": 2,
+   "strength": 0.45,
+   "years": [
+    2013,
+    2024
+   ]
+  },
+  {
+   "id": "oscar-aparicio",
+   "name": "Oscar Aparicio",
+   "shared_papers": 2,
+   "strength": 0.361,
+   "years": [
+    2023,
+    2025
+   ]
+  },
+  {
+   "id": "le-trinh",
+   "name": "Le Trinh",
+   "shared_papers": 1,
+   "strength": 0.125,
+   "years": [
+    2023,
+    2023
+   ]
+  },
+  {
+   "id": "scott-fraser",
+   "name": "Scott Fraser",
+   "shared_papers": 1,
+   "strength": 0.125,
+   "years": [
+    2023,
+    2023
+   ]
+  },
+  {
+   "id": "steve-kay",
+   "name": "Steve Kay",
+   "shared_papers": 1,
+   "strength": 0.077,
+   "years": [
+    2024,
+    2024
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "tsu-pei-chiu",
+    "name": "Tsu-Pei Chiu"
+   },
+   {
+    "id": "judith-kribelbauer",
+    "name": "Judith Kribelbauer"
+   },
+   {
+    "id": "geoffrey-fudenberg",
+    "name": "Geoffrey Fudenberg"
+   },
+   {
+    "id": "helen-berman",
+    "name": "Helen Berman"
+   },
+   {
+    "id": "rosa-di-felice",
+    "name": "Rosa Di Felice"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "tsu-pei-chiu",
+    "name": "Tsu-Pei Chiu"
+   },
+   {
+    "id": "helen-berman",
+    "name": "Helen Berman"
+   },
+   {
+    "id": "judith-kribelbauer",
+    "name": "Judith Kribelbauer"
+   },
+   {
+    "id": "vsevolod-katritch",
+    "name": "Vsevolod \"Seva\" Katritch"
+   },
+   {
+    "id": "rosa-di-felice",
+    "name": "Rosa Di Felice"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "tsu-pei-chiu",
+    "name": "Tsu-Pei Chiu"
+   },
+   {
+    "id": "judith-kribelbauer",
+    "name": "Judith Kribelbauer"
+   },
+   {
+    "id": "geoffrey-fudenberg",
+    "name": "Geoffrey Fudenberg"
+   },
+   {
+    "id": "xiaojiang-chen",
+    "name": "Xiaojiang Chen"
+   },
+   {
+    "id": "myron-goodman",
+    "name": "Myron Goodman"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "tsu-pei-chiu",
+    "name": "Tsu-Pei Chiu"
+   },
+   {
+    "id": "oscar-aparicio",
+    "name": "Oscar Aparicio"
+   },
+   {
+    "id": "helen-berman",
+    "name": "Helen Berman"
+   },
+   {
+    "id": "judith-kribelbauer",
+    "name": "Judith Kribelbauer"
+   },
+   {
+    "id": "lin-chen",
+    "name": "Lin Chen"
+   }
+  ]
+ }
+}

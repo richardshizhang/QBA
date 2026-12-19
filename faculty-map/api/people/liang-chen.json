@@ -1,0 +1,368 @@
+{
+ "id": "liang-chen",
+ "name": "Liang Chen",
+ "title": "Professor of Quantitative and Computational Biology",
+ "department": "Quantitative and Computational Biology",
+ "group": "core",
+ "group_name": "Core QCB faculty",
+ "institution": "University of Southern California",
+ "email": "liang.chen@usc.edu",
+ "website": "https://lianglab.usc.edu/",
+ "profile": "https://dornsife.usc.edu/profile/liang-chen/",
+ "photo": "https://static.wixstatic.com/media/be55f0_646c5b4222154506a6cc97e115fb777c~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_646c5b4222154506a6cc97e115fb777c~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/liang-chen.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Genomics & statistical genetics",
+   "qcb/technique": "Genomics & statistical genetics",
+   "all/field": "Genomics & statistical genetics",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "RNA Research and Splicing",
+    "share": 0.287
+   },
+   {
+    "topic": "Single-cell and spatial transcriptomics",
+    "share": 0.121
+   },
+   {
+    "topic": "Amyotrophic Lateral Sclerosis Research",
+    "share": 0.066
+   },
+   {
+    "topic": "Genetic Associations and Epidemiology",
+    "share": 0.052
+   },
+   {
+    "topic": "Cancer Genomics and Diagnostics",
+    "share": 0.048
+   }
+  ],
+  "terms": [
+   "splicing",
+   "alternative splicing",
+   "expression",
+   "gene",
+   "nonsense-mediated",
+   "nonsense-mediated mrna",
+   "mrna decay",
+   "genes",
+   "rna",
+   "c9orf72",
+   "cell",
+   "exons",
+   "rna-seq",
+   "regulation",
+   "human",
+   "neural",
+   "drug",
+   "codon",
+   "ftd",
+   "scrna-seq"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.178,
+   "papers": 5,
+   "of_papers": 42,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "From G1 to M: a comparative study of methods for identifying cell cycle phases",
+    "year": 2024,
+    "venue": "Briefings in Bioinformatics",
+    "url": "https://doi.org/10.1093/bib/bbad517"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.155,
+   "papers": 6,
+   "of_papers": 42,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "CellTICS: an explainable neural network for cell-type identification and interpretation based on single-cell RNA-seq data",
+    "year": 2023,
+    "venue": "Briefings in Bioinformatics",
+    "url": "https://doi.org/10.1093/bib/bbad449"
+   }
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.151,
+   "papers": 5,
+   "of_papers": 42,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Predicting functional consequences of SNPs on mRNA translation via machine learning",
+    "year": 2023,
+    "venue": "Nucleic Acids Research",
+    "url": "https://doi.org/10.1093/nar/gkad576"
+   }
+  },
+  {
+   "method": "Deep learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.101,
+   "papers": 3,
+   "of_papers": 42,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Interpretable neural networks prioritize cancer driver genes from genome-wide dependency landscapes",
+    "year": 2026,
+    "venue": "PLoS Computational Biology",
+    "url": "https://doi.org/10.1371/journal.pcbi.1014869"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.094,
+   "papers": 3,
+   "of_papers": 42,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Predicting functional consequences of SNPs on mRNA translation via machine learning",
+    "year": 2023,
+    "venue": "Nucleic Acids Research",
+    "url": "https://doi.org/10.1093/nar/gkad576"
+   }
+  },
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 42,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  },
+  {
+   "method": "Proteomics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 42,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": 10,
+  "members_source": "estimate",
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": 3
+ },
+ "stats": {
+  "papers": 42,
+  "h_index": 21,
+  "citations": 1354,
+  "first_paper_year": 1997,
+  "papers_per_year": {
+   "2017": 0,
+   "2018": 1,
+   "2019": 5,
+   "2020": 3,
+   "2021": 3,
+   "2022": 4,
+   "2023": 5,
+   "2024": 3,
+   "2025": 2,
+   "2026": 1
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Interpretable neural networks prioritize cancer driver genes from genome-wide dependency landscapes",
+   "year": 2026,
+   "venue": "PLoS Computational Biology",
+   "url": "https://doi.org/10.1371/journal.pcbi.1014869"
+  },
+  {
+   "title": "The implications of alternative splicing regulation for maximum lifespan",
+   "year": 2025,
+   "venue": "Nature Communications",
+   "url": "https://doi.org/10.1038/s41467-025-65339-1"
+  },
+  {
+   "title": "From G1 to M: a comparative study of methods for identifying cell cycle phases",
+   "year": 2024,
+   "venue": "Briefings in Bioinformatics",
+   "url": "https://doi.org/10.1093/bib/bbad517"
+  },
+  {
+   "title": "Deciphering single-cell gene expression variability and its role in drug response",
+   "year": 2024,
+   "venue": "Human Molecular Genetics",
+   "url": "https://doi.org/10.1093/hmg/ddae138"
+  },
+  {
+   "title": "Mapping genetic variants for nonsense-mediated mRNA decay regulation across human tissues",
+   "year": 2023,
+   "venue": "Genome biology",
+   "url": "https://doi.org/10.1186/s13059-023-03004-w"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NCI",
+   "kind": "R01",
+   "title": "Unraveling nonsense-mediated mRNA decay mechanisms in cancer",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2026,
+   "end_date": "2031-04-30",
+   "url": "https://reporter.nih.gov/project-details/11319652",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R01",
+   "title": "Understanding the NMD regulatory path from genetic variation to phenotypes",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2020,
+   "end_date": "2026-03-31",
+   "url": "https://reporter.nih.gov/project-details/10714885",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NINDS",
+   "kind": "R21",
+   "title": "Novel approaches to identify regulators of Bak1 splicing",
+   "role": "multi-PI",
+   "institution": "UC Riverside",
+   "start_year": 2020,
+   "end_date": "2022-07-31",
+   "url": "https://reporter.nih.gov/project-details/10040977",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R01",
+   "title": "Statistical methods for the study of alternative splicing using deep sequencing",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2011,
+   "end_date": "2017-05-31",
+   "url": "https://reporter.nih.gov/project-details/8668079",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "andrew-smith",
+    "name": "Andrew Smith"
+   },
+   {
+    "id": "chang-shu",
+    "name": "Chang (April) Shu"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "chang-shu",
+    "name": "Chang (April) Shu"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "andrew-mcmahon",
+    "name": "Andrew McMahon"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "andrew-smith",
+    "name": "Andrew Smith"
+   },
+   {
+    "id": "kelly-street",
+    "name": "Kelly N. Street"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "james-hicks",
+    "name": "James Hicks"
+   },
+   {
+    "id": "chang-shu",
+    "name": "Chang (April) Shu"
+   },
+   {
+    "id": "kelly-street",
+    "name": "Kelly N. Street"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   }
+  ]
+ }
+}

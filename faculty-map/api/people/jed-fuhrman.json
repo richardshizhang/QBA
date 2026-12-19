@@ -1,0 +1,370 @@
+{
+ "id": "jed-fuhrman",
+ "name": "Jed Fuhrman",
+ "title": "McCulloch-Crosby Chair in Marine Biology and Professor of Marine and Environmental Biology",
+ "department": "Marine and Environmental Biology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "fuhrman@usc.edu",
+ "website": "https://dornsife.usc.edu/fuhrmanlab/",
+ "profile": "https://dornsife.usc.edu/profile/jed-fuhrman/",
+ "photo": "https://dornsife.usc.edu/meb/wp-content/uploads/sites/117/2023/03/Jed-Fuhrman-portrait-Oct-2018-768x432.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/jed-fuhrman.html",
+ "research": {
+  "areas": {
+   "all/field": "Ocean & microbial ecology",
+   "all/technique": "Microbiome & marine omics"
+  },
+  "topics": [
+   {
+    "topic": "Microbial Community Ecology and Physiology",
+    "share": 0.49
+   },
+   {
+    "topic": "Bacteriophages and microbial interactions",
+    "share": 0.191
+   },
+   {
+    "topic": "Genomics and Phylogenetic Studies",
+    "share": 0.083
+   },
+   {
+    "topic": "Marine Plankton and Biogeochemistry",
+    "share": 0.054
+   },
+   {
+    "topic": "Polar Research and Ecology",
+    "share": 0.027
+   }
+  ],
+  "terms": [
+   "marine",
+   "microbial",
+   "ocean",
+   "microbial communities",
+   "viruses",
+   "rrna",
+   "community",
+   "viral",
+   "bacteria",
+   "antarctic",
+   "krill",
+   "del",
+   "microbiome",
+   "bacterial",
+   "archaea",
+   "phytoplankton",
+   "metagenomics",
+   "southern",
+   "september",
+   "rrna gene"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Metagenomics and microbiome analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.572,
+   "papers": 132,
+   "of_papers": 306,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Converting relative amplicon abundances to absolute abundances via flow cytometry: metagenomic validation and application to long ocean transects",
+    "year": 2026,
+    "venue": "ISME Communications",
+    "url": "https://doi.org/10.1093/ismeco/ycag081"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.1,
+   "papers": 24,
+   "of_papers": 306,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "In Situ Bacterioplankton Growth Partitioning by High‐Resolution Metatranscriptomics",
+    "year": 2026,
+    "venue": "Environmental Microbiology Reports",
+    "url": "https://doi.org/10.1111/1758-2229.70385"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.032,
+   "papers": 6,
+   "of_papers": 306,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "In Situ Bacterioplankton Growth Partitioning by High‐Resolution Metatranscriptomics",
+    "year": 2026,
+    "venue": "Environmental Microbiology Reports",
+    "url": "https://doi.org/10.1111/1758-2229.70385"
+   }
+  },
+  {
+   "method": "Ecosystem and biogeochemical modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.021,
+   "papers": 4,
+   "of_papers": 306,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Strong agreement in absolute marine prokaryote abundance from epifluorescence microscopy and internal-standard-corrected metagenomics",
+    "year": 2026,
+    "venue": "ISME Communications",
+    "url": "https://doi.org/10.1093/ismeco/ycag297"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.076,
+   "papers": 25,
+   "of_papers": 306,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Strong agreement in absolute marine prokaryote abundance from epifluorescence microscopy and internal-standard-corrected metagenomics",
+    "year": 2026,
+    "venue": "ISME Communications",
+    "url": "https://doi.org/10.1093/ismeco/ycag297"
+   }
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.066,
+   "papers": 12,
+   "of_papers": 306,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Converting relative amplicon abundances to absolute abundances via flow cytometry: metagenomic validation and application to long ocean transects",
+    "year": 2026,
+    "venue": "ISME Communications",
+    "url": "https://doi.org/10.1093/ismeco/ycag081"
+   }
+  },
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 306,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  },
+  {
+   "method": "Software, databases and curation",
+   "family": "Engineering",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 306,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": 6,
+  "members_source": "website",
+  "members_page": "https://dornsife.usc.edu/fuhrmanlab/people/",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 306,
+  "h_index": 107,
+  "citations": 55648,
+  "first_paper_year": 1978,
+  "papers_per_year": {
+   "2017": 14,
+   "2018": 16,
+   "2019": 11,
+   "2020": 11,
+   "2021": 7,
+   "2022": 8,
+   "2023": 4,
+   "2024": 5,
+   "2025": 19,
+   "2026": 14
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Converting relative amplicon abundances to absolute abundances via flow cytometry: metagenomic validation and application to long ocean transects",
+   "year": 2026,
+   "venue": "ISME Communications",
+   "url": "https://doi.org/10.1093/ismeco/ycag081"
+  },
+  {
+   "title": "In Situ Bacterioplankton Growth Partitioning by High‐Resolution Metatranscriptomics",
+   "year": 2026,
+   "venue": "Environmental Microbiology Reports",
+   "url": "https://doi.org/10.1111/1758-2229.70385"
+  },
+  {
+   "title": "Strong agreement in absolute marine prokaryote abundance from epifluorescence microscopy and internal-standard-corrected metagenomics",
+   "year": 2026,
+   "venue": "ISME Communications",
+   "url": "https://doi.org/10.1093/ismeco/ycag297"
+  },
+  {
+   "title": "Quantitative metagenomics for marine prokaryotes and photosynthetic eukaryotes",
+   "year": 2025,
+   "venue": "ISME Communications",
+   "url": "https://doi.org/10.1093/ismeco/ycaf131"
+  },
+  {
+   "title": "Phylogenetic proximity is a key driver of temporal succession of marine giant viruses in a five-year metagenomic time-series",
+   "year": 2025,
+   "venue": "ISME Communications",
+   "url": "https://doi.org/10.1093/ismeco/ycaf217"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "fengzhu-sun",
+   "name": "Fengzhu Sun",
+   "shared_papers": 25,
+   "strength": 5.641,
+   "years": [
+    2006,
+    2026
+   ]
+  },
+  {
+   "id": "douglas-capone",
+   "name": "Douglas Capone",
+   "shared_papers": 8,
+   "strength": 3.95,
+   "years": [
+    1990,
+    2015
+   ]
+  },
+  {
+   "id": "david-caron",
+   "name": "David Caron",
+   "shared_papers": 6,
+   "strength": 1.717,
+   "years": [
+    2011,
+    2025
+   ]
+  },
+  {
+   "id": "sergio-sanudo-wilhelmy",
+   "name": "Sergio Sanudo-Wilhelmy",
+   "shared_papers": 6,
+   "strength": 0.855,
+   "years": [
+    2012,
+    2019
+   ]
+  },
+  {
+   "id": "naomi-levine",
+   "name": "Naomi Levine",
+   "shared_papers": 4,
+   "strength": 0.547,
+   "years": [
+    2016,
+    2025
+   ]
+  },
+  {
+   "id": "david-hutchins",
+   "name": "David Hutchins",
+   "shared_papers": 2,
+   "strength": 0.325,
+   "years": [
+    2008,
+    2010
+   ]
+  },
+  {
+   "id": "michael-waterman",
+   "name": "Michael Waterman",
+   "shared_papers": 1,
+   "strength": 0.2,
+   "years": [
+    2017,
+    2017
+   ]
+  },
+  {
+   "id": "andrew-steen",
+   "name": "Andrew Steen",
+   "shared_papers": 1,
+   "strength": 0.01,
+   "years": [
+    2025,
+    2025
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "cameron-thrash",
+    "name": "Cameron Thrash"
+   },
+   {
+    "id": "john-heidelberg",
+    "name": "John Heidelberg"
+   },
+   {
+    "id": "david-caron",
+    "name": "David Caron"
+   },
+   {
+    "id": "andrew-steen",
+    "name": "Andrew Steen"
+   },
+   {
+    "id": "karen-lloyd",
+    "name": "Karen Lloyd"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "karen-lloyd",
+    "name": "Karen Lloyd"
+   },
+   {
+    "id": "david-hutchins",
+    "name": "David Hutchins"
+   },
+   {
+    "id": "eric-webb",
+    "name": "Eric Webb"
+   },
+   {
+    "id": "cameron-thrash",
+    "name": "Cameron Thrash"
+   },
+   {
+    "id": "david-caron",
+    "name": "David Caron"
+   }
+  ]
+ }
+}

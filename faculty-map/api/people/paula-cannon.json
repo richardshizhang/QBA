@@ -1,0 +1,187 @@
+{
+ "id": "paula-cannon",
+ "name": "Paula Cannon",
+ "title": "Distinguished Professor, Molecular Microbiology and Immunology, Stem Cell Biology and Regenerative Medicine, Biomedical Engineering; Associate Director, Cross School Programs for the MESH Academy; Special Advisor to the Provost",
+ "department": "Molecular Microbiology and Immunology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "pcannon@usc.edu",
+ "website": null,
+ "profile": "https://bme.usc.edu/directory/faculty/profile/?lname=Cannon&fname=Paula",
+ "photo": null,
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/paula-cannon.html",
+ "research": {
+  "areas": {
+   "all/field": "DNA, chromatin & protein structure",
+   "all/technique": "Clinical trials & biostatistics"
+  },
+  "topics": [
+   {
+    "topic": "Virus-based gene therapy research",
+    "share": 0.265
+   },
+   {
+    "topic": "HIV Research and Treatment",
+    "share": 0.246
+   },
+   {
+    "topic": "CRISPR and Genetic Engineering",
+    "share": 0.173
+   },
+   {
+    "topic": "Viral Infections and Vectors",
+    "share": 0.079
+   },
+   {
+    "topic": "SARS-CoV-2 and COVID-19 Research",
+    "share": 0.069
+   }
+  ],
+  "terms": [
+   "hiv",
+   "gene therapy",
+   "editing",
+   "virus",
+   "genome editing",
+   "hiv cure",
+   "hiv-1",
+   "hematopoietic",
+   "hematopoietic stem",
+   "ccr5",
+   "cells",
+   "viral",
+   "vectors",
+   "nucleases",
+   "env",
+   "finger nucleases",
+   "retroviral",
+   "cell",
+   "vpu",
+   "homology-directed"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "potential",
+   "share_of_papers": 0.089,
+   "papers": 8,
+   "of_papers": 98,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "The clinical applications of genome editing in HIV",
+    "year": 2016,
+    "venue": "Blood",
+    "url": "https://doi.org/10.1182/blood-2016-01-678144"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 98,
+  "h_index": 41,
+  "citations": 6643,
+  "first_paper_year": 1992,
+  "papers_per_year": {
+   "2017": 4,
+   "2018": 1,
+   "2019": 6,
+   "2020": 3,
+   "2021": 5,
+   "2022": 1,
+   "2023": 2,
+   "2024": 1,
+   "2025": 1,
+   "2026": 4
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Engineering B cells to express fully customizable antibodies with enhanced Fc functions",
+   "year": 2026,
+   "venue": "Nature Communications",
+   "url": "https://doi.org/10.1038/s41467-026-72991-8"
+  },
+  {
+   "title": "Reflecting on the evolution of gene therapy from good idea to mundane miracle",
+   "year": 2026,
+   "venue": "Cell and Gene Therapy Insights",
+   "url": "https://doi.org/10.18609/cgti.2026.089"
+  },
+  {
+   "title": "Reprogramming human B cells with custom heavy-chain antibodies",
+   "year": 2024,
+   "venue": "Nature Biomedical Engineering",
+   "url": "https://doi.org/10.1038/s41551-024-01240-4"
+  },
+  {
+   "title": "Comparison of SARS-CoV-2 entry inhibitors based on ACE2 receptor or engineered Spike-binding peptides",
+   "year": 2023,
+   "venue": "Journal of Virology",
+   "url": "https://doi.org/10.1128/jvi.00684-23"
+  },
+  {
+   "title": "Retroviral Vectors",
+   "year": 2022,
+   "venue": "CRC Press eBooks",
+   "url": "https://doi.org/10.1201/9781003247432-16"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "xiaojiang-chen",
+    "name": "Xiaojiang Chen"
+   },
+   {
+    "id": "michael-lieber",
+    "name": "Michael Lieber"
+   },
+   {
+    "id": "phuong-pham",
+    "name": "Phuong Pham"
+   },
+   {
+    "id": "myron-goodman",
+    "name": "Myron Goodman"
+   },
+   {
+    "id": "rong-lu",
+    "name": "Rong Lu"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "lindsay-renfro",
+    "name": "Lindsay Anne Renfro"
+   },
+   {
+    "id": "natalie-delrocco",
+    "name": "Natalie Delrocco"
+   },
+   {
+    "id": "todd-alonzo",
+    "name": "Todd A. Alonzo"
+   },
+   {
+    "id": "jin-piao",
+    "name": "Jin Piao"
+   },
+   {
+    "id": "lingyun-ji",
+    "name": "Lingyun Ji"
+   }
+  ]
+ }
+}

@@ -1,0 +1,392 @@
+{
+ "id": "wendy-mack",
+ "name": "Wendy Jean Mack",
+ "title": null,
+ "department": "Biostatistics and Health Data Science",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": null,
+ "profile": "https://keck.usc.edu/faculty-search/wendy-jean-mack/",
+ "photo": "https://researcherprofiles.org/profile/Modules/CustomViewPersonGeneralInfo/PhotoHandler.ashx?NodeID=176632&cachekey=fea0867f-4c0b-4548-8383-651a1a5375e3",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/wendy-mack.html",
+ "research": {
+  "areas": {
+   "all/field": "Cancer & clinical research",
+   "all/technique": "Clinical trials & biostatistics"
+  },
+  "topics": [
+   {
+    "topic": "Menopause: Health Impacts and Treatments",
+    "share": 0.164
+   },
+   {
+    "topic": "Dementia and Cognitive Impairment Research",
+    "share": 0.127
+   },
+   {
+    "topic": "HIV-related health complications and treatments",
+    "share": 0.046
+   },
+   {
+    "topic": "Alzheimer's disease research and treatments",
+    "share": 0.034
+   },
+   {
+    "topic": "Air Quality and Health Impacts",
+    "share": 0.033
+   }
+  ],
+  "terms": [
+   "women",
+   "reply",
+   "postmenopausal",
+   "atherosclerosis",
+   "disease",
+   "cognitive",
+   "carotid",
+   "menopause",
+   "intima-media",
+   "intima-media thickness",
+   "subclinical atherosclerosis",
+   "risk",
+   "therapy",
+   "estradiol",
+   "artery",
+   "coronary",
+   "trial",
+   "age",
+   "hiv",
+   "hormone"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.14,
+   "papers": 55,
+   "of_papers": 564,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Social support and cognitive function in postmenopausal women",
+    "year": 2026,
+    "venue": "Menopause The Journal of The North American Menopause Society",
+    "url": "https://doi.org/10.1097/gme.0000000000002877"
+   }
+  },
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.064,
+   "papers": 28,
+   "of_papers": 564,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Quantitative Computed Tomography Assessment of Bone Deficits in Ambulatory Children and Adolescents with Spina Bifida: Importance of Puberty",
+    "year": 2020,
+    "venue": "JBMR Plus",
+    "url": "https://doi.org/10.1002/jbm4.10427"
+   }
+  },
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.051,
+   "papers": 26,
+   "of_papers": 564,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Sample sizes for randomized controlled trials utilizing Bayesian response adaptive randomization for continuous outcomes",
+    "year": 2026,
+    "venue": "Figshare",
+    "url": "https://doi.org/10.6084/m9.figshare.32648769"
+   }
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.064,
+   "papers": 33,
+   "of_papers": 564,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Haptoglobin Genotype and a Promising Pharmacogenomic Approach to Prevent Diabetic Atherothrombosis with Vitamin E Supplementation",
+    "year": 2019,
+    "venue": "Springer eBooks",
+    "url": "https://doi.org/10.1007/978-3-030-05315-4_21"
+   }
+  },
+  {
+   "method": "Imaging physics and reconstruction",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.061,
+   "papers": 36,
+   "of_papers": 564,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Subclinical carotid artery atherosclerosis and cognitive function in older adults",
+    "year": 2022,
+    "venue": "Alzheimer s Research & Therapy",
+    "url": "https://doi.org/10.1186/s13195-022-00997-7"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 564,
+  "h_index": 90,
+  "citations": 33485,
+  "first_paper_year": 1985,
+  "papers_per_year": {
+   "2017": 19,
+   "2018": 19,
+   "2019": 28,
+   "2020": 32,
+   "2021": 25,
+   "2022": 24,
+   "2023": 27,
+   "2024": 21,
+   "2025": 25,
+   "2026": 25
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "A Pragmatic SMART Study of Medication and CBT Sequencing in Pediatric Anxiety Disorders: A Randomized Clinical Trial",
+   "year": 2026,
+   "venue": "American Journal of Psychiatry",
+   "url": "https://doi.org/10.1176/appi.ajp.20251037"
+  },
+  {
+   "title": "Sample sizes for randomized controlled trials utilizing Bayesian response adaptive randomization for continuous outcomes",
+   "year": 2026,
+   "venue": "Figshare",
+   "url": "https://doi.org/10.6084/m9.figshare.32648769"
+  },
+  {
+   "title": "Social support and cognitive function in postmenopausal women",
+   "year": 2026,
+   "venue": "Menopause The Journal of The North American Menopause Society",
+   "url": "https://doi.org/10.1097/gme.0000000000002877"
+  },
+  {
+   "title": "Virtual parenting intervention to promote positive parenting and prevent child anxiety and depression symptoms among filipino americanfamilies: protocol for a randomized controlled trial",
+   "year": 2026,
+   "venue": "BMC Psychology",
+   "url": "https://doi.org/10.1186/s40359-026-05534-x"
+  },
+  {
+   "title": "Sex steroid hormones and subclinical atherosclerosis progression in postmenopausal women",
+   "year": 2025,
+   "venue": "European Journal of Endocrinology",
+   "url": "https://doi.org/10.1093/ejendo/lvaf032"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "andrei-irimia",
+   "name": "Andrei Irimia",
+   "shared_papers": 14,
+   "strength": 0.836,
+   "years": [
+    2019,
+    2026
+   ]
+  },
+  {
+   "id": "lindsay-renfro",
+   "name": "Lindsay Anne Renfro",
+   "shared_papers": 3,
+   "strength": 0.733,
+   "years": [
+    2024,
+    2026
+   ]
+  },
+  {
+   "id": "assal-habibi",
+   "name": "Assal Habibi",
+   "shared_papers": 2,
+   "strength": 0.611,
+   "years": [
+    2022,
+    2025
+   ]
+  },
+  {
+   "id": "trevor-pickering",
+   "name": "Trevor Pickering",
+   "shared_papers": 4,
+   "strength": 0.553,
+   "years": [
+    2022,
+    2026
+   ]
+  },
+  {
+   "id": "todd-alonzo",
+   "name": "Todd A. Alonzo",
+   "shared_papers": 2,
+   "strength": 0.45,
+   "years": [
+    2020,
+    2023
+   ]
+  },
+  {
+   "id": "paul-thompson",
+   "name": "Paul Thompson",
+   "shared_papers": 3,
+   "strength": 0.411,
+   "years": [
+    2020,
+    2023
+   ]
+  },
+  {
+   "id": "michelle-nuno",
+   "name": "Michelle Nuno",
+   "shared_papers": 2,
+   "strength": 0.4,
+   "years": [
+    2024,
+    2026
+   ]
+  },
+  {
+   "id": "sandrah-eckel",
+   "name": "Sandrah Proctor Eckel",
+   "shared_papers": 1,
+   "strength": 0.2,
+   "years": [
+    2020,
+    2020
+   ]
+  },
+  {
+   "id": "arthur-toga",
+   "name": "Arthur Toga",
+   "shared_papers": 2,
+   "strength": 0.191,
+   "years": [
+    2020,
+    2020
+   ]
+  },
+  {
+   "id": "berenice-benayoun",
+   "name": "Berenice Benayoun",
+   "shared_papers": 3,
+   "strength": 0.165,
+   "years": [
+    2025,
+    2026
+   ]
+  },
+  {
+   "id": "jonas-kaplan",
+   "name": "Jonas Kaplan",
+   "shared_papers": 1,
+   "strength": 0.143,
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  {
+   "id": "joshua-millstein",
+   "name": "Joshua Millstein",
+   "shared_papers": 1,
+   "strength": 0.1,
+   "years": [
+    2016,
+    2016
+   ]
+  },
+  {
+   "id": "kimberly-siegmund",
+   "name": "Kimberly Siegmund",
+   "shared_papers": 1,
+   "strength": 0.1,
+   "years": [
+    2016,
+    2016
+   ]
+  },
+  {
+   "id": "richard-watanabe",
+   "name": "Richard M. Watanabe",
+   "shared_papers": 1,
+   "strength": 0.091,
+   "years": [
+    2014,
+    2014
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "trevor-pickering",
+    "name": "Trevor Pickering"
+   },
+   {
+    "id": "chun-li",
+    "name": "Chun Li"
+   },
+   {
+    "id": "arthur-toga",
+    "name": "Arthur Toga"
+   },
+   {
+    "id": "eric-kawaguchi",
+    "name": "Eric Kawaguchi"
+   },
+   {
+    "id": "michelle-nuno",
+    "name": "Michelle Nuno"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "trevor-pickering",
+    "name": "Trevor Pickering"
+   },
+   {
+    "id": "lingyun-ji",
+    "name": "Lingyun Ji"
+   },
+   {
+    "id": "michelle-nuno",
+    "name": "Michelle Nuno"
+   },
+   {
+    "id": "sandrah-eckel",
+    "name": "Sandrah Proctor Eckel"
+   },
+   {
+    "id": "donald-barkauskas",
+    "name": "Donald A. Barkauskas"
+   }
+  ]
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "id": "larry-swanson",
+ "name": "Larry Swanson",
+ "title": "University Professor, Appleman Professor of Biological Sciences and Professor of Neurobiology, Psychology and Neurology",
+ "department": "Biological Sciences",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "lswanson@usc.edu",
+ "website": "https://larrywswanson.com/",
+ "profile": "https://dornsife.usc.edu/profile/larry-swanson/",
+ "photo": "https://dornsife.usc.edu/neurobiology/wp-content/uploads/sites/171/2023/01/Larry-Swanson.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/larry-swanson.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Neuroimaging analysis"
+  },
+  "topics": [
+   {
+    "topic": "Functional Brain Connectivity Studies",
+    "share": 0.309
+   },
+   {
+    "topic": "Memory and Neural Mechanisms",
+    "share": 0.13
+   },
+   {
+    "topic": "Neurology and Historical Studies",
+    "share": 0.061
+   },
+   {
+    "topic": "Regulation of Appetite and Obesity",
+    "share": 0.058
+   },
+   {
+    "topic": "Neuropeptides and Animal Physiology",
+    "share": 0.042
+   }
+  ],
+  "terms": [
+   "brain",
+   "hypothalamus",
+   "rat",
+   "hypothalamic",
+   "nervous",
+   "neuroanatomy",
+   "nucleus",
+   "neural",
+   "organization",
+   "axonal",
+   "cajal",
+   "connections",
+   "connectome",
+   "behavior",
+   "neuroscience",
+   "projections",
+   "neuroanatomical",
+   "history neuroscience",
+   "paraventricular",
+   "cerebral"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.231,
+   "papers": 28,
+   "of_papers": 322,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Intrinsic neuronal network organization of a mammalian peripheral nervous system",
+    "year": 2025,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "url": "https://doi.org/10.1073/pnas.2528657122"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.066,
+   "papers": 11,
+   "of_papers": 322,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A qualitative solution with quantitative potential for the mouse hippocampal cortex flatmap problem",
+    "year": 2020,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "url": "https://doi.org/10.1073/pnas.1918907117"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 322,
+  "h_index": 135,
+  "citations": 72737,
+  "first_paper_year": 1974,
+  "papers_per_year": {
+   "2017": 3,
+   "2018": 4,
+   "2019": 4,
+   "2020": 3,
+   "2021": 0,
+   "2022": 1,
+   "2023": 1,
+   "2024": 2,
+   "2025": 2,
+   "2026": 2
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "A structure–function neuronal network model of the rat nervous system",
+   "year": 2026,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.2620995123"
+  },
+  {
+   "title": "The intrinsic neuronal network of the central nervous system and its modular (subsystem) architecture in a mammal",
+   "year": 2025,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.2519768122"
+  },
+  {
+   "title": "Intrinsic neuronal network organization of a mammalian peripheral nervous system",
+   "year": 2025,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.2528657122"
+  },
+  {
+   "title": "Neural network architecture of a mammalian brain",
+   "year": 2024,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.2413422121"
+  },
+  {
+   "title": "Network architecture of intrinsic connectivity in a mammalian spinal cord (the central nervous system’s caudal sector)",
+   "year": 2024,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.2320953121"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "joel-hahn",
+   "name": "Joel Hahn",
+   "shared_papers": 20,
+   "strength": 10.798,
+   "years": [
+    2010,
+    2026
+   ]
+  },
+  {
+   "id": "alan-watts",
+   "name": "Alan Watts",
+   "shared_papers": 7,
+   "strength": 4.0,
+   "years": [
+    1987,
+    2019
+   ]
+  },
+  {
+   "id": "arthur-toga",
+   "name": "Arthur Toga",
+   "shared_papers": 2,
+   "strength": 0.278,
+   "years": [
+    2009,
+    2009
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "joel-hahn",
+    "name": "Joel Hahn"
+   },
+   {
+    "id": "alan-watts",
+    "name": "Alan Watts"
+   },
+   {
+    "id": "sarah-bottjer",
+    "name": "Sarah Bottjer"
+   },
+   {
+    "id": "hanna-damasio",
+    "name": "Hanna Damasio"
+   },
+   {
+    "id": "jeffrey-moore",
+    "name": "Jeffrey Moore"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "joel-hahn",
+    "name": "Joel Hahn"
+   },
+   {
+    "id": "mary-immordino-yang",
+    "name": "Mary Helen Immordino-Yang"
+   },
+   {
+    "id": "xiao-fei-yang",
+    "name": "Xiao-Fei Yang"
+   },
+   {
+    "id": "hanna-damasio",
+    "name": "Hanna Damasio"
+   },
+   {
+    "id": "andrei-irimia",
+    "name": "Andrei Irimia"
+   }
+  ]
+ }
+}

@@ -1,0 +1,340 @@
+{
+ "id": "chun-li",
+ "name": "Chun Li",
+ "title": null,
+ "department": "Biostatistics and Health Data Science",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": null,
+ "profile": "https://keck.usc.edu/faculty-search/chun-li/",
+ "photo": "https://researcherprofiles.org/profile/Modules/CustomViewPersonGeneralInfo/PhotoHandler.ashx?NodeID=77773748&cachekey=a1de31af-99d3-49e0-b95c-ff225e0a9077",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/chun-li.html",
+ "research": {
+  "areas": {
+   "all/field": "Genomics & statistical genetics",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Genetic Associations and Epidemiology",
+    "share": 0.279
+   },
+   {
+    "topic": "Statistical Methods and Inference",
+    "share": 0.099
+   },
+   {
+    "topic": "Ovarian function and disorders",
+    "share": 0.063
+   },
+   {
+    "topic": "Statistical Methods and Bayesian Inference",
+    "share": 0.052
+   },
+   {
+    "topic": "Pharmacogenetics and Drug Metabolism",
+    "share": 0.041
+   }
+  ],
+  "terms": [
+   "ordinal",
+   "genetic",
+   "cpms",
+   "hiv",
+   "cumulative probability",
+   "semiparametric",
+   "probability models",
+   "variants",
+   "ordinal outcomes",
+   "cancer",
+   "continuous",
+   "age-related macular",
+   "macular degeneration",
+   "snps",
+   "susceptibility",
+   "residuals",
+   "variation",
+   "polymorphisms",
+   "spearman",
+   "censored"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.289,
+   "papers": 48,
+   "of_papers": 130,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "OR02-04 Resolving PCOS Heterogeneity: Subtype-Specific Genetic Risk Scores Reveal Evidence for Two Distinct Disorders",
+    "year": 2025,
+    "venue": "Journal of the Endocrine Society",
+    "url": "https://doi.org/10.1210/jendso/bvaf149.1942"
+   }
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.108,
+   "papers": 10,
+   "of_papers": 130,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Efficacy of Abiraterone and Enzalutamide in Pre- and Postdocetaxel Castration-Resistant Prostate Cancer: A Trial-Level Meta-Analysis",
+    "year": 2017,
+    "venue": "Prostate Cancer",
+    "url": "https://doi.org/10.1155/2017/8560827"
+   }
+  },
+  {
+   "method": "Population genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.084,
+   "papers": 12,
+   "of_papers": 130,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "12500 Objective Evaluation Of Clustering Methods For Resolving The Heterogeneity Of PCOS",
+    "year": 2024,
+    "venue": "Journal of the Endocrine Society",
+    "url": "https://doi.org/10.1210/jendso/bvae163.1731"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.053,
+   "papers": 4,
+   "of_papers": 130,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Wilcoxon Random Forests for Robust Distributional Prediction",
+    "year": 2026,
+    "venue": "arXiv (Cornell University)",
+    "url": "https://doi.org/10.48550/arxiv.2609.31931"
+   }
+  },
+  {
+   "method": "Software, databases and curation",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.051,
+   "papers": 4,
+   "of_papers": 130,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "PResiduals: An R Package for Residual Analysis Using Probability-Scale Residuals",
+    "year": 2020,
+    "venue": "Journal of Statistical Software",
+    "url": "https://doi.org/10.18637/jss.v094.i12"
+   }
+  },
+  {
+   "method": "Health informatics",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.04,
+   "papers": 3,
+   "of_papers": 130,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Addressing errors in multiple variables using generalized raking and cumulative probability models",
+    "year": 2026,
+    "venue": "arXiv (Cornell University)",
+    "url": "https://doi.org/10.48550/arxiv.2605.31567"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.056,
+   "papers": 6,
+   "of_papers": 130,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Design of DNA Pooling to Allow Incorporation of Covariates in Rare Variants Analysis",
+    "year": 2014,
+    "venue": "PLoS ONE",
+    "url": "https://doi.org/10.1371/journal.pone.0114523"
+   }
+  },
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "potential",
+   "share_of_papers": 0.051,
+   "papers": 4,
+   "of_papers": 130,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Efficacy of Abiraterone and Enzalutamide in Pre- and Postdocetaxel Castration-Resistant Prostate Cancer: A Trial-Level Meta-Analysis",
+    "year": 2017,
+    "venue": "Prostate Cancer",
+    "url": "https://doi.org/10.1155/2017/8560827"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 130,
+  "h_index": 47,
+  "citations": 8322,
+  "first_paper_year": 2000,
+  "papers_per_year": {
+   "2017": 6,
+   "2018": 0,
+   "2019": 2,
+   "2020": 1,
+   "2021": 2,
+   "2022": 3,
+   "2023": 6,
+   "2024": 5,
+   "2025": 2,
+   "2026": 5
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Wilcoxon Random Forests for Robust Distributional Prediction",
+   "year": 2026,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2609.31931"
+  },
+  {
+   "title": "Probability-scale residuals for event-time data",
+   "year": 2024,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2409.11385"
+  },
+  {
+   "title": "Asymptotic Properties for Cumulative Probability Models for Continuous Outcomes",
+   "year": 2023,
+   "venue": "Mathematics",
+   "url": "https://doi.org/10.3390/math11244896"
+  },
+  {
+   "title": "Fitting Semiparametric Cumulative Probability Models for Big Data",
+   "year": 2022,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2207.06562"
+  },
+  {
+   "title": "PResiduals: An R Package for Residual Analysis Using Probability-Scale Residuals",
+   "year": 2020,
+   "venue": "Journal of Statistical Software",
+   "url": "https://doi.org/10.18637/jss.v094.i12"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "eric-kawaguchi",
+   "name": "Eric Kawaguchi",
+   "shared_papers": 2,
+   "strength": 0.7,
+   "years": [
+    2024,
+    2026
+   ]
+  },
+  {
+   "id": "richard-watanabe",
+   "name": "Richard M. Watanabe",
+   "shared_papers": 5,
+   "strength": 0.433,
+   "years": [
+    2000,
+    2007
+   ]
+  },
+  {
+   "id": "kimberly-siegmund",
+   "name": "Kimberly Siegmund",
+   "shared_papers": 1,
+   "strength": 0.125,
+   "years": [
+    2021,
+    2021
+   ]
+  },
+  {
+   "id": "daniel-stram",
+   "name": "Daniel Oscar Stram",
+   "shared_papers": 1,
+   "strength": 0.014,
+   "years": [
+    2013,
+    2013
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "juan-lewinger",
+    "name": "Juan Pablo Lewinger"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "daniel-stram",
+    "name": "Daniel Oscar Stram"
+   },
+   {
+    "id": "eric-kawaguchi",
+    "name": "Eric Kawaguchi"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "william-gauderman",
+    "name": "William Gauderman"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "arun-durvasula",
+    "name": "Arun Durvasula"
+   },
+   {
+    "id": "daniel-stram",
+    "name": "Daniel Oscar Stram"
+   },
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   }
+  ]
+ }
+}

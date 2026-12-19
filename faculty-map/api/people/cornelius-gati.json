@@ -1,0 +1,256 @@
+{
+ "id": "cornelius-gati",
+ "name": "Cornelius Gati",
+ "title": "Associate Professor of Molecular and Cellular Biosciences, Chemistry and Pharmacology and Pharmaceutical Sciences",
+ "department": "Molecular and Cellular Biosciences",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "gati@usc.edu",
+ "website": "https://www.gati-lab.com",
+ "profile": "https://dornsife.usc.edu/profile/cornelius-gati/",
+ "photo": "https://dornsife.usc.edu/wp-content/uploads/2023/04/photo_1097797-500x700.jpg?v=1793917471",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/cornelius-gati.html",
+ "research": {
+  "areas": {
+   "all/field": "DNA, chromatin & protein structure",
+   "all/technique": "Structure & molecular simulation"
+  },
+  "topics": [
+   {
+    "topic": "Receptor Mechanisms and Signaling",
+    "share": 0.368
+   },
+   {
+    "topic": "Enzyme Structure and Function",
+    "share": 0.214
+   },
+   {
+    "topic": "Neuroscience and Neuropharmacology Research",
+    "share": 0.08
+   },
+   {
+    "topic": "Advanced X-ray Imaging Techniques",
+    "share": 0.041
+   },
+   {
+    "topic": "Amino Acid Enzymes and Metabolism",
+    "share": 0.036
+   }
+  ],
+  "terms": [
+   "opioid",
+   "receptor",
+   "transporter",
+   "crystallography",
+   "monoamine",
+   "mu-opioid receptor",
+   "serial femtosecond",
+   "free-electron",
+   "structure",
+   "vesicular",
+   "x-ray free-electron",
+   "protein",
+   "free-electron laser",
+   "receptor-g",
+   "structural",
+   "protein-coupled",
+   "protein-coupled receptors",
+   "snapshots",
+   "protein coupling",
+   "cryo-em"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Structure determination",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.641,
+   "papers": 56,
+   "of_papers": 79,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Molecular mechanisms of inverse agonism via κ-opioid receptor–G protein complexes",
+    "year": 2025,
+    "venue": "Nature Chemical Biology",
+    "url": "https://doi.org/10.1038/s41589-024-01812-0"
+   }
+  },
+  {
+   "method": "Molecular simulation",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.078,
+   "papers": 5,
+   "of_papers": 79,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Structural snapshots capture nucleotide release at the μ-opioid receptor",
+    "year": 2025,
+    "venue": "Nature",
+    "url": "https://doi.org/10.1038/s41586-025-09677-6"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.138,
+   "papers": 9,
+   "of_papers": 79,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Molecular basis of human GABA transporter 3 inhibition",
+    "year": 2025,
+    "venue": "Nature Communications",
+    "url": "https://doi.org/10.1038/s41467-025-59066-w"
+   }
+  },
+  {
+   "method": "Imaging physics and reconstruction",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.058,
+   "papers": 3,
+   "of_papers": 79,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Molecular basis of anaphylatoxin binding, activation, and signaling bias at complement receptors",
+    "year": 2023,
+    "venue": "Cell",
+    "url": "https://doi.org/10.1016/j.cell.2023.09.020"
+   }
+  }
+ ],
+ "lab": {
+  "members": 13,
+  "members_source": "website",
+  "members_page": "https://www.gati-lab.com/team",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 79,
+  "h_index": 37,
+  "citations": 7250,
+  "first_paper_year": 2013,
+  "papers_per_year": {
+   "2017": 6,
+   "2018": 7,
+   "2019": 6,
+   "2020": 9,
+   "2021": 5,
+   "2022": 2,
+   "2023": 4,
+   "2024": 2,
+   "2025": 6,
+   "2026": 7
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Structural Snapshots Capture Nucleotide Release at the μ-Opioid Receptor (Abstract ID: 222006)",
+   "year": 2026,
+   "venue": "Journal of Pharmacology and Experimental Therapeutics",
+   "url": "https://doi.org/10.1016/j.jpet.2026.103968"
+  },
+  {
+   "title": "Molecular mechanisms of inverse agonism via κ-opioid receptor–G protein complexes",
+   "year": 2025,
+   "venue": "Nature Chemical Biology",
+   "url": "https://doi.org/10.1038/s41589-024-01812-0"
+  },
+  {
+   "title": "Structural snapshots capture nucleotide release at the μ-opioid receptor",
+   "year": 2025,
+   "venue": "Nature",
+   "url": "https://doi.org/10.1038/s41586-025-09677-6"
+  },
+  {
+   "title": "Molecular basis of human GABA transporter 3 inhibition",
+   "year": 2025,
+   "venue": "Nature Communications",
+   "url": "https://doi.org/10.1038/s41467-025-59066-w"
+  },
+  {
+   "title": "Packaging monoamine neurotransmitters",
+   "year": 2024,
+   "venue": "Cell Research",
+   "url": "https://doi.org/10.1038/s41422-023-00922-z"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "vsevolod-katritch",
+   "name": "Vsevolod \"Seva\" Katritch",
+   "shared_papers": 13,
+   "strength": 0.707,
+   "years": [
+    2013,
+    2026
+   ]
+  },
+  {
+   "id": "bruce-herring",
+   "name": "Bruce Herring",
+   "shared_papers": 1,
+   "strength": 0.036,
+   "years": [
+    2026,
+    2026
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "vsevolod-katritch",
+    "name": "Vsevolod \"Seva\" Katritch"
+   },
+   {
+    "id": "fabien-pinaud",
+    "name": "Fabien Pinaud"
+   },
+   {
+    "id": "lin-chen",
+    "name": "Lin Chen"
+   },
+   {
+    "id": "helen-berman",
+    "name": "Helen Berman"
+   },
+   {
+    "id": "arieh-warshel",
+    "name": "Arieh Warshel"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "xiaojiang-chen",
+    "name": "Xiaojiang Chen"
+   },
+   {
+    "id": "vsevolod-katritch",
+    "name": "Vsevolod \"Seva\" Katritch"
+   },
+   {
+    "id": "myron-goodman",
+    "name": "Myron Goodman"
+   },
+   {
+    "id": "david-mckemy",
+    "name": "David McKemy"
+   },
+   {
+    "id": "lin-chen",
+    "name": "Lin Chen"
+   }
+  ]
+ }
+}

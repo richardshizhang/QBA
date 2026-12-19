@@ -1,0 +1,208 @@
+{
+ "id": "xiao-fei-yang",
+ "name": "Xiao-Fei Yang",
+ "title": "Scientific Director, USC Rossier",
+ "department": "Brain and Creativity Institute",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": null,
+ "profile": "https://rossier.usc.edu/faculty-research/directory/xiaofei-yang",
+ "photo": null,
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/xiao-fei-yang.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Neuroimaging analysis"
+  },
+  "topics": [
+   {
+    "topic": "Functional Brain Connectivity Studies",
+    "share": 0.207
+   },
+   {
+    "topic": "Cultural Differences and Values",
+    "share": 0.169
+   },
+   {
+    "topic": "Child Abuse and Trauma",
+    "share": 0.12
+   },
+   {
+    "topic": "Neuroscience, Education and Cognitive Function",
+    "share": 0.074
+   },
+   {
+    "topic": "Memory Processes and Influences",
+    "share": 0.048
+   }
+  ],
+  "terms": [
+   "transcendent",
+   "transcendent thinking",
+   "emotional",
+   "emotion",
+   "social",
+   "violence",
+   "neural correlates",
+   "dispositions",
+   "feelings",
+   "cultural",
+   "violence exposure",
+   "adolescents",
+   "psychological",
+   "vagal",
+   "meaning-making",
+   "pitch",
+   "chinese",
+   "tone",
+   "acculturation",
+   "socioeconomic"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.578,
+   "papers": 11,
+   "of_papers": 20,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Transcendent thinking counteracts longitudinal effects of mid‐adolescent exposure to community violence in the anterior cingulate cortex",
+    "year": 2024,
+    "venue": "Journal of Research on Adolescence",
+    "url": "https://doi.org/10.1111/jora.12993"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 20,
+  "h_index": 12,
+  "citations": 505,
+  "first_paper_year": 2012,
+  "papers_per_year": {
+   "2017": 2,
+   "2018": 3,
+   "2019": 0,
+   "2020": 1,
+   "2021": 3,
+   "2022": 1,
+   "2023": 1,
+   "2024": 2,
+   "2025": 1,
+   "2026": 2
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Transcendent thinking counteracts longitudinal effects of mid‐adolescent exposure to community violence in the anterior cingulate cortex",
+   "year": 2024,
+   "venue": "Journal of Research on Adolescence",
+   "url": "https://doi.org/10.1111/jora.12993"
+  },
+  {
+   "title": "Looking up to virtue: averting gaze facilitates moral construals via posteromedial activations",
+   "year": 2018,
+   "venue": "Social Cognitive and Affective Neuroscience",
+   "url": "https://doi.org/10.1093/scan/nsy081"
+  },
+  {
+   "title": "Cultural differences in the neural correlates of social–emotional feelings: an interdisciplinary, developmental perspective",
+   "year": 2017,
+   "venue": "Current Opinion in Psychology",
+   "url": "https://doi.org/10.1016/j.copsyc.2017.06.008"
+  },
+  {
+   "title": "Culture and cardiac vagal tone independently influence emotional expressiveness",
+   "year": 2017,
+   "venue": "Culture and Brain",
+   "url": "https://doi.org/10.1007/s40167-017-0048-9"
+  },
+  {
+   "title": "Intrinsic Default Mode Network Connectivity Predicts Spontaneous Verbal Descriptions of Autobiographical Memories during Social Processing",
+   "year": 2013,
+   "venue": "Frontiers in Psychology",
+   "url": "https://doi.org/10.3389/fpsyg.2012.00592"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "mary-immordino-yang",
+   "name": "Mary Helen Immordino-Yang",
+   "shared_papers": 18,
+   "strength": 8.117,
+   "years": [
+    2012,
+    2026
+   ]
+  },
+  {
+   "id": "hanna-damasio",
+   "name": "Hanna Damasio",
+   "shared_papers": 2,
+   "strength": 1.0,
+   "years": [
+    2014,
+    2016
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "mary-immordino-yang",
+    "name": "Mary Helen Immordino-Yang"
+   },
+   {
+    "id": "jonas-kaplan",
+    "name": "Jonas Kaplan"
+   },
+   {
+    "id": "antonio-damasio",
+    "name": "Antonio Damasio"
+   },
+   {
+    "id": "hanna-damasio",
+    "name": "Hanna Damasio"
+   },
+   {
+    "id": "lisa-aziz-zadeh",
+    "name": "Lisa Aziz-Zadeh"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "mary-immordino-yang",
+    "name": "Mary Helen Immordino-Yang"
+   },
+   {
+    "id": "hanna-damasio",
+    "name": "Hanna Damasio"
+   },
+   {
+    "id": "larry-swanson",
+    "name": "Larry Swanson"
+   },
+   {
+    "id": "joel-hahn",
+    "name": "Joel Hahn"
+   },
+   {
+    "id": "antoine-bechara",
+    "name": "Antoine Bechara"
+   }
+  ]
+ }
+}

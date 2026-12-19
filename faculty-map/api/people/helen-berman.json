@@ -1,0 +1,545 @@
+{
+ "id": "helen-berman",
+ "name": "Helen Berman",
+ "title": "Distinguished Professor of Quantitative and Computational Biology",
+ "department": "Quantitative and Computational Biology",
+ "group": "core",
+ "group_name": "Core QCB faculty",
+ "institution": "University of Southern California",
+ "email": "helen.berman@usc.edu",
+ "website": "https://www.rcsb.org/pages/about-us/helen-berman",
+ "profile": "https://dornsife.usc.edu/profile/helen-berman/",
+ "photo": "https://static.wixstatic.com/media/be55f0_60dae44bbf2949d3b731c13a8939cc42~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_60dae44bbf2949d3b731c13a8939cc42~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/helen-berman.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Protein structure & drug design",
+   "qcb/technique": "Structure & molecular simulation",
+   "all/field": "DNA, chromatin & protein structure",
+   "all/technique": "Structure & molecular simulation"
+  },
+  "topics": [
+   {
+    "topic": "Enzyme Structure and Function",
+    "share": 0.54
+   },
+   {
+    "topic": "Protein Structure and Dynamics",
+    "share": 0.105
+   },
+   {
+    "topic": "DNA and Nucleic Acid Chemistry",
+    "share": 0.099
+   },
+   {
+    "topic": "Research Data Management Practices",
+    "share": 0.071
+   },
+   {
+    "topic": "Advanced Electron Microscopy Techniques and Applications",
+    "share": 0.05
+   }
+  ],
+  "terms": [
+   "protein bank",
+   "pdb",
+   "structural",
+   "structure",
+   "macromolecular",
+   "archiving",
+   "structural biology",
+   "nucleic",
+   "archive",
+   "structural genomics",
+   "integrative structural",
+   "structures",
+   "nucleic acid",
+   "structure determination",
+   "crystal",
+   "crystallography",
+   "deposition",
+   "database",
+   "hydration",
+   "standards"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Structural bioinformatics",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.587,
+   "papers": 145,
+   "of_papers": 335,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Community Data Resources for Electron Microscopy",
+    "year": 2026,
+    "venue": "Microscopy and Microanalysis",
+    "url": "https://doi.org/10.1093/mam/ozag053.921"
+   }
+  },
+  {
+   "method": "Structure determination",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.357,
+   "papers": 160,
+   "of_papers": 335,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Community Data Resources for Electron Microscopy",
+    "year": 2026,
+    "venue": "Microscopy and Microanalysis",
+    "url": "https://doi.org/10.1093/mam/ozag053.921"
+   }
+  },
+  {
+   "method": "Software, databases and curation",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.127,
+   "papers": 30,
+   "of_papers": 335,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Developing Community Resources for Nucleic Acid Structures",
+    "year": 2022,
+    "venue": "Life",
+    "url": "https://doi.org/10.3390/life12040540"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.123,
+   "papers": 25,
+   "of_papers": 335,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Community Data Resources for Electron Microscopy",
+    "year": 2026,
+    "venue": "Microscopy and Microanalysis",
+    "url": "https://doi.org/10.1093/mam/ozag053.921"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 335,
+  "h_index": 82,
+  "citations": 73704,
+  "first_paper_year": 1967,
+  "papers_per_year": {
+   "2017": 11,
+   "2018": 9,
+   "2019": 8,
+   "2020": 4,
+   "2021": 8,
+   "2022": 5,
+   "2023": 4,
+   "2024": 6,
+   "2025": 6,
+   "2026": 4
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "How Phil followed his rules",
+   "year": 2026,
+   "venue": "Protein Science",
+   "url": "https://doi.org/10.1002/pro.70577"
+  },
+  {
+   "title": "Community Data Resources for Electron Microscopy",
+   "year": 2026,
+   "venue": "Microscopy and Microanalysis",
+   "url": "https://doi.org/10.1093/mam/ozag053.921"
+  },
+  {
+   "title": "My Life as a Structural Scientist",
+   "year": 2026,
+   "venue": "Annual Review of Biophysics",
+   "url": "https://doi.org/10.1146/annurev-biophys-030325-110324"
+  },
+  {
+   "title": "Protein Data Bank (PDB): Fifty-three years young and having a transformative impact on science and society",
+   "year": 2025,
+   "venue": "Quarterly Reviews of Biophysics",
+   "url": "https://doi.org/10.1017/s0033583525000034"
+  },
+  {
+   "title": "Structural highlights of macromolecular complexes and assemblies",
+   "year": 2024,
+   "venue": "Current Opinion in Structural Biology",
+   "url": "https://doi.org/10.1016/j.sbi.2023.102773"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": null,
+   "title": "ABI Development: Building a Pipeline for Validation, Curation and Archiving of Integrative/Hybrid Models",
+   "role": "PI",
+   "institution": "Rutgers",
+   "start_year": 2018,
+   "end_date": "2022-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1756248",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "OAC",
+   "kind": null,
+   "title": "Integrative Structural Determination Federation (iSDF) Workshop",
+   "role": "PI",
+   "institution": "Rutgers",
+   "start_year": 2018,
+   "end_date": "2019-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1838628",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "OAC",
+   "kind": null,
+   "title": "EAGER: Collaborative Research: Supporting Public Access to Supplemental Scholarly Products Generated from Grant Funded Research",
+   "role": "PI",
+   "institution": "Rutgers",
+   "start_year": 2016,
+   "end_date": "2019-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1649545",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": null,
+   "title": "PDB Management by the Research Collaboratory for Structural Bioinformatics",
+   "role": "PI",
+   "institution": "Rutgers",
+   "start_year": 2014,
+   "end_date": "2019-03-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1338415",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": null,
+   "title": "EAGER: Pilot Studies for Representing and Archiving Integrative Structural Models of Macromolecular Machines and Supporting Data",
+   "role": "PI",
+   "institution": "Rutgers",
+   "start_year": 2015,
+   "end_date": "2017-06-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1519158",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "U01",
+   "title": "The Protein Structure Inittiative Knowledgebase",
+   "role": "PI",
+   "institution": "Rutgers",
+   "start_year": 2010,
+   "end_date": "2017-06-30",
+   "url": "https://reporter.nih.gov/project-details/9134929",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": null,
+   "title": "PDB Management by the Research Collaboratory for Structural Bioinformatics",
+   "role": "PI",
+   "institution": "Rutgers",
+   "start_year": 2009,
+   "end_date": "2014-02-28",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0829586",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "MCB",
+   "kind": null,
+   "title": "RCN: RNA Ontology Consortium (ROC)",
+   "role": "co-PI",
+   "institution": "Bowling Green State University",
+   "start_year": 2005,
+   "end_date": "2012-02-29",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0443508",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCRR",
+   "kind": "P41",
+   "title": "Developing a public cryoem data repository database",
+   "role": "center project",
+   "institution": "Baylor College of Medicine",
+   "start_year": 2004,
+   "end_date": "2011-12-31",
+   "url": "https://reporter.nih.gov/project-details/8361073",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCRR",
+   "kind": "P41",
+   "title": "Protein data bank biomedical community services",
+   "role": "center project",
+   "institution": "UC San Diego",
+   "start_year": 2004,
+   "end_date": "2011-04-30",
+   "url": "https://reporter.nih.gov/project-details/8169369",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": null,
+   "title": "Macromolecular Structure Database (MSD)",
+   "role": "PI",
+   "institution": "Rutgers",
+   "start_year": 2004,
+   "end_date": "2009-12-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0312718",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": null,
+   "title": "Development and Integration of the Nucleic Acid Database",
+   "role": "PI",
+   "institution": "Rutgers",
+   "start_year": 2001,
+   "end_date": "2006-06-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0110076",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": null,
+   "title": "Macromolecular Structure Database",
+   "role": "PI",
+   "institution": "Rutgers",
+   "start_year": 1998,
+   "end_date": "2004-12-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9814284",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R01",
+   "title": "Biomolecular structure and interactions",
+   "role": "PI",
+   "institution": "Rutgers",
+   "start_year": 1977,
+   "end_date": "2003-08-31",
+   "url": "https://reporter.nih.gov/project-details/6476329",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": null,
+   "title": "Nucleic Acid Structure Database",
+   "role": "PI",
+   "institution": "Rutgers",
+   "start_year": 1995,
+   "end_date": "2001-11-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9510703",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": null,
+   "title": "Acquisition of a Computer System for Biophysical and Computational Chemistry",
+   "role": "co-PI",
+   "institution": "Rutgers",
+   "start_year": 1996,
+   "end_date": "2001-06-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9601851",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCRR",
+   "kind": "P41",
+   "title": "Biomolecular structures & interactions",
+   "role": "center project",
+   "institution": "Mellon Pitts Corporation",
+   "start_year": 1997,
+   "end_date": "2000-07-31",
+   "url": "https://reporter.nih.gov/project-details/6221054",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": null,
+   "title": "A Comprehensive Database of Nucleic Acid Structure",
+   "role": "PI",
+   "institution": "Rutgers",
+   "start_year": 1993,
+   "end_date": "1996-11-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9305135",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": null,
+   "title": "A Comprehensive Database of Nucleic Acid Structure",
+   "role": "PI",
+   "institution": "Rutgers",
+   "start_year": 1990,
+   "end_date": "1994-02-28",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9012772",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": null,
+   "title": "Purchase of a Fast Protein Liquid Chromatography System",
+   "role": "co-PI",
+   "institution": "Institute For Cancer Research",
+   "start_year": 1988,
+   "end_date": "1991-04-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=8812108",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "MCB",
+   "kind": null,
+   "title": "Structure of Xylose Isomerase",
+   "role": "co-PI",
+   "institution": "Institute For Cancer Research",
+   "start_year": 1975,
+   "end_date": "1977-12-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=7421036",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "remo-rohs",
+   "name": "Remo Rohs",
+   "shared_papers": 5,
+   "strength": 1.75,
+   "years": [
+    2015,
+    2025
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "arieh-warshel",
+    "name": "Arieh Warshel"
+   },
+   {
+    "id": "paul-thomas",
+    "name": "Paul Thomas"
+   },
+   {
+    "id": "remo-rohs",
+    "name": "Remo Rohs"
+   },
+   {
+    "id": "michael-waterman",
+    "name": "Michael Waterman"
+   },
+   {
+    "id": "vsevolod-katritch",
+    "name": "Vsevolod \"Seva\" Katritch"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "remo-rohs",
+    "name": "Remo Rohs"
+   },
+   {
+    "id": "tsu-pei-chiu",
+    "name": "Tsu-Pei Chiu"
+   },
+   {
+    "id": "vsevolod-katritch",
+    "name": "Vsevolod \"Seva\" Katritch"
+   },
+   {
+    "id": "rosa-di-felice",
+    "name": "Rosa Di Felice"
+   },
+   {
+    "id": "judith-kribelbauer",
+    "name": "Judith Kribelbauer"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "xiaojiang-chen",
+    "name": "Xiaojiang Chen"
+   },
+   {
+    "id": "remo-rohs",
+    "name": "Remo Rohs"
+   },
+   {
+    "id": "cornelius-gati",
+    "name": "Cornelius Gati"
+   },
+   {
+    "id": "paul-thomas",
+    "name": "Paul Thomas"
+   },
+   {
+    "id": "arieh-warshel",
+    "name": "Arieh Warshel"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "remo-rohs",
+    "name": "Remo Rohs"
+   },
+   {
+    "id": "lin-chen",
+    "name": "Lin Chen"
+   },
+   {
+    "id": "xiaojiang-chen",
+    "name": "Xiaojiang Chen"
+   },
+   {
+    "id": "tsu-pei-chiu",
+    "name": "Tsu-Pei Chiu"
+   },
+   {
+    "id": "myron-goodman",
+    "name": "Myron Goodman"
+   }
+  ]
+ }
+}

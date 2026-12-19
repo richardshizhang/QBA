@@ -1,0 +1,401 @@
+{
+ "id": "meisam-razaviyayn",
+ "name": "Meisam Razaviyayn",
+ "title": "Andrew and Erna Viterbi Early Career Chair and Associate Professor of Industrial and Systems Engineering, Electrical and Computer Engineering, Computer Science, and Quantitative and Computational Biology",
+ "department": "Industrial and Systems Engineering",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "razaviya@usc.edu",
+ "website": "https://sites.usc.edu/razaviyayn/",
+ "profile": "https://viterbi.usc.edu/directory/faculty/Razaviyayn/Meisam",
+ "photo": "https://static.wixstatic.com/media/be55f0_1d5746b89d034d43b5be47ea4b72b0a7~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_1d5746b89d034d43b5be47ea4b72b0a7~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/meisam-razaviyayn.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Machine learning & optimization",
+   "qcb/technique": "Machine learning & health data",
+   "all/field": "Machine learning & optimization",
+   "all/technique": "Dynamical modeling & control"
+  },
+  "topics": [
+   {
+    "topic": "Privacy-Preserving Technologies in Data",
+    "share": 0.189
+   },
+   {
+    "topic": "Stochastic Gradient Optimization Techniques",
+    "share": 0.185
+   },
+   {
+    "topic": "Advanced MIMO Systems Optimization",
+    "share": 0.083
+   },
+   {
+    "topic": "Optimization and Variational Analysis",
+    "share": 0.058
+   },
+   {
+    "topic": "Ethics and Social Impacts of AI",
+    "share": 0.044
+   }
+  ],
+  "terms": [
+   "optimization",
+   "convergence",
+   "nonconvex",
+   "convex",
+   "algorithm",
+   "non-convex",
+   "privacy",
+   "gradient",
+   "differential privacy",
+   "problem",
+   "stationary",
+   "algorithms",
+   "learning",
+   "stochastic",
+   "gradient descent",
+   "problems",
+   "min-max",
+   "fairness",
+   "training",
+   "models"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Control, optimization and system identification",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.357,
+   "papers": 39,
+   "of_papers": 127,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Private Stochastic Optimization with Large Worst-Case Lipschitz Parameter",
+    "year": 2025,
+    "venue": "Journal of Privacy and Confidentiality",
+    "url": "https://doi.org/10.29012/jpc.909"
+   }
+  },
+  {
+   "method": "Stochastic and agent-based modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.255,
+   "papers": 26,
+   "of_papers": 127,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Efficient DP-SGD for LLMs with Randomized Clipping",
+    "year": 2026,
+    "venue": "arXiv (Cornell University)",
+    "url": "https://doi.org/10.48550/arxiv.2605.24879"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.252,
+   "papers": 25,
+   "of_papers": 127,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A Stochastic Optimization Framework for Private and Fair Learning From Decentralized Data",
+    "year": 2024,
+    "venue": "arXiv (Cornell University)",
+    "url": "https://doi.org/10.48550/arxiv.2411.07889"
+   }
+  },
+  {
+   "method": "Deep learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.168,
+   "papers": 19,
+   "of_papers": 127,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Distributing Synergy Functions: Unifying Game-Theoretic Interaction Methods for Machine-Learning Explainability",
+    "year": 2023,
+    "venue": "arXiv (Cornell University)",
+    "url": "https://doi.org/10.48550/arxiv.2305.03100"
+   }
+  },
+  {
+   "method": "Language models and text analysis",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.088,
+   "papers": 9,
+   "of_papers": 127,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Efficient DP-SGD for LLMs with Randomized Clipping",
+    "year": 2026,
+    "venue": "arXiv (Cornell University)",
+    "url": "https://doi.org/10.48550/arxiv.2605.24879"
+   }
+  },
+  {
+   "method": "Imaging physics and reconstruction",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.056,
+   "papers": 11,
+   "of_papers": 127,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Nonconvex Min-Max Optimization: Applications, Challenges, and Recent Theoretical Advances",
+    "year": 2020,
+    "venue": "IEEE Signal Processing Magazine",
+    "url": "https://doi.org/10.1109/msp.2020.3003851"
+   }
+  },
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "potential",
+   "share_of_papers": 0.062,
+   "papers": 7,
+   "of_papers": 127,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Efficient DP-SGD for LLMs with Randomized Clipping",
+    "year": 2026,
+    "venue": "arXiv (Cornell University)",
+    "url": "https://doi.org/10.48550/arxiv.2605.24879"
+   }
+  }
+ ],
+ "lab": {
+  "members": 4,
+  "members_source": "estimate",
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 127,
+  "h_index": 29,
+  "citations": 7446,
+  "first_paper_year": 2010,
+  "papers_per_year": {
+   "2017": 5,
+   "2018": 12,
+   "2019": 8,
+   "2020": 12,
+   "2021": 14,
+   "2022": 7,
+   "2023": 7,
+   "2024": 10,
+   "2025": 13,
+   "2026": 5
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Efficient DP-SGD for LLMs with Randomized Clipping",
+   "year": 2026,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2605.24879"
+  },
+  {
+   "title": "Private Stochastic Optimization with Large Worst-Case Lipschitz Parameter",
+   "year": 2025,
+   "venue": "Journal of Privacy and Confidentiality",
+   "url": "https://doi.org/10.29012/jpc.909"
+  },
+  {
+   "title": "A Stochastic Optimization Framework for Private and Fair Learning From Decentralized Data",
+   "year": 2024,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2411.07889"
+  },
+  {
+   "title": "Four Axiomatic Characterizations of the Integrated Gradients Attribution Method",
+   "year": 2023,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2306.13753"
+  },
+  {
+   "title": "Distributing Synergy Functions: Unifying Game-Theoretic Interaction Methods for Machine-Learning Explainability",
+   "year": 2023,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2305.03100"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NSF",
+   "funder": "SFT",
+   "kind": null,
+   "title": "NRT-AI: Integrating Artificial Intelligence and Operations Research Technologies (Track 1)",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2024,
+   "end_date": "2029-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2346058",
+   "active": true
+  },
+  {
+   "source": "NSF",
+   "funder": "CAIF",
+   "kind": "CAREER",
+   "title": "Foundations of Scalable Nonconvex Min-Max Optimization",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2022,
+   "end_date": "2027-03-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2144985",
+   "active": true
+  },
+  {
+   "source": "NSF",
+   "funder": "CCF",
+   "kind": null,
+   "title": "Conference: NSF Student Travel Grant for 2025 International Conference on Continuous Optimization",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2024,
+   "end_date": "2025-11-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2501334",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NLM",
+   "kind": "R01",
+   "title": "Robust Inference in the Presence of Data Heterogeneity and Structured Missing Data",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2019,
+   "end_date": "2023-08-31",
+   "url": "https://reporter.nih.gov/project-details/10238926",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMS",
+   "kind": null,
+   "title": "Conference on Nonconvex Statistical Learning, University of Southern California, May 26-27, 2017",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2017,
+   "end_date": "2018-03-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1719635",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "maral-mousavi",
+   "name": "Maral Mousavi",
+   "shared_papers": 1,
+   "strength": 0.125,
+   "years": [
+    2023,
+    2023
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "yan-liu",
+    "name": "Yan Liu"
+   },
+   {
+    "id": "ruishan-liu",
+    "name": "Ruishan Liu"
+   },
+   {
+    "id": "krishna-garikipati",
+    "name": "Krishna Garikipati"
+   },
+   {
+    "id": "paul-newton",
+    "name": "Paul Newton"
+   },
+   {
+    "id": "eva-kanso",
+    "name": "Eva Kanso"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "krishna-garikipati",
+    "name": "Krishna Garikipati"
+   },
+   {
+    "id": "paul-newton",
+    "name": "Paul Newton"
+   },
+   {
+    "id": "yan-liu",
+    "name": "Yan Liu"
+   },
+   {
+    "id": "ruishan-liu",
+    "name": "Ruishan Liu"
+   },
+   {
+    "id": "fengzhu-sun",
+    "name": "Fengzhu Sun"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "yan-liu",
+    "name": "Yan Liu"
+   },
+   {
+    "id": "lu-zhang",
+    "name": "Lu Zhang"
+   },
+   {
+    "id": "ruishan-liu",
+    "name": "Ruishan Liu"
+   },
+   {
+    "id": "krishna-garikipati",
+    "name": "Krishna Garikipati"
+   },
+   {
+    "id": "paul-newton",
+    "name": "Paul Newton"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "krishna-garikipati",
+    "name": "Krishna Garikipati"
+   },
+   {
+    "id": "paul-newton",
+    "name": "Paul Newton"
+   },
+   {
+    "id": "yan-liu",
+    "name": "Yan Liu"
+   },
+   {
+    "id": "vasilis-marmarelis",
+    "name": "Vasilis Marmarelis"
+   },
+   {
+    "id": "vasileios-christopoulos",
+    "name": "Vasileios N. Christopoulos"
+   }
+  ]
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "id": "donal-manahan",
+ "name": "Donal Manahan",
+ "title": "Professor of Marine and Environmental Biology",
+ "department": "Marine and Environmental Biology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "manahan@usc.edu",
+ "website": "https://dornsife.usc.edu/profile/donal-manahan/",
+ "profile": "https://dornsife.usc.edu/profile/donal-manahan/",
+ "photo": "https://dornsife.usc.edu/meb/wp-content/uploads/sites/117/2023/04/Manahan-Image-for-new-USC-MEB-web-page-768x432.jpeg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/donal-manahan.html",
+ "research": {
+  "areas": {
+   "all/field": "Ocean & microbial ecology",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Physiological and biochemical adaptations",
+    "share": 0.371
+   },
+   {
+    "topic": "Marine Bivalve and Aquaculture Studies",
+    "share": 0.19
+   },
+   {
+    "topic": "Echinoderm biology and ecology",
+    "share": 0.169
+   },
+   {
+    "topic": "Ocean Acidification Effects and Responses",
+    "share": 0.124
+   },
+   {
+    "topic": "RNA and protein synthesis mechanisms",
+    "share": 0.062
+   }
+  ],
+  "terms": [
+   "larval",
+   "gigas",
+   "crassostrea",
+   "larvae",
+   "larval growth",
+   "protein synthesis",
+   "urchin",
+   "sea urchin",
+   "marine",
+   "energy",
+   "oyster",
+   "larval development",
+   "ocean",
+   "oysters",
+   "shell formation",
+   "ocean acidification",
+   "energy allocation",
+   "metabolic",
+   "pacific",
+   "resilience"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.137,
+   "papers": 7,
+   "of_papers": 73,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Biochemical bases of growth variation during development: A study of protein turnover in pedigreed families of bivalve larvae ( Crassostrea gigas )",
+    "year": 2018,
+    "venue": "Journal of Experimental Biology",
+    "url": "https://doi.org/10.1242/jeb.171967"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 73,
+  "h_index": 35,
+  "citations": 3777,
+  "first_paper_year": 1982,
+  "papers_per_year": {
+   "2017": 1,
+   "2018": 3,
+   "2019": 0,
+   "2020": 1,
+   "2021": 0,
+   "2022": 1,
+   "2023": 4,
+   "2024": 1,
+   "2025": 1,
+   "2026": 0
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Ecological physiology of recovery from experimental phenology of algal food deprivation in larvae of a sea urchin (Lytechinus pictus)",
+   "year": 2025,
+   "venue": "Marine Biology",
+   "url": "https://doi.org/10.1007/s00227-025-04597-5"
+  },
+  {
+   "title": "The Energy Cost of RNA Synthesis in Sea Urchin Embryos ( Strongylocentrotus purpuratus )",
+   "year": 2024,
+   "venue": "Biological Bulletin",
+   "url": "https://doi.org/10.1086/738960"
+  },
+  {
+   "title": "Integrative biological analyses of responses to food deprivation reveal resilience mechanisms in sea urchin larvae",
+   "year": 2023,
+   "venue": "Molecular Ecology",
+   "url": "https://doi.org/10.1111/mec.17120"
+  },
+  {
+   "title": "Increasing Temperature Results in Higher Allocation of Energy to Protein Synthesis in Sea Urchin Larvae (Lytechinus pictus)",
+   "year": 2023,
+   "venue": "Biological Bulletin",
+   "url": "https://doi.org/10.1086/723369"
+  },
+  {
+   "title": "Marine heatwaves impact mortality of triploid Pacific oysters",
+   "year": 2023,
+   "venue": "Global Change Biology",
+   "url": "https://doi.org/10.1111/gcb.16980"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "andrew-gracey",
+    "name": "Andrew Gracey"
+   },
+   {
+    "id": "david-hutchins",
+    "name": "David Hutchins"
+   },
+   {
+    "id": "david-caron",
+    "name": "David Caron"
+   },
+   {
+    "id": "naomi-levine",
+    "name": "Naomi Levine"
+   },
+   {
+    "id": "dale-kiefer",
+    "name": "Dale Kiefer"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "ian-ehrenreich",
+    "name": "Ian Ehrenreich"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "liang-chen",
+    "name": "Liang Chen"
+   },
+   {
+    "id": "michael-edge",
+    "name": "Michael \"Doc\" Edge"
+   }
+  ]
+ }
+}

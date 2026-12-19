@@ -1,0 +1,407 @@
+{
+ "id": "christoph-haselwandter",
+ "name": "Christoph Haselwandter",
+ "title": "Professor of Physics and Astronomy, and Quantitative and Computational Biology",
+ "department": "Physics and Astronomy",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "cah77@usc.edu",
+ "website": "https://cahaselwandter.com/",
+ "profile": "https://dornsife.usc.edu/profile/christoph-haselwandter/",
+ "photo": "https://static.wixstatic.com/media/be55f0_f00127e282244b7c9e0b79dbea091422~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_f00127e282244b7c9e0b79dbea091422~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/christoph-haselwandter.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Physical modeling & simulation",
+   "qcb/technique": "Physics-based modeling",
+   "all/field": "Imaging & biophysics",
+   "all/technique": "Dynamical modeling & control"
+  },
+  "topics": [
+   {
+    "topic": "Lipid Membrane Structure and Behavior",
+    "share": 0.62
+   },
+   {
+    "topic": "Neuroscience and Neuropharmacology Research",
+    "share": 0.075
+   },
+   {
+    "topic": "Erythrocyte Function and Pathophysiology",
+    "share": 0.048
+   },
+   {
+    "topic": "Ion channel regulation and function",
+    "share": 0.046
+   },
+   {
+    "topic": "Nuclear Structure and Function",
+    "share": 0.036
+   }
+  ],
+  "terms": [
+   "membrane",
+   "bilayer",
+   "membrane protein",
+   "membrane proteins",
+   "lipid bilayer",
+   "piezo",
+   "mechanosensitive",
+   "self-assembly",
+   "mechanosensitive ion",
+   "ion channels",
+   "vesicles",
+   "curvature",
+   "interactions",
+   "protein-induced",
+   "reaction-diffusion",
+   "gating",
+   "synaptic",
+   "membranes",
+   "lattice",
+   "vesicle"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Dynamical systems and differential equations",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.171,
+   "papers": 9,
+   "of_papers": 48,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Diffusion-driven self-assembly of emerin nanodomains at the nuclear envelope",
+    "year": 2025,
+    "venue": "Physical Review Research",
+    "url": "https://doi.org/10.1103/physrevresearch.7.l012019"
+   }
+  },
+  {
+   "method": "Stochastic and agent-based modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.12,
+   "papers": 6,
+   "of_papers": 48,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Stochastic self-assembly of reaction-diffusion patterns in synaptic membranes",
+    "year": 2021,
+    "venue": "Physical review. E",
+    "url": "https://doi.org/10.1103/physreve.104.014403"
+   }
+  },
+  {
+   "method": "Physics-based simulation",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.084,
+   "papers": 3,
+   "of_papers": 48,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "The configurational length scale in the self-assembly and modulation of higher-order transient protein structures",
+    "year": 2025,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "url": "https://doi.org/10.1073/pnas.2517902122"
+   }
+  },
+  {
+   "method": "Structure determination",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.075,
+   "papers": 3,
+   "of_papers": 48,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Force-sensing in Piezo ion channels",
+    "year": 2023,
+    "venue": "Biophysical Journal",
+    "url": "https://doi.org/10.1016/j.bpj.2022.11.953"
+   }
+  },
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.046,
+   "papers": 3,
+   "of_papers": 48,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Symmetry of membrane protein polyhedra with heterogeneous protein size",
+    "year": 2020,
+    "venue": "Physical review. E",
+    "url": "https://doi.org/10.1103/physreve.101.022417"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.106,
+   "papers": 6,
+   "of_papers": 48,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Mechanics of cup-shaped caveolae",
+    "year": 2021,
+    "venue": "Physical review. E",
+    "url": "https://doi.org/10.1103/physreve.104.l022401"
+   }
+  }
+ ],
+ "lab": {
+  "members": 3,
+  "members_source": "estimate",
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 48,
+  "h_index": 15,
+  "citations": 784,
+  "first_paper_year": 2009,
+  "papers_per_year": {
+   "2017": 3,
+   "2018": 5,
+   "2019": 1,
+   "2020": 3,
+   "2021": 4,
+   "2022": 4,
+   "2023": 3,
+   "2024": 2,
+   "2025": 3,
+   "2026": 1
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Biomolecular assemblies through weak noncovalent interactions: Higher-order transient structures and their condensate phase",
+   "year": 2026,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.2531431123"
+  },
+  {
+   "title": "The density of Braun’s Lipoprotein determines vesicle production in E. coli",
+   "year": 2025,
+   "venue": "PLoS ONE",
+   "url": "https://doi.org/10.1371/journal.pone.0332156"
+  },
+  {
+   "title": "The configurational length scale in the self-assembly and modulation of higher-order transient protein structures",
+   "year": 2025,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.2517902122"
+  },
+  {
+   "title": "Diffusion-driven self-assembly of emerin nanodomains at the nuclear envelope",
+   "year": 2025,
+   "venue": "Physical Review Research",
+   "url": "https://doi.org/10.1103/physrevresearch.7.l012019"
+  },
+  {
+   "title": "Dependence of protein-induced lipid bilayer deformations on protein shape",
+   "year": 2023,
+   "venue": "Physical review. E",
+   "url": "https://doi.org/10.1103/physreve.107.024403"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NSF",
+   "funder": "CDP",
+   "kind": null,
+   "title": "NSF-ANR MCB/PHY - MechaLINC: Mechanistics of LINC-mediated force transmission",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2025,
+   "end_date": "2029-01-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2413064",
+   "active": true
+  },
+  {
+   "source": "NSF",
+   "funder": "MRS",
+   "kind": null,
+   "title": "The Mechanics of Piezo Ion Channels",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2021,
+   "end_date": "2026-11-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2051681",
+   "active": true
+  },
+  {
+   "source": "NSF",
+   "funder": "MCB",
+   "kind": null,
+   "title": "NSF-ANR: DynamoLINC: Dynamics, Nanoscale Organization and Modeling of LINC Under Mechanical Stress",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2022,
+   "end_date": "2025-03-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2202087",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMR",
+   "kind": "CAREER",
+   "title": "Fluctuations, Shape, and Collective Function of Membrane Protein Lattices",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2016,
+   "end_date": "2023-02-28",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1554716",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "PHY",
+   "kind": null,
+   "title": "Coupling Force, Tension and Cell Plasma Membrane Plasticity at the Nanoscale Functional Roles of Caveolin Nanodomains",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2018,
+   "end_date": "2022-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1806381",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMR",
+   "kind": null,
+   "title": "Linking membrane mechanics to membrane protein structure: Spatial organization and cooperative signaling of membrane proteins",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2012,
+   "end_date": "2016-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1206332",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "fabien-pinaud",
+   "name": "Fabien Pinaud",
+   "shared_papers": 2,
+   "strength": 0.833,
+   "years": [
+    2021,
+    2025
+   ]
+  },
+  {
+   "id": "james-boedicker",
+   "name": "James Boedicker",
+   "shared_papers": 2,
+   "strength": 0.75,
+   "years": [
+    2023,
+    2025
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "peter-foster",
+    "name": "Peter Foster"
+   },
+   {
+    "id": "arieh-warshel",
+    "name": "Arieh Warshel"
+   },
+   {
+    "id": "aiichiro-nakano",
+    "name": "Aiichiro Nakano"
+   },
+   {
+    "id": "eva-kanso",
+    "name": "Eva Kanso"
+   },
+   {
+    "id": "krishna-garikipati",
+    "name": "Krishna Garikipati"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "paul-newton",
+    "name": "Paul Newton"
+   },
+   {
+    "id": "krishna-garikipati",
+    "name": "Krishna Garikipati"
+   },
+   {
+    "id": "eva-kanso",
+    "name": "Eva Kanso"
+   },
+   {
+    "id": "peter-foster",
+    "name": "Peter Foster"
+   },
+   {
+    "id": "stacey-finley",
+    "name": "Stacey Finley"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "peter-foster",
+    "name": "Peter Foster"
+   },
+   {
+    "id": "fabien-pinaud",
+    "name": "Fabien Pinaud"
+   },
+   {
+    "id": "arieh-warshel",
+    "name": "Arieh Warshel"
+   },
+   {
+    "id": "aiichiro-nakano",
+    "name": "Aiichiro Nakano"
+   },
+   {
+    "id": "eva-kanso",
+    "name": "Eva Kanso"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "paul-newton",
+    "name": "Paul Newton"
+   },
+   {
+    "id": "james-boedicker",
+    "name": "James Boedicker"
+   },
+   {
+    "id": "krishna-garikipati",
+    "name": "Krishna Garikipati"
+   },
+   {
+    "id": "eva-kanso",
+    "name": "Eva Kanso"
+   },
+   {
+    "id": "moh-el-naggar",
+    "name": "Moh El-Naggar"
+   }
+  ]
+ }
+}

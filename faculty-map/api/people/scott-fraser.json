@@ -1,0 +1,789 @@
+{
+ "id": "scott-fraser",
+ "name": "Scott Fraser",
+ "title": "Provost Professor of Biological Sciences, Biomedical Engineering, Physiology and Biophysics, Stem Cell Biology and Regenerative Medicine, Pediatrics, Radiology, Ophthalmology, and Quantitative and Computational Biology",
+ "department": "Biological Sciences",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "sfraser@provost.usc.edu",
+ "website": "https://bioimage.usc.edu/index.html",
+ "profile": "https://dornsife.usc.edu/profile/scott-fraser/",
+ "photo": "https://static.wixstatic.com/media/be55f0_e78351810ed14c4c9e97fa6e1e37cf0c~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_e78351810ed14c4c9e97fa6e1e37cf0c~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/scott-fraser.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Cells, development & imaging",
+   "qcb/technique": "Systems biology & single cells",
+   "all/field": "Imaging & biophysics",
+   "all/technique": "Imaging physics & devices"
+  },
+  "topics": [
+   {
+    "topic": "Advanced Fluorescence Microscopy Techniques",
+    "share": 0.266
+   },
+   {
+    "topic": "Developmental Biology and Gene Regulation",
+    "share": 0.126
+   },
+   {
+    "topic": "Optical Coherence Tomography Applications",
+    "share": 0.094
+   },
+   {
+    "topic": "Zebrafish Biomedical Research Applications",
+    "share": 0.065
+   },
+   {
+    "topic": "Pancreatic function and diabetes",
+    "share": 0.041
+   }
+  ],
+  "terms": [
+   "imaging",
+   "microscopy",
+   "zebrafish",
+   "embryos",
+   "optical",
+   "fluorescence",
+   "embryonic",
+   "fluorescent",
+   "cell",
+   "embryo",
+   "retinal",
+   "vivo",
+   "title",
+   "development",
+   "cells",
+   "live",
+   "coherence",
+   "two-photon",
+   "neural crest",
+   "fluorescent proteins"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.099,
+   "papers": 46,
+   "of_papers": 435,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Engineering efficient intravital imaging to better eavesdrop on bology",
+    "year": 2024,
+    "venue": null,
+    "url": "https://doi.org/10.1117/12.3002571"
+   }
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.054,
+   "papers": 25,
+   "of_papers": 435,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Engineering efficient intravital imaging to better eavesdrop on bology",
+    "year": 2024,
+    "venue": null,
+    "url": "https://doi.org/10.1117/12.3002571"
+   }
+  },
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.043,
+   "papers": 13,
+   "of_papers": 435,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Predictive modeling of signal transduction anchored by quantitative imaging",
+    "year": 2023,
+    "venue": "Biophysical Journal",
+    "url": "https://doi.org/10.1016/j.bpj.2022.11.1564"
+   }
+  },
+  {
+   "method": "Imaging physics and reconstruction",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.079,
+   "papers": 28,
+   "of_papers": 435,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Optical coherence microscopy with extended focus for in vivo embryonic imaging",
+    "year": 2017,
+    "venue": "Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE",
+    "url": "https://doi.org/10.1117/12.2253306"
+   }
+  }
+ ],
+ "lab": {
+  "members": 4,
+  "members_source": "estimate",
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 435,
+  "h_index": 96,
+  "citations": 34995,
+  "first_paper_year": 1982,
+  "papers_per_year": {
+   "2017": 13,
+   "2018": 6,
+   "2019": 6,
+   "2020": 10,
+   "2021": 8,
+   "2022": 20,
+   "2023": 14,
+   "2024": 18,
+   "2025": 10,
+   "2026": 3
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Quantitative comparison of fluorescent reporters by FCS excitation scan",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.04.04.716477"
+  },
+  {
+   "title": "Integrating mechanistic modeling and quantitative imaging to reveal pancreatic beta cell signaling dynamics",
+   "year": 2024,
+   "venue": "Biophysical Journal",
+   "url": "https://doi.org/10.1016/j.bpj.2023.11.2516"
+  },
+  {
+   "title": "Engineering efficient intravital imaging to better eavesdrop on bology",
+   "year": 2024,
+   "venue": null,
+   "url": "https://doi.org/10.1117/12.3002571"
+  },
+  {
+   "title": "Fluorescent proteins for fluctuation spectroscopy in vivo",
+   "year": 2023,
+   "venue": "Biophysical Journal",
+   "url": "https://doi.org/10.1016/j.bpj.2022.11.1709"
+  },
+  {
+   "title": "Predictive modeling of signal transduction anchored by quantitative imaging",
+   "year": 2023,
+   "venue": "Biophysical Journal",
+   "url": "https://doi.org/10.1016/j.bpj.2022.11.1564"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NEI",
+   "kind": "R01",
+   "title": "In vivo Imaging of the Human Retina at the Molecular Level",
+   "role": "multi-PI",
+   "institution": "Doheny Eye Institute",
+   "start_year": 2024,
+   "end_date": "2028-02-29",
+   "url": "https://reporter.nih.gov/project-details/11290385",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NINDS",
+   "kind": "UF1",
+   "title": "Circuits underlying threat and safety",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2021,
+   "end_date": "2025-03-31",
+   "url": "https://reporter.nih.gov/project-details/10218722",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "PHY",
+   "kind": null,
+   "title": "MRI: Development: Extreme Life Volumetric Imaging System (ELVIS)",
+   "role": "co-PI",
+   "institution": "Portland State University",
+   "start_year": 2018,
+   "end_date": "2024-02-29",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1828793",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCI",
+   "kind": "R21",
+   "title": "Early tumorigenesis in vivo imaging, scRNA-seq to functional assays",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2021,
+   "end_date": "2023-11-30",
+   "url": "https://reporter.nih.gov/project-details/10540327",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "MCB",
+   "kind": null,
+   "title": "INSPIRE: How Do Cilia-driven Flows Shape the Chemical and Mechanical Environment in Bacteria-Host Associations?",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2016,
+   "end_date": "2020-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1608744",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "R01",
+   "title": "Dynamic mapping of the complete synaptome using recombinant probes",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2014,
+   "end_date": "2020-07-31",
+   "url": "https://reporter.nih.gov/project-details/9529385",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCI",
+   "kind": "R21",
+   "title": "In vivo imaging of tumor heterogeneity generation from endogenous single cells",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2016,
+   "end_date": "2019-06-30",
+   "url": "https://reporter.nih.gov/project-details/9304182",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "IOS",
+   "kind": null,
+   "title": "BRAIN EAGER: Harnessing Light Sheet and Light Field Microscopy to Visualize Dynamic Adaptations to Neural Activity",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2016,
+   "end_date": "2018-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1650406",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NEI",
+   "kind": "R42",
+   "title": "Phase Contrast OCT for Non-Invasive Imaging of Retinovascular Disease",
+   "role": "PI",
+   "institution": "Visdex Corporation",
+   "start_year": 2010,
+   "end_date": "2016-05-31",
+   "url": "https://reporter.nih.gov/project-details/8658435",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIDCR",
+   "kind": "U01",
+   "title": "Functional analysis of neural crest & palate: Imaging craniofacial development",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2009,
+   "end_date": "2014-04-30",
+   "url": "https://reporter.nih.gov/project-details/8460776",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NHGRI",
+   "kind": "P50",
+   "title": "Center for in Toto Genomic Analysis of Vertebrate Development",
+   "role": "PI",
+   "institution": "Caltech",
+   "start_year": 2006,
+   "end_date": "2012-07-31",
+   "url": "https://reporter.nih.gov/project-details/8288936",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NEI",
+   "kind": "R41",
+   "title": "Characterization of Exudative Macular Degeneration and Diabetic Retinopathy Using",
+   "role": "PI",
+   "institution": "Visdex Corporation",
+   "start_year": 2010,
+   "end_date": "2012-06-29",
+   "url": "https://reporter.nih.gov/project-details/8002119",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NICHD",
+   "kind": "P01",
+   "title": "In vivo imaging of CIS regulatory events",
+   "role": "center project",
+   "institution": "Caltech",
+   "start_year": 1999,
+   "end_date": "2009-02-28",
+   "url": "https://reporter.nih.gov/project-details/7584206",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NHLBI",
+   "kind": "R01",
+   "title": "Hemodynamic Forces in Vascular Remodeling",
+   "role": "PI",
+   "institution": "Caltech",
+   "start_year": 2004,
+   "end_date": "2008-08-31",
+   "url": "https://reporter.nih.gov/project-details/7269470",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NICHD",
+   "kind": "R01",
+   "title": "Intravital imaging of neuronal development",
+   "role": "PI",
+   "institution": "Caltech",
+   "start_year": 2003,
+   "end_date": "2007-01-14",
+   "url": "https://reporter.nih.gov/project-details/6999856",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NEI",
+   "kind": "R01",
+   "title": "Optic nerve demyelination study using MRI",
+   "role": "PI",
+   "institution": "Caltech",
+   "start_year": 1999,
+   "end_date": "2003-09-29",
+   "url": "https://reporter.nih.gov/project-details/6384713",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "P50",
+   "title": "Core--imaging",
+   "role": "center project",
+   "institution": "Caltech",
+   "start_year": 1997,
+   "end_date": "2003-08-31",
+   "url": "https://reporter.nih.gov/project-details/6501604",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NICHD",
+   "kind": "R13",
+   "title": "Santa Cruz Meeting on Developmental Biology",
+   "role": "PI",
+   "institution": "Caltech",
+   "start_year": 2002,
+   "end_date": "2003-05-31",
+   "url": "https://reporter.nih.gov/project-details/6544343",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIDA",
+   "kind": "P20",
+   "title": "Multimodal imagery and analysis of neuronal connectivity",
+   "role": "center project",
+   "institution": "Caltech",
+   "start_year": 1997,
+   "end_date": "2001-08-31",
+   "url": "https://reporter.nih.gov/project-details/6346076",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIAMS",
+   "kind": "P01",
+   "title": "In vivo analysis of cranio-facial pattern formation",
+   "role": "center project",
+   "institution": "Caltech",
+   "start_year": 1996,
+   "end_date": "2000-11-30",
+   "url": "https://reporter.nih.gov/project-details/6100603",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": null,
+   "title": "Optical Coherence Microscopy in Developmental Biology",
+   "role": "co-PI",
+   "institution": "Harvey Mudd College",
+   "start_year": 1996,
+   "end_date": "2000-05-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9612240",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NICHD",
+   "kind": "R01",
+   "title": "Vital DYE analysis of hindbrain development",
+   "role": "PI",
+   "institution": "Caltech",
+   "start_year": 1991,
+   "end_date": "1996-08-31",
+   "url": "https://reporter.nih.gov/project-details/3330782",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NICHD",
+   "kind": "R13",
+   "title": "Gordon conference on developmental biology",
+   "role": "PI",
+   "institution": "Gordon Research Conferences",
+   "start_year": 1995,
+   "end_date": "1996-06-30",
+   "url": "https://reporter.nih.gov/project-details/2206834",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIDA",
+   "kind": "R55",
+   "title": "Cellular bases of cocaine-induced brain abnormalities",
+   "role": "PI",
+   "institution": "Caltech",
+   "start_year": 1993,
+   "end_date": "1995-08-31",
+   "url": "https://reporter.nih.gov/project-details/2121345",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NEI",
+   "kind": "R01",
+   "title": "Dynamic aspects of neuronal patterning",
+   "role": "PI",
+   "institution": "Caltech",
+   "start_year": 1989,
+   "end_date": "1992-11-30",
+   "url": "https://reporter.nih.gov/project-details/3265657",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "MCB",
+   "kind": null,
+   "title": "1990 Gordon Research Conference on Theoretical Biology and Mathematics held June 11-15, 1990",
+   "role": "PI",
+   "institution": "Gordon Research Conferences",
+   "start_year": 1990,
+   "end_date": "1991-10-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9007486",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NINDS",
+   "kind": "R01",
+   "title": "Functional reconstruction of neuronal systems",
+   "role": "PI",
+   "institution": "UC Irvine",
+   "start_year": 1987,
+   "end_date": "1990-08-31",
+   "url": "https://reporter.nih.gov/project-details/3410424",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "IOS",
+   "kind": null,
+   "title": "Dynamic Aspects of Retinotectal Map Formation",
+   "role": "PI",
+   "institution": "UC Irvine",
+   "start_year": 1986,
+   "end_date": "1990-01-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=8608356",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "IOS",
+   "kind": null,
+   "title": "Cell-Cell Communication in the Patterning of Hydra and Drosophila",
+   "role": "PI",
+   "institution": "UC Irvine",
+   "start_year": 1985,
+   "end_date": "1989-07-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=8510891",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "IOS",
+   "kind": null,
+   "title": "Dynamic Aspects of Retinotectal MAP Formation",
+   "role": "PI",
+   "institution": "UC Irvine",
+   "start_year": 1985,
+   "end_date": "1987-02-28",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=8511224",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "IOS",
+   "kind": null,
+   "title": "The 1986 Annual West Coast Regional Developmental Biology Conference, University of California Conference Center, Lake Arrowhead, California",
+   "role": "co-PI",
+   "institution": "UC Irvine",
+   "start_year": 1986,
+   "end_date": "1986-10-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=8603142",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "IOS",
+   "kind": null,
+   "title": "The Role of Cell Communication in Patterned Development",
+   "role": "PI",
+   "institution": "UC Irvine",
+   "start_year": 1984,
+   "end_date": "1986-02-28",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=8406307",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "BNS",
+   "kind": null,
+   "title": "The Role of Cell Communication in Patterned Neural Connections",
+   "role": "PI",
+   "institution": "UC Irvine",
+   "start_year": 1981,
+   "end_date": "1984-06-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=8023638",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "le-trinh",
+   "name": "Le Trinh",
+   "shared_papers": 38,
+   "strength": 9.745,
+   "years": [
+    2007,
+    2026
+   ]
+  },
+  {
+   "id": "thai-truong",
+   "name": "Thai Truong",
+   "shared_papers": 33,
+   "strength": 7.5,
+   "years": [
+    2010,
+    2025
+   ]
+  },
+  {
+   "id": "francesco-cutrale",
+   "name": "Francesco Cutrale",
+   "shared_papers": 23,
+   "strength": 5.11,
+   "years": [
+    2014,
+    2025
+   ]
+  },
+  {
+   "id": "stacey-finley",
+   "name": "Stacey Finley",
+   "shared_papers": 5,
+   "strength": 1.7,
+   "years": [
+    2022,
+    2025
+   ]
+  },
+  {
+   "id": "don-b-arnold",
+   "name": "Don B. Arnold",
+   "shared_papers": 4,
+   "strength": 0.499,
+   "years": [
+    2016,
+    2025
+   ]
+  },
+  {
+   "id": "cristina-zavaleta",
+   "name": "Cristina Zavaleta",
+   "shared_papers": 2,
+   "strength": 0.325,
+   "years": [
+    2020,
+    2023
+   ]
+  },
+  {
+   "id": "keyue-shen",
+   "name": "Keyue Shen",
+   "shared_papers": 2,
+   "strength": 0.236,
+   "years": [
+    2020,
+    2024
+   ]
+  },
+  {
+   "id": "peter-yingxiao-wang",
+   "name": "Peter Yingxiao Wang",
+   "shared_papers": 2,
+   "strength": 0.129,
+   "years": [
+    2024,
+    2025
+   ]
+  },
+  {
+   "id": "remo-rohs",
+   "name": "Remo Rohs",
+   "shared_papers": 1,
+   "strength": 0.125,
+   "years": [
+    2023,
+    2023
+   ]
+  },
+  {
+   "id": "rong-lu",
+   "name": "Rong Lu",
+   "shared_papers": 1,
+   "strength": 0.125,
+   "years": [
+    2020,
+    2020
+   ]
+  },
+  {
+   "id": "steve-kay",
+   "name": "Steve Kay",
+   "shared_papers": 1,
+   "strength": 0.091,
+   "years": [
+    2026,
+    2026
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "don-b-arnold",
+    "name": "Don B. Arnold"
+   },
+   {
+    "id": "peter-yingxiao-wang",
+    "name": "Peter Yingxiao Wang"
+   },
+   {
+    "id": "andrew-mcmahon",
+    "name": "Andrew McMahon"
+   },
+   {
+    "id": "peter-foster",
+    "name": "Peter Foster"
+   },
+   {
+    "id": "rory-spence",
+    "name": "Rory Spence"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "andrew-mcmahon",
+    "name": "Andrew McMahon"
+   },
+   {
+    "id": "peter-yingxiao-wang",
+    "name": "Peter Yingxiao Wang"
+   },
+   {
+    "id": "arthur-toga",
+    "name": "Arthur Toga"
+   },
+   {
+    "id": "jerry-s-h-lee",
+    "name": "Jerry S.H. Lee"
+   },
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "le-trinh",
+    "name": "Le Trinh"
+   },
+   {
+    "id": "thai-truong",
+    "name": "Thai Truong"
+   },
+   {
+    "id": "francesco-cutrale",
+    "name": "Francesco Cutrale"
+   },
+   {
+    "id": "peter-yingxiao-wang",
+    "name": "Peter Yingxiao Wang"
+   },
+   {
+    "id": "fabien-pinaud",
+    "name": "Fabien Pinaud"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "le-trinh",
+    "name": "Le Trinh"
+   },
+   {
+    "id": "fabien-pinaud",
+    "name": "Fabien Pinaud"
+   },
+   {
+    "id": "thai-truong",
+    "name": "Thai Truong"
+   },
+   {
+    "id": "andrew-mcmahon",
+    "name": "Andrew McMahon"
+   },
+   {
+    "id": "francesco-cutrale",
+    "name": "Francesco Cutrale"
+   }
+  ]
+ }
+}

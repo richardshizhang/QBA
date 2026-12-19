@@ -1,0 +1,274 @@
+{
+ "id": "xiaojiang-chen",
+ "name": "Xiaojiang Chen",
+ "title": "Professor of Molecular and Cellular Biosciences and Chemistry",
+ "department": "Molecular and Cellular Biosciences",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "xiaojiac@usc.edu",
+ "website": null,
+ "profile": "https://dornsife.usc.edu/profile/xiaojiang-chen/",
+ "photo": "https://dornsife.usc.edu/wp-content/uploads/2023/04/photo_1003163-500x700.jpg?v=1793917772",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/xiaojiang-chen.html",
+ "research": {
+  "areas": {
+   "all/field": "DNA, chromatin & protein structure",
+   "all/technique": "Structure & molecular simulation"
+  },
+  "topics": [
+   {
+    "topic": "RNA regulation and disease",
+    "share": 0.209
+   },
+   {
+    "topic": "HIV Research and Treatment",
+    "share": 0.197
+   },
+   {
+    "topic": "DNA Repair Mechanisms",
+    "share": 0.153
+   },
+   {
+    "topic": "Enzyme Structure and Function",
+    "share": 0.065
+   },
+   {
+    "topic": "Cervical Cancer and HPV Research",
+    "share": 0.063
+   }
+  ],
+  "terms": [
+   "rna editing",
+   "deaminase",
+   "apobec3g",
+   "apobec",
+   "helicase",
+   "dna",
+   "apobec1",
+   "cytidine",
+   "deaminases",
+   "hiv-1",
+   "mcm",
+   "structure",
+   "replication",
+   "apobec3a",
+   "crystal structure",
+   "binding",
+   "antiviral",
+   "hexameric",
+   "restriction",
+   "unwinding"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Structure determination",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.45,
+   "papers": 49,
+   "of_papers": 115,
+   "lab_website_says_so": false,
+   "firsthand_note": "A QBIO student did structural biology work in this lab.",
+   "example_paper": {
+    "title": "Structure of full-length APOBEC3B bound to EBV BORF2 reveals coordinated neutralization of a cancer-associated mutator",
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.06.18.733201"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.126,
+   "papers": 11,
+   "of_papers": 115,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Structure of full-length APOBEC3B bound to EBV BORF2 reveals coordinated neutralization of a cancer-associated mutator",
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.06.18.733201"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 115,
+  "h_index": 48,
+  "citations": 7151,
+  "first_paper_year": 1998,
+  "papers_per_year": {
+   "2017": 5,
+   "2018": 1,
+   "2019": 3,
+   "2020": 2,
+   "2021": 4,
+   "2022": 2,
+   "2023": 6,
+   "2024": 7,
+   "2025": 6,
+   "2026": 2
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Structure of full-length APOBEC3B bound to EBV BORF2 reveals coordinated neutralization of a cancer-associated mutator",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.06.18.733201"
+  },
+  {
+   "title": "Structural basis for Polθ-helicase DNA binding and microhomology-mediated end-joining",
+   "year": 2025,
+   "venue": "Nature Communications",
+   "url": "https://doi.org/10.1038/s41467-025-58441-x"
+  },
+  {
+   "title": "Both Domains of APOBEC3F Recognize AA RNA Motifs to Support HIV-1 Virion Encapsidation and Antiviral Function",
+   "year": 2025,
+   "venue": "Journal of Molecular Biology",
+   "url": "https://doi.org/10.1016/j.jmb.2025.169536"
+  },
+  {
+   "title": "Low-error RNA sequencing techniques for detecting RNA editing by APOBECs: Circular RNAseq assay and safe-sequencing system (SSS)",
+   "year": 2025,
+   "venue": "Methods in enzymology on CD-ROM/Methods in enzymology",
+   "url": "https://doi.org/10.1016/bs.mie.2024.12.004"
+  },
+  {
+   "title": "Fluorescent shift assay for APOBEC-mediated RNA editing",
+   "year": 2025,
+   "venue": "Methods in enzymology on CD-ROM/Methods in enzymology",
+   "url": "https://doi.org/10.1016/bs.mie.2024.12.002"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "myron-goodman",
+   "name": "Myron Goodman",
+   "shared_papers": 5,
+   "strength": 1.208,
+   "years": [
+    2006,
+    2012
+   ]
+  },
+  {
+   "id": "don-b-arnold",
+   "name": "Don B. Arnold",
+   "shared_papers": 1,
+   "strength": 0.5,
+   "years": [
+    2019,
+    2019
+   ]
+  },
+  {
+   "id": "remo-rohs",
+   "name": "Remo Rohs",
+   "shared_papers": 2,
+   "strength": 0.45,
+   "years": [
+    2013,
+    2024
+   ]
+  },
+  {
+   "id": "arieh-warshel",
+   "name": "Arieh Warshel",
+   "shared_papers": 1,
+   "strength": 0.333,
+   "years": [
+    2009,
+    2009
+   ]
+  },
+  {
+   "id": "susan-forsburg",
+   "name": "Susan L Forsburg",
+   "shared_papers": 2,
+   "strength": 0.286,
+   "years": [
+    2013,
+    2013
+   ]
+  },
+  {
+   "id": "phuong-pham",
+   "name": "Phuong Pham",
+   "shared_papers": 1,
+   "strength": 0.25,
+   "years": [
+    2012,
+    2012
+   ]
+  },
+  {
+   "id": "peter-calabrese",
+   "name": "Peter Calabrese",
+   "shared_papers": 1,
+   "strength": 0.167,
+   "years": [
+    2022,
+    2022
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "phuong-pham",
+    "name": "Phuong Pham"
+   },
+   {
+    "id": "myron-goodman",
+    "name": "Myron Goodman"
+   },
+   {
+    "id": "michael-lieber",
+    "name": "Michael Lieber"
+   },
+   {
+    "id": "paula-cannon",
+    "name": "Paula Cannon"
+   },
+   {
+    "id": "remo-rohs",
+    "name": "Remo Rohs"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "cornelius-gati",
+    "name": "Cornelius Gati"
+   },
+   {
+    "id": "lin-chen",
+    "name": "Lin Chen"
+   },
+   {
+    "id": "myron-goodman",
+    "name": "Myron Goodman"
+   },
+   {
+    "id": "helen-berman",
+    "name": "Helen Berman"
+   },
+   {
+    "id": "vsevolod-katritch",
+    "name": "Vsevolod \"Seva\" Katritch"
+   }
+  ]
+ }
+}

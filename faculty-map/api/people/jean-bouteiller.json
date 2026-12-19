@@ -1,0 +1,331 @@
+{
+ "id": "jean-bouteiller",
+ "name": "Jean Marie Charles Bouteiller",
+ "title": "Research Associate Professor of Biomedical Engineering",
+ "department": "Biomedical Engineering",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "jbouteil@usc.edu",
+ "website": "https://sites.usc.edu/synapse/",
+ "profile": "https://bme.usc.edu/directory/faculty/profile/?lname=Bouteiller&fname=Jean",
+ "photo": "https://viterbi.usc.edu/directory/images/ddbe94022d3c1f771adb0e1fbf1cfaaa.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/jean-bouteiller.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Dynamical modeling & control"
+  },
+  "topics": [
+   {
+    "topic": "Neuroscience and Neuropharmacology Research",
+    "share": 0.249
+   },
+   {
+    "topic": "Neuroscience and Neural Engineering",
+    "share": 0.248
+   },
+   {
+    "topic": "Neural dynamics and brain function",
+    "share": 0.142
+   },
+   {
+    "topic": "Memory and Neural Mechanisms",
+    "share": 0.054
+   },
+   {
+    "topic": "Alzheimer's disease research and treatments",
+    "share": 0.052
+   }
+  ],
+  "terms": [
+   "stimulation",
+   "synaptic",
+   "computational",
+   "postsynaptic",
+   "electrical stimulation",
+   "synapses",
+   "model",
+   "modeling",
+   "nmda",
+   "dentate",
+   "dentate gyrus",
+   "bipolar cells",
+   "multiscale modeling",
+   "retinal",
+   "neuronal",
+   "hippocampus",
+   "nmda receptor",
+   "hippocampal",
+   "electrode",
+   "constrained reconstruction"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.479,
+   "papers": 31,
+   "of_papers": 75,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Experimentally Constrained Mechanistic and Data-Driven Models for Simulating NMDA Receptor Dynamics",
+    "year": 2025,
+    "venue": "Biomedicines",
+    "url": "https://doi.org/10.3390/biomedicines13071674"
+   }
+  },
+  {
+   "method": "Dynamical systems and differential equations",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.178,
+   "papers": 11,
+   "of_papers": 75,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A spatially discretized convolutional neural mass model for studying meso-scale spatio-temporal transformations in the rat hippocampus",
+    "year": 2026,
+    "venue": "Journal of Computational Neuroscience",
+    "url": "https://doi.org/10.1007/s10827-026-00950-9"
+   }
+  },
+  {
+   "method": "Deep learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.15,
+   "papers": 7,
+   "of_papers": 75,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A spatially discretized convolutional neural mass model for studying meso-scale spatio-temporal transformations in the rat hippocampus",
+    "year": 2026,
+    "venue": "Journal of Computational Neuroscience",
+    "url": "https://doi.org/10.1007/s10827-026-00950-9"
+   }
+  },
+  {
+   "method": "Neural data analysis",
+   "family": "Neural data",
+   "level": "demonstrated",
+   "share_of_papers": 0.142,
+   "papers": 10,
+   "of_papers": 75,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A spatially discretized convolutional neural mass model for studying meso-scale spatio-temporal transformations in the rat hippocampus",
+    "year": 2026,
+    "venue": "Journal of Computational Neuroscience",
+    "url": "https://doi.org/10.1007/s10827-026-00950-9"
+   }
+  },
+  {
+   "method": "Computational neuroscience",
+   "family": "Neural data",
+   "level": "demonstrated",
+   "share_of_papers": 0.14,
+   "papers": 13,
+   "of_papers": 75,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Admittance Method for Estimating Local Field Potentials Generated in a Multi-Scale Neuron Model of the Hippocampus",
+    "year": 2020,
+    "venue": "Frontiers in Computational Neuroscience",
+    "url": "https://doi.org/10.3389/fncom.2020.00072"
+   }
+  },
+  {
+   "method": "Robotics and motion analysis",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.089,
+   "papers": 6,
+   "of_papers": 75,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Synaptic Integration of Entorhinal Cortical Inputs to Dentate Gyrus Granule Cells: A Multiscale Computational Model for Investigating Hippocampal Response to Electrical Stimulation",
+    "year": 2025,
+    "venue": "USNC-URSI Radio Science Meeting",
+    "url": "https://doi.org/10.23919/cnc-usnc-ursi64444.2025.11420102"
+   }
+  },
+  {
+   "method": "Control, optimization and system identification",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.076,
+   "papers": 5,
+   "of_papers": 75,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A spatially discretized convolutional neural mass model for studying meso-scale spatio-temporal transformations in the rat hippocampus",
+    "year": 2026,
+    "venue": "Journal of Computational Neuroscience",
+    "url": "https://doi.org/10.1007/s10827-026-00950-9"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.069,
+   "papers": 4,
+   "of_papers": 75,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Toward Safety Protocols for Peripheral Nerve Stimulation (PNS): A Computational and Experimental Approach",
+    "year": 2025,
+    "venue": "Bioelectromagnetics",
+    "url": "https://doi.org/10.1002/bem.22533"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.054,
+   "papers": 4,
+   "of_papers": 75,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Toward Safety Protocols for Peripheral Nerve Stimulation (PNS): A Computational and Experimental Approach",
+    "year": 2025,
+    "venue": "Bioelectromagnetics",
+    "url": "https://doi.org/10.1002/bem.22533"
+   }
+  },
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.043,
+   "papers": 5,
+   "of_papers": 75,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Impact of Aii Amacrine Cell Rewiring in a Pathoconnectome-Based Computational Model of Early Retinal Degeneration",
+    "year": 2024,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.1101/2024.02.14.580149"
+   }
+  }
+ ],
+ "lab": {
+  "members": 3,
+  "members_source": "website",
+  "members_page": "https://sites.usc.edu/synapse/team/",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 75,
+  "h_index": 12,
+  "citations": 672,
+  "first_paper_year": 2001,
+  "papers_per_year": {
+   "2017": 2,
+   "2018": 6,
+   "2019": 2,
+   "2020": 5,
+   "2021": 6,
+   "2022": 2,
+   "2023": 3,
+   "2024": 3,
+   "2025": 7,
+   "2026": 3
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "A spatially discretized convolutional neural mass model for studying meso-scale spatio-temporal transformations in the rat hippocampus",
+   "year": 2026,
+   "venue": "Journal of Computational Neuroscience",
+   "url": "https://doi.org/10.1007/s10827-026-00950-9"
+  },
+  {
+   "title": "Experimentally Constrained Mechanistic and Data-Driven Models for Simulating NMDA Receptor Dynamics",
+   "year": 2025,
+   "venue": "Biomedicines",
+   "url": "https://doi.org/10.3390/biomedicines13071674"
+  },
+  {
+   "title": "Maximizing theoretical and practical storage capacity in single-layer feedforward neural networks",
+   "year": 2025,
+   "venue": "Frontiers in Computational Neuroscience",
+   "url": "https://doi.org/10.3389/fncom.2025.1646810"
+  },
+  {
+   "title": "A Computational Model of Mitochondria Motility in Axons",
+   "year": 2020,
+   "venue": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+   "url": "https://doi.org/10.1109/embc44109.2020.9176609"
+  },
+  {
+   "title": "Pathogenic Processes Underlying Alzheimer’s Disease: Modeling the Effects of Amyloid Beta on Synaptic Transmission",
+   "year": 2019,
+   "venue": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+   "url": "https://doi.org/10.1109/embc.2019.8857871"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "vasilis-marmarelis",
+    "name": "Vasilis Marmarelis"
+   },
+   {
+    "id": "bartlett-mel",
+    "name": "Bartlett W. Mel"
+   },
+   {
+    "id": "vasileios-christopoulos",
+    "name": "Vasileios N. Christopoulos"
+   },
+   {
+    "id": "s-hires",
+    "name": "S. Andrew Hires"
+   },
+   {
+    "id": "judith-hirsch",
+    "name": "Judith Hirsch"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "james-boedicker",
+    "name": "James Boedicker"
+   },
+   {
+    "id": "michael-khoo",
+    "name": "Michael C.K. Khoo"
+   },
+   {
+    "id": "vasilis-marmarelis",
+    "name": "Vasilis Marmarelis"
+   },
+   {
+    "id": "vasileios-christopoulos",
+    "name": "Vasileios N. Christopoulos"
+   },
+   {
+    "id": "gerald-loeb",
+    "name": "Gerald E. Loeb"
+   }
+  ]
+ }
+}

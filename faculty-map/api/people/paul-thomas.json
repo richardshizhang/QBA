@@ -1,0 +1,453 @@
+{
+ "id": "paul-thomas",
+ "name": "Paul Thomas",
+ "title": "Professor of Population and Public Health Sciences, and Quantitative and Computational Biology",
+ "department": "Population and Public Health Sciences",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "pdthomas@usc.edu",
+ "website": "https://sites.google.com/usc.edu/thomaslab/home",
+ "profile": "https://keck.usc.edu/faculty-search/paul-d-thomas/",
+ "photo": "https://static.wixstatic.com/media/be55f0_bbc34d3bab89447e82de7ff839d813ef~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_bbc34d3bab89447e82de7ff839d813ef~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/paul-thomas.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Genomics & statistical genetics",
+   "qcb/technique": "Genomics & statistical genetics",
+   "all/field": "Genomics & statistical genetics",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Genomics and Phylogenetic Studies",
+    "share": 0.4
+   },
+   {
+    "topic": "Bioinformatics and Genomic Networks",
+    "share": 0.256
+   },
+   {
+    "topic": "Biomedical Text Mining and Ontologies",
+    "share": 0.114
+   },
+   {
+    "topic": "Genomics and Rare Diseases",
+    "share": 0.048
+   },
+   {
+    "topic": "Smoking Behavior and Cessation",
+    "share": 0.021
+   }
+  ],
+  "terms": [
+   "ontology",
+   "gene",
+   "annotation",
+   "protein",
+   "phylogenetic",
+   "gene function",
+   "orthology",
+   "annotations",
+   "orthologs",
+   "tree",
+   "biological",
+   "protein families",
+   "genes",
+   "database",
+   "gene family",
+   "functional",
+   "trees",
+   "classification",
+   "ortholog",
+   "function prediction"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Software, databases and curation",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.625,
+   "papers": 55,
+   "of_papers": 102,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "OrthoGrafter: Rapid Identification of Orthologs from Precomputed Placement in Phylogenetic Trees",
+    "year": 2025,
+    "venue": "Journal of Molecular Evolution",
+    "url": "https://doi.org/10.1007/s00239-025-10279-z"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.44,
+   "papers": 40,
+   "of_papers": 102,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "OrthoGrafter: Rapid Identification of Orthologs from Precomputed Placement in Phylogenetic Trees",
+    "year": 2025,
+    "venue": "Journal of Molecular Evolution",
+    "url": "https://doi.org/10.1007/s00239-025-10279-z"
+   }
+  },
+  {
+   "method": "Stochastic and agent-based modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.083,
+   "papers": 8,
+   "of_papers": 102,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Protocol Update for large-scale genome and gene function analysis with the PANTHER classification system (v.14.0)",
+    "year": 2019,
+    "venue": "Nature Protocols",
+    "url": "https://doi.org/10.1038/s41596-019-0128-8"
+   }
+  },
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.056,
+   "papers": 7,
+   "of_papers": 102,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Setting the basis of best practices and standards for curation and annotation of logical models in biology—highlights of the [BC]2 2019 CoLoMoTo/SysMod Workshop",
+    "year": 2020,
+    "venue": "Briefings in Bioinformatics",
+    "url": "https://doi.org/10.1093/bib/bbaa046"
+   }
+  },
+  {
+   "method": "Structural bioinformatics",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.05,
+   "papers": 4,
+   "of_papers": 102,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Quest for Orthologs in the Era of Biodiversity Genomics",
+    "year": 2024,
+    "venue": "Genome Biology and Evolution",
+    "url": "https://doi.org/10.1093/gbe/evae224"
+   }
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.041,
+   "papers": 5,
+   "of_papers": 102,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "SNPWay: streamlined SNP-to-function and pathway over-representation analysis",
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.05.03.722523"
+   }
+  }
+ ],
+ "lab": {
+  "members": 7,
+  "members_source": "website",
+  "members_page": "https://sites.google.com/usc.edu/thomaslab/lab-members",
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 102,
+  "h_index": 57,
+  "citations": 66927,
+  "first_paper_year": 1991,
+  "papers_per_year": {
+   "2017": 2,
+   "2018": 7,
+   "2019": 7,
+   "2020": 8,
+   "2021": 5,
+   "2022": 6,
+   "2023": 6,
+   "2024": 6,
+   "2025": 5,
+   "2026": 1
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "OrthoGrafter: Rapid Identification of Orthologs from Precomputed Placement in Phylogenetic Trees",
+   "year": 2025,
+   "venue": "Journal of Molecular Evolution",
+   "url": "https://doi.org/10.1007/s00239-025-10279-z"
+  },
+  {
+   "title": "PANTHER : Making genome‐scale phylogenetics accessible to all",
+   "year": 2021,
+   "venue": "Protein Science",
+   "url": "https://doi.org/10.1002/pro.4218"
+  },
+  {
+   "title": "Gene Ontology representation for transcription factor functions",
+   "year": 2021,
+   "venue": "Biochimica et Biophysica Acta (BBA) - Gene Regulatory Mechanisms",
+   "url": "https://doi.org/10.1016/j.bbagrm.2021.194752"
+  },
+  {
+   "title": "PANTHER version 16: a revised family classification, tree-based classification tool, enhancer regions and extensive API",
+   "year": 2020,
+   "venue": "Nucleic Acids Research",
+   "url": "https://doi.org/10.1093/nar/gkaa1106"
+  },
+  {
+   "title": "Protocol Update for large-scale genome and gene function analysis with the PANTHER classification system (v.14.0)",
+   "year": 2019,
+   "venue": "Nature Protocols",
+   "url": "https://doi.org/10.1038/s41596-019-0128-8"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NHGRI",
+   "kind": "U24",
+   "title": "Gene Ontology Consortium and Knowledgebase",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2022,
+   "end_date": "2027-03-31",
+   "url": "https://reporter.nih.gov/project-details/11310861",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NHGRI",
+   "kind": "U24",
+   "title": "Reactome and the Gene Ontology: Digital pathway convergence for core data resources",
+   "role": "multi-PI",
+   "institution": "NYU School of Medicine",
+   "start_year": 2021,
+   "end_date": "2026-06-30",
+   "url": "https://reporter.nih.gov/project-details/11123193",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": null,
+   "title": "BBSRC-NSF/BIO:CIBR:Implementing an explicit phylogenetic framework for large-scale protein sequence annotation",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2019,
+   "end_date": "2023-07-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1917302",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NHGRI",
+   "kind": "U41",
+   "title": "Gene Ontology Consortium",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2001,
+   "end_date": "2023-02-28",
+   "url": "https://reporter.nih.gov/project-details/10130584",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCI",
+   "kind": "P01",
+   "title": "Genome-wide Inference of Human Gene Function from Model Organism Data",
+   "role": "center project",
+   "institution": "USC",
+   "start_year": 2016,
+   "end_date": "2021-06-30",
+   "url": "https://reporter.nih.gov/project-details/9991773",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": null,
+   "title": "ABI Development: Gene function visualization and inference across all plants",
+   "role": "co-PI",
+   "institution": "Phoenix Bioinformatics Corporation",
+   "start_year": 2018,
+   "end_date": "2020-12-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1661543",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": null,
+   "title": "Bilateral BBSRC-NSF/BIO:Towards detailed and consistent function prediction from protein family databases",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2015,
+   "end_date": "2019-06-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1458808",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "U24",
+   "title": "EcoliHub2.0: A next-generation E. coli model organism resource (SRI Proposal ECU",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2009,
+   "end_date": "2015-07-31",
+   "url": "https://reporter.nih.gov/project-details/8332822",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R01",
+   "title": "Development and Maintenance of PANTHER Software",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2008,
+   "end_date": "2012-03-31",
+   "url": "https://reporter.nih.gov/project-details/7795910",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "huaiyu-mi",
+   "name": "Huaiyu Mi",
+   "shared_papers": 45,
+   "strength": 8.658,
+   "years": [
+    2001,
+    2026
+   ]
+  },
+  {
+   "id": "william-gauderman",
+   "name": "William Gauderman",
+   "shared_papers": 1,
+   "strength": 0.2,
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  {
+   "id": "juan-lewinger",
+   "name": "Juan Pablo Lewinger",
+   "shared_papers": 1,
+   "strength": 0.167,
+   "years": [
+    2020,
+    2020
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "fengzhu-sun",
+    "name": "Fengzhu Sun"
+   },
+   {
+    "id": "helen-berman",
+    "name": "Helen Berman"
+   },
+   {
+    "id": "michael-waterman",
+    "name": "Michael Waterman"
+   },
+   {
+    "id": "mark-chaisson",
+    "name": "Mark Chaisson"
+   },
+   {
+    "id": "liang-chen",
+    "name": "Liang Chen"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "michael-waterman",
+    "name": "Michael Waterman"
+   },
+   {
+    "id": "andrew-smith",
+    "name": "Andrew Smith"
+   },
+   {
+    "id": "simon-tavare",
+    "name": "Simon Tavaré"
+   },
+   {
+    "id": "mark-chaisson",
+    "name": "Mark Chaisson"
+   },
+   {
+    "id": "fengzhu-sun",
+    "name": "Fengzhu Sun"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "huaiyu-mi",
+    "name": "Huaiyu Mi"
+   },
+   {
+    "id": "fengzhu-sun",
+    "name": "Fengzhu Sun"
+   },
+   {
+    "id": "michael-waterman",
+    "name": "Michael Waterman"
+   },
+   {
+    "id": "helen-berman",
+    "name": "Helen Berman"
+   },
+   {
+    "id": "mark-chaisson",
+    "name": "Mark Chaisson"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "huaiyu-mi",
+    "name": "Huaiyu Mi"
+   },
+   {
+    "id": "michael-waterman",
+    "name": "Michael Waterman"
+   },
+   {
+    "id": "andrew-smith",
+    "name": "Andrew Smith"
+   },
+   {
+    "id": "simon-tavare",
+    "name": "Simon Tavaré"
+   },
+   {
+    "id": "mark-chaisson",
+    "name": "Mark Chaisson"
+   }
+  ]
+ }
+}

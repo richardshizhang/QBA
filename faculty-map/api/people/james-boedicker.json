@@ -1,0 +1,288 @@
+{
+ "id": "james-boedicker",
+ "name": "James Boedicker",
+ "title": "Professor of Physics and Astronomy and Molecular and Cellular Biosciences",
+ "department": "Physics and Astronomy",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "boedicke@usc.edu",
+ "website": "https://dornsife.usc.edu/boedickerlab/",
+ "profile": "https://dornsife.usc.edu/profile/james-boedicker/",
+ "photo": "https://dornsife.usc.edu/wp-content/uploads/2023/04/photo_1048569-1-500x700.jpg?v=1793917768",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/james-boedicker.html",
+ "research": {
+  "areas": {
+   "all/field": "Ocean & microbial ecology",
+   "all/technique": "Dynamical modeling & control"
+  },
+  "topics": [
+   {
+    "topic": "Bacterial biofilms and quorum sensing",
+    "share": 0.468
+   },
+   {
+    "topic": "Bacterial Genetics and Biotechnology",
+    "share": 0.095
+   },
+   {
+    "topic": "Microbial Fuel Cells and Bioremediation",
+    "share": 0.083
+   },
+   {
+    "topic": "Nanoparticles: synthesis and applications",
+    "share": 0.053
+   },
+   {
+    "topic": "Gene Regulatory Network Analysis",
+    "share": 0.052
+   }
+  ],
+  "terms": [
+   "quorum",
+   "quorum sensing",
+   "bacterial",
+   "microbial",
+   "communication",
+   "bacteria",
+   "communities",
+   "gene",
+   "vesicles",
+   "biofilm",
+   "crosstalk",
+   "multispecies",
+   "nanomaterials",
+   "synthetic biology",
+   "expression",
+   "extracellular vesicles",
+   "community",
+   "exchange",
+   "gene transfer",
+   "regulation"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.638,
+   "papers": 43,
+   "of_papers": 70,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Quorum sensing promotes the emergence of antifragile regimes that increase bacterial communities' diversity",
+    "year": 2026,
+    "venue": "Physical review. E",
+    "url": "https://doi.org/10.1103/y24s-q4wk"
+   }
+  },
+  {
+   "method": "Dynamical systems and differential equations",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.126,
+   "papers": 8,
+   "of_papers": 70,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Stability of quorum sensing decision states in heterogeneous bacterial communities",
+    "year": 2025,
+    "venue": "Physical Biology",
+    "url": "https://doi.org/10.1088/1478-3975/ae1c0f"
+   }
+  },
+  {
+   "method": "Stochastic and agent-based modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.095,
+   "papers": 7,
+   "of_papers": 70,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Stochastic effects in bacterial communication mediated by extracellular vesicles",
+    "year": 2023,
+    "venue": "Physical review. E",
+    "url": "https://doi.org/10.1103/physreve.107.024409"
+   }
+  },
+  {
+   "method": "Computational neuroscience",
+   "family": "Neural data",
+   "level": "demonstrated",
+   "share_of_papers": 0.069,
+   "papers": 4,
+   "of_papers": 70,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Stability of quorum sensing decision states in heterogeneous bacterial communities",
+    "year": 2025,
+    "venue": "Physical Biology",
+    "url": "https://doi.org/10.1088/1478-3975/ae1c0f"
+   }
+  },
+  {
+   "method": "Control, optimization and system identification",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.053,
+   "papers": 3,
+   "of_papers": 70,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Quorum sensing promotes the emergence of antifragile regimes that increase bacterial communities' diversity",
+    "year": 2026,
+    "venue": "Physical review. E",
+    "url": "https://doi.org/10.1103/y24s-q4wk"
+   }
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.051,
+   "papers": 5,
+   "of_papers": 70,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Single-cell variability of growth interactions within a two-species bacterial community",
+    "year": 2019,
+    "venue": "Physical Biology",
+    "url": "https://doi.org/10.1088/1478-3975/ab005f"
+   }
+  }
+ ],
+ "lab": {
+  "members": 9,
+  "members_source": "website",
+  "members_page": "https://dornsife.usc.edu/boedickerlab/people/",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 70,
+  "h_index": 18,
+  "citations": 1629,
+  "first_paper_year": 2008,
+  "papers_per_year": {
+   "2017": 5,
+   "2018": 8,
+   "2019": 11,
+   "2020": 3,
+   "2021": 3,
+   "2022": 4,
+   "2023": 3,
+   "2024": 2,
+   "2025": 5,
+   "2026": 4
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Biological control of ion transport, redox activity, and nucleation during biogenic synthesis of CdS nanoparticles",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.04.02.716127"
+  },
+  {
+   "title": "Quorum sensing promotes the emergence of antifragile regimes that increase bacterial communities' diversity",
+   "year": 2026,
+   "venue": "Physical review. E",
+   "url": "https://doi.org/10.1103/y24s-q4wk"
+  },
+  {
+   "title": "Assessing spacer acquisition rates in E. coli type I-E CRISPR arrays",
+   "year": 2025,
+   "venue": "Frontiers in Microbiology",
+   "url": "https://doi.org/10.3389/fmicb.2024.1498959"
+  },
+  {
+   "title": "Stability of quorum sensing decision states in heterogeneous bacterial communities",
+   "year": 2025,
+   "venue": "Physical Biology",
+   "url": "https://doi.org/10.1088/1478-3975/ae1c0f"
+  },
+  {
+   "title": "Phenotypic memory in quorum sensing",
+   "year": 2024,
+   "venue": "PLoS Computational Biology",
+   "url": "https://doi.org/10.1371/journal.pcbi.1011696"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "moh-el-naggar",
+   "name": "Moh El-Naggar",
+   "shared_papers": 10,
+   "strength": 2.102,
+   "years": [
+    2015,
+    2026
+   ]
+  },
+  {
+   "id": "christoph-haselwandter",
+   "name": "Christoph Haselwandter",
+   "shared_papers": 2,
+   "strength": 0.75,
+   "years": [
+    2023,
+    2025
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "julia-schwartzman",
+    "name": "Julia Schwartzman"
+   },
+   {
+    "id": "steven-finkel",
+    "name": "Steven Finkel"
+   },
+   {
+    "id": "moh-el-naggar",
+    "name": "Moh El-Naggar"
+   },
+   {
+    "id": "cameron-thrash",
+    "name": "Cameron Thrash"
+   },
+   {
+    "id": "john-heidelberg",
+    "name": "John Heidelberg"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "jean-bouteiller",
+    "name": "Jean Marie Charles Bouteiller"
+   },
+   {
+    "id": "moh-el-naggar",
+    "name": "Moh El-Naggar"
+   },
+   {
+    "id": "michael-khoo",
+    "name": "Michael C.K. Khoo"
+   },
+   {
+    "id": "stacey-finley",
+    "name": "Stacey Finley"
+   },
+   {
+    "id": "xianrui-cheng",
+    "name": "Xianrui Cheng"
+   }
+  ]
+ }
+}

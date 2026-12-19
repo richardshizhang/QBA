@@ -1,0 +1,433 @@
+{
+ "id": "stacey-finley",
+ "name": "Stacey Finley",
+ "title": "Professor of Biomedical Engineering, Quantitative and Computational Biology, Chemical Engineering and Materials Science; Nichole A. and Thuan Q. Pham Professorship",
+ "department": "Biomedical Engineering",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "sfinley@usc.edu",
+ "website": "http://csbl.usc.edu/",
+ "profile": "https://bme.usc.edu/directory/faculty/profile/?lname=Finley&fname=Stacey",
+ "photo": "https://static.wixstatic.com/media/be55f0_4b611fa2c4d545d1964103f90e7471d8~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_4b611fa2c4d545d1964103f90e7471d8~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/stacey-finley.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Cancer & cell systems",
+   "qcb/technique": "Systems biology & single cells",
+   "all/field": "Cancer & clinical research",
+   "all/technique": "Dynamical modeling & control"
+  },
+  "topics": [
+   {
+    "topic": "Mathematical Biology Tumor Growth",
+    "share": 0.204
+   },
+   {
+    "topic": "Angiogenesis and VEGF in Cancer",
+    "share": 0.149
+   },
+   {
+    "topic": "CAR-T cell therapy research",
+    "share": 0.095
+   },
+   {
+    "topic": "Gene Regulatory Network Analysis",
+    "share": 0.086
+   },
+   {
+    "topic": "Pancreatic function and diabetes",
+    "share": 0.064
+   }
+  ],
+  "terms": [
+   "cancer",
+   "tumor",
+   "model",
+   "signaling",
+   "cells",
+   "modeling",
+   "cell",
+   "anti-angiogenic",
+   "angiogenesis",
+   "systems biology",
+   "tumor microenvironment",
+   "computational",
+   "vegf",
+   "receptor",
+   "education",
+   "anti-angiogenic therapy",
+   "prolactin",
+   "cell activation",
+   "response",
+   "cancer research"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.59,
+   "papers": 57,
+   "of_papers": 99,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Cancer-associated fibroblasts drive metabolic heterogeneity in colorectal cancer cells: predictions from metabolic modeling",
+    "year": 2026,
+    "venue": "npj Systems Biology and Applications",
+    "url": "https://doi.org/10.1038/s41540-026-00673-8"
+   }
+  },
+  {
+   "method": "Dynamical systems and differential equations",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.442,
+   "papers": 43,
+   "of_papers": 99,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A Mechanistic Model of Caspase-mediated Apoptosis Signaling Reveals Regulators of Drug Resistance in Prostate Cancer Cells",
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.03.09.710645"
+   }
+  },
+  {
+   "method": "Metabolomics and metabolic modeling",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.134,
+   "papers": 10,
+   "of_papers": 99,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Cancer-associated fibroblasts drive metabolic heterogeneity in colorectal cancer cells: predictions from metabolic modeling",
+    "year": 2026,
+    "venue": "npj Systems Biology and Applications",
+    "url": "https://doi.org/10.1038/s41540-026-00673-8"
+   }
+  },
+  {
+   "method": "Stochastic and agent-based modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.114,
+   "papers": 9,
+   "of_papers": 99,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Computational modeling of breast cancer metastases predicts response to dual checkpoint inhibition and reveals spatially-informed treatments",
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.10.16.759478"
+   }
+  },
+  {
+   "method": "Bayesian modeling",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.083,
+   "papers": 8,
+   "of_papers": 99,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A multiscale, Bayesian inference approach to augment mechanistic models of cell signaling with machine-learning predictions of binding affinity",
+    "year": 2026,
+    "venue": "PLoS Computational Biology",
+    "url": "https://doi.org/10.1371/journal.pcbi.1014321"
+   }
+  },
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.056,
+   "papers": 5,
+   "of_papers": 99,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Code and derived data for: Metabolic networks in colorectal tumor stroma are less organized than their normal counterparts",
+    "year": 2026,
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "url": "https://doi.org/10.5281/zenodo.22581901"
+   }
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.044,
+   "papers": 3,
+   "of_papers": 99,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Computational modeling of VEGF-A signaling predicts lymphatic junction state",
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.10.14.759242"
+   }
+  }
+ ],
+ "lab": {
+  "members": 6,
+  "members_source": "website",
+  "members_page": "https://csbl.usc.edu/lab-members/",
+  "note": null,
+  "qcb_phd_students": 2
+ },
+ "stats": {
+  "papers": 99,
+  "h_index": 26,
+  "citations": 2225,
+  "first_paper_year": 2010,
+  "papers_per_year": {
+   "2017": 4,
+   "2018": 8,
+   "2019": 11,
+   "2020": 10,
+   "2021": 8,
+   "2022": 9,
+   "2023": 11,
+   "2024": 7,
+   "2025": 8,
+   "2026": 8
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Cancer-associated fibroblasts drive metabolic heterogeneity in colorectal cancer cells: predictions from metabolic modeling",
+   "year": 2026,
+   "venue": "npj Systems Biology and Applications",
+   "url": "https://doi.org/10.1038/s41540-026-00673-8"
+  },
+  {
+   "title": "A Mechanistic Model of Caspase-mediated Apoptosis Signaling Reveals Regulators of Drug Resistance in Prostate Cancer Cells",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.03.09.710645"
+  },
+  {
+   "title": "A multiscale, Bayesian inference approach to augment mechanistic models of cell signaling with machine-learning predictions of binding affinity",
+   "year": 2026,
+   "venue": "PLoS Computational Biology",
+   "url": "https://doi.org/10.1371/journal.pcbi.1014321"
+  },
+  {
+   "title": "Computational modeling of VEGF-A signaling predicts lymphatic junction state",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.10.14.759242"
+  },
+  {
+   "title": "Computational modeling of breast cancer metastases predicts response to dual checkpoint inhibition and reveals spatially-informed treatments",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.10.16.759478"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NCI",
+   "kind": "U01",
+   "title": "Exploring the dynamic tumor-immune ecosystem of breast cancer in heterogeneous tumor microenvironments",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2025,
+   "end_date": "2030-07-31",
+   "url": "https://reporter.nih.gov/project-details/11384660",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NCI",
+   "kind": "U01",
+   "title": "Modeling based design of chimeric antigen receptors for Natural Killer cell-based immunotherapy",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2022,
+   "end_date": "2027-08-31",
+   "url": "https://reporter.nih.gov/project-details/11179272",
+   "active": true
+  },
+  {
+   "source": "NSF",
+   "funder": "CBET",
+   "kind": null,
+   "title": "Quantitative analysis and modeling to determine the role of lipids in lymphatic permeability",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2024,
+   "end_date": "2027-07-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2410753",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NCI",
+   "kind": "U01",
+   "title": "Multiscale systems biology modeling to exploit tumor-stromal metabolic crosstalk in colorectal cancer",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2018,
+   "end_date": "2024-08-31",
+   "url": "https://reporter.nih.gov/project-details/10479146",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "CBET",
+   "kind": "CAREER",
+   "title": "Mathematical modeling of angiogenesis signaling and crosstalk in tumor cells",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2016,
+   "end_date": "2023-02-28",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1552065",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCI",
+   "kind": "F32",
+   "title": "Predictive model of pro- and anti-angiogenic factors involved in breast cancer",
+   "role": "fellowship",
+   "institution": "Johns Hopkins University",
+   "start_year": 2010,
+   "end_date": "2013-02-14",
+   "url": "https://reporter.nih.gov/project-details/8305964",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "scott-fraser",
+   "name": "Scott Fraser",
+   "shared_papers": 5,
+   "strength": 1.7,
+   "years": [
+    2022,
+    2025
+   ]
+  },
+  {
+   "id": "joshua-millstein",
+   "name": "Joshua Millstein",
+   "shared_papers": 2,
+   "strength": 0.115,
+   "years": [
+    2025,
+    2025
+   ]
+  },
+  {
+   "id": "jerry-s-h-lee",
+   "name": "Jerry S.H. Lee",
+   "shared_papers": 1,
+   "strength": 0.067,
+   "years": [
+    2021,
+    2021
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "adam-maclean",
+    "name": "Adam MacLean"
+   },
+   {
+    "id": "paul-newton",
+    "name": "Paul Newton"
+   },
+   {
+    "id": "jerry-s-h-lee",
+    "name": "Jerry S.H. Lee"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "peter-yingxiao-wang",
+    "name": "Peter Yingxiao Wang"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "steve-kay",
+    "name": "Steve Kay"
+   },
+   {
+    "id": "adam-maclean",
+    "name": "Adam MacLean"
+   },
+   {
+    "id": "paul-newton",
+    "name": "Paul Newton"
+   },
+   {
+    "id": "krishna-garikipati",
+    "name": "Krishna Garikipati"
+   },
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "adam-maclean",
+    "name": "Adam MacLean"
+   },
+   {
+    "id": "keyue-shen",
+    "name": "Keyue Shen"
+   },
+   {
+    "id": "david-d-argenio",
+    "name": "David Z D'Argenio"
+   },
+   {
+    "id": "jerry-s-h-lee",
+    "name": "Jerry S.H. Lee"
+   },
+   {
+    "id": "paul-newton",
+    "name": "Paul Newton"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "steve-kay",
+    "name": "Steve Kay"
+   },
+   {
+    "id": "adam-maclean",
+    "name": "Adam MacLean"
+   },
+   {
+    "id": "james-boedicker",
+    "name": "James Boedicker"
+   },
+   {
+    "id": "xianrui-cheng",
+    "name": "Xianrui Cheng"
+   },
+   {
+    "id": "paul-newton",
+    "name": "Paul Newton"
+   }
+  ]
+ }
+}

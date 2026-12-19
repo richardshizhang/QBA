@@ -1,0 +1,423 @@
+{
+ "id": "charleston-chiang",
+ "name": "Charleston Chiang",
+ "title": "Associate Professor of Population and Public Health Sciences, and Quantitative and Computational Biology",
+ "department": "Population and Public Health Sciences",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "charleston.chiang@med.usc.edu",
+ "website": "https://chianglab.usc.edu/",
+ "profile": "https://keck.usc.edu/faculty-search/charleston-chiang/",
+ "photo": "https://static.wixstatic.com/media/be55f0_94b772066093427a97b129da4ea3848b~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_94b772066093427a97b129da4ea3848b~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/charleston-chiang.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Genomics & statistical genetics",
+   "qcb/technique": "Genomics & statistical genetics",
+   "all/field": "Genomics & statistical genetics",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Genetic Associations and Epidemiology",
+    "share": 0.351
+   },
+   {
+    "topic": "Forensic and Genetic Research",
+    "share": 0.209
+   },
+   {
+    "topic": "Acute Lymphoblastic Leukemia research",
+    "share": 0.19
+   },
+   {
+    "topic": "Fatty Acid Research and Health",
+    "share": 0.05
+   },
+   {
+    "topic": "Genetic diversity and population structure",
+    "share": 0.036
+   }
+  ],
+  "terms": [
+   "genetic",
+   "ancestry",
+   "population",
+   "admixture",
+   "polygenic",
+   "populations",
+   "risk",
+   "native hawaiians",
+   "lymphoblastic",
+   "acute lymphoblastic",
+   "lymphoblastic leukemia",
+   "imputation",
+   "loci",
+   "ancestral recombination",
+   "recombination graph",
+   "genome-wide",
+   "admixed",
+   "childhood",
+   "traits",
+   "latino"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.517,
+   "papers": 53,
+   "of_papers": 95,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Incorporating dietary information to enhance polygenic prediction models with applications to body mass index and type 2 diabetes",
+    "year": 2026,
+    "venue": "Genes & Nutrition",
+    "url": "https://doi.org/10.1186/s12263-026-00811-1"
+   }
+  },
+  {
+   "method": "Population genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.5,
+   "papers": 42,
+   "of_papers": 95,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Pattern of genetic variation and enrichment of functional alleles in Native Hawaiians.",
+    "year": 2026,
+    "venue": "OSF Preprints (OSF Preprints)",
+    "url": "https://openalex.org/W7202010422"
+   }
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.116,
+   "papers": 16,
+   "of_papers": 95,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Genome-wide trans-ethnic meta-analysis identifies novel susceptibility loci for childhood acute lymphoblastic leukemia",
+    "year": 2021,
+    "venue": "Leukemia",
+    "url": "https://doi.org/10.1038/s41375-021-01465-1"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.041,
+   "papers": 3,
+   "of_papers": 95,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Incorporating dietary information to enhance polygenic prediction models with applications to body mass index and type 2 diabetes",
+    "year": 2026,
+    "venue": "Genes & Nutrition",
+    "url": "https://doi.org/10.1186/s12263-026-00811-1"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.039,
+   "papers": 5,
+   "of_papers": 95,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A Comprehensive Map of Genetic Variation in the World’s Largest Ethnic Group—Han Chinese",
+    "year": 2018,
+    "venue": "Molecular Biology and Evolution",
+    "url": "https://doi.org/10.1093/molbev/msy170"
+   }
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.011,
+   "papers": 1,
+   "of_papers": 95,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Single-cell multiomic mapping of genetic predisposition to childhood B-cell acute lymphoblastic leukemia",
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.08.06.743308"
+   }
+  }
+ ],
+ "lab": {
+  "members": 21,
+  "members_source": "website",
+  "members_page": "https://chianglab.usc.edu/",
+  "note": "Probably high, as the page still lists undergraduates from 2019 to 2021.",
+  "qcb_phd_students": 1
+ },
+ "stats": {
+  "papers": 95,
+  "h_index": 31,
+  "citations": 5918,
+  "first_paper_year": 2006,
+  "papers_per_year": {
+   "2017": 0,
+   "2018": 2,
+   "2019": 6,
+   "2020": 8,
+   "2021": 9,
+   "2022": 9,
+   "2023": 9,
+   "2024": 7,
+   "2025": 11,
+   "2026": 13
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Incorporating dietary information to enhance polygenic prediction models with applications to body mass index and type 2 diabetes",
+   "year": 2026,
+   "venue": "Genes & Nutrition",
+   "url": "https://doi.org/10.1186/s12263-026-00811-1"
+  },
+  {
+   "title": "Integrating Data-Driven Dietary Scores and Polygenic Risk Models to Enhance BMI Prediction in Multiethnic Populations",
+   "year": 2026,
+   "venue": "Current Developments in Nutrition",
+   "url": "https://doi.org/10.1016/j.cdnut.2026.109221"
+  },
+  {
+   "title": "Pattern of genetic variation and enrichment of functional alleles in Native Hawaiians.",
+   "year": 2026,
+   "venue": "OSF Preprints (OSF Preprints)",
+   "url": "https://openalex.org/W7202010422"
+  },
+  {
+   "title": "Differentiating shared ancient origin and recent admixture for genetic similarities between populations",
+   "year": 2026,
+   "venue": "OSF Preprints (OSF Preprints)",
+   "url": "https://openalex.org/W7202011268"
+  },
+  {
+   "title": "A likelihood-based framework for demographic inference from genealogical trees",
+   "year": 2025,
+   "venue": "Nature Genetics",
+   "url": "https://doi.org/10.1038/s41588-025-02129-x"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NHGRI",
+   "kind": "R01",
+   "title": "A genome-wide genealogical framework for statistical and population genetic analysis",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2023,
+   "end_date": "2027-06-30",
+   "url": "https://reporter.nih.gov/project-details/11419835",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NHGRI",
+   "kind": "R01",
+   "title": "Leveraging the Evolutionary History to Improve Identification of Trait-Associated Alleles and Risk Stratification Models in Native Hawaiians",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2022,
+   "end_date": "2027-06-30",
+   "url": "https://reporter.nih.gov/project-details/11417444",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R35",
+   "title": "An evolutionary framework to elucidate and interpret the genetic architecture of complex traits in diverse populations",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2021,
+   "end_date": "2027-05-31",
+   "url": "https://reporter.nih.gov/project-details/11089588",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "F32",
+   "title": "Using whole genomes to study demography and mapping power of a population isolate",
+   "role": "fellowship",
+   "institution": "UCLA",
+   "start_year": 2013,
+   "end_date": "2015-03-31",
+   "url": "https://reporter.nih.gov/project-details/8650654",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "nicholas-mancuso",
+   "name": "Nicholas Mancuso",
+   "shared_papers": 11,
+   "strength": 1.433,
+   "years": [
+    2021,
+    2026
+   ]
+  },
+  {
+   "id": "michael-edge",
+   "name": "Michael \"Doc\" Edge",
+   "shared_papers": 2,
+   "strength": 0.31,
+   "years": [
+    2023,
+    2025
+   ]
+  },
+  {
+   "id": "steven-gazal",
+   "name": "Steven Gazal",
+   "shared_papers": 3,
+   "strength": 0.223,
+   "years": [
+    2022,
+    2026
+   ]
+  },
+  {
+   "id": "daniel-stram",
+   "name": "Daniel Oscar Stram",
+   "shared_papers": 3,
+   "strength": 0.177,
+   "years": [
+    2025,
+    2026
+   ]
+  },
+  {
+   "id": "jazlyn-mooney",
+   "name": "Jazlyn Mooney",
+   "shared_papers": 1,
+   "strength": 0.025,
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  {
+   "id": "lingyun-ji",
+   "name": "Lingyun Ji",
+   "shared_papers": 1,
+   "strength": 0.024,
+   "years": [
+    2025,
+    2025
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "arun-durvasula",
+    "name": "Arun Durvasula"
+   },
+   {
+    "id": "michael-edge",
+    "name": "Michael \"Doc\" Edge"
+   },
+   {
+    "id": "jazlyn-mooney",
+    "name": "Jazlyn Mooney"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "arun-durvasula",
+    "name": "Arun Durvasula"
+   },
+   {
+    "id": "michael-edge",
+    "name": "Michael \"Doc\" Edge"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "jazlyn-mooney",
+    "name": "Jazlyn Mooney"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "arun-durvasula",
+    "name": "Arun Durvasula"
+   },
+   {
+    "id": "michael-edge",
+    "name": "Michael \"Doc\" Edge"
+   },
+   {
+    "id": "jazlyn-mooney",
+    "name": "Jazlyn Mooney"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "arun-durvasula",
+    "name": "Arun Durvasula"
+   },
+   {
+    "id": "michael-edge",
+    "name": "Michael \"Doc\" Edge"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "jazlyn-mooney",
+    "name": "Jazlyn Mooney"
+   }
+  ]
+ }
+}

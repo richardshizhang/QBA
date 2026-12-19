@@ -1,0 +1,208 @@
+{
+ "id": "michael-quick",
+ "name": "Michael Quick",
+ "title": "Professor of Molecular and Cellular Biosciences",
+ "department": "Molecular and Cellular Biosciences",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "mquick@usc.edu",
+ "website": null,
+ "profile": "https://dornsife.usc.edu/profile/michael-quick/",
+ "photo": null,
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/michael-quick.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Neural data & computation"
+  },
+  "topics": [
+   {
+    "topic": "Neuroscience and Neuropharmacology Research",
+    "share": 0.446
+   },
+   {
+    "topic": "Nicotinic Acetylcholine Receptors Study",
+    "share": 0.146
+   },
+   {
+    "topic": "Cellular transport and secretion",
+    "share": 0.138
+   },
+   {
+    "topic": "Amino Acid Enzymes and Metabolism",
+    "share": 0.066
+   },
+   {
+    "topic": "Receptor Mechanisms and Signaling",
+    "share": 0.046
+   }
+  ],
+  "terms": [
+   "transporter",
+   "gaba",
+   "syntaxin",
+   "transporters",
+   "gat1",
+   "neurotransmitter",
+   "serotonin transporter",
+   "gaba uptake",
+   "nicotinic",
+   "plasma membrane",
+   "neurons",
+   "synaptic",
+   "regulation",
+   "oocytes",
+   "nicotinic acetylcholine",
+   "trafficking",
+   "acetylcholine receptors",
+   "snare",
+   "xenopus oocytes",
+   "vesicle"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Neural data analysis",
+   "family": "Neural data",
+   "level": "potential",
+   "share_of_papers": 0.065,
+   "papers": 5,
+   "of_papers": 66,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Intracellular Domains of a Rat Brain GABA Transporter That Govern Transport",
+    "year": 2004,
+    "venue": "Journal of Neuroscience",
+    "url": "https://doi.org/10.1523/jneurosci.0664-04.2004"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 66,
+  "h_index": 43,
+  "citations": 6354,
+  "first_paper_year": 1986,
+  "papers_per_year": {
+   "2017": 0,
+   "2018": 0,
+   "2019": 0,
+   "2020": 0,
+   "2021": 0,
+   "2022": 0,
+   "2023": 0,
+   "2024": 0,
+   "2025": 0,
+   "2026": 0
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "OFFICE OF THE PROVOST",
+   "year": 2015,
+   "venue": null,
+   "url": "https://openalex.org/W997618640"
+  },
+  {
+   "title": "Calcium/calmodulin-dependent kinase II regulates the interaction between the serotonin transporter and syntaxin 1A",
+   "year": 2008,
+   "venue": "Neuropharmacology",
+   "url": "https://doi.org/10.1016/j.neuropharm.2008.06.018"
+  },
+  {
+   "title": "Substrate-mediated regulation of γ-aminobutyric acid transporter 1 in rat brain",
+   "year": 2007,
+   "venue": "Neuropharmacology",
+   "url": "https://doi.org/10.1016/j.neuropharm.2007.09.013"
+  },
+  {
+   "title": "The Role of SNARE Proteins in Trafficking and Function of Neurotransmitter Transporters",
+   "year": 2006,
+   "venue": "Springer eBooks",
+   "url": "https://doi.org/10.1007/3-540-29784-7_9"
+  },
+  {
+   "title": "Trafficking of the Plasma Membrane γ-Aminobutyric Acid Transporter GAT1",
+   "year": 2005,
+   "venue": "Journal of Biological Chemistry",
+   "url": "https://doi.org/10.1074/jbc.m500381200"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "don-b-arnold",
+   "name": "Don B. Arnold",
+   "shared_papers": 1,
+   "strength": 0.25,
+   "years": [
+    2003,
+    2003
+   ]
+  },
+  {
+   "id": "emily-liman",
+   "name": "Emily Liman",
+   "shared_papers": 1,
+   "strength": 0.25,
+   "years": [
+    2003,
+    2003
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "bruce-herring",
+    "name": "Bruce Herring"
+   },
+   {
+    "id": "don-b-arnold",
+    "name": "Don B. Arnold"
+   },
+   {
+    "id": "dion-dickman",
+    "name": "Dion Dickman"
+   },
+   {
+    "id": "emily-liman",
+    "name": "Emily Liman"
+   },
+   {
+    "id": "david-mckemy",
+    "name": "David McKemy"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "dion-dickman",
+    "name": "Dion Dickman"
+   },
+   {
+    "id": "don-b-arnold",
+    "name": "Don B. Arnold"
+   },
+   {
+    "id": "bruce-herring",
+    "name": "Bruce Herring"
+   },
+   {
+    "id": "s-hires",
+    "name": "S. Andrew Hires"
+   },
+   {
+    "id": "sarah-bottjer",
+    "name": "Sarah Bottjer"
+   }
+  ]
+ }
+}

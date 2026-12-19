@@ -1,0 +1,240 @@
+{
+ "id": "karen-lloyd",
+ "name": "Karen Lloyd",
+ "title": "Wrigley Chair in Environmental Studies and Professor of Earth Sciences and Marine & Environmental Biology",
+ "department": "Earth Sciences",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "lloydk@usc.edu",
+ "website": "https://dornsife.usc.edu/lloyd/",
+ "profile": null,
+ "photo": "https://dornsife.usc.edu/meb/wp-content/uploads/sites/117/2025/07/1-768x432.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/karen-lloyd.html",
+ "research": {
+  "areas": {
+   "all/field": "Ocean & microbial ecology",
+   "all/technique": "Microbiome & marine omics"
+  },
+  "topics": [
+   {
+    "topic": "Microbial Community Ecology and Physiology",
+    "share": 0.289
+   },
+   {
+    "topic": "Methane Hydrates and Related Phenomena",
+    "share": 0.246
+   },
+   {
+    "topic": "Geological and Geochemical Analysis",
+    "share": 0.104
+   },
+   {
+    "topic": "Polar Research and Ecology",
+    "share": 0.098
+   },
+   {
+    "topic": "Climate change and permafrost",
+    "share": 0.052
+   }
+  ],
+  "terms": [
+   "microbial",
+   "methane",
+   "permafrost",
+   "subsurface",
+   "sediments",
+   "archaea",
+   "marine",
+   "geothermal",
+   "subduction",
+   "sediment",
+   "carbon",
+   "deep subsurface",
+   "isotopes",
+   "forearc",
+   "fluids",
+   "microbial communities",
+   "uncultured",
+   "volatile",
+   "helium",
+   "archaeal"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Metagenomics and microbiome analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.409,
+   "papers": 73,
+   "of_papers": 180,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Linking microbes to in situ methane oxidation rates in a eutrophic freshwater lake",
+    "year": 2026,
+    "venue": "Frontiers in Microbiology",
+    "url": "https://doi.org/10.3389/fmicb.2026.1789101"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.056,
+   "papers": 14,
+   "of_papers": 180,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Phylogenetically Novel Uncultured Microbial Cells Dominate Earth Microbiomes",
+    "year": 2018,
+    "venue": "mSystems",
+    "url": "https://doi.org/10.1128/msystems.00055-18"
+   }
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.05,
+   "papers": 12,
+   "of_papers": 180,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Single-Cell Amplified Genomes from a Deep-Sea, Serpentinizing, Mud Volcano",
+    "year": 2023,
+    "venue": "Goldschmidt Abstracts",
+    "url": "https://doi.org/10.7185/gold2023.20242"
+   }
+  }
+ ],
+ "lab": {
+  "members": 9,
+  "members_source": "website",
+  "members_page": "https://dornsife.usc.edu/lloyd/people/",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 180,
+  "h_index": 39,
+  "citations": 7840,
+  "first_paper_year": 2004,
+  "papers_per_year": {
+   "2017": 5,
+   "2018": 11,
+   "2019": 13,
+   "2020": 11,
+   "2021": 10,
+   "2022": 11,
+   "2023": 14,
+   "2024": 12,
+   "2025": 18,
+   "2026": 22
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Life Detection in the Martian Subsurface: Advancements in Microbial Metabolic Research under Mars Laboratory and Field-Analog Conditions since Viking",
+   "year": 2026,
+   "venue": "Astrobiology",
+   "url": "https://doi.org/10.1177/15311074261464014"
+  },
+  {
+   "title": "Linking microbes to in situ methane oxidation rates in a eutrophic freshwater lake",
+   "year": 2026,
+   "venue": "Frontiers in Microbiology",
+   "url": "https://doi.org/10.3389/fmicb.2026.1789101"
+  },
+  {
+   "title": "Promethearchaeota Persistence in Marine Sediments Frozen for Over 100 kyr",
+   "year": 2026,
+   "venue": "Environmental Microbiology",
+   "url": "https://doi.org/10.1111/1462-2920.70277"
+  },
+  {
+   "title": "Subsurface advective flow unveils the architecture of Earth’s crustal biosphere",
+   "year": 2026,
+   "venue": null,
+   "url": "https://doi.org/10.31223/x50v1d"
+  },
+  {
+   "title": "Ecological drivers of Promethearchaeati’s specialization for deep subsurface environments",
+   "year": 2026,
+   "venue": "Communications Biology",
+   "url": "https://doi.org/10.1038/s42003-026-09786-6"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "andrew-steen",
+   "name": "Andrew Steen",
+   "shared_papers": 26,
+   "strength": 4.539,
+   "years": [
+    2013,
+    2026
+   ]
+  },
+  {
+   "id": "cameron-thrash",
+   "name": "Cameron Thrash",
+   "shared_papers": 2,
+   "strength": 0.182,
+   "years": [
+    2019,
+    2020
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "andrew-steen",
+    "name": "Andrew Steen"
+   },
+   {
+    "id": "john-heidelberg",
+    "name": "John Heidelberg"
+   },
+   {
+    "id": "jed-fuhrman",
+    "name": "Jed Fuhrman"
+   },
+   {
+    "id": "cameron-thrash",
+    "name": "Cameron Thrash"
+   },
+   {
+    "id": "naomi-levine",
+    "name": "Naomi Levine"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "cameron-thrash",
+    "name": "Cameron Thrash"
+   },
+   {
+    "id": "john-heidelberg",
+    "name": "John Heidelberg"
+   },
+   {
+    "id": "andrew-steen",
+    "name": "Andrew Steen"
+   },
+   {
+    "id": "eric-webb",
+    "name": "Eric Webb"
+   },
+   {
+    "id": "jed-fuhrman",
+    "name": "Jed Fuhrman"
+   }
+  ]
+ }
+}

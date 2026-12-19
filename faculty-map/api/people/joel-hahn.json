@@ -1,0 +1,234 @@
+{
+ "id": "joel-hahn",
+ "name": "Joel Hahn",
+ "title": "Associate Professor (Research) of Neurobiology",
+ "department": "Neurobiology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "joelhahn@usc.edu",
+ "website": null,
+ "profile": "https://dornsife.usc.edu/profile/joel-hahn/",
+ "photo": "https://dornsife.usc.edu/neurobiology/wp-content/uploads/sites/171/2023/01/Joel-Hahn-2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/joel-hahn.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Neuroimaging analysis"
+  },
+  "topics": [
+   {
+    "topic": "Functional Brain Connectivity Studies",
+    "share": 0.46
+   },
+   {
+    "topic": "Regulation of Appetite and Obesity",
+    "share": 0.181
+   },
+   {
+    "topic": "Memory and Neural Mechanisms",
+    "share": 0.179
+   },
+   {
+    "topic": "Hypothalamic control of reproductive hormones",
+    "share": 0.053
+   },
+   {
+    "topic": "Neuroscience and Neuropharmacology Research",
+    "share": 0.021
+   }
+  ],
+  "terms": [
+   "rat",
+   "hypothalamic",
+   "hypothalamus",
+   "connections",
+   "lateral",
+   "subsystems",
+   "matter regions",
+   "flatmap",
+   "rich club",
+   "network",
+   "nucleus",
+   "ventral",
+   "gray matter",
+   "brain",
+   "hypothalamic area",
+   "lha",
+   "small-world",
+   "melanin-concentrating",
+   "melanin-concentrating hormone",
+   "ventral hippocampus"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.253,
+   "papers": 10,
+   "of_papers": 47,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "An open access mouse brain flatmap and upgraded rat and human brain flatmaps based on current reference atlases",
+    "year": 2020,
+    "venue": "The Journal of Comparative Neurology",
+    "url": "https://doi.org/10.1002/cne.24966"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.099,
+   "papers": 4,
+   "of_papers": 47,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A qualitative solution with quantitative potential for the mouse hippocampal cortex flatmap problem",
+    "year": 2020,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "url": "https://doi.org/10.1073/pnas.1918907117"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 47,
+  "h_index": 27,
+  "citations": 3151,
+  "first_paper_year": 1996,
+  "papers_per_year": {
+   "2017": 4,
+   "2018": 4,
+   "2019": 4,
+   "2020": 3,
+   "2021": 4,
+   "2022": 3,
+   "2023": 2,
+   "2024": 2,
+   "2025": 2,
+   "2026": 3
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "A brain flatmap data visualization tool for mouse, rat, and human",
+   "year": 2023,
+   "venue": "The Journal of Comparative Neurology",
+   "url": "https://doi.org/10.1002/cne.25478"
+  },
+  {
+   "title": "Macroscale connections of the mouse lateral preoptic area and anterior lateral hypothalamic area",
+   "year": 2022,
+   "venue": "The Journal of Comparative Neurology",
+   "url": "https://doi.org/10.1002/cne.25331"
+  },
+  {
+   "title": "An open access mouse brain flatmap and upgraded rat and human brain flatmaps based on current reference atlases",
+   "year": 2020,
+   "venue": "The Journal of Comparative Neurology",
+   "url": "https://doi.org/10.1002/cne.24966"
+  },
+  {
+   "title": "A qualitative solution with quantitative potential for the mouse hippocampal cortex flatmap problem",
+   "year": 2020,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.1918907117"
+  },
+  {
+   "title": "Macroscale intrinsic network architecture of the hypothalamus",
+   "year": 2019,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.1819448116"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "larry-swanson",
+   "name": "Larry Swanson",
+   "shared_papers": 20,
+   "strength": 10.798,
+   "years": [
+    2010,
+    2026
+   ]
+  },
+  {
+   "id": "alan-watts",
+   "name": "Alan Watts",
+   "shared_papers": 2,
+   "strength": 0.583,
+   "years": [
+    2006,
+    2019
+   ]
+  },
+  {
+   "id": "arthur-toga",
+   "name": "Arthur Toga",
+   "shared_papers": 1,
+   "strength": 0.143,
+   "years": [
+    2011,
+    2011
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "larry-swanson",
+    "name": "Larry Swanson"
+   },
+   {
+    "id": "alan-watts",
+    "name": "Alan Watts"
+   },
+   {
+    "id": "sarah-bottjer",
+    "name": "Sarah Bottjer"
+   },
+   {
+    "id": "jeffrey-moore",
+    "name": "Jeffrey Moore"
+   },
+   {
+    "id": "hanna-damasio",
+    "name": "Hanna Damasio"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "larry-swanson",
+    "name": "Larry Swanson"
+   },
+   {
+    "id": "hanna-damasio",
+    "name": "Hanna Damasio"
+   },
+   {
+    "id": "xiao-fei-yang",
+    "name": "Xiao-Fei Yang"
+   },
+   {
+    "id": "arthur-toga",
+    "name": "Arthur Toga"
+   },
+   {
+    "id": "mary-immordino-yang",
+    "name": "Mary Helen Immordino-Yang"
+   }
+  ]
+ }
+}

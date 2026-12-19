@@ -1,0 +1,316 @@
+{
+ "id": "todd-alonzo",
+ "name": "Todd A. Alonzo",
+ "title": null,
+ "department": "Biostatistics and Health Data Science",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": null,
+ "profile": "https://keck.usc.edu/faculty-search/todd-a-alonzo/",
+ "photo": "https://researcherprofiles.org/profile/Modules/CustomViewPersonGeneralInfo/PhotoHandler.ashx?NodeID=178173&cachekey=2f2784bd-61cc-4af2-bb39-3beb02f6fe95",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/todd-alonzo.html",
+ "research": {
+  "areas": {
+   "all/field": "Cancer & clinical research",
+   "all/technique": "Clinical trials & biostatistics"
+  },
+  "topics": [
+   {
+    "topic": "Acute Myeloid Leukemia Research",
+    "share": 0.634
+   },
+   {
+    "topic": "Statistical Methods in Clinical Trials",
+    "share": 0.043
+   },
+   {
+    "topic": "Cervical Cancer and HPV Research",
+    "share": 0.035
+   },
+   {
+    "topic": "Statistical Methods in Epidemiology",
+    "share": 0.029
+   },
+   {
+    "topic": "Acute Lymphoblastic Leukemia research",
+    "share": 0.023
+   }
+  ],
+  "terms": [
+   "aml",
+   "acute myeloid",
+   "myeloid leukemia",
+   "pediatric",
+   "patients",
+   "children",
+   "children oncology",
+   "oncology group",
+   "prognostic",
+   "survival",
+   "relapse",
+   "aaml0531",
+   "event-free",
+   "trial",
+   "efs",
+   "clinical",
+   "overall survival",
+   "cog",
+   "chemotherapy",
+   "risk"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.357,
+   "papers": 196,
+   "of_papers": 570,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Using non-inferiority test of proportions in design of randomized non-inferiority trials with time-to-event endpoint with a focus on low-event-rate setting",
+    "year": 2024,
+    "venue": "Clinical Trials",
+    "url": "https://doi.org/10.1177/17407745241284786"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.045,
+   "papers": 20,
+   "of_papers": 570,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Childhood Cancer Data Initiative Participant Index: Mapping Pediatric Cancer Data to Facilitate Cross-Study Integrated Analysis",
+    "year": 2026,
+    "venue": "JCO Clinical Cancer Informatics",
+    "url": "https://doi.org/10.1200/cci-25-00387"
+   }
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.099,
+   "papers": 53,
+   "of_papers": 570,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Molecular risk markers define risk of relapse in myeloid leukemia of Down syndrome beyond measurable residual disease",
+    "year": 2025,
+    "venue": "Blood Advances",
+    "url": "https://doi.org/10.1182/bloodadvances.2025017837"
+   }
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.08,
+   "papers": 51,
+   "of_papers": 570,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract B050: Cytarabine pharmacogenomics score impacts outcomes in Hispanic/Latino pediatric patients treated on AAML0531 and AAML1031 trials",
+    "year": 2026,
+    "venue": "Cancer Epidemiology Biomarkers & Prevention",
+    "url": "https://doi.org/10.1158/1538-7755.disp26-b050"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 570,
+  "h_index": 72,
+  "citations": 17639,
+  "first_paper_year": 1998,
+  "papers_per_year": {
+   "2017": 28,
+   "2018": 19,
+   "2019": 30,
+   "2020": 23,
+   "2021": 28,
+   "2022": 25,
+   "2023": 30,
+   "2024": 29,
+   "2025": 16,
+   "2026": 13
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Comparison of CO2-based cryotherapy, non-gas-based cryotherapy, and thermal ablation for cervical intraepithelial neoplasia grade 2 and 3: a randomised, controlled, phase 3 non-inferiority trial",
+   "year": 2025,
+   "venue": "The Lancet Obstetrics Gynaecology & Women s Health",
+   "url": "https://doi.org/10.1016/j.lanogw.2025.09.001"
+  },
+  {
+   "title": "Considerations for Pediatric Oncology Trials",
+   "year": 2025,
+   "venue": "Chapman & Hall/CRC eBooks",
+   "url": "https://doi.org/10.1201/9781003456247-21"
+  },
+  {
+   "title": "Using non-inferiority test of proportions in design of randomized non-inferiority trials with time-to-event endpoint with a focus on low-event-rate setting",
+   "year": 2024,
+   "venue": "Clinical Trials",
+   "url": "https://doi.org/10.1177/17407745241284786"
+  },
+  {
+   "title": "Comparison of design methods for a safety run-in phase of a phase II clinical trial",
+   "year": 2023,
+   "venue": "Clinical Trials",
+   "url": "https://doi.org/10.1177/17407745221140913"
+  },
+  {
+   "title": "Inefficiency of two-stage designs in phase II oncology clinical trials with high proportion of inevaluable patients",
+   "year": 2022,
+   "venue": "Contemporary Clinical Trials",
+   "url": "https://doi.org/10.1016/j.cct.2022.106849"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "lingyun-ji",
+   "name": "Lingyun Ji",
+   "shared_papers": 5,
+   "strength": 2.61,
+   "years": [
+    2019,
+    2024
+   ]
+  },
+  {
+   "id": "lindsay-renfro",
+   "name": "Lindsay Anne Renfro",
+   "shared_papers": 3,
+   "strength": 1.222,
+   "years": [
+    2019,
+    2025
+   ]
+  },
+  {
+   "id": "jin-piao",
+   "name": "Jin Piao",
+   "shared_papers": 20,
+   "strength": 1.137,
+   "years": [
+    2019,
+    2026
+   ]
+  },
+  {
+   "id": "kimberly-siegmund",
+   "name": "Kimberly Siegmund",
+   "shared_papers": 1,
+   "strength": 1.0,
+   "years": [
+    2007,
+    2007
+   ]
+  },
+  {
+   "id": "jonathan-buckley",
+   "name": "Jonathan David Buckley",
+   "shared_papers": 5,
+   "strength": 0.496,
+   "years": [
+    2002,
+    2007
+   ]
+  },
+  {
+   "id": "wendy-mack",
+   "name": "Wendy Jean Mack",
+   "shared_papers": 2,
+   "strength": 0.45,
+   "years": [
+    2020,
+    2023
+   ]
+  },
+  {
+   "id": "sandrah-eckel",
+   "name": "Sandrah Proctor Eckel",
+   "shared_papers": 1,
+   "strength": 0.2,
+   "years": [
+    2020,
+    2020
+   ]
+  },
+  {
+   "id": "bodour-salhia",
+   "name": "Bodour Salhia",
+   "shared_papers": 1,
+   "strength": 0.036,
+   "years": [
+    2017,
+    2017
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "lingyun-ji",
+    "name": "Lingyun Ji"
+   },
+   {
+    "id": "jonathan-buckley",
+    "name": "Jonathan David Buckley"
+   },
+   {
+    "id": "donald-barkauskas",
+    "name": "Donald A. Barkauskas"
+   },
+   {
+    "id": "jin-piao",
+    "name": "Jin Piao"
+   },
+   {
+    "id": "natalie-delrocco",
+    "name": "Natalie Delrocco"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "donald-barkauskas",
+    "name": "Donald A. Barkauskas"
+   },
+   {
+    "id": "lingyun-ji",
+    "name": "Lingyun Ji"
+   },
+   {
+    "id": "natalie-delrocco",
+    "name": "Natalie Delrocco"
+   },
+   {
+    "id": "jin-piao",
+    "name": "Jin Piao"
+   },
+   {
+    "id": "jonathan-buckley",
+    "name": "Jonathan David Buckley"
+   }
+  ]
+ }
+}

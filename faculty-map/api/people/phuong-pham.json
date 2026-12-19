@@ -1,0 +1,286 @@
+{
+ "id": "phuong-pham",
+ "name": "Phuong Pham",
+ "title": "Assistant Professor (Research) of Molecular and Cellular Biosciences",
+ "department": "Molecular and Cellular Biosciences",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "ppham@usc.edu",
+ "website": null,
+ "profile": "https://dornsife.usc.edu/profile/phuong-pham/",
+ "photo": "https://dornsife.usc.edu/wp-content/uploads/2023/04/photo_1008298-500x700.jpg?v=1793917795",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/phuong-pham.html",
+ "research": {
+  "areas": {
+   "all/field": "DNA, chromatin & protein structure",
+   "all/technique": "Structure & molecular simulation"
+  },
+  "topics": [
+   {
+    "topic": "DNA Repair Mechanisms",
+    "share": 0.484
+   },
+   {
+    "topic": "Bacterial Genetics and Biotechnology",
+    "share": 0.083
+   },
+   {
+    "topic": "HIV Research and Treatment",
+    "share": 0.066
+   },
+   {
+    "topic": "Diffusion and Search Dynamics",
+    "share": 0.049
+   },
+   {
+    "topic": "Asthma and respiratory diseases",
+    "share": 0.035
+   }
+  ],
+  "terms": [
+   "deaminase",
+   "dna",
+   "activation-induced",
+   "somatic hypermutation",
+   "single-stranded dna",
+   "deamination",
+   "reca",
+   "switch recombination",
+   "class switch",
+   "cytidine deaminase",
+   "deoxycytidine",
+   "dna polymerase",
+   "immunoglobulin",
+   "apobec3g",
+   "coli",
+   "aid",
+   "pol",
+   "escherichia coli",
+   "ssdna",
+   "strand"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Structure determination",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.086,
+   "papers": 5,
+   "of_papers": 67,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Activation-induced deoxycytidine deaminase: Structural basis for favoring WRC hot motif specificities unique among APOBEC family members",
+    "year": 2017,
+    "venue": "DNA repair",
+    "url": "https://doi.org/10.1016/j.dnarep.2017.03.007"
+   }
+  },
+  {
+   "method": "Stochastic and agent-based modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.076,
+   "papers": 5,
+   "of_papers": 67,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Analysis of a Single-stranded DNA-scanning Process in Which Activation-induced Deoxycytidine Deaminase (AID) Deaminates C to U Haphazardly and Inefficiently to Ensure Mutational Diversity",
+    "year": 2011,
+    "venue": "Journal of Biological Chemistry",
+    "url": "https://doi.org/10.1074/jbc.m111.241208"
+   }
+  },
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.082,
+   "papers": 2,
+   "of_papers": 67,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "RecA and SSB genome-wide distribution in ssDNA gaps and ends in Escherichia coli",
+    "year": 2023,
+    "venue": "Nucleic Acids Research",
+    "url": "https://doi.org/10.1093/nar/gkad263"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.05,
+   "papers": 3,
+   "of_papers": 67,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Single-molecule live-cell imaging reveals RecB-dependent function of DNA polymerase IV in double strand break repair",
+    "year": 2020,
+    "venue": "Nucleic Acids Research",
+    "url": "https://doi.org/10.1093/nar/gkaa597"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 67,
+  "h_index": 31,
+  "citations": 4544,
+  "first_paper_year": 1988,
+  "papers_per_year": {
+   "2017": 3,
+   "2018": 0,
+   "2019": 3,
+   "2020": 2,
+   "2021": 2,
+   "2022": 1,
+   "2023": 1,
+   "2024": 2,
+   "2025": 0,
+   "2026": 1
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Controlling genome topology with sequences that trigger post-replication gap formation during replisome passage: the E. coli RRS elements",
+   "year": 2024,
+   "venue": "Nucleic Acids Research",
+   "url": "https://doi.org/10.1093/nar/gkae320"
+  },
+  {
+   "title": "RecA and SSB genome-wide distribution in ssDNA gaps and ends in Escherichia coli",
+   "year": 2023,
+   "venue": "Nucleic Acids Research",
+   "url": "https://doi.org/10.1093/nar/gkad263"
+  },
+  {
+   "title": "Genomic landscape of single-stranded DNA gapped intermediates in Escherichia coli",
+   "year": 2021,
+   "venue": "Nucleic Acids Research",
+   "url": "https://doi.org/10.1093/nar/gkab1269"
+  },
+  {
+   "title": "Nattospes as Effective and Safe Functional Supplements in Management of Stroke",
+   "year": 2020,
+   "venue": "Journal of Medicinal Food",
+   "url": "https://doi.org/10.1089/jmf.2019.0183"
+  },
+  {
+   "title": "AID–RNA polymerase II transcription-dependent deamination of IgV DNA",
+   "year": 2019,
+   "venue": "Nucleic Acids Research",
+   "url": "https://doi.org/10.1093/nar/gkz821"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "myron-goodman",
+   "name": "Myron Goodman",
+   "shared_papers": 50,
+   "strength": 13.346,
+   "years": [
+    2000,
+    2026
+   ]
+  },
+  {
+   "id": "peter-calabrese",
+   "name": "Peter Calabrese",
+   "shared_papers": 5,
+   "strength": 1.367,
+   "years": [
+    2004,
+    2019
+   ]
+  },
+  {
+   "id": "michael-lieber",
+   "name": "Michael Lieber",
+   "shared_papers": 2,
+   "strength": 0.343,
+   "years": [
+    2021,
+    2022
+   ]
+  },
+  {
+   "id": "xiaojiang-chen",
+   "name": "Xiaojiang Chen",
+   "shared_papers": 1,
+   "strength": 0.25,
+   "years": [
+    2012,
+    2012
+   ]
+  },
+  {
+   "id": "david-mckemy",
+   "name": "David McKemy",
+   "shared_papers": 1,
+   "strength": 0.143,
+   "years": [
+    2022,
+    2022
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "myron-goodman",
+    "name": "Myron Goodman"
+   },
+   {
+    "id": "michael-lieber",
+    "name": "Michael Lieber"
+   },
+   {
+    "id": "xiaojiang-chen",
+    "name": "Xiaojiang Chen"
+   },
+   {
+    "id": "susan-forsburg",
+    "name": "Susan L Forsburg"
+   },
+   {
+    "id": "remo-rohs",
+    "name": "Remo Rohs"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "myron-goodman",
+    "name": "Myron Goodman"
+   },
+   {
+    "id": "xiaojiang-chen",
+    "name": "Xiaojiang Chen"
+   },
+   {
+    "id": "lin-chen",
+    "name": "Lin Chen"
+   },
+   {
+    "id": "cornelius-gati",
+    "name": "Cornelius Gati"
+   },
+   {
+    "id": "oscar-aparicio",
+    "name": "Oscar Aparicio"
+   }
+  ]
+ }
+}

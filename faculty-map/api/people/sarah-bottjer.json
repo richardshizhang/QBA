@@ -1,0 +1,187 @@
+{
+ "id": "sarah-bottjer",
+ "name": "Sarah Bottjer",
+ "title": "Professor of Neurobiology and Psychology",
+ "department": "Neurobiology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "bottjer@usc.edu",
+ "website": "https://dornsife.usc.edu/labs/bottjerlab/",
+ "profile": "https://dornsife.usc.edu/profile/sarah-bottjer/",
+ "photo": "https://dornsife.usc.edu/neurobiology/wp-content/uploads/sites/171/2023/11/Bottjer2-e1701289494816.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/sarah-bottjer.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Neural data & computation"
+  },
+  "topics": [
+   {
+    "topic": "Animal Vocal Communication and Behavior",
+    "share": 0.9
+   },
+   {
+    "topic": "Neurogenesis and neuroplasticity mechanisms",
+    "share": 0.036
+   },
+   {
+    "topic": "Neuropeptides and Animal Physiology",
+    "share": 0.02
+   },
+   {
+    "topic": "Neuroscience and Neuropharmacology Research",
+    "share": 0.02
+   },
+   {
+    "topic": "Nerve injury and regeneration",
+    "share": 0.008
+   }
+  ],
+  "terms": [
+   "vocal",
+   "vocal learning",
+   "song",
+   "zebra",
+   "songbirds",
+   "finch",
+   "birds",
+   "ganglia",
+   "neurons",
+   "juvenile",
+   "basal ganglia",
+   "auditory",
+   "dlm",
+   "cortico-basal ganglia",
+   "tutor",
+   "songbird",
+   "nucleus",
+   "vocalizations",
+   "vocal behavior",
+   "neural"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Neural data analysis",
+   "family": "Neural data",
+   "level": "potential",
+   "share_of_papers": 0.077,
+   "papers": 3,
+   "of_papers": 76,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Responses to Song Playback Differ in Sleeping versus Anesthetized Songbirds",
+    "year": 2022,
+    "venue": "eNeuro",
+    "url": "https://doi.org/10.1523/eneuro.0015-22.2022"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 76,
+  "h_index": 40,
+  "citations": 5008,
+  "first_paper_year": 1982,
+  "papers_per_year": {
+   "2017": 2,
+   "2018": 2,
+   "2019": 0,
+   "2020": 1,
+   "2021": 1,
+   "2022": 1,
+   "2023": 0,
+   "2024": 0,
+   "2025": 0,
+   "2026": 1
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Using FoxP2 to Distinguish Direct and Indirect Basal Ganglia Pathways for Vocal Learning in Songbirds",
+   "year": 2026,
+   "venue": "Developmental Neurobiology",
+   "url": "https://doi.org/10.1002/dneu.70024"
+  },
+  {
+   "title": "Responses to Song Playback Differ in Sleeping versus Anesthetized Songbirds",
+   "year": 2022,
+   "venue": "eNeuro",
+   "url": "https://doi.org/10.1523/eneuro.0015-22.2022"
+  },
+  {
+   "title": "Developmentally regulated pathways for motor skill learning in songbirds",
+   "year": 2021,
+   "venue": "The Journal of Comparative Neurology",
+   "url": "https://doi.org/10.1002/cne.25276"
+  },
+  {
+   "title": "Multidimensional Tuning in Motor Cortical Neurons during Active Behavior",
+   "year": 2020,
+   "venue": "eNeuro",
+   "url": "https://doi.org/10.1523/eneuro.0109-20.2020"
+  },
+  {
+   "title": "Response properties of single neurons in higher level auditory cortex of adult songbirds",
+   "year": 2018,
+   "venue": "Journal of Neurophysiology",
+   "url": "https://doi.org/10.1152/jn.00751.2018"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "jeffrey-moore",
+    "name": "Jeffrey Moore"
+   },
+   {
+    "id": "lauren-mcelvain",
+    "name": "Lauren McElvain"
+   },
+   {
+    "id": "larry-swanson",
+    "name": "Larry Swanson"
+   },
+   {
+    "id": "joel-hahn",
+    "name": "Joel Hahn"
+   },
+   {
+    "id": "judith-hirsch",
+    "name": "Judith Hirsch"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "judith-hirsch",
+    "name": "Judith Hirsch"
+   },
+   {
+    "id": "don-b-arnold",
+    "name": "Don B. Arnold"
+   },
+   {
+    "id": "bruce-herring",
+    "name": "Bruce Herring"
+   },
+   {
+    "id": "bartlett-mel",
+    "name": "Bartlett W. Mel"
+   },
+   {
+    "id": "lauren-mcelvain",
+    "name": "Lauren McElvain"
+   }
+  ]
+ }
+}

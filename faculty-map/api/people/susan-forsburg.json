@@ -1,0 +1,214 @@
+{
+ "id": "susan-forsburg",
+ "name": "Susan L Forsburg",
+ "title": "Distinguished Professor of Molecular and Cellular Biosciences",
+ "department": "Molecular and Cellular Biosciences",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "forsburg@usc.edu",
+ "website": "http://www.pombe.net",
+ "profile": "https://dornsife.usc.edu/profile/susan-l-forsburg/",
+ "photo": "https://dornsife.usc.edu/wp-content/uploads/2023/04/photo_1003257-500x700.jpg?v=1793917782",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/susan-forsburg.html",
+ "research": {
+  "areas": {
+   "all/field": "DNA, chromatin & protein structure",
+   "all/technique": "Single-cell analysis"
+  },
+  "topics": [
+   {
+    "topic": "DNA Repair Mechanisms",
+    "share": 0.575
+   },
+   {
+    "topic": "Fungal and yeast genetics research",
+    "share": 0.158
+   },
+   {
+    "topic": "Genomics and Chromatin Dynamics",
+    "share": 0.115
+   },
+   {
+    "topic": "Microtubule and mitosis dynamics",
+    "share": 0.077
+   },
+   {
+    "topic": "Cell Image Analysis Techniques",
+    "share": 0.024
+   }
+  ],
+  "terms": [
+   "pombe",
+   "schizosaccharomyces",
+   "fission yeast",
+   "replication",
+   "dna",
+   "replication stress",
+   "checkpoint",
+   "chromosome segregation",
+   "meiotic",
+   "mcm",
+   "heterochromatin",
+   "dna damage",
+   "fork",
+   "centromere",
+   "meiosis",
+   "genome",
+   "repair",
+   "helicase",
+   "instability",
+   "s-phase"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.115,
+   "papers": 9,
+   "of_papers": 118,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Monitoring Schizosaccharomyces pombe genome stress by visualizing end-binding protein Ku",
+    "year": 2021,
+    "venue": "Biology Open",
+    "url": "https://doi.org/10.1242/bio.054346"
+   }
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.008,
+   "papers": 1,
+   "of_papers": 118,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Measuring DNA Content by Flow Cytometry in Fission Yeast",
+    "year": 2009,
+    "venue": "Methods in molecular biology",
+    "url": "https://doi.org/10.1007/978-1-60327-815-7_25"
+   }
+  }
+ ],
+ "lab": {
+  "members": 6,
+  "members_source": "website",
+  "members_page": "https://dornsife.usc.edu/pombenet/members/",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 118,
+  "h_index": 39,
+  "citations": 8018,
+  "first_paper_year": 1988,
+  "papers_per_year": {
+   "2017": 2,
+   "2018": 4,
+   "2019": 4,
+   "2020": 3,
+   "2021": 3,
+   "2022": 1,
+   "2023": 4,
+   "2024": 2,
+   "2025": 1,
+   "2026": 2
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Pathways of rDNA copy number homeostasis in Schizosaccharomyces pombe",
+   "year": 2026,
+   "venue": "G3 Genes Genomes Genetics",
+   "url": "https://doi.org/10.1093/g3journal/jkag093"
+  },
+  {
+   "title": "Diploidy confers genomic instability in Schizosaccharomyces pombe",
+   "year": 2025,
+   "venue": "Genetics",
+   "url": "https://doi.org/10.1093/genetics/iyaf078"
+  },
+  {
+   "title": "Analysis of transcriptional response in haploid and diploid Schizosaccharomyces pombe under genotoxic stress",
+   "year": 2024,
+   "venue": "G3 Genes Genomes Genetics",
+   "url": "https://doi.org/10.1093/g3journal/jkae177"
+  },
+  {
+   "title": "Chromodomain mutation in S. pombe Kat5/Mst1 affects centromere dynamics and DNA repair",
+   "year": 2024,
+   "venue": "PLoS ONE",
+   "url": "https://doi.org/10.1371/journal.pone.0300732"
+  },
+  {
+   "title": "Impact of 1,6-hexanediol on Schizosaccharomyces pombe genome stability",
+   "year": 2023,
+   "venue": "G3 Genes Genomes Genetics",
+   "url": "https://doi.org/10.1093/g3journal/jkad123"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "xiaojiang-chen",
+   "name": "Xiaojiang Chen",
+   "shared_papers": 2,
+   "strength": 0.286,
+   "years": [
+    2013,
+    2013
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "oscar-aparicio",
+    "name": "Oscar Aparicio"
+   },
+   {
+    "id": "irene-chiolo",
+    "name": "Irene Chiolo"
+   },
+   {
+    "id": "matthew-michael",
+    "name": "Matt Michael"
+   },
+   {
+    "id": "michael-lieber",
+    "name": "Michael Lieber"
+   },
+   {
+    "id": "geoffrey-fudenberg",
+    "name": "Geoffrey Fudenberg"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "rong-lu",
+    "name": "Rong Lu"
+   },
+   {
+    "id": "andrew-mcmahon",
+    "name": "Andrew McMahon"
+   },
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   },
+   {
+    "id": "francesca-mariani",
+    "name": "Francesca Mariani"
+   },
+   {
+    "id": "michael-lieber",
+    "name": "Michael Lieber"
+   }
+  ]
+ }
+}

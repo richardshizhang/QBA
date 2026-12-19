@@ -1,0 +1,260 @@
+{
+ "id": "oscar-aparicio",
+ "name": "Oscar Aparicio",
+ "title": "Professor of Molecular and Cellular Biosciences",
+ "department": "Molecular and Cellular Biosciences",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "oaparici@usc.edu",
+ "website": null,
+ "profile": "https://dornsife.usc.edu/profile/oscar-aparicio/",
+ "photo": "https://dornsife.usc.edu/wp-content/uploads/2023/04/photo_1003051-500x700.jpg?v=1793917767",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/oscar-aparicio.html",
+ "research": {
+  "areas": {
+   "all/field": "DNA, chromatin & protein structure",
+   "all/technique": "Structure & molecular simulation"
+  },
+  "topics": [
+   {
+    "topic": "Genomics and Chromatin Dynamics",
+    "share": 0.61
+   },
+   {
+    "topic": "DNA Repair Mechanisms",
+    "share": 0.202
+   },
+   {
+    "topic": "Fungal and yeast genetics research",
+    "share": 0.072
+   },
+   {
+    "topic": "Protein Structure and Dynamics",
+    "share": 0.033
+   },
+   {
+    "topic": "Cancer-related Molecular Pathways",
+    "share": 0.021
+   }
+  ],
+  "terms": [
+   "replication",
+   "cerevisiae",
+   "fkh1",
+   "dna replication",
+   "saccharomyces cerevisiae",
+   "replication timing",
+   "replication origins",
+   "origin",
+   "chromatin",
+   "replication initiation",
+   "fkh2",
+   "forkhead",
+   "ddk",
+   "fork",
+   "forkhead transcription",
+   "immunoprecipitation",
+   "replication proteins",
+   "rpd3",
+   "origin firing",
+   "sir2"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Structural bioinformatics",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.18,
+   "papers": 6,
+   "of_papers": 48,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Broadly Applicable Control Approaches Improve Accuracy of ChIP-Seq Data",
+    "year": 2023,
+    "venue": "International Journal of Molecular Sciences",
+    "url": "https://doi.org/10.3390/ijms24119271"
+   }
+  },
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.079,
+   "papers": 3,
+   "of_papers": 48,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Novel fold and wing structure of Forkhead transcription factor facilitate DNA binding",
+    "year": 2025,
+    "venue": "Nucleic Acids Research",
+    "url": "https://doi.org/10.1093/nar/gkaf946"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.082,
+   "papers": 5,
+   "of_papers": 48,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Fkh1 and Fkh2 Bind Multiple Chromosomal Elements in the S. cerevisiae Genome with Distinct Specificities and Cell Cycle Dynamics",
+    "year": 2014,
+    "venue": "PLoS ONE",
+    "url": "https://doi.org/10.1371/journal.pone.0087647"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 48,
+  "h_index": 30,
+  "citations": 8482,
+  "first_paper_year": 1989,
+  "papers_per_year": {
+   "2017": 3,
+   "2018": 0,
+   "2019": 1,
+   "2020": 0,
+   "2021": 0,
+   "2022": 2,
+   "2023": 2,
+   "2024": 0,
+   "2025": 1,
+   "2026": 0
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Broadly Applicable Control Approaches Improve Accuracy of ChIP-Seq Data",
+   "year": 2023,
+   "venue": "International Journal of Molecular Sciences",
+   "url": "https://doi.org/10.3390/ijms24119271"
+  },
+  {
+   "title": "Rpd3 regulates single-copy origins independently of the rDNA array by opposing Fkh1-mediated origin stimulation",
+   "year": 2022,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.2212134119"
+  },
+  {
+   "title": "Dbf4 Zn-Finger Motif Is Specifically Required for Stimulation of Ctf19-Activated Origins in Saccharomyces cerevisiae",
+   "year": 2022,
+   "venue": "Genes",
+   "url": "https://doi.org/10.3390/genes13122202"
+  },
+  {
+   "title": "Dynamic relocalization of replication origins by Fkh1 requires execution of DDK function and Cdc45 loading at origins",
+   "year": 2019,
+   "venue": "eLife",
+   "url": "https://doi.org/10.7554/elife.45512"
+  },
+  {
+   "title": "Conserved forkhead dimerization motif controls DNA replication timing and spatial organization of chromosomes in S. cerevisiae",
+   "year": 2017,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.1612422114"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "simon-tavare",
+   "name": "Simon Tavaré",
+   "shared_papers": 8,
+   "strength": 1.743,
+   "years": [
+    2006,
+    2014
+   ]
+  },
+  {
+   "id": "remo-rohs",
+   "name": "Remo Rohs",
+   "shared_papers": 2,
+   "strength": 0.361,
+   "years": [
+    2023,
+    2025
+   ]
+  },
+  {
+   "id": "lin-chen",
+   "name": "Lin Chen",
+   "shared_papers": 2,
+   "strength": 0.286,
+   "years": [
+    2013,
+    2017
+   ]
+  },
+  {
+   "id": "irene-chiolo",
+   "name": "Irene Chiolo",
+   "shared_papers": 1,
+   "strength": 0.2,
+   "years": [
+    2019,
+    2019
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "susan-forsburg",
+    "name": "Susan L Forsburg"
+   },
+   {
+    "id": "matthew-michael",
+    "name": "Matt Michael"
+   },
+   {
+    "id": "irene-chiolo",
+    "name": "Irene Chiolo"
+   },
+   {
+    "id": "geoffrey-fudenberg",
+    "name": "Geoffrey Fudenberg"
+   },
+   {
+    "id": "michael-lieber",
+    "name": "Michael Lieber"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "tsu-pei-chiu",
+    "name": "Tsu-Pei Chiu"
+   },
+   {
+    "id": "remo-rohs",
+    "name": "Remo Rohs"
+   },
+   {
+    "id": "judith-kribelbauer",
+    "name": "Judith Kribelbauer"
+   },
+   {
+    "id": "helen-berman",
+    "name": "Helen Berman"
+   },
+   {
+    "id": "matthew-michael",
+    "name": "Matt Michael"
+   }
+  ]
+ }
+}

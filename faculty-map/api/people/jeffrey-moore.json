@@ -1,0 +1,181 @@
+{
+ "id": "jeffrey-moore",
+ "name": "Jeffrey Moore",
+ "title": "Assistant Professor of Neurobiology",
+ "department": "Neurobiology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "jdmoore@usc.edu",
+ "website": "https://www.moorelaboratory.org/",
+ "profile": "https://dornsife.usc.edu/profile/jeffrey-moore/",
+ "photo": "https://dornsife.usc.edu/neurobiology/wp-content/uploads/sites/171/2023/08/0K6A1232-e1693415003479-768x1024.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/jeffrey-moore.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Single-cell analysis"
+  },
+  "topics": [
+   {
+    "topic": "Neuroscience of respiration and sleep",
+    "share": 0.283
+   },
+   {
+    "topic": "Tactile and Sensory Interactions",
+    "share": 0.212
+   },
+   {
+    "topic": "Neural dynamics and brain function",
+    "share": 0.207
+   },
+   {
+    "topic": "Cleft Lip and Palate Research",
+    "share": 0.064
+   },
+   {
+    "topic": "Neuroscience and Neural Engineering",
+    "share": 0.06
+   }
+  ],
+  "terms": [
+   "whisking",
+   "rhythmic",
+   "orofacial",
+   "exploratory behavior",
+   "facial",
+   "pattern generator",
+   "central pattern",
+   "motor",
+   "breathing",
+   "medulla",
+   "brainstem",
+   "rodent",
+   "pacemaker",
+   "oscillator",
+   "oscillators",
+   "rhythm",
+   "trigeminal",
+   "motor control",
+   "neurons",
+   "circadian"
+  ]
+ },
+ "methods": [],
+ "lab": {
+  "members": 13,
+  "members_source": "website",
+  "members_page": "https://www.moorelaboratory.org/team",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 18,
+  "h_index": 13,
+  "citations": 1230,
+  "first_paper_year": 2011,
+  "papers_per_year": {
+   "2017": 1,
+   "2018": 0,
+   "2019": 0,
+   "2020": 0,
+   "2021": 1,
+   "2022": 2,
+   "2023": 1,
+   "2024": 0,
+   "2025": 0,
+   "2026": 2
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Theory and evidence of amplitude control by frequency detuning in a coupled neuronal oscillator system",
+   "year": 2026,
+   "venue": "PLoS Computational Biology",
+   "url": "https://doi.org/10.1371/journal.pcbi.1014686"
+  },
+  {
+   "title": "Vibrissa Self-Motion and Touch Are Reliably Encoded along the Same Somatosensory Pathway from Brainstem through Thalamus",
+   "year": 2015,
+   "venue": "PLoS Biology",
+   "url": "https://doi.org/10.1371/journal.pbio.1002253"
+  },
+  {
+   "title": "Juxtacellular Monitoring and Localization of Single Neurons within Sub-cortical Brain Structures of Alert, Head-restrained Rats",
+   "year": 2015,
+   "venue": "Journal of Visualized Experiments",
+   "url": "https://doi.org/10.3791/51453"
+  },
+  {
+   "title": "The Central Pattern Generator for Rhythmic Whisking",
+   "year": 2015,
+   "venue": "Springer eBooks",
+   "url": "https://doi.org/10.1007/978-1-4939-2975-7_7"
+  },
+  {
+   "title": "How the brainstem controls orofacial behaviors comprised of rhythmic actions",
+   "year": 2014,
+   "venue": "Trends in Neurosciences",
+   "url": "https://doi.org/10.1016/j.tins.2014.05.001"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "lauren-mcelvain",
+   "name": "Lauren McElvain",
+   "shared_papers": 2,
+   "strength": 0.35,
+   "years": [
+    2015,
+    2026
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "s-hires",
+    "name": "S. Andrew Hires"
+   },
+   {
+    "id": "lauren-mcelvain",
+    "name": "Lauren McElvain"
+   },
+   {
+    "id": "sarah-bottjer",
+    "name": "Sarah Bottjer"
+   },
+   {
+    "id": "vasileios-christopoulos",
+    "name": "Vasileios N. Christopoulos"
+   },
+   {
+    "id": "gerald-loeb",
+    "name": "Gerald E. Loeb"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "rong-lu",
+    "name": "Rong Lu"
+   },
+   {
+    "id": "andrew-mcmahon",
+    "name": "Andrew McMahon"
+   },
+   {
+    "id": "don-b-arnold",
+    "name": "Don B. Arnold"
+   },
+   {
+    "id": "kelly-street",
+    "name": "Kelly N. Street"
+   },
+   {
+    "id": "lauren-mcelvain",
+    "name": "Lauren McElvain"
+   }
+  ]
+ }
+}

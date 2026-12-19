@@ -1,0 +1,304 @@
+{
+ "id": "william-gauderman",
+ "name": "William Gauderman",
+ "title": null,
+ "department": "Biostatistics and Health Data Science",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": null,
+ "profile": "https://keck.usc.edu/faculty-search/william-gauderman/",
+ "photo": "https://researcherprofiles.org/profile/Modules/CustomViewPersonGeneralInfo/PhotoHandler.ashx?NodeID=176677&cachekey=da55af1e-0919-403d-b0dd-607aed546534",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/william-gauderman.html",
+ "research": {
+  "areas": {
+   "all/field": "Genomics & statistical genetics",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Genetic Associations and Epidemiology",
+    "share": 0.342
+   },
+   {
+    "topic": "Air Quality and Health Impacts",
+    "share": 0.229
+   },
+   {
+    "topic": "Asthma and respiratory diseases",
+    "share": 0.13
+   },
+   {
+    "topic": "Genetic factors in colorectal cancer",
+    "share": 0.036
+   },
+   {
+    "topic": "Retinal Diseases and Treatments",
+    "share": 0.019
+   }
+  ],
+  "terms": [
+   "asthma",
+   "air pollution",
+   "children",
+   "genetic",
+   "gene-environment",
+   "genome-wide",
+   "gene-environment interaction",
+   "risk",
+   "children health",
+   "susceptibility",
+   "lung function",
+   "childhood asthma",
+   "cancer",
+   "hispanic",
+   "traffic-related",
+   "colorectal",
+   "exposure",
+   "ancestry",
+   "americans",
+   "variants"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.492,
+   "papers": 117,
+   "of_papers": 262,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract 6142: Interactions of processed meat and red meat intake with pathway-based polygenic risk scores for colorectal cancer: A novel approach for PRSs construction",
+    "year": 2024,
+    "venue": "Cancer Research",
+    "url": "https://doi.org/10.1158/1538-7445.am2024-6142"
+   }
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.135,
+   "papers": 33,
+   "of_papers": 262,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Satellite-Derived PM2.5 Composition and Its Differential Effect on Children’s Lung Function",
+    "year": 2020,
+    "venue": "Remote Sensing",
+    "url": "https://doi.org/10.3390/rs12061028"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 262,
+  "h_index": 74,
+  "citations": 23270,
+  "first_paper_year": 1988,
+  "papers_per_year": {
+   "2017": 13,
+   "2018": 11,
+   "2019": 8,
+   "2020": 13,
+   "2021": 11,
+   "2022": 9,
+   "2023": 8,
+   "2024": 10,
+   "2025": 7,
+   "2026": 9
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "TGF-β Pathway–Based Polygenic Risk Score Modifies the Association between Red Meat Intake and Colorectal Cancer Risk: Application of a Novel Pathway-Based PRS Method",
+   "year": 2026,
+   "venue": "Cancer Epidemiology Biomarkers & Prevention",
+   "url": "https://doi.org/10.1158/1055-9965.epi-25-1754"
+  },
+  {
+   "title": "P-Values for Two-Step Genome-Wide Gene–Environment Interaction Scans",
+   "year": 2023,
+   "venue": "medRxiv",
+   "url": "https://doi.org/10.1101/2023.06.27.23291946"
+  },
+  {
+   "title": "Improved two‐step testing of genome‐wide gene–environment interactions",
+   "year": 2022,
+   "venue": "Genetic Epidemiology",
+   "url": "https://doi.org/10.1002/gepi.22509"
+  },
+  {
+   "title": "Two‐step hypothesis testing to detect gene‐environment interactions in a genome‐wide scan with a survival endpoint",
+   "year": 2022,
+   "venue": "Statistics in Medicine",
+   "url": "https://doi.org/10.1002/sim.9319"
+  },
+  {
+   "title": "Satellite-Derived PM2.5 Composition and Its Differential Effect on Children’s Lung Function",
+   "year": 2020,
+   "venue": "Remote Sensing",
+   "url": "https://doi.org/10.3390/rs12061028"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "juan-lewinger",
+   "name": "Juan Pablo Lewinger",
+   "shared_papers": 27,
+   "strength": 5.849,
+   "years": [
+    2008,
+    2026
+   ]
+  },
+  {
+   "id": "eric-kawaguchi",
+   "name": "Eric Kawaguchi",
+   "shared_papers": 10,
+   "strength": 1.674,
+   "years": [
+    2020,
+    2026
+   ]
+  },
+  {
+   "id": "kimberly-siegmund",
+   "name": "Kimberly Siegmund",
+   "shared_papers": 4,
+   "strength": 1.5,
+   "years": [
+    1999,
+    2005
+   ]
+  },
+  {
+   "id": "joshua-millstein",
+   "name": "Joshua Millstein",
+   "shared_papers": 9,
+   "strength": 1.481,
+   "years": [
+    2004,
+    2018
+   ]
+  },
+  {
+   "id": "sandrah-eckel",
+   "name": "Sandrah Proctor Eckel",
+   "shared_papers": 11,
+   "strength": 1.427,
+   "years": [
+    2013,
+    2025
+   ]
+  },
+  {
+   "id": "daniel-stram",
+   "name": "Daniel Oscar Stram",
+   "shared_papers": 4,
+   "strength": 0.684,
+   "years": [
+    2002,
+    2014
+   ]
+  },
+  {
+   "id": "arun-durvasula",
+   "name": "Arun Durvasula",
+   "shared_papers": 1,
+   "strength": 0.333,
+   "years": [
+    2025,
+    2025
+   ]
+  },
+  {
+   "id": "huaiyu-mi",
+   "name": "Huaiyu Mi",
+   "shared_papers": 3,
+   "strength": 0.277,
+   "years": [
+    2024,
+    2026
+   ]
+  },
+  {
+   "id": "paul-thomas",
+   "name": "Paul Thomas",
+   "shared_papers": 1,
+   "strength": 0.2,
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  {
+   "id": "steven-gazal",
+   "name": "Steven Gazal",
+   "shared_papers": 1,
+   "strength": 0.01,
+   "years": [
+    2020,
+    2020
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "juan-lewinger",
+    "name": "Juan Pablo Lewinger"
+   },
+   {
+    "id": "sandrah-eckel",
+    "name": "Sandrah Proctor Eckel"
+   },
+   {
+    "id": "daniel-stram",
+    "name": "Daniel Oscar Stram"
+   },
+   {
+    "id": "chun-li",
+    "name": "Chun Li"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "juan-lewinger",
+    "name": "Juan Pablo Lewinger"
+   },
+   {
+    "id": "daniel-stram",
+    "name": "Daniel Oscar Stram"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "richard-watanabe",
+    "name": "Richard M. Watanabe"
+   },
+   {
+    "id": "chun-li",
+    "name": "Chun Li"
+   }
+  ]
+ }
+}

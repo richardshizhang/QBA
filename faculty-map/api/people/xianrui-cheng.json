@@ -1,0 +1,219 @@
+{
+ "id": "xianrui-cheng",
+ "name": "Xianrui Cheng",
+ "title": "Assistant Professor of Molecular and Cellular Biosciences",
+ "department": "Molecular and Cellular Biosciences",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "xianruic@usc.edu",
+ "website": "https://xianruichenglab.weebly.com/",
+ "profile": "https://dornsife.usc.edu/profile/xianrui-cheng/",
+ "photo": "https://dornsife.usc.edu/wp-content/uploads/2023/04/photo_1097682-500x700.jpg?v=1793917773",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/xianrui-cheng.html",
+ "research": {
+  "areas": {
+   "all/field": "Imaging & biophysics",
+   "all/technique": "Dynamical modeling & control"
+  },
+  "topics": [
+   {
+    "topic": "Microtubule and mitosis dynamics",
+    "share": 0.292
+   },
+   {
+    "topic": "Gene Regulatory Network Analysis",
+    "share": 0.232
+   },
+   {
+    "topic": "Developmental Biology and Gene Regulation",
+    "share": 0.186
+   },
+   {
+    "topic": "Advanced Fluorescence Microscopy Techniques",
+    "share": 0.109
+   },
+   {
+    "topic": "Cell death mechanisms and regulation",
+    "share": 0.081
+   }
+  ],
+  "terms": [
+   "xenopus",
+   "extracts",
+   "egg extracts",
+   "boolean",
+   "self-organization",
+   "cytoplasmic",
+   "laevis",
+   "regulatory networks",
+   "cell-like",
+   "fluorescence correlation",
+   "microtubule",
+   "correlation spectroscopy",
+   "gene regulatory",
+   "eggs",
+   "diffusion",
+   "cytokinesis",
+   "urchin",
+   "condensates",
+   "self-organizing",
+   "sea urchin"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.262,
+   "papers": 7,
+   "of_papers": 16,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Autonomous Boolean modeling of gene regulatory networks",
+    "year": 2014,
+    "venue": "Bulletin of the American Physical Society",
+    "url": "https://openalex.org/W2247817784"
+   }
+  },
+  {
+   "method": "Dynamical systems and differential equations",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.128,
+   "papers": 3,
+   "of_papers": 16,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Autonomous Boolean modelling of developmental gene regulatory networks",
+    "year": 2012,
+    "venue": "Journal of The Royal Society Interface",
+    "url": "https://doi.org/10.1098/rsif.2012.0574"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.101,
+   "papers": 2,
+   "of_papers": 16,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Autonomous Boolean modelling of developmental gene regulatory networks",
+    "year": 2012,
+    "venue": "Journal of The Royal Society Interface",
+    "url": "https://doi.org/10.1098/rsif.2012.0574"
+   }
+  }
+ ],
+ "lab": {
+  "members": 5,
+  "members_source": "website",
+  "members_page": "https://xianruichenglab.weebly.com/people.html",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 16,
+  "h_index": 6,
+  "citations": 369,
+  "first_paper_year": 2009,
+  "papers_per_year": {
+   "2017": 0,
+   "2018": 1,
+   "2019": 1,
+   "2020": 1,
+   "2021": 1,
+   "2022": 2,
+   "2023": 0,
+   "2024": 1,
+   "2025": 1,
+   "2026": 0
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "An acentrosomal aster with atypical microtubule polarity recruits cytokinesis signals to its center in Xenopus egg extracts",
+   "year": 2025,
+   "venue": "Journal of Cell Science",
+   "url": "https://doi.org/10.1242/jcs.263766"
+  },
+  {
+   "title": "Measuring Molecular Diffusion in Self-Organizing Xenopus Extracts by Fluorescence Correlation Spectroscopy",
+   "year": 2024,
+   "venue": "Methods in molecular biology",
+   "url": "https://doi.org/10.1007/978-1-0716-3557-5_6"
+  },
+  {
+   "title": "Xenopus laevis Egg Extract Preparation and Live Imaging Methods for Visualizing Dynamic Cytoplasmic Organization",
+   "year": 2021,
+   "venue": "Journal of Visualized Experiments",
+   "url": "https://doi.org/10.3791/61923"
+  },
+  {
+   "title": "Scrambled frog eggs return to life",
+   "year": 2020,
+   "venue": "TheScienceBreaker",
+   "url": "https://doi.org/10.25250/thescbr.brk379"
+  },
+  {
+   "title": "Spontaneous emergence of cell-like organization in Xenopus egg extracts",
+   "year": 2019,
+   "venue": "Science",
+   "url": "https://doi.org/10.1126/science.aav7793"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "peter-foster",
+    "name": "Peter Foster"
+   },
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   },
+   {
+    "id": "le-trinh",
+    "name": "Le Trinh"
+   },
+   {
+    "id": "eva-kanso",
+    "name": "Eva Kanso"
+   },
+   {
+    "id": "christoph-haselwandter",
+    "name": "Christoph Haselwandter"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "stacey-finley",
+    "name": "Stacey Finley"
+   },
+   {
+    "id": "james-boedicker",
+    "name": "James Boedicker"
+   },
+   {
+    "id": "christoph-haselwandter",
+    "name": "Christoph Haselwandter"
+   },
+   {
+    "id": "jean-bouteiller",
+    "name": "Jean Marie Charles Bouteiller"
+   },
+   {
+    "id": "michael-khoo",
+    "name": "Michael C.K. Khoo"
+   }
+  ]
+ }
+}

@@ -1,0 +1,328 @@
+{
+ "id": "david-caron",
+ "name": "David Caron",
+ "title": "USC Associates Captain Allan Hancock Chair in Marine Science and Professor of Marine and Environmental Biology",
+ "department": "Marine and Environmental Biology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "dcaron@usc.edu",
+ "website": null,
+ "profile": "https://dornsife.usc.edu/profile/david-caron/",
+ "photo": "https://dornsife.usc.edu/meb/wp-content/uploads/sites/117/2023/04/Caron-copy-768x432.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/david-caron.html",
+ "research": {
+  "areas": {
+   "all/field": "Ocean & microbial ecology",
+   "all/technique": "Microbiome & marine omics"
+  },
+  "topics": [
+   {
+    "topic": "Protist diversity and phylogeny",
+    "share": 0.33
+   },
+   {
+    "topic": "Marine Plankton and Biogeochemistry",
+    "share": 0.198
+   },
+   {
+    "topic": "Aquatic Ecosystems and Phytoplankton Dynamics",
+    "share": 0.119
+   },
+   {
+    "topic": "Marine Toxins and Detection Methods",
+    "share": 0.099
+   },
+   {
+    "topic": "Microbial Community Ecology and Physiology",
+    "share": 0.066
+   }
+  ],
+  "terms": [
+   "algal",
+   "protists",
+   "blooms",
+   "harmful algal",
+   "marine",
+   "protistan",
+   "microbial",
+   "phytoplankton",
+   "coastal",
+   "domoic",
+   "domoic acid",
+   "protist",
+   "ocean",
+   "algal toxins",
+   "california",
+   "cyanotoxins",
+   "pseudo-nitzschia",
+   "plankton",
+   "ecology",
+   "bloom"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Metagenomics and microbiome analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.103,
+   "papers": 19,
+   "of_papers": 305,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "With a little help from my friends: importance of protist-protist interactions in structuring marine protistan communities in the San Pedro Channel",
+    "year": 2025,
+    "venue": "mSystems",
+    "url": "https://doi.org/10.1128/msystems.01045-24"
+   }
+  },
+  {
+   "method": "Robotics and motion analysis",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.073,
+   "papers": 33,
+   "of_papers": 305,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Learned Parameter Selection for Robotic Information Gathering",
+    "year": 2023,
+    "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    "url": "https://doi.org/10.1109/iros55552.2023.10342080"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.059,
+   "papers": 11,
+   "of_papers": 305,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Protistan community composition and metabolism in the North Pacific Subtropical Gyre: Influences of mesoscale eddies and depth",
+    "year": 2023,
+    "venue": "Environmental Microbiology",
+    "url": "https://doi.org/10.1111/1462-2920.16556"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.049,
+   "papers": 15,
+   "of_papers": 305,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Genetic variability in microbial eukaryotes reshapes marine biodiversity assessment in the age of amplicon sequencing",
+    "year": 2025,
+    "venue": "PLoS ONE",
+    "url": "https://doi.org/10.1371/journal.pone.0326053"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.075,
+   "papers": 30,
+   "of_papers": 305,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Eddy dipole differentially influences particle‐associated and water column protistan community composition",
+    "year": 2025,
+    "venue": "Limnology and Oceanography",
+    "url": "https://doi.org/10.1002/lno.12785"
+   }
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.066,
+   "papers": 17,
+   "of_papers": 305,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "SSU ‐ rRNA Gene Sequencing Survey of Benthic Microbial Eukaryotes from Guaymas Basin Hydrothermal Vent",
+    "year": 2019,
+    "venue": "Journal of Eukaryotic Microbiology",
+    "url": "https://doi.org/10.1111/jeu.12711"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 305,
+  "h_index": 75,
+  "citations": 20167,
+  "first_paper_year": 1976,
+  "papers_per_year": {
+   "2017": 13,
+   "2018": 13,
+   "2019": 8,
+   "2020": 1,
+   "2021": 8,
+   "2022": 8,
+   "2023": 8,
+   "2024": 3,
+   "2025": 8,
+   "2026": 2
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Virus-grazer interplay enhances virus production, particle aggregation, and trophic efficiency during infection of Prochlorococcus",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.06.10.731369"
+  },
+  {
+   "title": "Temporal and spatial dynamics of harmful algal bloom-associated microbial communities in eutrophic Clear Lake, California",
+   "year": 2025,
+   "venue": "Applied and Environmental Microbiology",
+   "url": "https://doi.org/10.1128/aem.00011-25"
+  },
+  {
+   "title": "With a little help from my friends: importance of protist-protist interactions in structuring marine protistan communities in the San Pedro Channel",
+   "year": 2025,
+   "venue": "mSystems",
+   "url": "https://doi.org/10.1128/msystems.01045-24"
+  },
+  {
+   "title": "Eddy dipole differentially influences particle‐associated and water column protistan community composition",
+   "year": 2025,
+   "venue": "Limnology and Oceanography",
+   "url": "https://doi.org/10.1002/lno.12785"
+  },
+  {
+   "title": "Genetic variability in microbial eukaryotes reshapes marine biodiversity assessment in the age of amplicon sequencing",
+   "year": 2025,
+   "venue": "PLoS ONE",
+   "url": "https://doi.org/10.1371/journal.pone.0326053"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "jed-fuhrman",
+   "name": "Jed Fuhrman",
+   "shared_papers": 6,
+   "strength": 1.717,
+   "years": [
+    2011,
+    2025
+   ]
+  },
+  {
+   "id": "david-hutchins",
+   "name": "David Hutchins",
+   "shared_papers": 5,
+   "strength": 1.583,
+   "years": [
+    2011,
+    2017
+   ]
+  },
+  {
+   "id": "eric-webb",
+   "name": "Eric Webb",
+   "shared_papers": 2,
+   "strength": 0.291,
+   "years": [
+    2025,
+    2025
+   ]
+  },
+  {
+   "id": "james-moffett",
+   "name": "James Moffett",
+   "shared_papers": 1,
+   "strength": 0.25,
+   "years": [
+    1996,
+    1996
+   ]
+  },
+  {
+   "id": "carly-kenkel",
+   "name": "Carly Kenkel",
+   "shared_papers": 1,
+   "strength": 0.167,
+   "years": [
+    2022,
+    2022
+   ]
+  },
+  {
+   "id": "fengzhu-sun",
+   "name": "Fengzhu Sun",
+   "shared_papers": 1,
+   "strength": 0.067,
+   "years": [
+    2011,
+    2011
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "jed-fuhrman",
+    "name": "Jed Fuhrman"
+   },
+   {
+    "id": "david-hutchins",
+    "name": "David Hutchins"
+   },
+   {
+    "id": "douglas-capone",
+    "name": "Douglas Capone"
+   },
+   {
+    "id": "cameron-thrash",
+    "name": "Cameron Thrash"
+   },
+   {
+    "id": "naomi-levine",
+    "name": "Naomi Levine"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "jed-fuhrman",
+    "name": "Jed Fuhrman"
+   },
+   {
+    "id": "julia-schwartzman",
+    "name": "Julia Schwartzman"
+   },
+   {
+    "id": "david-hutchins",
+    "name": "David Hutchins"
+   },
+   {
+    "id": "douglas-capone",
+    "name": "Douglas Capone"
+   },
+   {
+    "id": "james-moffett",
+    "name": "James Moffett"
+   }
+  ]
+ }
+}

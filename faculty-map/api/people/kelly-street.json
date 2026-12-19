@@ -1,0 +1,298 @@
+{
+ "id": "kelly-street",
+ "name": "Kelly N. Street",
+ "title": null,
+ "department": "Biostatistics and Health Data Science",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": null,
+ "profile": "https://keck.usc.edu/faculty-search/kelly-n-street/",
+ "photo": "https://researcherprofiles.org/profile/Modules/CustomViewPersonGeneralInfo/PhotoHandler.ashx?NodeID=307396189&cachekey=3a209537-9c00-487c-9cbd-72f6eecc10a1",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/kelly-street.html",
+ "research": {
+  "areas": {
+   "all/field": "Cancer & clinical research",
+   "all/technique": "Single-cell analysis"
+  },
+  "topics": [
+   {
+    "topic": "Single-cell and spatial transcriptomics",
+    "share": 0.28
+   },
+   {
+    "topic": "Cancer Immunotherapy and Biomarkers",
+    "share": 0.266
+   },
+   {
+    "topic": "Neurogenesis and neuroplasticity mechanisms",
+    "share": 0.083
+   },
+   {
+    "topic": "Epigenetics and DNA Methylation",
+    "share": 0.06
+   },
+   {
+    "topic": "Chronic Kidney Disease and Diabetes",
+    "share": 0.058
+   }
+  ],
+  "terms": [
+   "single-cell",
+   "cell",
+   "slamf7",
+   "olfactory",
+   "single-cell rna",
+   "renal",
+   "olfactory epithelium",
+   "cells",
+   "rcc",
+   "stem",
+   "sequencing",
+   "cd8",
+   "nephron",
+   "cell carcinoma",
+   "exhausted",
+   "trajectory",
+   "expression",
+   "cell types",
+   "ascending",
+   "pd-1 blockade"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.831,
+   "papers": 30,
+   "of_papers": 36,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Epigenetic conservation infers that colorectal cancer progenitors retain the phenotypic plasticity of normal colon",
+    "year": 2025,
+    "venue": "Scientific Reports",
+    "url": "https://doi.org/10.1038/s41598-025-24703-3"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.535,
+   "papers": 19,
+   "of_papers": 36,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Epigenetic conservation infers that colorectal cancer progenitors retain the phenotypic plasticity of normal colon",
+    "year": 2025,
+    "venue": "Scientific Reports",
+    "url": "https://doi.org/10.1038/s41598-025-24703-3"
+   }
+  },
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.135,
+   "papers": 6,
+   "of_papers": 36,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A latent activated olfactory stem cell state revealed by single-cell transcriptomic and epigenomic profiling",
+    "year": 2026,
+    "venue": "Stem Cell Reports",
+    "url": "https://doi.org/10.1016/j.stemcr.2025.102778"
+   }
+  },
+  {
+   "method": "Software, databases and curation",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.096,
+   "papers": 3,
+   "of_papers": 36,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract B013: T cell clonotype expansion is common in advanced renal cell carcinoma but is not associated with altered response to PD-1 blockade",
+    "year": 2023,
+    "venue": "Cancer Research",
+    "url": "https://doi.org/10.1158/1538-7445.kidney23-b013"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.129,
+   "papers": 4,
+   "of_papers": 36,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract B013: T cell clonotype expansion is common in advanced renal cell carcinoma but is not associated with altered response to PD-1 blockade",
+    "year": 2023,
+    "venue": "Cancer Research",
+    "url": "https://doi.org/10.1158/1538-7445.kidney23-b013"
+   }
+  },
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "potential",
+   "share_of_papers": 0.117,
+   "papers": 4,
+   "of_papers": 36,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "SGLT2 inhibition modulates metabolic, vascular, and inflammatory molecular markers in the kidney in youth with type 1 diabetes",
+    "year": 2026,
+    "venue": "Science Translational Medicine",
+    "url": "https://doi.org/10.1126/scitranslmed.aee1005"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 36,
+  "h_index": 15,
+  "citations": 7140,
+  "first_paper_year": 2017,
+  "papers_per_year": {
+   "2017": 3,
+   "2018": 1,
+   "2019": 0,
+   "2020": 3,
+   "2021": 2,
+   "2022": 2,
+   "2023": 5,
+   "2024": 7,
+   "2025": 5,
+   "2026": 8
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Epigenetic conservation infers that colorectal cancer progenitors retain the phenotypic plasticity of normal colon",
+   "year": 2025,
+   "venue": "Scientific Reports",
+   "url": "https://doi.org/10.1038/s41598-025-24703-3"
+  },
+  {
+   "title": "Slingshot: cell lineage and pseudotime inference for single-cell transcriptomics",
+   "year": 2018,
+   "venue": "BMC Genomics",
+   "url": "https://doi.org/10.1186/s12864-018-4772-0"
+  },
+  {
+   "title": "Patterning human kidney organoids with synthetic Wnt-secreting organizers",
+   "year": 2026,
+   "venue": "Science",
+   "url": "https://doi.org/10.1126/science.adu9122"
+  },
+  {
+   "title": "SGLT2 inhibition modulates metabolic, vascular, and inflammatory molecular markers in the kidney in youth with type 1 diabetes",
+   "year": 2026,
+   "venue": "Science Translational Medicine",
+   "url": "https://doi.org/10.1126/scitranslmed.aee1005"
+  },
+  {
+   "title": "A latent activated olfactory stem cell state revealed by single-cell transcriptomic and epigenomic profiling",
+   "year": 2026,
+   "venue": "Stem Cell Reports",
+   "url": "https://doi.org/10.1016/j.stemcr.2025.102778"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "chang-shu",
+   "name": "Chang (April) Shu",
+   "shared_papers": 2,
+   "strength": 0.45,
+   "years": [
+    2024,
+    2024
+   ]
+  },
+  {
+   "id": "kimberly-siegmund",
+   "name": "Kimberly Siegmund",
+   "shared_papers": 1,
+   "strength": 0.333,
+   "years": [
+    2025,
+    2025
+   ]
+  },
+  {
+   "id": "lu-zhang",
+   "name": "Lu Zhang",
+   "shared_papers": 1,
+   "strength": 0.083,
+   "years": [
+    2026,
+    2026
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "adam-maclean",
+    "name": "Adam MacLean"
+   },
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "james-hicks",
+    "name": "James Hicks"
+   },
+   {
+    "id": "liang-chen",
+    "name": "Liang Chen"
+   },
+   {
+    "id": "andrew-smith",
+    "name": "Andrew Smith"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "andrew-mcmahon",
+    "name": "Andrew McMahon"
+   },
+   {
+    "id": "james-hicks",
+    "name": "James Hicks"
+   },
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "berenice-benayoun",
+    "name": "Berenice Benayoun"
+   },
+   {
+    "id": "rong-lu",
+    "name": "Rong Lu"
+   }
+  ]
+ }
+}

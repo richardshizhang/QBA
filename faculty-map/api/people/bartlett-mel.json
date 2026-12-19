@@ -1,0 +1,219 @@
+{
+ "id": "bartlett-mel",
+ "name": "Bartlett W. Mel",
+ "title": "Associate Professor of Biomedical Engineering",
+ "department": "Biomedical Engineering",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "mel@usc.edu",
+ "website": "http://ngp.usc.edu/faculty/profile/?fid=12",
+ "profile": "https://bme.usc.edu/directory/faculty/profile/?lname=Mel&fname=Bartlett",
+ "photo": "https://viterbi.usc.edu/directory/images/834bb6fd745cac4908f4dc2f62c9b1ab.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/bartlett-mel.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Neural data & computation"
+  },
+  "topics": [
+   {
+    "topic": "Visual perception and processing mechanisms",
+    "share": 0.3
+   },
+   {
+    "topic": "Neuroscience and Neuropharmacology Research",
+    "share": 0.218
+   },
+   {
+    "topic": "Neural dynamics and brain function",
+    "share": 0.146
+   },
+   {
+    "topic": "Advanced Image and Video Retrieval Techniques",
+    "share": 0.088
+   },
+   {
+    "topic": "Neural Networks and Applications",
+    "share": 0.069
+   }
+  ],
+  "terms": [
+   "dendritic",
+   "dendrites",
+   "pyramidal",
+   "pyramidal neurons",
+   "dendritic integration",
+   "synaptic",
+   "compartmental",
+   "visual",
+   "neuron",
+   "object",
+   "visual cortex",
+   "object recognition",
+   "neuron model",
+   "nmda",
+   "synaptic plasticity",
+   "murphy",
+   "contour",
+   "receptive",
+   "computation",
+   "cues"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Computational neuroscience",
+   "family": "Neural data",
+   "level": "demonstrated",
+   "share_of_papers": 0.392,
+   "papers": 32,
+   "of_papers": 88,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Classical-Contextual Interactions in V1 May Rely on Dendritic Computations",
+    "year": 2022,
+    "venue": "Neuroscience",
+    "url": "https://doi.org/10.1016/j.neuroscience.2022.02.033"
+   }
+  },
+  {
+   "method": "Bayesian modeling",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.092,
+   "papers": 7,
+   "of_papers": 88,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Computing local edge probability in natural scenes from a population of oriented simple cells",
+    "year": 2013,
+    "venue": "Journal of Vision",
+    "url": "https://doi.org/10.1167/13.14.19"
+   }
+  },
+  {
+   "method": "High-dimensional statistics",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.042,
+   "papers": 4,
+   "of_papers": 88,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Combining cues for boundary detection using the \"mixture of specialists\" model",
+    "year": 2010,
+    "venue": "Journal of Vision",
+    "url": "https://doi.org/10.1167/5.8.501"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 88,
+  "h_index": 29,
+  "citations": 6531,
+  "first_paper_year": 1987,
+  "papers_per_year": {
+   "2017": 1,
+   "2018": 1,
+   "2019": 1,
+   "2020": 0,
+   "2021": 2,
+   "2022": 2,
+   "2023": 0,
+   "2024": 0,
+   "2025": 0,
+   "2026": 1
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "ShapeY: A Principled Framework for Measuring Shape Recognition Capacity via Nearest-Neighbor Matching",
+   "year": 2026,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2604.25065"
+  },
+  {
+   "title": "Classical-Contextual Interactions in V1 May Rely on Dendritic Computations",
+   "year": 2022,
+   "venue": "Neuroscience",
+   "url": "https://doi.org/10.1016/j.neuroscience.2022.02.033"
+  },
+  {
+   "title": "Object Boundary Detection in Natural Images May Depend on “Incitatory” Cell–Cell Interactions",
+   "year": 2022,
+   "venue": "Journal of Neuroscience",
+   "url": "https://doi.org/10.1523/jneurosci.2581-18.2022"
+  },
+  {
+   "title": "Optimizing a Neuron for Reliable Dendritic Subunit Pooling",
+   "year": 2021,
+   "venue": "Neuroscience",
+   "url": "https://doi.org/10.1016/j.neuroscience.2021.10.017"
+  },
+  {
+   "title": "ShapeY: Measuring Shape Recognition Capacity Using Nearest Neighbor Matching",
+   "year": 2021,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2111.08174"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "judith-hirsch",
+    "name": "Judith Hirsch"
+   },
+   {
+    "id": "s-hires",
+    "name": "S. Andrew Hires"
+   },
+   {
+    "id": "jean-bouteiller",
+    "name": "Jean Marie Charles Bouteiller"
+   },
+   {
+    "id": "vasilis-marmarelis",
+    "name": "Vasilis Marmarelis"
+   },
+   {
+    "id": "anand-joshi",
+    "name": "Anand Joshi"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "judith-hirsch",
+    "name": "Judith Hirsch"
+   },
+   {
+    "id": "sarah-bottjer",
+    "name": "Sarah Bottjer"
+   },
+   {
+    "id": "lauren-mcelvain",
+    "name": "Lauren McElvain"
+   },
+   {
+    "id": "jean-bouteiller",
+    "name": "Jean Marie Charles Bouteiller"
+   },
+   {
+    "id": "don-b-arnold",
+    "name": "Don B. Arnold"
+   }
+  ]
+ }
+}

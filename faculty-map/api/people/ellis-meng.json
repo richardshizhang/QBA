@@ -1,0 +1,283 @@
+{
+ "id": "ellis-meng",
+ "name": "Ellis Fan-Chuin Meng",
+ "title": "Shelly and Ofer Nemirovsky Chair in Convergent Bioscience and Professor of Biomedical Engineering and Electrical and Computer Engineering",
+ "department": "Biomedical Engineering",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "ellis.meng@usc.edu",
+ "website": "http://biomems.usc.edu",
+ "profile": "https://bme.usc.edu/directory/faculty/profile/?lname=Meng&fname=Ellis",
+ "photo": "https://viterbi.usc.edu/directory/images/d632ead86203c0ec186cf66fd5fa9729.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/ellis-meng.html",
+ "research": {
+  "areas": {
+   "all/field": "Imaging & biophysics",
+   "all/technique": "Imaging physics & devices"
+  },
+  "topics": [
+   {
+    "topic": "Neuroscience and Neural Engineering",
+    "share": 0.35
+   },
+   {
+    "topic": "Advanced MEMS and NEMS Technologies",
+    "share": 0.204
+   },
+   {
+    "topic": "Microfluidic and Capillary Electrophoresis Applications",
+    "share": 0.087
+   },
+   {
+    "topic": "Electrochemical sensors and biosensors",
+    "share": 0.044
+   },
+   {
+    "topic": "Advanced Sensor and Energy Harvesting Materials",
+    "share": 0.038
+   }
+  ],
+  "terms": [
+   "parylene",
+   "mems",
+   "electrochemical",
+   "implantable",
+   "drug delivery",
+   "impedance",
+   "wireless",
+   "electrode",
+   "polymer",
+   "electrodes",
+   "sensor",
+   "recording",
+   "sensing",
+   "devices",
+   "microfabrication",
+   "sensors",
+   "device",
+   "micromachining",
+   "biocompatible",
+   "neural recording"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Microfluidics, sensors and devices",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.561,
+   "papers": 125,
+   "of_papers": 219,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A wireless and passive multiplexable biomarker sensing system constructed entirely on a soft and flexible thin film",
+    "year": 2026,
+    "venue": "Sensors and Actuators B Chemical",
+    "url": "https://doi.org/10.1016/j.snb.2026.139813"
+   }
+  },
+  {
+   "method": "Robotics and motion analysis",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.052,
+   "papers": 18,
+   "of_papers": 219,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "An implantable microelectrode array for chronic in vivo epiretinal stimulation of the rat retina",
+    "year": 2020,
+    "venue": "Journal of Micromechanics and Microengineering",
+    "url": "https://doi.org/10.1088/1361-6439/abbb7d"
+   }
+  },
+  {
+   "method": "Neural data analysis",
+   "family": "Neural data",
+   "level": "demonstrated",
+   "share_of_papers": 0.023,
+   "papers": 4,
+   "of_papers": 219,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A Shared Resource for Building Polymer-Based Microelectrode Arrays as Neural Interfaces",
+    "year": 2023,
+    "venue": "International IEEE/EMBS Conference on Neural Engineering",
+    "url": "https://doi.org/10.1109/ner52421.2023.10123883"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.056,
+   "papers": 12,
+   "of_papers": 219,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Systematic evaluation of surgical insertion of flexible neural probe arrays into deeper brain targets using length modulation methods",
+    "year": 2026,
+    "venue": "Journal of Neural Engineering",
+    "url": "https://doi.org/10.1088/1741-2552/ae385c"
+   }
+  },
+  {
+   "method": "Imaging physics and reconstruction",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.042,
+   "papers": 10,
+   "of_papers": 219,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A review of implantable biosensors for closed-loop glucose control and other drug delivery applications",
+    "year": 2018,
+    "venue": "International Journal of Pharmaceutics",
+    "url": "https://doi.org/10.1016/j.ijpharm.2018.02.022"
+   }
+  },
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 219,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": 8,
+  "members_source": "website",
+  "members_page": "http://biomems.usc.edu/people.html",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 219,
+  "h_index": 41,
+  "citations": 6528,
+  "first_paper_year": 2000,
+  "papers_per_year": {
+   "2017": 9,
+   "2018": 8,
+   "2019": 7,
+   "2020": 8,
+   "2021": 6,
+   "2022": 3,
+   "2023": 7,
+   "2024": 8,
+   "2025": 12,
+   "2026": 11
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Systematic evaluation of surgical insertion of flexible neural probe arrays into deeper brain targets using length modulation methods",
+   "year": 2026,
+   "venue": "Journal of Neural Engineering",
+   "url": "https://doi.org/10.1088/1741-2552/ae385c"
+  },
+  {
+   "title": "Scaling beyond the vagus nerve: historical and contemporary progress on electrode-based small-diameter peripheral nerve interfaces",
+   "year": 2026,
+   "venue": "Bioelectronic Medicine",
+   "url": "https://doi.org/10.1186/s42234-025-00199-0"
+  },
+  {
+   "title": "A wireless and passive multiplexable biomarker sensing system constructed entirely on a soft and flexible thin film",
+   "year": 2026,
+   "venue": "Sensors and Actuators B Chemical",
+   "url": "https://doi.org/10.1016/j.snb.2026.139813"
+  },
+  {
+   "title": "Open-Source, Three-Dimensional Polymer Microelectrode Array for Multi-Region Hippocampal Recording",
+   "year": 2026,
+   "venue": "IEEE International Conference on Micro Electro Mechanical Systems (MEMS)",
+   "url": "https://doi.org/10.1109/mems64181.2026.11419261"
+  },
+  {
+   "title": "A Rolled Wireless Passive Inline Cross-Correlation Flow Sensor",
+   "year": 2026,
+   "venue": "IEEE International Conference on Micro Electro Mechanical Systems (MEMS)",
+   "url": "https://doi.org/10.1109/mems64181.2026.11419610"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "michael-khoo",
+   "name": "Michael C.K. Khoo",
+   "shared_papers": 1,
+   "strength": 0.5,
+   "years": [
+    2020,
+    2020
+   ]
+  },
+  {
+   "id": "maral-mousavi",
+   "name": "Maral Mousavi",
+   "shared_papers": 1,
+   "strength": 0.111,
+   "years": [
+    2026,
+    2026
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "maral-mousavi",
+    "name": "Maral Mousavi"
+   },
+   {
+    "id": "qifa-zhou",
+    "name": "Qifa Zhou"
+   },
+   {
+    "id": "gerald-loeb",
+    "name": "Gerald E. Loeb"
+   },
+   {
+    "id": "yaoheng-yang",
+    "name": "Yaoheng (Mack) Yang"
+   },
+   {
+    "id": "jesse-yen",
+    "name": "Jesse Tong-Pin Yen"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "peter-yingxiao-wang",
+    "name": "Peter Yingxiao Wang"
+   },
+   {
+    "id": "maral-mousavi",
+    "name": "Maral Mousavi"
+   },
+   {
+    "id": "gerald-loeb",
+    "name": "Gerald E. Loeb"
+   },
+   {
+    "id": "qifa-zhou",
+    "name": "Qifa Zhou"
+   },
+   {
+    "id": "yaoheng-yang",
+    "name": "Yaoheng (Mack) Yang"
+   }
+  ]
+ }
+}

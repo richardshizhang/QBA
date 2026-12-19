@@ -1,0 +1,280 @@
+{
+ "id": "morteza-dehghani",
+ "name": "Morteza Dehghani",
+ "title": "Professor of Psychology and Computer Science",
+ "department": "Psychology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "mdehghan@usc.edu",
+ "website": "https://calm-lab.org/",
+ "profile": "https://dornsife.usc.edu/profile/morteza-dehghani/",
+ "photo": "https://dornsife.usc.edu/wp-content/uploads/2023/04/photo_1048516-1-500x700.jpg?v=1793922531",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/morteza-dehghani.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Language models & health data"
+  },
+  "topics": [
+   {
+    "topic": "Psychology of Moral and Emotional Judgment",
+    "share": 0.168
+   },
+   {
+    "topic": "Social and Intergroup Psychology",
+    "share": 0.077
+   },
+   {
+    "topic": "Topic Modeling",
+    "share": 0.076
+   },
+   {
+    "topic": "Ethics and Social Impacts of AI",
+    "share": 0.07
+   },
+   {
+    "topic": "Computational and Text Analysis Methods",
+    "share": 0.068
+   }
+  ],
+  "terms": [
+   "moral",
+   "language",
+   "social",
+   "moralization",
+   "moral foundations",
+   "language models",
+   "large language",
+   "political",
+   "moral values",
+   "morality",
+   "social media",
+   "psychology",
+   "cultural",
+   "linguistic",
+   "iran",
+   "natural language",
+   "llms",
+   "purity",
+   "framing",
+   "computational linguistics"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Language models and text analysis",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.443,
+   "papers": 54,
+   "of_papers": 146,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "The Moral Foundations Reddit Corpus",
+    "year": 2026,
+    "venue": "Language Resources and Evaluation Conference (LREC)",
+    "url": "https://doi.org/10.63317/2b6xmbq3kphf"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.083,
+   "papers": 12,
+   "of_papers": 146,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "CVAT-BWV: A Web-Based Video Annotation Platform for Police Body-Worn Video",
+    "year": 2024,
+    "venue": "International Joint Conference on Artificial Intelligence",
+    "url": "https://doi.org/10.24963/ijcai.2024/1006"
+   }
+  },
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.043,
+   "papers": 7,
+   "of_papers": 146,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Structural Abstraction as an Inductive Bias for Non-Stationary Language Model Training",
+    "year": 2026,
+    "venue": "arXiv (Cornell University)",
+    "url": "https://doi.org/10.48550/arxiv.2603.17198"
+   }
+  }
+ ],
+ "lab": {
+  "members": 7,
+  "members_source": "website",
+  "members_page": "https://www.calm-lab.org/people",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 146,
+  "h_index": 36,
+  "citations": 4260,
+  "first_paper_year": 2006,
+  "papers_per_year": {
+   "2017": 12,
+   "2018": 10,
+   "2019": 12,
+   "2020": 8,
+   "2021": 7,
+   "2022": 5,
+   "2023": 10,
+   "2024": 13,
+   "2025": 8,
+   "2026": 14
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "The homogenizing effect of large language models on human expression and thought",
+   "year": 2026,
+   "venue": "Trends in Cognitive Sciences",
+   "url": "https://doi.org/10.1016/j.tics.2026.01.003"
+  },
+  {
+   "title": "The Moral Foundations Reddit Corpus",
+   "year": 2026,
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "url": "https://doi.org/10.63317/2b6xmbq3kphf"
+  },
+  {
+   "title": "The shrinking landscape of linguistic diversity in the age of large language models",
+   "year": 2026,
+   "venue": "Nature Human Behaviour",
+   "url": "https://doi.org/10.1038/s41562-026-02550-0"
+  },
+  {
+   "title": "Flip-Flop Consistency: Unsupervised Training for Robustness to Prompt Perturbations in LLMs",
+   "year": 2026,
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "url": "https://doi.org/10.18653/v1/2026.acl-long.71"
+  },
+  {
+   "title": "Tracing Moral Foundations in Large Language Models",
+   "year": 2026,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2601.05437"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "jonas-kaplan",
+   "name": "Jonas Kaplan",
+   "shared_papers": 7,
+   "strength": 1.147,
+   "years": [
+    2013,
+    2025
+   ]
+  },
+  {
+   "id": "mary-immordino-yang",
+   "name": "Mary Helen Immordino-Yang",
+   "shared_papers": 3,
+   "strength": 0.336,
+   "years": [
+    2013,
+    2017
+   ]
+  },
+  {
+   "id": "antonio-damasio",
+   "name": "Antonio Damasio",
+   "shared_papers": 2,
+   "strength": 0.211,
+   "years": [
+    2016,
+    2017
+   ]
+  },
+  {
+   "id": "john-monterosso",
+   "name": "John Monterosso",
+   "shared_papers": 1,
+   "strength": 0.167,
+   "years": [
+    2017,
+    2017
+   ]
+  },
+  {
+   "id": "hanna-damasio",
+   "name": "Hanna Damasio",
+   "shared_papers": 1,
+   "strength": 0.111,
+   "years": [
+    2016,
+    2016
+   ]
+  },
+  {
+   "id": "paul-thompson",
+   "name": "Paul Thompson",
+   "shared_papers": 1,
+   "strength": 0.111,
+   "years": [
+    2016,
+    2016
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "jonas-kaplan",
+    "name": "Jonas Kaplan"
+   },
+   {
+    "id": "xiao-fei-yang",
+    "name": "Xiao-Fei Yang"
+   },
+   {
+    "id": "mary-immordino-yang",
+    "name": "Mary Helen Immordino-Yang"
+   },
+   {
+    "id": "yan-liu",
+    "name": "Yan Liu"
+   },
+   {
+    "id": "antonio-damasio",
+    "name": "Antonio Damasio"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "yan-liu",
+    "name": "Yan Liu"
+   },
+   {
+    "id": "antoine-bechara",
+    "name": "Antoine Bechara"
+   },
+   {
+    "id": "lisa-aziz-zadeh",
+    "name": "Lisa Aziz-Zadeh"
+   },
+   {
+    "id": "jonas-kaplan",
+    "name": "Jonas Kaplan"
+   },
+   {
+    "id": "antonio-damasio",
+    "name": "Antonio Damasio"
+   }
+  ]
+ }
+}

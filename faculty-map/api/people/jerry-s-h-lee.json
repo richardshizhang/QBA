@@ -1,0 +1,412 @@
+{
+ "id": "jerry-s-h-lee",
+ "name": "Jerry S.H. Lee",
+ "title": "Associate Professor of Clinical Medicine, Chemical Engineering and Materials Sciences, and Quantitative and Computational Biology",
+ "department": "Medicine",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "jerry@eitm.org",
+ "website": "https://profiles.sc-ctsi.org/jerry.lee",
+ "profile": "https://keck.usc.edu/faculty-search/jerry-sh-lee/",
+ "photo": "https://static.wixstatic.com/media/be55f0_ddb9954f8c7840478fab08f2327db091~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_ddb9954f8c7840478fab08f2327db091~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/jerry-s-h-lee.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Cancer & cell systems",
+   "qcb/technique": "Machine learning & health data",
+   "all/field": "Cancer & clinical research",
+   "all/technique": "Single-cell analysis"
+  },
+  "topics": [
+   {
+    "topic": "Cancer Genomics and Diagnostics",
+    "share": 0.238
+   },
+   {
+    "topic": "Prostate Cancer Treatment and Research",
+    "share": 0.139
+   },
+   {
+    "topic": "Cellular Mechanics and Interactions",
+    "share": 0.052
+   },
+   {
+    "topic": "Advanced Proteomics Techniques and Applications",
+    "share": 0.035
+   },
+   {
+    "topic": "Research Data Management Practices",
+    "share": 0.031
+   }
+  ],
+  "terms": [
+   "cancer",
+   "tumor",
+   "liquid biopsy",
+   "circulating tumor",
+   "cell",
+   "patients",
+   "lift",
+   "clinical",
+   "ctc",
+   "ctcs",
+   "metastatic",
+   "equipment",
+   "cells",
+   "capacity",
+   "harmonization",
+   "prostate cancer",
+   "best practices",
+   "mcrpc",
+   "maximal",
+   "patient"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.178,
+   "papers": 24,
+   "of_papers": 131,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "An Inflection Point in Cancer Protein Biomarkers: What was and What's Next",
+    "year": 2023,
+    "venue": "Molecular & Cellular Proteomics",
+    "url": "https://doi.org/10.1016/j.mcpro.2023.100569"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.08,
+   "papers": 8,
+   "of_papers": 131,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Evaluating peer-to-peer bioinformatics education: a case study of student learning outcomes and community impact in an undergraduate multi-omic data analysis course",
+    "year": 2025,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.1101/2025.10.07.680870"
+   }
+  },
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.058,
+   "papers": 8,
+   "of_papers": 131,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Big Data and Artificial Intelligence in Cancer Drug Discovery: Promise, Challenges, and Emerging Opportunities",
+    "year": 2026,
+    "venue": "Cancers",
+    "url": "https://doi.org/10.3390/cancers18182939"
+   }
+  },
+  {
+   "method": "Health informatics",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.057,
+   "papers": 5,
+   "of_papers": 131,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "From Discovery to Practice and Survivorship: Building a National Real‐World Data Learning Healthcare Framework for Military and Veteran Cancer Patients",
+    "year": 2019,
+    "venue": "Clinical Pharmacology & Therapeutics",
+    "url": "https://doi.org/10.1002/cpt.1425"
+   }
+  },
+  {
+   "method": "Proteomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.054,
+   "papers": 7,
+   "of_papers": 131,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "(Invited) Advancing Convergence and Innovation in Cancer Research: National Cancer Institute Center for Strategic Scientific Initiatives (CSSI)",
+    "year": 2017,
+    "venue": "ECS Transactions",
+    "url": "https://doi.org/10.1149/08010.1315ecst"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.05,
+   "papers": 8,
+   "of_papers": 131,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Nondestructive, quantitative viability analysis of 3D tissue cultures using machine learning image segmentation",
+    "year": 2024,
+    "venue": "APL Bioengineering",
+    "url": "https://doi.org/10.1063/5.0189222"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.05,
+   "papers": 7,
+   "of_papers": 131,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract PR-012: Proteogenomic analysis of enriched tumor epithelium identifies prognostic signatures and an increased dependency of homologous recombination proficient cells on bmi1 in high grade serous ovarian cancer",
+    "year": 2024,
+    "venue": "Cancer Research",
+    "url": "https://doi.org/10.1158/1538-7445.ovarian23-pr-012"
+   }
+  },
+  {
+   "method": "Deep learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.041,
+   "papers": 3,
+   "of_papers": 131,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "An Inflection Point in Cancer Protein Biomarkers: What was and What's Next",
+    "year": 2023,
+    "venue": "Molecular & Cellular Proteomics",
+    "url": "https://doi.org/10.1016/j.mcpro.2023.100569"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.084,
+   "papers": 12,
+   "of_papers": 131,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract PO3-13-10: Proteogenomic characterization of primary invasive breast tumors from young women compared to matched tumors from older women",
+    "year": 2024,
+    "venue": "Cancer Research",
+    "url": "https://doi.org/10.1158/1538-7445.sabcs23-po3-13-10"
+   }
+  }
+ ],
+ "lab": {
+  "members": 3,
+  "members_source": "estimate",
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 131,
+  "h_index": 33,
+  "citations": 5016,
+  "first_paper_year": 1997,
+  "papers_per_year": {
+   "2017": 13,
+   "2018": 13,
+   "2019": 11,
+   "2020": 9,
+   "2021": 13,
+   "2022": 6,
+   "2023": 6,
+   "2024": 9,
+   "2025": 9,
+   "2026": 6
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Evaluating peer-to-peer bioinformatics education: a case study of student learning outcomes and community impact in an undergraduate multi-omic data analysis course",
+   "year": 2025,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.1101/2025.10.07.680870"
+  },
+  {
+   "title": "An Inflection Point in Cancer Protein Biomarkers: What was and What's Next",
+   "year": 2023,
+   "venue": "Molecular & Cellular Proteomics",
+   "url": "https://doi.org/10.1016/j.mcpro.2023.100569"
+  },
+  {
+   "title": "Recognition of Maximal Lift Capacity using the Polylift",
+   "year": 2021,
+   "venue": "Advances in Science Technology and Engineering Systems Journal",
+   "url": "https://doi.org/10.25046/aj060113"
+  },
+  {
+   "title": "Evaluating the impact of ideation and actualization of multidisciplinary research",
+   "year": 2021,
+   "venue": "Communications Physics",
+   "url": "https://doi.org/10.1038/s42005-021-00714-0"
+  },
+  {
+   "title": "From Discovery to Practice and Survivorship: Building a National Real‐World Data Learning Healthcare Framework for Military and Veteran Cancer Patients",
+   "year": 2019,
+   "venue": "Clinical Pharmacology & Therapeutics",
+   "url": "https://doi.org/10.1002/cpt.1425"
+  }
+ ],
+ "grants": [],
+ "collaborators_at_usc": [
+  {
+   "id": "peter-kuhn",
+   "name": "Peter Kuhn",
+   "shared_papers": 11,
+   "strength": 0.631,
+   "years": [
+    2018,
+    2025
+   ]
+  },
+  {
+   "id": "james-hicks",
+   "name": "James Hicks",
+   "shared_papers": 6,
+   "strength": 0.303,
+   "years": [
+    2019,
+    2023
+   ]
+  },
+  {
+   "id": "peter-calabrese",
+   "name": "Peter Calabrese",
+   "shared_papers": 1,
+   "strength": 0.167,
+   "years": [
+    2025,
+    2025
+   ]
+  },
+  {
+   "id": "paul-newton",
+   "name": "Paul Newton",
+   "shared_papers": 2,
+   "strength": 0.117,
+   "years": [
+    2020,
+    2020
+   ]
+  },
+  {
+   "id": "stacey-finley",
+   "name": "Stacey Finley",
+   "shared_papers": 1,
+   "strength": 0.067,
+   "years": [
+    2021,
+    2021
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "stacey-finley",
+    "name": "Stacey Finley"
+   },
+   {
+    "id": "ruishan-liu",
+    "name": "Ruishan Liu"
+   },
+   {
+    "id": "adam-maclean",
+    "name": "Adam MacLean"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "ruishan-liu",
+    "name": "Ruishan Liu"
+   },
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "liang-chen",
+    "name": "Liang Chen"
+   },
+   {
+    "id": "andrew-mcmahon",
+    "name": "Andrew McMahon"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "peter-kuhn",
+    "name": "Peter Kuhn"
+   },
+   {
+    "id": "james-hicks",
+    "name": "James Hicks"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "lindsay-renfro",
+    "name": "Lindsay Anne Renfro"
+   },
+   {
+    "id": "donald-barkauskas",
+    "name": "Donald A. Barkauskas"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "james-hicks",
+    "name": "James Hicks"
+   },
+   {
+    "id": "peter-kuhn",
+    "name": "Peter Kuhn"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "todd-alonzo",
+    "name": "Todd A. Alonzo"
+   },
+   {
+    "id": "jonathan-buckley",
+    "name": "Jonathan David Buckley"
+   }
+  ]
+ }
+}

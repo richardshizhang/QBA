@@ -1,0 +1,434 @@
+{
+ "id": "sheng-li",
+ "name": "Sheng Li",
+ "title": "Associate Professor of Cancer Biology and Quantitative and Computational Biology",
+ "department": "Cancer Biology",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "sli68423@usc.edu",
+ "website": "https://www.shenglilab.com/",
+ "profile": "https://keck.usc.edu/faculty-search/sheng-li/",
+ "photo": "https://static.wixstatic.com/media/be55f0_5b4fb6315ffd4d7ea37b52c13f3c40da~mv2.jpeg/v1/fill/w_240,h_300,al_c,q_85/be55f0_5b4fb6315ffd4d7ea37b52c13f3c40da~mv2.jpeg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/sheng-li.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Genomics & statistical genetics",
+   "qcb/technique": "Genomics & statistical genetics",
+   "all/field": "Genomics & statistical genetics",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Epigenetics and DNA Methylation",
+    "share": 0.2
+   },
+   {
+    "topic": "Acute Myeloid Leukemia Research",
+    "share": 0.171
+   },
+   {
+    "topic": "Genomics and Chromatin Dynamics",
+    "share": 0.069
+   },
+   {
+    "topic": "Hematopoietic Stem Cell Transplantation",
+    "share": 0.055
+   },
+   {
+    "topic": "Cancer Genomics and Diagnostics",
+    "share": 0.04
+   }
+  ],
+  "terms": [
+   "epigenetic heterogeneity",
+   "methylation",
+   "myeloid",
+   "leukemia",
+   "acute myeloid",
+   "dna methylation",
+   "nanopore",
+   "clonal",
+   "sequencing",
+   "cancer",
+   "tumor",
+   "hematopoietic stem",
+   "cells",
+   "aml",
+   "gene",
+   "cell",
+   "expression",
+   "hematopoiesis",
+   "genetic",
+   "epigenome"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.175,
+   "papers": 10,
+   "of_papers": 74,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Transcriptional heterogeneity predicts and enables clonal selection in ageing haematopoiesis",
+    "year": 2026,
+    "venue": "Research Square",
+    "url": "https://doi.org/10.21203/rs.3.rs-10046174/v1"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.145,
+   "papers": 10,
+   "of_papers": 74,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract 4398: TET2 accelerates clonal hematopoiesis in an age-dependent manner",
+    "year": 2024,
+    "venue": "Cancer Research",
+    "url": "https://doi.org/10.1158/1538-7445.am2024-4398"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.129,
+   "papers": 6,
+   "of_papers": 74,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "LongVerse: verified AI agents for Nanopore and PacBio DNA methylation analysis",
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.10.13.758965"
+   }
+  },
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.122,
+   "papers": 8,
+   "of_papers": 74,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract 4398: TET2 accelerates clonal hematopoiesis in an age-dependent manner",
+    "year": 2024,
+    "venue": "Cancer Research",
+    "url": "https://doi.org/10.1158/1538-7445.am2024-4398"
+   }
+  },
+  {
+   "method": "Deep learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.068,
+   "papers": 4,
+   "of_papers": 74,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Quantifying interpretation reproducibility in Vision Transformer models with TAVAC",
+    "year": 2024,
+    "venue": "Science Advances",
+    "url": "https://doi.org/10.1126/sciadv.abg0264"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.061,
+   "papers": 4,
+   "of_papers": 74,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Graph embedding and unsupervised learning predict genomic sub-compartments from HiC chromatin interaction data",
+    "year": 2020,
+    "venue": "Nature Communications",
+    "url": "https://doi.org/10.1038/s41467-020-14974-x"
+   }
+  },
+  {
+   "method": "Software, databases and curation",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.057,
+   "papers": 4,
+   "of_papers": 74,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "epihet for intra-tumoral epigenetic heterogeneity analysis and visualization",
+    "year": 2021,
+    "venue": "Scientific Reports",
+    "url": "https://doi.org/10.1038/s41598-020-79627-x"
+   }
+  },
+  {
+   "method": "High-dimensional statistics",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.053,
+   "papers": 3,
+   "of_papers": 74,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Deciphering Aging, Genetic, and Epigenetic Heterogeneity in Cancer Evolution: Toward Personalized Precision Preventative Medicine",
+    "year": 2025,
+    "venue": "Aging and Cancer",
+    "url": "https://doi.org/10.1002/aac2.12078"
+   }
+  },
+  {
+   "method": "Population genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.051,
+   "papers": 4,
+   "of_papers": 74,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract LB227: Accelerated intra-clonal transcriptomic diversification of hematopoietic stem cells during aging fuels leukemia evolution",
+    "year": 2024,
+    "venue": "Cancer Research",
+    "url": "https://doi.org/10.1158/1538-7445.am2024-lb227"
+   }
+  }
+ ],
+ "lab": {
+  "members": 8,
+  "members_source": "website",
+  "members_page": "https://www.shenglilab.com/people",
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 74,
+  "h_index": 31,
+  "citations": 6163,
+  "first_paper_year": 2003,
+  "papers_per_year": {
+   "2017": 3,
+   "2018": 2,
+   "2019": 3,
+   "2020": 15,
+   "2021": 5,
+   "2022": 3,
+   "2023": 3,
+   "2024": 4,
+   "2025": 8,
+   "2026": 3
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Transcriptional heterogeneity predicts and enables clonal selection in ageing haematopoiesis",
+   "year": 2026,
+   "venue": "Research Square",
+   "url": "https://doi.org/10.21203/rs.3.rs-10046174/v1"
+  },
+  {
+   "title": "LongVerse: verified AI agents for Nanopore and PacBio DNA methylation analysis",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.10.13.758965"
+  },
+  {
+   "title": "Advancing biological understanding of cellular senescence with computational multiomics",
+   "year": 2025,
+   "venue": "Nature Genetics",
+   "url": "https://doi.org/10.1038/s41588-025-02314-y"
+  },
+  {
+   "title": "NANOME: A Nextflow pipeline for haplotype-aware allele-specific consensus DNA methylation detection by nanopore long-read sequencing",
+   "year": 2025,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.1101/2025.06.29.662079"
+  },
+  {
+   "title": "Deciphering Aging, Genetic, and Epigenetic Heterogeneity in Cancer Evolution: Toward Personalized Precision Preventative Medicine",
+   "year": 2025,
+   "venue": "Aging and Cancer",
+   "url": "https://doi.org/10.1002/aac2.12078"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R35",
+   "title": "Computational interrogation of Epigenetic Regulation in Cellular Plasticity and Heterogeneity",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2026,
+   "end_date": "2031-01-31",
+   "url": "https://reporter.nih.gov/project-details/11269108",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NHGRI",
+   "kind": "U01",
+   "title": "Multi-omic phenotyping of human transcriptional regulators",
+   "role": "multi-PI",
+   "institution": "Jackson Laboratory",
+   "start_year": 2023,
+   "end_date": "2028-07-31",
+   "url": "https://reporter.nih.gov/project-details/10733155",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NCI",
+   "kind": "U01",
+   "title": "The impact of reduction of cellular senescence on age-related epigenetic heterogeneity",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2021,
+   "end_date": "2027-08-31",
+   "url": "https://reporter.nih.gov/project-details/10906373",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "U54",
+   "title": "The Jackson Laboratory Senescence Tissue Mapping Center (JAX-Sen TMC) - Data Analysis Core",
+   "role": "center project",
+   "institution": "Jackson Laboratory",
+   "start_year": 2022,
+   "end_date": "2026-07-31",
+   "url": "https://reporter.nih.gov/project-details/10683393",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "R56",
+   "title": "3D Genome Reorganization and Epigenome Dynamics of Clonal Hematopoiesis",
+   "role": "multi-PI",
+   "institution": "Jackson Laboratory",
+   "start_year": 2022,
+   "end_date": "2024-08-31",
+   "url": "https://reporter.nih.gov/project-details/10674252",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R35",
+   "title": "An Integrative Computational Framework for DNA Hydroxymethylation Data Mining and Interpretation",
+   "role": "PI",
+   "institution": "Jackson Laboratory",
+   "start_year": 2019,
+   "end_date": "2024-07-31",
+   "url": "https://reporter.nih.gov/project-details/10707018",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "andrew-smith",
+    "name": "Andrew Smith"
+   },
+   {
+    "id": "liang-chen",
+    "name": "Liang Chen"
+   },
+   {
+    "id": "jerry-s-h-lee",
+    "name": "Jerry S.H. Lee"
+   },
+   {
+    "id": "simon-tavare",
+    "name": "Simon Tavaré"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "andrew-smith",
+    "name": "Andrew Smith"
+   },
+   {
+    "id": "simon-tavare",
+    "name": "Simon Tavaré"
+   },
+   {
+    "id": "liang-chen",
+    "name": "Liang Chen"
+   },
+   {
+    "id": "andrew-mcmahon",
+    "name": "Andrew McMahon"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "andrew-smith",
+    "name": "Andrew Smith"
+   },
+   {
+    "id": "kimberly-siegmund",
+    "name": "Kimberly Siegmund"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "james-hicks",
+    "name": "James Hicks"
+   },
+   {
+    "id": "jonathan-buckley",
+    "name": "Jonathan David Buckley"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "james-hicks",
+    "name": "James Hicks"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "andrew-smith",
+    "name": "Andrew Smith"
+   },
+   {
+    "id": "kelly-street",
+    "name": "Kelly N. Street"
+   },
+   {
+    "id": "simon-tavare",
+    "name": "Simon Tavaré"
+   }
+  ]
+ }
+}

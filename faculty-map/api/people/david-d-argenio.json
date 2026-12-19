@@ -1,0 +1,284 @@
+{
+ "id": "david-d-argenio",
+ "name": "David Z D'Argenio",
+ "title": "Chonette Chair in Biomedical Technology and Professor of Biomedical Engineering",
+ "department": "Biomedical Engineering",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "dargenio@usc.edu",
+ "website": "http://bmsr.usc.edu",
+ "profile": "https://bme.usc.edu/directory/faculty/profile/?lname=DArgenio&fname=David",
+ "photo": "https://viterbi.usc.edu/directory/images/3af6d0c63dd09938927f12426c19352a.png",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/david-d-argenio.html",
+ "research": {
+  "areas": {
+   "all/field": "Cancer & clinical research",
+   "all/technique": "Dynamical modeling & control"
+  },
+  "topics": [
+   {
+    "topic": "Antibiotics Pharmacokinetics and Efficacy",
+    "share": 0.119
+   },
+   {
+    "topic": "Monoclonal and Polyclonal Antibodies Research",
+    "share": 0.081
+   },
+   {
+    "topic": "Statistical Methods in Clinical Trials",
+    "share": 0.071
+   },
+   {
+    "topic": "Pancreatic function and diabetes",
+    "share": 0.069
+   },
+   {
+    "topic": "Neutropenia and Cancer Infections",
+    "share": 0.068
+   }
+  ],
+  "terms": [
+   "pharmacokinetics",
+   "pharmacokinetic",
+   "pharmacodynamic",
+   "modeling",
+   "drug",
+   "pharmacokinetic-pharmacodynamic",
+   "subcutaneous",
+   "model",
+   "monoclonal",
+   "pharmacodynamics",
+   "clearance",
+   "population pharmacokinetic",
+   "administration",
+   "estimation",
+   "bioavailability",
+   "insulin",
+   "granulocyte",
+   "plasma",
+   "pharmacology",
+   "dosing"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Pharmacokinetic modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.608,
+   "papers": 72,
+   "of_papers": 118,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Physiologically Based Modeling to Predict Monoclonal Antibody Pharmacokinetics in Humans from in vitro Physiochemical Properties",
+    "year": 2022,
+    "venue": "mAbs",
+    "url": "https://doi.org/10.1080/19420862.2022.2056944"
+   }
+  },
+  {
+   "method": "Dynamical systems and differential equations",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.287,
+   "papers": 33,
+   "of_papers": 118,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Physiologically Based Modeling to Predict Monoclonal Antibody Pharmacokinetics in Humans from in vitro Physiochemical Properties",
+    "year": 2022,
+    "venue": "mAbs",
+    "url": "https://doi.org/10.1080/19420862.2022.2056944"
+   }
+  },
+  {
+   "method": "Bayesian modeling",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.127,
+   "papers": 19,
+   "of_papers": 118,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "An Analysis of Glucose Effectiveness in Subjects With or Without Type 2 Diabetes via Hierarchical Modeling",
+    "year": 2021,
+    "venue": "Frontiers in Endocrinology",
+    "url": "https://doi.org/10.3389/fendo.2021.641713"
+   }
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.05,
+   "papers": 4,
+   "of_papers": 118,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Population-based meta-analysis of roxithromycin pharmacokinetics: dosing implications of saturable absorption and protein binding",
+    "year": 2016,
+    "venue": "Journal of Antimicrobial Chemotherapy",
+    "url": "https://doi.org/10.1093/jac/dkw553"
+   }
+  },
+  {
+   "method": "Robotics and motion analysis",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 118,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  },
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "potential",
+   "share_of_papers": 0.098,
+   "papers": 10,
+   "of_papers": 118,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Modeling Ribavirin‐Induced Anemia in Patients with Chronic Hepatitis C Virus",
+    "year": 2016,
+    "venue": "CPT Pharmacometrics & Systems Pharmacology",
+    "url": "https://doi.org/10.1002/psp4.12058"
+   }
+  },
+  {
+   "method": "Software, databases and curation",
+   "family": "Engineering",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 118,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 118,
+  "h_index": 27,
+  "citations": 2875,
+  "first_paper_year": 1979,
+  "papers_per_year": {
+   "2017": 4,
+   "2018": 1,
+   "2019": 1,
+   "2020": 7,
+   "2021": 5,
+   "2022": 3,
+   "2023": 1,
+   "2024": 2,
+   "2025": 0,
+   "2026": 2
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Physiologically Based Modeling to Predict Monoclonal Antibody Pharmacokinetics in Humans from in vitro Physiochemical Properties",
+   "year": 2022,
+   "venue": "mAbs",
+   "url": "https://doi.org/10.1080/19420862.2022.2056944"
+  },
+  {
+   "title": "Monoclonal Antibody Pharmacokinetics in Cynomolgus Monkeys Following Subcutaneous Administration: Physiologically Based Model Predictions from Physiochemical Properties",
+   "year": 2022,
+   "venue": "The AAPS Journal",
+   "url": "https://doi.org/10.1208/s12248-022-00772-4"
+  },
+  {
+   "title": "An Analysis of Glucose Effectiveness in Subjects With or Without Type 2 Diabetes via Hierarchical Modeling",
+   "year": 2021,
+   "venue": "Frontiers in Endocrinology",
+   "url": "https://doi.org/10.3389/fendo.2021.641713"
+  },
+  {
+   "title": "A whole‐body circulatory neutrophil model with application to predicting clinical neutropenia from in vitro studies",
+   "year": 2021,
+   "venue": "CPT Pharmacometrics & Systems Pharmacology",
+   "url": "https://doi.org/10.1002/psp4.12620"
+  },
+  {
+   "title": "Predicting monoclonal antibody pharmacokinetics following subcutaneous administration via whole-body physiologically-based modeling",
+   "year": 2020,
+   "venue": "Journal of Pharmacokinetics and Pharmacodynamics",
+   "url": "https://doi.org/10.1007/s10928-020-09691-3"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "vasilis-marmarelis",
+   "name": "Vasilis Marmarelis",
+   "shared_papers": 2,
+   "strength": 0.533,
+   "years": [
+    1994,
+    2013
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "willem-collier",
+    "name": "Willem H. Collier"
+   },
+   {
+    "id": "stacey-finley",
+    "name": "Stacey Finley"
+   },
+   {
+    "id": "eun-chung",
+    "name": "Eun Ji Chung"
+   },
+   {
+    "id": "lindsay-renfro",
+    "name": "Lindsay Anne Renfro"
+   },
+   {
+    "id": "wendy-mack",
+    "name": "Wendy Jean Mack"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "vasilis-marmarelis",
+    "name": "Vasilis Marmarelis"
+   },
+   {
+    "id": "willem-collier",
+    "name": "Willem H. Collier"
+   },
+   {
+    "id": "stacey-finley",
+    "name": "Stacey Finley"
+   },
+   {
+    "id": "gerald-loeb",
+    "name": "Gerald E. Loeb"
+   },
+   {
+    "id": "wendy-mack",
+    "name": "Wendy Jean Mack"
+   }
+  ]
+ }
+}

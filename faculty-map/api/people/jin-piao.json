@@ -1,0 +1,276 @@
+{
+ "id": "jin-piao",
+ "name": "Jin Piao",
+ "title": null,
+ "department": "Biostatistics and Health Data Science",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": null,
+ "profile": "https://keck.usc.edu/faculty-search/jin-piao/",
+ "photo": "https://researcherprofiles.org/profile/Modules/CustomViewPersonGeneralInfo/PhotoHandler.ashx?NodeID=177670&cachekey=e893594a-387a-4a97-becb-9204b3ecc530",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/jin-piao.html",
+ "research": {
+  "areas": {
+   "all/field": "Cancer & clinical research",
+   "all/technique": "Clinical trials & biostatistics"
+  },
+  "topics": [
+   {
+    "topic": "Hepatocellular Carcinoma Treatment and Prognosis",
+    "share": 0.139
+   },
+   {
+    "topic": "Testicular diseases and treatments",
+    "share": 0.089
+   },
+   {
+    "topic": "Cancer Genomics and Diagnostics",
+    "share": 0.079
+   },
+   {
+    "topic": "Meta-analysis and systematic reviews",
+    "share": 0.069
+   },
+   {
+    "topic": "Melanoma and MAPK Pathways",
+    "share": 0.061
+   }
+  ],
+  "terms": [
+   "pediatric",
+   "patients",
+   "tumors",
+   "oncology group",
+   "children",
+   "tumor",
+   "hepatoblastoma",
+   "mir-371a-3p",
+   "survival",
+   "cancer",
+   "carcinoma",
+   "pediatric match",
+   "trial",
+   "publication bias",
+   "germ cell",
+   "enrolled",
+   "nasopharyngeal carcinoma",
+   "expectation-maximization algorithm",
+   "event-free",
+   "cog"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.234,
+   "papers": 19,
+   "of_papers": 76,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Evaluating the Prognostic Relevance of Pre-Treatment Epstein–Barr Virus Levels in Non-Endemic Pediatric Nasopharyngeal Carcinoma",
+    "year": 2026,
+    "venue": "Cancers",
+    "url": "https://doi.org/10.3390/cancers18172800"
+   }
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.078,
+   "papers": 5,
+   "of_papers": 76,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Copas-like selection model to correct publication bias in systematic review of diagnostic test studies",
+    "year": 2018,
+    "venue": "Statistical Methods in Medical Research",
+    "url": "https://doi.org/10.1177/0962280218791602"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.214,
+   "papers": 17,
+   "of_papers": 76,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "The landscape of pediatric hepatocellular carcinoma and fibrolamellar carcinoma: A report from the Children’s Hepatic tumors International Collaboration (CHIC)",
+    "year": 2026,
+    "venue": "Cancer",
+    "url": "https://doi.org/10.1002/cncr.70413"
+   }
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.044,
+   "papers": 3,
+   "of_papers": 76,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "HPV16 E6 mutations and p53 codon72 polymorphism among women with cervical intraepithelial neoplasia 2 and 3 in China.",
+    "year": 2016,
+    "venue": "PubMed",
+    "url": "https://openalex.org/W2997632422"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 76,
+  "h_index": 20,
+  "citations": 1281,
+  "first_paper_year": 2009,
+  "papers_per_year": {
+   "2017": 5,
+   "2018": 3,
+   "2019": 8,
+   "2020": 6,
+   "2021": 7,
+   "2022": 8,
+   "2023": 11,
+   "2024": 7,
+   "2025": 8,
+   "2026": 5
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "A Multi-institutional Pooled Analysis Demonstrates That Circulating miR-371a-3p Alone is Sufficient for Testicular Malignant Germ Cell Tumor Diagnosis",
+   "year": 2021,
+   "venue": "Clinical Genitourinary Cancer",
+   "url": "https://doi.org/10.1016/j.clgc.2021.08.006"
+  },
+  {
+   "title": "Semiparametric Model for Bivariate Survival Data Subject to Biased Sampling",
+   "year": 2019,
+   "venue": "Journal of the Royal Statistical Society Series B (Statistical Methodology)",
+   "url": "https://doi.org/10.1111/rssb.12308"
+  },
+  {
+   "title": "Copas-like selection model to correct publication bias in systematic review of diagnostic test studies",
+   "year": 2018,
+   "venue": "Statistical Methods in Medical Research",
+   "url": "https://doi.org/10.1177/0962280218791602"
+  },
+  {
+   "title": "Maximum likelihood estimation and EM algorithm of Copas-like selection model for publication bias correction",
+   "year": 2017,
+   "venue": "Biostatistics",
+   "url": "https://doi.org/10.1093/biostatistics/kxx004"
+  },
+  {
+   "title": "Semiparametric model and inference for spontaneous abortion data with a cured proportion and biased sampling",
+   "year": 2017,
+   "venue": "Biostatistics",
+   "url": "https://doi.org/10.1093/biostatistics/kxx024"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "todd-alonzo",
+   "name": "Todd A. Alonzo",
+   "shared_papers": 20,
+   "strength": 1.137,
+   "years": [
+    2019,
+    2026
+   ]
+  },
+  {
+   "id": "michelle-nuno",
+   "name": "Michelle Nuno",
+   "shared_papers": 8,
+   "strength": 0.688,
+   "years": [
+    2021,
+    2025
+   ]
+  },
+  {
+   "id": "lingyun-ji",
+   "name": "Lingyun Ji",
+   "shared_papers": 2,
+   "strength": 0.4,
+   "years": [
+    2019,
+    2025
+   ]
+  },
+  {
+   "id": "lindsay-renfro",
+   "name": "Lindsay Anne Renfro",
+   "shared_papers": 1,
+   "strength": 0.2,
+   "years": [
+    2019,
+    2019
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "lindsay-renfro",
+    "name": "Lindsay Anne Renfro"
+   },
+   {
+    "id": "lingyun-ji",
+    "name": "Lingyun Ji"
+   },
+   {
+    "id": "donald-barkauskas",
+    "name": "Donald A. Barkauskas"
+   },
+   {
+    "id": "todd-alonzo",
+    "name": "Todd A. Alonzo"
+   },
+   {
+    "id": "natalie-delrocco",
+    "name": "Natalie Delrocco"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "lindsay-renfro",
+    "name": "Lindsay Anne Renfro"
+   },
+   {
+    "id": "natalie-delrocco",
+    "name": "Natalie Delrocco"
+   },
+   {
+    "id": "donald-barkauskas",
+    "name": "Donald A. Barkauskas"
+   },
+   {
+    "id": "michelle-nuno",
+    "name": "Michelle Nuno"
+   },
+   {
+    "id": "todd-alonzo",
+    "name": "Todd A. Alonzo"
+   }
+  ]
+ }
+}

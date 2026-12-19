@@ -1,0 +1,1120 @@
+{
+ "id": "arthur-toga",
+ "name": "Arthur Toga",
+ "title": "Ghada Irani Chair in Neuroscience; Provost Professor of Ophthalmology, Neurology, Psychiatry and Behavioral Sciences, Radiology, Biomedical Engineering, and Quantitative and Computational Biology",
+ "department": "Ophthalmology",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "toga@loni.usc.edu",
+ "website": "http://loni.usc.edu/about_loni/people/indiv_detail.php?people_id=1",
+ "profile": "https://keck.usc.edu/faculty-search/arthur-w-toga/",
+ "photo": "https://static.wixstatic.com/media/be55f0_5de5a297949c4d568cba5bfabcdc6ae6~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_5de5a297949c4d568cba5bfabcdc6ae6~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/arthur-toga.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Brain imaging & brain health",
+   "qcb/technique": "Neuroimaging analysis",
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Neuroimaging analysis"
+  },
+  "topics": [
+   {
+    "topic": "Dementia and Cognitive Impairment Research",
+    "share": 0.317
+   },
+   {
+    "topic": "Advanced Neuroimaging Techniques and Applications",
+    "share": 0.112
+   },
+   {
+    "topic": "Medical Image Segmentation Techniques",
+    "share": 0.088
+   },
+   {
+    "topic": "Functional Brain Connectivity Studies",
+    "share": 0.044
+   },
+   {
+    "topic": "Alzheimer's disease research and treatments",
+    "share": 0.041
+   }
+  ],
+  "terms": [
+   "brain",
+   "alzheimer",
+   "alzheimer disease",
+   "neuroimaging",
+   "mri",
+   "cognitive",
+   "cortical",
+   "white matter",
+   "imaging",
+   "cognitive impairment",
+   "cortex",
+   "brain structure",
+   "dementia",
+   "mild cognitive",
+   "atrophy",
+   "tau",
+   "gray matter",
+   "hippocampal",
+   "amyloid",
+   "volume"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.501,
+   "papers": 814,
+   "of_papers": 1633,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Brain Atlases: An Updated View",
+    "year": 2025,
+    "venue": "Neuromethods",
+    "url": "https://doi.org/10.1007/978-1-0716-4438-6_9"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.113,
+   "papers": 197,
+   "of_papers": 1633,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Correlations and associations between fluid‐based and morphometric imaging biomarkers through interrogation and integration of data and analysis across two data platforms",
+    "year": 2022,
+    "venue": "Alzheimer s & Dementia",
+    "url": "https://doi.org/10.1002/alz.060679"
+   }
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.075,
+   "papers": 130,
+   "of_papers": 1633,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Mapping Complex Brain Torque Components and Their Genetic and Phenomic Architecture in 24,112 healthy individuals",
+    "year": 2021,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.1101/2021.03.09.434625"
+   }
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.068,
+   "papers": 91,
+   "of_papers": 1633,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Association of APOEε4 with Centiloids in Hispanic and non‐Hispanic white cohorts",
+    "year": 2025,
+    "venue": "Alzheimer s & Dementia",
+    "url": "https://doi.org/10.1002/alz70856_098065"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.046,
+   "papers": 70,
+   "of_papers": 1633,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Identification of Dysregulated Genes for Late-Onset Alzheimer's Disease Using Gene Expression Data in Brain.",
+    "year": 2020,
+    "venue": "PubMed",
+    "url": "https://openalex.org/W3112476477"
+   }
+  },
+  {
+   "method": "Software, databases and curation",
+   "family": "Engineering",
+   "level": "demonstrated",
+   "share_of_papers": 0.017,
+   "papers": 20,
+   "of_papers": 1633,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Identification of Dysregulated Genes for Late-Onset Alzheimer's Disease Using Gene Expression Data in Brain.",
+    "year": 2020,
+    "venue": "PubMed",
+    "url": "https://openalex.org/W3112476477"
+   }
+  },
+  {
+   "method": "Clinical trials and survival analysis",
+   "family": "Statistics",
+   "level": "potential",
+   "share_of_papers": 0.064,
+   "papers": 95,
+   "of_papers": 1633,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Sharing of Alzheimer’s Disease Research Data in the Global Alzheimer’s Association Interactive Network",
+    "year": 2022,
+    "venue": "Cambridge University Press eBooks",
+    "url": "https://doi.org/10.1017/9781108975759.035"
+   }
+  },
+  {
+   "method": "Neural data analysis",
+   "family": "Neural data",
+   "level": "potential",
+   "share_of_papers": 0.004,
+   "papers": 10,
+   "of_papers": 1633,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Cortical spreading depression produces long-term disruption of activity-related changes in cerebral blood volume and neurovascular coupling",
+    "year": 2005,
+    "venue": "Journal of Biomedical Optics",
+    "url": "https://doi.org/10.1117/1.1852556"
+   }
+  },
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.003,
+   "papers": 6,
+   "of_papers": 1633,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Genetic modifiers of APOE-ε4-associated cognitive decline",
+    "year": 2026,
+    "venue": "Nature Communications",
+    "url": "https://doi.org/10.1038/s41467-026-68933-z"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.002,
+   "papers": 3,
+   "of_papers": 1633,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Genetic architecture of the limbic white matter microstructure in aging and Alzheimer's Disease",
+    "year": 2026,
+    "venue": "Alzheimer s & Dementia",
+    "url": "https://doi.org/10.1002/alz.71630"
+   }
+  },
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 1633,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": 9,
+  "members_source": "estimate",
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 1633,
+  "h_index": 179,
+  "citations": 146653,
+  "first_paper_year": 1975,
+  "papers_per_year": {
+   "2017": 28,
+   "2018": 57,
+   "2019": 66,
+   "2020": 71,
+   "2021": 67,
+   "2022": 51,
+   "2023": 59,
+   "2024": 54,
+   "2025": 71,
+   "2026": 58
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "The quest to share data",
+   "year": 2025,
+   "venue": "Frontiers in Neuroinformatics",
+   "url": "https://doi.org/10.3389/fninf.2025.1570568"
+  },
+  {
+   "title": "Brain Atlases: An Updated View",
+   "year": 2025,
+   "venue": "Neuromethods",
+   "url": "https://doi.org/10.1007/978-1-0716-4438-6_9"
+  },
+  {
+   "title": "Enhancing interoperability features in the Global Alzheimer's Association Interactive Network",
+   "year": 2025,
+   "venue": "Alzheimer s & Dementia",
+   "url": "https://doi.org/10.1002/alz70860_101704"
+  },
+  {
+   "title": "Improved Data Reporting in Alzheimer's Publications with Layered Digital Media ‐ Schol‐AR",
+   "year": 2025,
+   "venue": "Alzheimer s & Dementia",
+   "url": "https://doi.org/10.1002/alz70855_100522"
+  },
+  {
+   "title": "Association of APOEε4 with Centiloids in Hispanic and non‐Hispanic white cohorts",
+   "year": 2025,
+   "venue": "Alzheimer s & Dementia",
+   "url": "https://doi.org/10.1002/alz70856_098065"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "P30",
+   "title": "Alzheimer's Disease Research Centers",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2020,
+   "end_date": "2030-03-31",
+   "url": "https://reporter.nih.gov/project-details/11382447",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "U19",
+   "title": "Informatics Core",
+   "role": "center project",
+   "institution": "Northern California Institute for Research and Education",
+   "start_year": 2004,
+   "end_date": "2028-07-31",
+   "url": "https://reporter.nih.gov/project-details/11395240",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "T32",
+   "title": "Training in the Multiscale and Multimodal Analysis of Biomarkers in Alzheimer’s Disease",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2018,
+   "end_date": "2028-04-30",
+   "url": "https://reporter.nih.gov/project-details/11374499",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "P01",
+   "title": "Vascular Contributions to Dementia and Genetic Risk Factors for Alzheimer's Disease",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2016,
+   "end_date": "2028-03-31",
+   "url": "https://reporter.nih.gov/project-details/11377196",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "R56",
+   "title": "SCAN: Standardized, Centralized Alzheimer's and Related Dementias Neuroimaging",
+   "role": "multi-PI",
+   "institution": "UC Berkeley",
+   "start_year": 2026,
+   "end_date": "2027-08-31",
+   "url": "https://reporter.nih.gov/project-details/11617743",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "U19",
+   "title": "The Health & Aging Brain Study - Health Disparities (HABS-HD)",
+   "role": "multi-PI",
+   "institution": "University of North Texas Health Science Center",
+   "start_year": 2022,
+   "end_date": "2027-08-31",
+   "url": "https://reporter.nih.gov/project-details/11412481",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "U24",
+   "title": "Alzheimer's Disease Sequencing Project Phenotype Harmonization Consortium",
+   "role": "multi-PI",
+   "institution": "Vanderbilt University Medical Center",
+   "start_year": 2021,
+   "end_date": "2027-08-31",
+   "url": "https://reporter.nih.gov/project-details/11176283",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "R25",
+   "title": "Neurocognitive Aging & Analytics Research Education (NAARE)",
+   "role": "multi-PI",
+   "institution": "California State University Fullerton",
+   "start_year": 2021,
+   "end_date": "2027-05-31",
+   "url": "https://reporter.nih.gov/project-details/11135583",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "R01",
+   "title": "Health and Aging Brain among Latino Elders (HABLE-AT(N)) Study",
+   "role": "multi-PI",
+   "institution": "University of North Texas Health Science Center",
+   "start_year": 2020,
+   "end_date": "2027-04-30",
+   "url": "https://reporter.nih.gov/project-details/10829437",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "R24",
+   "title": "Data Archive for the Brain Initiative (DABI)",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2018,
+   "end_date": "2025-05-31",
+   "url": "https://reporter.nih.gov/project-details/10428480",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "OD",
+   "kind": "S10",
+   "title": "High Capacity, High Performance Storage System for Neuroscience",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2022,
+   "end_date": "2024-09-22",
+   "url": "https://reporter.nih.gov/project-details/10425960",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIBIB",
+   "kind": "P41",
+   "title": "Laboratory of Neuro Imaging Resource (LONIR)",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 1998,
+   "end_date": "2024-02-29",
+   "url": "https://reporter.nih.gov/project-details/10427161",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NINDS",
+   "kind": "U54",
+   "title": "The Epilepsy Bioinformatics Study for Antiepileptogenic Therapy (EpiBioS4Rx)",
+   "role": "multi-PI",
+   "institution": "USC",
+   "start_year": 2017,
+   "end_date": "2023-11-30",
+   "url": "https://reporter.nih.gov/project-details/10368714",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "R01",
+   "title": "Seattle Longitudinal Study: Archiving, Harmonizing and Augmenting Alzheimer's Disease Relevant Data Sets",
+   "role": "multi-PI",
+   "institution": "University of Washington",
+   "start_year": 2017,
+   "end_date": "2023-05-31",
+   "url": "https://reporter.nih.gov/project-details/9977768",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "R01",
+   "title": "Health Disparities in Alzheimer's Disease and Mild Cognitive Impairment among Mexican Americans",
+   "role": "multi-PI",
+   "institution": "University of North Texas Health Science Center",
+   "start_year": 2017,
+   "end_date": "2023-05-31",
+   "url": "https://reporter.nih.gov/project-details/10165436",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "R01",
+   "title": "Effects of physical activity on brain function and network connectivity in MCI",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2015,
+   "end_date": "2023-04-30",
+   "url": "https://reporter.nih.gov/project-details/10166285",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "U01",
+   "title": "Neurodegeneration in Aging Down Syndrome (NiAD): A Longitudinal Study of Cognition and Biomarkers of Alzheimer's Disease – Supplement Loni Harmonization",
+   "role": "multi-PI",
+   "institution": "University of Pittsburgh",
+   "start_year": 2015,
+   "end_date": "2022-04-30",
+   "url": "https://reporter.nih.gov/project-details/9858657",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "P50",
+   "title": "Data Management and Statistical Core",
+   "role": "center project",
+   "institution": "USC",
+   "start_year": null,
+   "end_date": "2021-03-31",
+   "url": "https://reporter.nih.gov/project-details/9692618",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIBIB",
+   "kind": "U54",
+   "title": "Big Data for Discovery Science",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2014,
+   "end_date": "2020-09-30",
+   "url": "https://reporter.nih.gov/project-details/9516721",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIA",
+   "kind": "R56",
+   "title": "Amyloid Burden among Mexican Americans",
+   "role": "multi-PI",
+   "institution": "University of North Texas Health Science Center",
+   "start_year": 2018,
+   "end_date": "2020-07-31",
+   "url": "https://reporter.nih.gov/project-details/9783184",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "R01",
+   "title": "Genetic Influences on Human Neuroanatomical Shapes",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2012,
+   "end_date": "2019-03-31",
+   "url": "https://reporter.nih.gov/project-details/9046531",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCRR",
+   "kind": "P41",
+   "title": "Computational Anatomy and Multidimensional Modeling",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 1998,
+   "end_date": "2012-09-06",
+   "url": "https://reporter.nih.gov/project-details/8123368",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCRR",
+   "kind": "U54",
+   "title": "Center for Computational Biology (CCB)(RMI)",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 2004,
+   "end_date": "2012-01-31",
+   "url": "https://reporter.nih.gov/project-details/8112996",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "R01",
+   "title": "Collaborative Brain Mapping: Tools for Sharing",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 2004,
+   "end_date": "2011-07-31",
+   "url": "https://reporter.nih.gov/project-details/7484261",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCRR",
+   "kind": "U24",
+   "title": "Mouse BIRN",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 2005,
+   "end_date": "2011-04-30",
+   "url": "https://reporter.nih.gov/project-details/7630613",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCRR",
+   "kind": "S10",
+   "title": "Optimizing a Pipelined HPCC Processing Environment for Computational Neuroscience",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 2008,
+   "end_date": "2010-12-14",
+   "url": "https://reporter.nih.gov/project-details/7595539",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIBIB",
+   "kind": "U54",
+   "title": "Slicer-loni pipeline integration environment (slipie)",
+   "role": "center project",
+   "institution": "Brigham and Women's Hospital",
+   "start_year": 2004,
+   "end_date": "2010-07-31",
+   "url": "https://reporter.nih.gov/project-details/7669316",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCRR",
+   "kind": "S10",
+   "title": "Distributed Supercomputing for Brain Mapping",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 2009,
+   "end_date": "2010-05-06",
+   "url": "https://reporter.nih.gov/project-details/7498170",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "R01",
+   "title": "Characteristics of perfusion related cortical signals",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 1995,
+   "end_date": "2009-02-28",
+   "url": "https://reporter.nih.gov/project-details/7032238",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NLM",
+   "kind": "R01",
+   "title": "A Multidimensional Alzheimer's Disease Brain Atlas",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 1995,
+   "end_date": "2008-01-31",
+   "url": "https://reporter.nih.gov/project-details/6945898",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCRR",
+   "kind": "P41",
+   "title": "Birn",
+   "role": "center project",
+   "institution": "UC San Diego",
+   "start_year": 2004,
+   "end_date": "2007-04-30",
+   "url": "https://reporter.nih.gov/project-details/7358101",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCRR",
+   "kind": "P41",
+   "title": "2004 redington lecture, digital brain atlases",
+   "role": "center project",
+   "institution": "Duke University",
+   "start_year": 2004,
+   "end_date": "2005-06-30",
+   "url": "https://reporter.nih.gov/project-details/6977840",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCRR",
+   "kind": "C06",
+   "title": "An informatics facility for neuroimaging",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 2000,
+   "end_date": "2005-06-30",
+   "url": "https://reporter.nih.gov/project-details/6254918",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "T32",
+   "title": "Training program in neuroimaging",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 1996,
+   "end_date": "2005-06-30",
+   "url": "https://reporter.nih.gov/project-details/6607303",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIBIB",
+   "kind": "R01",
+   "title": "A multimodal multidimensional MAP of the mouse brain",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 1999,
+   "end_date": "2005-05-31",
+   "url": "https://reporter.nih.gov/project-details/6603388",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "P20",
+   "title": "Computional Brain Biology from Genotype to Phenotype",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 2002,
+   "end_date": "2005-01-31",
+   "url": "https://reporter.nih.gov/project-details/6706881",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "R01",
+   "title": "A multimodal multidimensional MAP of the mouse brain",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 1999,
+   "end_date": "2004-05-31",
+   "url": "https://reporter.nih.gov/project-details/6539066",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIMH",
+   "kind": "P01",
+   "title": "Core--computer/network",
+   "role": "center project",
+   "institution": "UCLA",
+   "start_year": 1997,
+   "end_date": "2003-06-30",
+   "url": "https://reporter.nih.gov/project-details/6661561",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NINDS",
+   "kind": "R01",
+   "title": "Modeling brain morphology in 4D",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 1990,
+   "end_date": "2002-08-31",
+   "url": "https://reporter.nih.gov/project-details/6187381",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": null,
+   "title": "Enabling Distributed Graphics Supercomputing for Neuroinformatics",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 2001,
+   "end_date": "2002-07-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0118928",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCRR",
+   "kind": "S10",
+   "title": "Distributed graphics supercomputing for neuroinformatics",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 2001,
+   "end_date": "2002-03-31",
+   "url": "https://reporter.nih.gov/project-details/6291367",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": null,
+   "title": "Adaptive Algorithms for a Deformable Brain",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 1996,
+   "end_date": "2001-11-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9601356",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "IOS",
+   "kind": null,
+   "title": "Field Potential and Optical Intrinsic Signals in Active Short Term Memory",
+   "role": "co-PI",
+   "institution": "UCLA",
+   "start_year": 1999,
+   "end_date": "2001-09-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9905053",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCRR",
+   "kind": "R01",
+   "title": "Quantitative transformations of digital brain",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 1990,
+   "end_date": "1999-09-29",
+   "url": "https://reporter.nih.gov/project-details/2546579",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIDA",
+   "kind": "R13",
+   "title": "Conference on brain mapping addiction neurobiology",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 1998,
+   "end_date": "1999-07-31",
+   "url": "https://reporter.nih.gov/project-details/2730252",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": null,
+   "title": "Shared Instrumentation for Computational Neuroanatomy",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 1997,
+   "end_date": "1999-03-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9723281",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCRR",
+   "kind": "S10",
+   "title": "Shared instrumentation for computional neuroanatomy",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 1997,
+   "end_date": "1998-05-31",
+   "url": "https://reporter.nih.gov/project-details/2040684",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": null,
+   "title": "Adaptive Algorithms for a Deformable Brain",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 1994,
+   "end_date": "1996-09-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9322434",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DBI",
+   "kind": null,
+   "title": "A Computerized 3D Neuroanatomic Atlas",
+   "role": "PI",
+   "institution": "UCLA",
+   "start_year": 1990,
+   "end_date": "1994-02-28",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=8908174",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NINDS",
+   "kind": "P01",
+   "title": "Core--computer facility",
+   "role": "center project",
+   "institution": "UCLA",
+   "start_year": null,
+   "end_date": null,
+   "url": "https://reporter.nih.gov/project-details/3738264",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "paul-thompson",
+   "name": "Paul Thompson",
+   "shared_papers": 683,
+   "strength": 100.92,
+   "years": [
+    1996,
+    2026
+   ]
+  },
+  {
+   "id": "anand-joshi",
+   "name": "Anand Joshi",
+   "shared_papers": 26,
+   "strength": 4.119,
+   "years": [
+    2009,
+    2015
+   ]
+  },
+  {
+   "id": "fengzhu-sun",
+   "name": "Fengzhu Sun",
+   "shared_papers": 5,
+   "strength": 0.952,
+   "years": [
+    2018,
+    2021
+   ]
+  },
+  {
+   "id": "andrei-irimia",
+   "name": "Andrei Irimia",
+   "shared_papers": 10,
+   "strength": 0.652,
+   "years": [
+    2011,
+    2026
+   ]
+  },
+  {
+   "id": "larry-swanson",
+   "name": "Larry Swanson",
+   "shared_papers": 2,
+   "strength": 0.278,
+   "years": [
+    2009,
+    2009
+   ]
+  },
+  {
+   "id": "wendy-mack",
+   "name": "Wendy Jean Mack",
+   "shared_papers": 2,
+   "strength": 0.191,
+   "years": [
+    2020,
+    2020
+   ]
+  },
+  {
+   "id": "hanna-damasio",
+   "name": "Hanna Damasio",
+   "shared_papers": 1,
+   "strength": 0.167,
+   "years": [
+    2010,
+    2010
+   ]
+  },
+  {
+   "id": "joel-hahn",
+   "name": "Joel Hahn",
+   "shared_papers": 1,
+   "strength": 0.143,
+   "years": [
+    2011,
+    2011
+   ]
+  },
+  {
+   "id": "bodour-salhia",
+   "name": "Bodour Salhia",
+   "shared_papers": 2,
+   "strength": 0.13,
+   "years": [
+    2021,
+    2022
+   ]
+  },
+  {
+   "id": "paul-newton",
+   "name": "Paul Newton",
+   "shared_papers": 2,
+   "strength": 0.13,
+   "years": [
+    2021,
+    2022
+   ]
+  },
+  {
+   "id": "jonas-kaplan",
+   "name": "Jonas Kaplan",
+   "shared_papers": 1,
+   "strength": 0.125,
+   "years": [
+    2008,
+    2008
+   ]
+  },
+  {
+   "id": "justin-haldar",
+   "name": "Justin Haldar",
+   "shared_papers": 1,
+   "strength": 0.111,
+   "years": [
+    2013,
+    2013
+   ]
+  },
+  {
+   "id": "huaiyu-mi",
+   "name": "Huaiyu Mi",
+   "shared_papers": 1,
+   "strength": 0.042,
+   "years": [
+    2018,
+    2018
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "paul-thompson",
+    "name": "Paul Thompson"
+   },
+   {
+    "id": "andrei-irimia",
+    "name": "Andrei Irimia"
+   },
+   {
+    "id": "rory-spence",
+    "name": "Rory Spence"
+   },
+   {
+    "id": "chang-shu",
+    "name": "Chang (April) Shu"
+   },
+   {
+    "id": "don-b-arnold",
+    "name": "Don B. Arnold"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "paul-thompson",
+    "name": "Paul Thompson"
+   },
+   {
+    "id": "andrei-irimia",
+    "name": "Andrei Irimia"
+   },
+   {
+    "id": "rory-spence",
+    "name": "Rory Spence"
+   },
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "paul-thompson",
+    "name": "Paul Thompson"
+   },
+   {
+    "id": "andrei-irimia",
+    "name": "Andrei Irimia"
+   },
+   {
+    "id": "anand-joshi",
+    "name": "Anand Joshi"
+   },
+   {
+    "id": "hanna-damasio",
+    "name": "Hanna Damasio"
+   },
+   {
+    "id": "justin-haldar",
+    "name": "Justin Haldar"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "paul-thompson",
+    "name": "Paul Thompson"
+   },
+   {
+    "id": "andrei-irimia",
+    "name": "Andrei Irimia"
+   },
+   {
+    "id": "anand-joshi",
+    "name": "Anand Joshi"
+   },
+   {
+    "id": "larry-swanson",
+    "name": "Larry Swanson"
+   },
+   {
+    "id": "joel-hahn",
+    "name": "Joel Hahn"
+   }
+  ]
+ }
+}

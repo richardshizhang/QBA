@@ -1,0 +1,402 @@
+{
+ "id": "sergey-nuzhdin",
+ "name": "Sergey Nuzhdin",
+ "title": "Professor of Molecular and Cellular Biosciences and Marine and Environmental Biology",
+ "department": "Molecular and Cellular Biosciences",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "snuzhdin@usc.edu",
+ "website": null,
+ "profile": "https://dornsife.usc.edu/profile/sergey-nuzhdin/",
+ "photo": "https://dornsife.usc.edu/wp-content/uploads/2023/04/photo_1017354-500x700.jpg?v=1793917794",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/sergey-nuzhdin.html",
+ "research": {
+  "areas": {
+   "all/field": "Genomics & statistical genetics",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Genetic and Environmental Crop Studies",
+    "share": 0.129
+   },
+   {
+    "topic": "Evolution and Genetic Dynamics",
+    "share": 0.08
+   },
+   {
+    "topic": "Genetic Mapping and Diversity in Plants and Animals",
+    "share": 0.076
+   },
+   {
+    "topic": "Chromosomal and Genetic Variations",
+    "share": 0.059
+   },
+   {
+    "topic": "Animal Behavior and Reproduction",
+    "share": 0.059
+   }
+  ],
+  "terms": [
+   "drosophila",
+   "melanogaster",
+   "genetic",
+   "kelp",
+   "variation",
+   "pyrifera",
+   "macrocystis",
+   "breeding",
+   "gene",
+   "genes",
+   "flowering",
+   "crop",
+   "expression",
+   "traits",
+   "selection",
+   "simulans",
+   "species",
+   "phenotypic",
+   "evolution",
+   "flowering time"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Population genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.199,
+   "papers": 43,
+   "of_papers": 213,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Balancing selection and candidate loci for survival and growth during larval development in the Mediterranean mussel, Mytilus galloprovincialis",
+    "year": 2023,
+    "venue": "G3 Genes Genomes Genetics",
+    "url": "https://doi.org/10.1093/g3journal/jkad103"
+   }
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.167,
+   "papers": 35,
+   "of_papers": 213,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Insights from farming Macrocystis pyrifera offshore: phenotypic analysis, genome-wide association studies, genomic selection",
+    "year": 2026,
+    "venue": "Heredity",
+    "url": "https://doi.org/10.1038/s41437-026-00855-4"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.083,
+   "papers": 15,
+   "of_papers": 213,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Eight complete genome sequences of bacteria isolated from laboratory stock of giant kelp gametophytes",
+    "year": 2024,
+    "venue": "Microbiology Resource Announcements",
+    "url": "https://doi.org/10.1128/mra.00984-23"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.073,
+   "papers": 15,
+   "of_papers": 213,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Sporophyte Stage Genes Exhibit Stronger Selection Than Gametophyte Stage Genes in Haplodiplontic Giant Kelp",
+    "year": 2022,
+    "venue": "Frontiers in Marine Science",
+    "url": "https://doi.org/10.3389/fmars.2021.774076"
+   }
+  },
+  {
+   "method": "Metagenomics and microbiome analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.068,
+   "papers": 7,
+   "of_papers": 213,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Heat stress induces organelle alterations in Macrocystis pyrifera gametophytes",
+    "year": 2026,
+    "venue": "Journal of Phycology",
+    "url": "https://doi.org/10.1111/jpy.70196"
+   }
+  },
+  {
+   "method": "Systems biology",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.061,
+   "papers": 13,
+   "of_papers": 213,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Inference of Transcription Factor Regulation Patterns Using Gene Expression Covariation in Natural Populations of Drosophila melanogaster",
+    "year": 2018,
+    "venue": "BIOPHYSICS",
+    "url": "https://doi.org/10.1134/s0006350918010128"
+   }
+  },
+  {
+   "method": "Bayesian modeling",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.051,
+   "papers": 11,
+   "of_papers": 213,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Multi-trait analysis of domestication genes in Cicer arietinum – Cicer reticulatum hybrids with a multidimensional approach: Modeling wide crosses for crop improvement",
+    "year": 2019,
+    "venue": "Plant Science",
+    "url": "https://doi.org/10.1016/j.plantsci.2019.04.018"
+   }
+  },
+  {
+   "method": "Stochastic and agent-based modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.048,
+   "papers": 9,
+   "of_papers": 213,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Using alpha, beta, and zeta diversity in describing the health of stream‐based benthic macroinvertebrate communities",
+    "year": 2019,
+    "venue": "Ecological Applications",
+    "url": "https://doi.org/10.1002/eap.1896"
+   }
+  },
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.047,
+   "papers": 8,
+   "of_papers": 213,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Haplotype-Resolved Chromatin Conformation Data Reveals Relationship Between Transposable Elements and Chromosomal Pairing",
+    "year": 2025,
+    "venue": "Genome Biology and Evolution",
+    "url": "https://doi.org/10.1093/gbe/evaf222"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.041,
+   "papers": 6,
+   "of_papers": 213,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Interspecific Sample Prioritization Can Improve QTL Detection With Tree-Based Predictive Models",
+    "year": 2021,
+    "venue": "Frontiers in Genetics",
+    "url": "https://doi.org/10.3389/fgene.2021.684882"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 213,
+  "h_index": 54,
+  "citations": 9331,
+  "first_paper_year": 1993,
+  "papers_per_year": {
+   "2017": 17,
+   "2018": 12,
+   "2019": 12,
+   "2020": 13,
+   "2021": 10,
+   "2022": 4,
+   "2023": 10,
+   "2024": 4,
+   "2025": 7,
+   "2026": 4
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Insights from farming Macrocystis pyrifera offshore: phenotypic analysis, genome-wide association studies, genomic selection",
+   "year": 2026,
+   "venue": "Heredity",
+   "url": "https://doi.org/10.1038/s41437-026-00855-4"
+  },
+  {
+   "title": "Heat stress induces organelle alterations in Macrocystis pyrifera gametophytes",
+   "year": 2026,
+   "venue": "Journal of Phycology",
+   "url": "https://doi.org/10.1111/jpy.70196"
+  },
+  {
+   "title": "The mutation atlas of giant kelp (Macrocystis pyrifera): a mutation database resource for natural knockouts",
+   "year": 2025,
+   "venue": "Frontiers in Plant Science",
+   "url": "https://doi.org/10.3389/fpls.2024.1338572"
+  },
+  {
+   "title": "Assessing the effects of ocean acidification on larval Mediterranean mussels (Mytilus galloprovincialis) and California mussels (Mytilus californianus): growth, survival, and microbiome community composition",
+   "year": 2025,
+   "venue": "Discover Oceans",
+   "url": "https://doi.org/10.1007/s44289-025-00112-2"
+  },
+  {
+   "title": "Haplotype-Resolved Chromatin Conformation Data Reveals Relationship Between Transposable Elements and Chromosomal Pairing",
+   "year": 2025,
+   "venue": "Genome Biology and Evolution",
+   "url": "https://doi.org/10.1093/gbe/evaf222"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "andrew-gracey",
+   "name": "Andrew Gracey",
+   "shared_papers": 2,
+   "strength": 0.667,
+   "years": [
+    2025,
+    2026
+   ]
+  },
+  {
+   "id": "john-tower",
+   "name": "John Tower",
+   "shared_papers": 4,
+   "strength": 0.577,
+   "years": [
+    2012,
+    2016
+   ]
+  },
+  {
+   "id": "remo-rohs",
+   "name": "Remo Rohs",
+   "shared_papers": 3,
+   "strength": 0.452,
+   "years": [
+    2014,
+    2018
+   ]
+  },
+  {
+   "id": "andrew-smith",
+   "name": "Andrew Smith",
+   "shared_papers": 1,
+   "strength": 0.333,
+   "years": [
+    2013,
+    2013
+   ]
+  },
+  {
+   "id": "tsu-pei-chiu",
+   "name": "Tsu-Pei Chiu",
+   "shared_papers": 2,
+   "strength": 0.286,
+   "years": [
+    2014,
+    2015
+   ]
+  },
+  {
+   "id": "peter-calabrese",
+   "name": "Peter Calabrese",
+   "shared_papers": 1,
+   "strength": 0.2,
+   "years": [
+    2009,
+    2009
+   ]
+  },
+  {
+   "id": "simon-tavare",
+   "name": "Simon Tavaré",
+   "shared_papers": 1,
+   "strength": 0.143,
+   "years": [
+    2012,
+    2012
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "ian-ehrenreich",
+    "name": "Ian Ehrenreich"
+   },
+   {
+    "id": "arun-durvasula",
+    "name": "Arun Durvasula"
+   },
+   {
+    "id": "suzanne-edmands",
+    "name": "Suzanne Edmands"
+   },
+   {
+    "id": "jazlyn-mooney",
+    "name": "Jazlyn Mooney"
+   },
+   {
+    "id": "michael-edge",
+    "name": "Michael \"Doc\" Edge"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "simon-tavare",
+    "name": "Simon Tavaré"
+   },
+   {
+    "id": "suzanne-edmands",
+    "name": "Suzanne Edmands"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   },
+   {
+    "id": "carly-kenkel",
+    "name": "Carly Kenkel"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   }
+  ]
+ }
+}

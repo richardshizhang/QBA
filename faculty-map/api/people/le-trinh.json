@@ -1,0 +1,248 @@
+{
+ "id": "le-trinh",
+ "name": "Le Trinh",
+ "title": "Associate Professor (Research) of Molecular and Cellular Biosciences",
+ "department": "Molecular and Cellular Biosciences",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "letrinh@usc.edu",
+ "website": null,
+ "profile": "https://dornsife.usc.edu/profile/le-trinh/",
+ "photo": "https://dornsife.usc.edu/wp-content/uploads/2023/04/photo_1044584-500x700.jpg?v=1793917803",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/le-trinh.html",
+ "research": {
+  "areas": {
+   "all/field": "Imaging & biophysics",
+   "all/technique": "Imaging physics & devices"
+  },
+  "topics": [
+   {
+    "topic": "Advanced Fluorescence Microscopy Techniques",
+    "share": 0.257
+   },
+   {
+    "topic": "Zebrafish Biomedical Research Applications",
+    "share": 0.145
+   },
+   {
+    "topic": "Congenital heart defects research",
+    "share": 0.138
+   },
+   {
+    "topic": "Developmental Biology and Gene Regulation",
+    "share": 0.081
+   },
+   {
+    "topic": "Optical Coherence Tomography Applications",
+    "share": 0.052
+   }
+  ],
+  "terms": [
+   "zebrafish",
+   "zebrafish embryos",
+   "imaging",
+   "fluorescence",
+   "biotinylation",
+   "microscopy",
+   "fluorescent",
+   "heart",
+   "multiplexed imaging",
+   "fluorescent proteins",
+   "ionic",
+   "vivo",
+   "epithelial",
+   "hyperspectral",
+   "fraser",
+   "development",
+   "imaging intrinsic",
+   "cardiac",
+   "subcellular",
+   "gene"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.066,
+   "papers": 4,
+   "of_papers": 52,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "FRaeppli: a multispectral imaging toolbox for cell tracing and dense tissue analysis in zebrafish",
+    "year": 2022,
+    "venue": "Development",
+    "url": "https://doi.org/10.1242/dev.199615"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 52,
+  "h_index": 22,
+  "citations": 3204,
+  "first_paper_year": 2000,
+  "papers_per_year": {
+   "2017": 6,
+   "2018": 1,
+   "2019": 1,
+   "2020": 3,
+   "2021": 0,
+   "2022": 2,
+   "2023": 3,
+   "2024": 0,
+   "2025": 0,
+   "2026": 1
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Hand2 represses non-cardiac cell fates through chromatin remodeling at cis- regulatory elements",
+   "year": 2023,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.1101/2023.09.23.559156"
+  },
+  {
+   "title": "Imaging, Visualization, and Computation in Developmental Biology",
+   "year": 2019,
+   "venue": "Annual Review of Biomedical Data Science",
+   "url": "https://doi.org/10.1146/annurev-biodatasci-072018-021305"
+  },
+  {
+   "title": "Biotagging, an in vivo biotinylation approach for cell-type specific subcellular profiling in zebrafish",
+   "year": 2018,
+   "venue": "Methods",
+   "url": "https://doi.org/10.1016/j.ymeth.2018.07.011"
+  },
+  {
+   "title": "Biotagging of Specific Cell Populations in Zebrafish Reveals Gene Regulatory Logic Encoded in the Nuclear Transcriptome",
+   "year": 2017,
+   "venue": "Cell Reports",
+   "url": "https://doi.org/10.1016/j.celrep.2017.03.045"
+  },
+  {
+   "title": "Characterizing an Ionic Liquid as a Biological Fixative in Fluorescence Microscopy",
+   "year": 2017,
+   "venue": "Microscopy and Microanalysis",
+   "url": "https://doi.org/10.1017/s1431927617006365"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "scott-fraser",
+   "name": "Scott Fraser",
+   "shared_papers": 38,
+   "strength": 9.745,
+   "years": [
+    2007,
+    2026
+   ]
+  },
+  {
+   "id": "francesco-cutrale",
+   "name": "Francesco Cutrale",
+   "shared_papers": 10,
+   "strength": 2.05,
+   "years": [
+    2014,
+    2023
+   ]
+  },
+  {
+   "id": "thai-truong",
+   "name": "Thai Truong",
+   "shared_papers": 7,
+   "strength": 1.338,
+   "years": [
+    2013,
+    2020
+   ]
+  },
+  {
+   "id": "don-b-arnold",
+   "name": "Don B. Arnold",
+   "shared_papers": 2,
+   "strength": 0.291,
+   "years": [
+    2016,
+    2017
+   ]
+  },
+  {
+   "id": "cristina-zavaleta",
+   "name": "Cristina Zavaleta",
+   "shared_papers": 1,
+   "strength": 0.125,
+   "years": [
+    2023,
+    2023
+   ]
+  },
+  {
+   "id": "remo-rohs",
+   "name": "Remo Rohs",
+   "shared_papers": 1,
+   "strength": 0.125,
+   "years": [
+    2023,
+    2023
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   },
+   {
+    "id": "thai-truong",
+    "name": "Thai Truong"
+   },
+   {
+    "id": "francesco-cutrale",
+    "name": "Francesco Cutrale"
+   },
+   {
+    "id": "francesca-mariani",
+    "name": "Francesca Mariani"
+   },
+   {
+    "id": "peter-yingxiao-wang",
+    "name": "Peter Yingxiao Wang"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "scott-fraser",
+    "name": "Scott Fraser"
+   },
+   {
+    "id": "fabien-pinaud",
+    "name": "Fabien Pinaud"
+   },
+   {
+    "id": "irene-chiolo",
+    "name": "Irene Chiolo"
+   },
+   {
+    "id": "thai-truong",
+    "name": "Thai Truong"
+   },
+   {
+    "id": "eun-chung",
+    "name": "Eun Ji Chung"
+   }
+  ]
+ }
+}

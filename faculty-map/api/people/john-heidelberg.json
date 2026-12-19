@@ -1,0 +1,224 @@
+{
+ "id": "john-heidelberg",
+ "name": "John Heidelberg",
+ "title": "Professor of Marine and Environmental Biology and Environmental Studies",
+ "department": "Marine and Environmental Biology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "jheidelb@usc.edu",
+ "website": null,
+ "profile": "https://dornsife.usc.edu/profile/john-heidelberg/",
+ "photo": "https://dornsife.usc.edu/meb/wp-content/uploads/sites/117/2023/05/JHeidelberg-2022.png",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/john-heidelberg.html",
+ "research": {
+  "areas": {
+   "all/field": "Ocean & microbial ecology",
+   "all/technique": "Microbiome & marine omics"
+  },
+  "topics": [
+   {
+    "topic": "Microbial Community Ecology and Physiology",
+    "share": 0.457
+   },
+   {
+    "topic": "Genomics and Phylogenetic Studies",
+    "share": 0.166
+   },
+   {
+    "topic": "Vibrio bacteria research studies",
+    "share": 0.067
+   },
+   {
+    "topic": "Bacterial Genetics and Biotechnology",
+    "share": 0.034
+   },
+   {
+    "topic": "Microbial bioremediation and biosurfactants",
+    "share": 0.033
+   }
+  ],
+  "terms": [
+   "microbial",
+   "marine",
+   "metagenome-assembled",
+   "metagenomic",
+   "genome",
+   "genomes",
+   "deep-sea",
+   "bacteria",
+   "microbial communities",
+   "genome sequence",
+   "trichodesmium",
+   "gyre",
+   "pacific",
+   "aloha",
+   "station aloha",
+   "metagenomics",
+   "gulf maine",
+   "south pacific",
+   "heterocystous",
+   "ocean"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Metagenomics and microbiome analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.59,
+   "papers": 34,
+   "of_papers": 86,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Rare microbes from diverse Earth biomes dominate community activity",
+    "year": 2019,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.1101/636373"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.303,
+   "papers": 26,
+   "of_papers": 86,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "290 metagenome-assembled genomes from the Mediterranean Sea: a resource for marine microbiology",
+    "year": 2017,
+    "venue": "PeerJ",
+    "url": "https://doi.org/10.7717/peerj.3558"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 86,
+  "h_index": 52,
+  "citations": 27539,
+  "first_paper_year": 1993,
+  "papers_per_year": {
+   "2017": 3,
+   "2018": 1,
+   "2019": 1,
+   "2020": 0,
+   "2021": 1,
+   "2022": 3,
+   "2023": 3,
+   "2024": 0,
+   "2025": 0,
+   "2026": 0
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Rare microbes from diverse Earth biomes dominate community activity",
+   "year": 2019,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.1101/636373"
+  },
+  {
+   "title": "290 metagenome-assembled genomes from the Mediterranean Sea: a resource for marine microbiology",
+   "year": 2017,
+   "venue": "PeerJ",
+   "url": "https://doi.org/10.7717/peerj.3558"
+  },
+  {
+   "title": "The Reconstruction of 2,631 Draft Metagenome-Assembled Genomes from the Global Oceans",
+   "year": 2017,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.1101/162503"
+  },
+  {
+   "title": "Potential Mechanisms for Microbial Energy Acquisition in Oxic Deep-Sea Sediments",
+   "year": 2016,
+   "venue": "Applied and Environmental Microbiology",
+   "url": "https://doi.org/10.1128/aem.01023-16"
+  },
+  {
+   "title": "Metabolic Potential of Microbial Genomes Reconstructed from a Deep-Sea Oligotrophic Sediment Metagenome",
+   "year": 2016,
+   "venue": "AGUOS",
+   "url": "https://openalex.org/W2997338731"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "eric-webb",
+   "name": "Eric Webb",
+   "shared_papers": 10,
+   "strength": 2.496,
+   "years": [
+    2010,
+    2023
+   ]
+  },
+  {
+   "id": "david-hutchins",
+   "name": "David Hutchins",
+   "shared_papers": 1,
+   "strength": 0.071,
+   "years": [
+    2015,
+    2015
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "cameron-thrash",
+    "name": "Cameron Thrash"
+   },
+   {
+    "id": "jed-fuhrman",
+    "name": "Jed Fuhrman"
+   },
+   {
+    "id": "eric-webb",
+    "name": "Eric Webb"
+   },
+   {
+    "id": "karen-lloyd",
+    "name": "Karen Lloyd"
+   },
+   {
+    "id": "andrew-steen",
+    "name": "Andrew Steen"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "karen-lloyd",
+    "name": "Karen Lloyd"
+   },
+   {
+    "id": "eric-webb",
+    "name": "Eric Webb"
+   },
+   {
+    "id": "cameron-thrash",
+    "name": "Cameron Thrash"
+   },
+   {
+    "id": "andrew-steen",
+    "name": "Andrew Steen"
+   },
+   {
+    "id": "sergio-sanudo-wilhelmy",
+    "name": "Sergio Sanudo-Wilhelmy"
+   }
+  ]
+ }
+}

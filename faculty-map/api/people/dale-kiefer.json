@@ -1,0 +1,241 @@
+{
+ "id": "dale-kiefer",
+ "name": "Dale Kiefer",
+ "title": "Professor of Marine and Environmental Biology",
+ "department": "Marine and Environmental Biology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "kiefer@usc.edu",
+ "website": null,
+ "profile": "https://dornsife.usc.edu/profile/dale-kiefer/",
+ "photo": null,
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/dale-kiefer.html",
+ "research": {
+  "areas": {
+   "all/field": "Ocean & microbial ecology",
+   "all/technique": "Spatial statistics"
+  },
+  "topics": [
+   {
+    "topic": "Marine Plankton and Biogeochemistry",
+    "share": 0.404
+   },
+   {
+    "topic": "Marine and fisheries research",
+    "share": 0.261
+   },
+   {
+    "topic": "Ocean Acidification Effects and Responses",
+    "share": 0.074
+   },
+   {
+    "topic": "Ichthyology and Marine Biology",
+    "share": 0.067
+   },
+   {
+    "topic": "Oceanographic and Atmospheric Processes",
+    "share": 0.039
+   }
+  ],
+  "terms": [
+   "fisheries",
+   "ocean",
+   "habitat",
+   "pelagic",
+   "tuna",
+   "phytoplankton",
+   "oceanographic",
+   "sea",
+   "satellite",
+   "marine",
+   "pacific",
+   "chlorophyll",
+   "management",
+   "gulf",
+   "eastern tropical",
+   "absorption",
+   "fish",
+   "imagery",
+   "sea surface",
+   "surface temperature"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Spatial statistics and geospatial data",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.241,
+   "papers": 16,
+   "of_papers": 90,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Defining the Habitat of Pacific Tuna of the Eastern Tropical Pacific from Satellite Imagery, Climatologies, and a Global Circulation Model",
+    "year": 2016,
+    "venue": "American Geophysical Union eBooks",
+    "url": "https://openalex.org/W3046392259"
+   }
+  },
+  {
+   "method": "Ecosystem and biogeochemical modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.063,
+   "papers": 3,
+   "of_papers": 90,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Defining the Habitat of Pacific Tuna of the Eastern Tropical Pacific from Satellite Imagery, Climatologies, and a Global Circulation Model",
+    "year": 2016,
+    "venue": "American Geophysical Union eBooks",
+    "url": "https://openalex.org/W3046392259"
+   }
+  },
+  {
+   "method": "Dynamical systems and differential equations",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.062,
+   "papers": 3,
+   "of_papers": 90,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "The pelagic habitat analysis module for ecosystem‐based fisheries science and management",
+    "year": 2017,
+    "venue": "Fisheries Oceanography",
+    "url": "https://doi.org/10.1111/fog.12194"
+   }
+  },
+  {
+   "method": "Stochastic and agent-based modeling",
+   "family": "Mathematical modeling",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 90,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 90,
+  "h_index": 37,
+  "citations": 5673,
+  "first_paper_year": 1970,
+  "papers_per_year": {
+   "2017": 1,
+   "2018": 2,
+   "2019": 0,
+   "2020": 1,
+   "2021": 0,
+   "2022": 0,
+   "2023": 1,
+   "2024": 2,
+   "2025": 0,
+   "2026": 0
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Habitat analysis of the commercial tuna of the Eastern Tropical Pacific Ocean",
+   "year": 2018,
+   "venue": "Fisheries Oceanography",
+   "url": "https://doi.org/10.1111/fog.12263"
+  },
+  {
+   "title": "The pelagic habitat analysis module for ecosystem‐based fisheries science and management",
+   "year": 2017,
+   "venue": "Fisheries Oceanography",
+   "url": "https://doi.org/10.1111/fog.12194"
+  },
+  {
+   "title": "Defining the Habitat of Pacific Tuna of the Eastern Tropical Pacific from Satellite Imagery, Climatologies, and a Global Circulation Model",
+   "year": 2016,
+   "venue": "American Geophysical Union eBooks",
+   "url": "https://openalex.org/W3046392259"
+  },
+  {
+   "title": "Overview of Fisheries Habitat Prediction Using the Pelagic Habitat Analysis Module (PHAM)",
+   "year": 2013,
+   "venue": "NASA Technical Reports Server (NASA)",
+   "url": "https://openalex.org/W1833774913"
+  },
+  {
+   "title": "Exploring the Linkage of Sea Surface Temperature Variability on Three Spatial Scales",
+   "year": 2011,
+   "venue": "AGUFM",
+   "url": "https://openalex.org/W3035128578"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "douglas-capone",
+   "name": "Douglas Capone",
+   "shared_papers": 1,
+   "strength": 0.333,
+   "years": [
+    2011,
+    2011
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "david-caron",
+    "name": "David Caron"
+   },
+   {
+    "id": "naomi-levine",
+    "name": "Naomi Levine"
+   },
+   {
+    "id": "douglas-capone",
+    "name": "Douglas Capone"
+   },
+   {
+    "id": "sergio-sanudo-wilhelmy",
+    "name": "Sergio Sanudo-Wilhelmy"
+   },
+   {
+    "id": "david-hutchins",
+    "name": "David Hutchins"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "douglas-capone",
+    "name": "Douglas Capone"
+   },
+   {
+    "id": "lu-zhang",
+    "name": "Lu Zhang"
+   },
+   {
+    "id": "naomi-levine",
+    "name": "Naomi Levine"
+   },
+   {
+    "id": "james-moffett",
+    "name": "James Moffett"
+   },
+   {
+    "id": "paul-newton",
+    "name": "Paul Newton"
+   }
+  ]
+ }
+}

@@ -1,0 +1,306 @@
+{
+ "id": "michael-edge",
+ "name": "Michael \"Doc\" Edge",
+ "title": "Associate Professor of Quantitative and Computational Biology",
+ "department": "Quantitative and Computational Biology",
+ "group": "core",
+ "group_name": "Core QCB faculty",
+ "institution": "University of Southern California",
+ "email": "edgem@usc.edu",
+ "website": "https://edgepopgen.github.io/edgelab/",
+ "profile": "https://dornsife.usc.edu/profile/doc-edge/",
+ "photo": "https://static.wixstatic.com/media/be55f0_7946a05e721c4e8186a501f9a1c24d2a~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_7946a05e721c4e8186a501f9a1c24d2a~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/michael-edge.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Genomics & statistical genetics",
+   "qcb/technique": "Genomics & statistical genetics",
+   "all/field": "Genomics & statistical genetics",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Forensic and Genetic Research",
+    "share": 0.356
+   },
+   {
+    "topic": "Genetic Associations and Epidemiology",
+    "share": 0.282
+   },
+   {
+    "topic": "Genetic diversity and population structure",
+    "share": 0.104
+   },
+   {
+    "topic": "Race, Genetics, and Society",
+    "share": 0.077
+   },
+   {
+    "topic": "Evolution and Genetic Dynamics",
+    "share": 0.043
+   }
+  ],
+  "terms": [
+   "forensic",
+   "forensic genetics",
+   "genetic",
+   "linkage disequilibrium",
+   "genotypes",
+   "recombination graph",
+   "ancestral recombination",
+   "genome-wide",
+   "descent",
+   "human",
+   "identity descent",
+   "ancestry",
+   "low-coverage",
+   "null hypothesis",
+   "genealogy",
+   "polygenic",
+   "low-pass sequencing",
+   "inference",
+   "demographic inference",
+   "coalescent"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.519,
+   "papers": 20,
+   "of_papers": 38,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Observational epidemiological studies can mitigate genetic confounding with a genetic relatedness matrix",
+    "year": 2026,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "url": "https://doi.org/10.1073/pnas.2533909123"
+   }
+  },
+  {
+   "method": "Population genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.358,
+   "papers": 13,
+   "of_papers": 38,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Error rates in QST–FST comparisons depend on genetic architecture and estimation procedures",
+    "year": 2025,
+    "venue": "Genetics",
+    "url": "https://doi.org/10.1093/genetics/iyaf034"
+   }
+  },
+  {
+   "method": "Dynamical systems and differential equations",
+   "family": "Mathematical modeling",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 38,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": 6,
+  "members_source": "website",
+  "members_page": "https://edgepopgen.github.io/edgelab/team/",
+  "note": null,
+  "qcb_phd_students": 3
+ },
+ "stats": {
+  "papers": 38,
+  "h_index": 16,
+  "citations": 993,
+  "first_paper_year": 2012,
+  "papers_per_year": {
+   "2017": 1,
+   "2018": 5,
+   "2019": 2,
+   "2020": 1,
+   "2021": 3,
+   "2022": 2,
+   "2023": 4,
+   "2024": 4,
+   "2025": 6,
+   "2026": 4
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Observational epidemiological studies can mitigate genetic confounding with a genetic relatedness matrix",
+   "year": 2026,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.2533909123"
+  },
+  {
+   "title": "Estimation of demography and mutation rates from one million haploid genomes",
+   "year": 2025,
+   "venue": "The American Journal of Human Genetics",
+   "url": "https://doi.org/10.1016/j.ajhg.2025.07.008"
+  },
+  {
+   "title": "Evaluating ARG-estimation methods in the context of estimating population-mean polygenic score histories",
+   "year": 2025,
+   "venue": "Genetics",
+   "url": "https://doi.org/10.1093/genetics/iyaf033"
+  },
+  {
+   "title": "Error rates in QST–FST comparisons depend on genetic architecture and estimation procedures",
+   "year": 2025,
+   "venue": "Genetics",
+   "url": "https://doi.org/10.1093/genetics/iyaf034"
+  },
+  {
+   "title": "Heritability within groups is uninformative about differences among groups: Cases from behavioral, evolutionary, and statistical genetics",
+   "year": 2024,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.2319496121"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R35",
+   "title": "Traits on trees: Population genomics for understanding complex phenotypes",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2020,
+   "end_date": "2031-04-30",
+   "url": "https://reporter.nih.gov/project-details/11329664",
+   "active": true
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "F32",
+   "title": "Reconstructing the history of polygenic adaptation using ancestral recombimation graphs",
+   "role": "fellowship",
+   "institution": "UC Davis",
+   "start_year": 2019,
+   "end_date": "2021-01-31",
+   "url": "https://reporter.nih.gov/project-details/9840393",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "charleston-chiang",
+   "name": "Charleston Chiang",
+   "shared_papers": 2,
+   "strength": 0.31,
+   "years": [
+    2023,
+    2025
+   ]
+  },
+  {
+   "id": "nicholas-mancuso",
+   "name": "Nicholas Mancuso",
+   "shared_papers": 2,
+   "strength": 0.31,
+   "years": [
+    2023,
+    2025
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "arun-durvasula",
+    "name": "Arun Durvasula"
+   },
+   {
+    "id": "jazlyn-mooney",
+    "name": "Jazlyn Mooney"
+   },
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "jazlyn-mooney",
+    "name": "Jazlyn Mooney"
+   },
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   },
+   {
+    "id": "arun-durvasula",
+    "name": "Arun Durvasula"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "arun-durvasula",
+    "name": "Arun Durvasula"
+   },
+   {
+    "id": "jazlyn-mooney",
+    "name": "Jazlyn Mooney"
+   },
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "nicholas-mancuso",
+    "name": "Nicholas Mancuso"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "jazlyn-mooney",
+    "name": "Jazlyn Mooney"
+   },
+   {
+    "id": "charleston-chiang",
+    "name": "Charleston Chiang"
+   },
+   {
+    "id": "arun-durvasula",
+    "name": "Arun Durvasula"
+   },
+   {
+    "id": "steven-gazal",
+    "name": "Steven Gazal"
+   },
+   {
+    "id": "ian-ehrenreich",
+    "name": "Ian Ehrenreich"
+   }
+  ]
+ }
+}

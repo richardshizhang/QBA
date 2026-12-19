@@ -1,0 +1,312 @@
+{
+ "id": "justin-haldar",
+ "name": "Justin Haldar",
+ "title": "Associate Professor of Electrical and Computer Engineering and Biomedical Engineering, USC Viterbi",
+ "department": "Electrical and Computer Engineering",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": "https://mr.usc.edu/",
+ "profile": "https://viterbi.usc.edu/directory/faculty/Haldar/Justin",
+ "photo": "https://viterbi.usc.edu/directory/images/d3c1d644aeae91d35d5ef1a65ac7bbcd.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/justin-haldar.html",
+ "research": {
+  "areas": {
+   "all/field": "Brain, behavior & neuroimaging",
+   "all/technique": "Neuroimaging analysis"
+  },
+  "topics": [
+   {
+    "topic": "Advanced MRI Techniques and Applications",
+    "share": 0.625
+   },
+   {
+    "topic": "Advanced Neuroimaging Techniques and Applications",
+    "share": 0.139
+   },
+   {
+    "topic": "Sparse and Compressive Sensing Techniques",
+    "share": 0.069
+   },
+   {
+    "topic": "Image and Signal Denoising Methods",
+    "share": 0.042
+   },
+   {
+    "topic": "Functional Brain Connectivity Studies",
+    "share": 0.02
+   }
+  ],
+  "terms": [
+   "mri",
+   "reconstruction",
+   "image reconstruction",
+   "imaging",
+   "k-space",
+   "low-rank",
+   "diffusion mri",
+   "low-rank matrix",
+   "spectroscopic imaging",
+   "constraints",
+   "parallel imaging",
+   "fourier",
+   "estimation",
+   "regularization",
+   "acquisition",
+   "images",
+   "sparsity constraints",
+   "computational",
+   "undersampled",
+   "denoising"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Imaging physics and reconstruction",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.479,
+   "papers": 70,
+   "of_papers": 159,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A New k-Space Model for Non-Cartesian Fourier Imaging",
+    "year": 2026,
+    "venue": "IEEE Transactions on Computational Imaging",
+    "url": "https://doi.org/10.1109/tci.2026.3707043"
+   }
+  },
+  {
+   "method": "Neuroimaging analysis",
+   "family": "Imaging",
+   "level": "demonstrated",
+   "share_of_papers": 0.368,
+   "papers": 61,
+   "of_papers": 159,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "A New k-Space Model for Non-Cartesian Fourier Imaging",
+    "year": 2026,
+    "venue": "IEEE Transactions on Computational Imaging",
+    "url": "https://doi.org/10.1109/tci.2026.3707043"
+   }
+  },
+  {
+   "method": "High-dimensional statistics",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.068,
+   "papers": 9,
+   "of_papers": 159,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Improved Region-Optimized Virtual Coils for Cartesian Acquisition Geometries",
+    "year": 2024,
+    "venue": "Proceedings on CD-ROM - International Society for Magnetic Resonance in Medicine. Scientific Meeting and Exhibition/Proceedings of the International Society for Magnetic Resonance in Medicine, Scientific Meeting and Exhibition",
+    "url": "https://doi.org/10.58530/2024/1905"
+   }
+  },
+  {
+   "method": "Deep learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.045,
+   "papers": 5,
+   "of_papers": 159,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "On the shape of convolution kernels in MRI reconstruction: Rectangles versus ellipsoids",
+    "year": 2022,
+    "venue": "Magnetic Resonance in Medicine",
+    "url": "https://doi.org/10.1002/mrm.29189"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.041,
+   "papers": 8,
+   "of_papers": 159,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Probing in vivo microstructure with T1-T2 relaxation correlation spectroscopic imaging",
+    "year": 2018,
+    "venue": "IEEE International Symposium on Biomedical Imaging (ISBI)",
+    "url": "https://doi.org/10.1109/isbi.2018.8363664"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 159,
+  "h_index": 38,
+  "citations": 5909,
+  "first_paper_year": 2003,
+  "papers_per_year": {
+   "2017": 7,
+   "2018": 12,
+   "2019": 8,
+   "2020": 8,
+   "2021": 8,
+   "2022": 3,
+   "2023": 13,
+   "2024": 12,
+   "2025": 6,
+   "2026": 3
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Well-designed k-space coverage is important for good MRI denoising",
+   "year": 2026,
+   "venue": "Magnetic Resonance Materials in Physics Biology and Medicine",
+   "url": "https://doi.org/10.1007/s10334-026-01339-6"
+  },
+  {
+   "title": "A New k-Space Model for Non-Cartesian Fourier Imaging",
+   "year": 2026,
+   "venue": "IEEE Transactions on Computational Imaging",
+   "url": "https://doi.org/10.1109/tci.2026.3707043"
+  },
+  {
+   "title": "An evaluation of brain volume and cortical thickness measurement at 0.55 T",
+   "year": 2026,
+   "venue": "Magnetic Resonance Materials in Physics Biology and Medicine",
+   "url": "https://doi.org/10.1007/s10334-026-01380-5"
+  },
+  {
+   "title": "An Efficient Algorithm for Spatial-Spectral Partial Volume Compartment Mapping With Applications to Multicomponent Diffusion and Relaxation MRI",
+   "year": 2025,
+   "venue": "IEEE Transactions on Computational Imaging",
+   "url": "https://doi.org/10.1109/tci.2025.3609974"
+  },
+  {
+   "title": "Can Imaging Still See the Unseen in the Age of AI? Implications for Scientific Discovery",
+   "year": 2025,
+   "venue": "Asilomar Conference on Signals, Systems and Computers (ACSSC)",
+   "url": "https://doi.org/10.1109/ieeeconf67917.2025.11443697"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "anand-joshi",
+   "name": "Anand Joshi",
+   "shared_papers": 17,
+   "strength": 3.067,
+   "years": [
+    2012,
+    2026
+   ]
+  },
+  {
+   "id": "hanna-damasio",
+   "name": "Hanna Damasio",
+   "shared_papers": 4,
+   "strength": 0.452,
+   "years": [
+    2014,
+    2020
+   ]
+  },
+  {
+   "id": "jonas-kaplan",
+   "name": "Jonas Kaplan",
+   "shared_papers": 3,
+   "strength": 0.393,
+   "years": [
+    2014,
+    2024
+   ]
+  },
+  {
+   "id": "antonio-damasio",
+   "name": "Antonio Damasio",
+   "shared_papers": 2,
+   "strength": 0.194,
+   "years": [
+    2014,
+    2017
+   ]
+  },
+  {
+   "id": "assal-habibi",
+   "name": "Assal Habibi",
+   "shared_papers": 2,
+   "strength": 0.194,
+   "years": [
+    2014,
+    2017
+   ]
+  },
+  {
+   "id": "arthur-toga",
+   "name": "Arthur Toga",
+   "shared_papers": 1,
+   "strength": 0.111,
+   "years": [
+    2013,
+    2013
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "anand-joshi",
+    "name": "Anand Joshi"
+   },
+   {
+    "id": "zhengchang-kou",
+    "name": "Zhengchang Kou"
+   },
+   {
+    "id": "jesse-yen",
+    "name": "Jesse Tong-Pin Yen"
+   },
+   {
+    "id": "vasilis-marmarelis",
+    "name": "Vasilis Marmarelis"
+   },
+   {
+    "id": "andrei-irimia",
+    "name": "Andrei Irimia"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "yaoheng-yang",
+    "name": "Yaoheng (Mack) Yang"
+   },
+   {
+    "id": "zhengchang-kou",
+    "name": "Zhengchang Kou"
+   },
+   {
+    "id": "alan-watts",
+    "name": "Alan Watts"
+   },
+   {
+    "id": "vasileios-christopoulos",
+    "name": "Vasileios N. Christopoulos"
+   },
+   {
+    "id": "anand-joshi",
+    "name": "Anand Joshi"
+   }
+  ]
+ }
+}

@@ -1,0 +1,938 @@
+{
+ "qcb/field": {
+  "description": "QCB faculty by research field",
+  "clusters": [
+   {
+    "name": "Genomics & statistical genetics",
+    "terms": [
+     "genetic",
+     "sequencing",
+     "population",
+     "genome",
+     "human",
+     "gene",
+     "traits",
+     "variants"
+    ],
+    "members": [
+     "peter-calabrese",
+     "mark-chaisson",
+     "liang-chen",
+     "michael-edge",
+     "jazlyn-mooney",
+     "andrew-smith",
+     "fengzhu-sun",
+     "simon-tavare",
+     "michael-waterman",
+     "charleston-chiang",
+     "arun-durvasula",
+     "steven-gazal",
+     "sheng-li",
+     "nicholas-mancuso",
+     "paul-thomas"
+    ]
+   },
+   {
+    "name": "Gene regulation & genome structure",
+    "terms": [
+     "binding",
+     "dna",
+     "dna shape",
+     "transcription",
+     "transcription factor",
+     "protein-dna",
+     "tfs",
+     "binding specificity"
+    ],
+    "members": [
+     "tsu-pei-chiu",
+     "geoffrey-fudenberg",
+     "remo-rohs",
+     "judith-kribelbauer"
+    ]
+   },
+   {
+    "name": "Protein structure & drug design",
+    "terms": [
+     "protein bank",
+     "receptor",
+     "structure",
+     "structural",
+     "protein-coupled",
+     "opioid",
+     "receptors",
+     "pdb"
+    ],
+    "members": [
+     "helen-berman",
+     "vsevolod-katritch"
+    ]
+   },
+   {
+    "name": "Ocean & microbial ecology",
+    "terms": [
+     "marine",
+     "microbial",
+     "ocean",
+     "carbon",
+     "bacteria",
+     "organic",
+     "organic matter",
+     "phytoplankton"
+    ],
+    "members": [
+     "naomi-levine",
+     "julia-schwartzman"
+    ]
+   },
+   {
+    "name": "Physical modeling & simulation",
+    "terms": [
+     "vortex",
+     "energy",
+     "dynamics",
+     "molecular dynamics",
+     "membrane",
+     "materials",
+     "free energy",
+     "microtubule"
+    ],
+    "members": [
+     "rosa-di-felice",
+     "peter-foster",
+     "krishna-garikipati",
+     "christoph-haselwandter",
+     "eva-kanso",
+     "aiichiro-nakano",
+     "paul-newton",
+     "arieh-warshel"
+    ]
+   },
+   {
+    "name": "Cancer & cell systems",
+    "terms": [
+     "cancer",
+     "tumor",
+     "cell",
+     "cells",
+     "liquid biopsy",
+     "microenvironment",
+     "breast",
+     "patients"
+    ],
+    "members": [
+     "adam-maclean",
+     "stacey-finley",
+     "jerry-s-h-lee",
+     "bodour-salhia"
+    ]
+   },
+   {
+    "name": "Cells, development & imaging",
+    "terms": [
+     "imaging",
+     "circadian",
+     "circadian clock",
+     "kidney",
+     "signaling",
+     "synapses",
+     "synaptic",
+     "cells"
+    ],
+    "members": [
+     "steve-kay",
+     "andrew-mcmahon",
+     "don-b-arnold",
+     "scott-fraser",
+     "peter-yingxiao-wang"
+    ]
+   },
+   {
+    "name": "Machine learning & optimization",
+    "terms": [
+     "learning",
+     "differential privacy",
+     "models",
+     "optimization",
+     "large language",
+     "llms",
+     "real-world",
+     "convergence"
+    ],
+    "members": [
+     "ruishan-liu",
+     "yan-liu",
+     "meisam-razaviyayn"
+    ]
+   },
+   {
+    "name": "Brain imaging & brain health",
+    "terms": [
+     "brain",
+     "neuroimaging",
+     "alzheimer",
+     "alzheimer disease",
+     "cognitive",
+     "mri",
+     "white matter",
+     "traumatic brain"
+    ],
+    "members": [
+     "andrei-irimia",
+     "chang-shu",
+     "rory-spence",
+     "paul-thompson",
+     "arthur-toga"
+    ]
+   }
+  ]
+ },
+ "qcb/technique": {
+  "description": "QCB faculty by technique",
+  "clusters": [
+   {
+    "name": "Structure & molecular simulation",
+    "terms": [
+     "Molecular simulation",
+     "Structural bioinformatics",
+     "Structure determination",
+     "Docking and computational drug design",
+     "Deep learning"
+    ],
+    "members": [
+     "helen-berman",
+     "tsu-pei-chiu",
+     "vsevolod-katritch",
+     "remo-rohs",
+     "rosa-di-felice",
+     "judith-kribelbauer",
+     "aiichiro-nakano",
+     "arieh-warshel"
+    ]
+   },
+   {
+    "name": "Physics-based modeling",
+    "terms": [
+     "Physics-based simulation",
+     "Dynamical systems and differential equations",
+     "Robotics and motion analysis",
+     "Stochastic and agent-based modeling",
+     "Control, optimization and system identification"
+    ],
+    "members": [
+     "peter-foster",
+     "krishna-garikipati",
+     "christoph-haselwandter",
+     "eva-kanso",
+     "paul-newton"
+    ]
+   },
+   {
+    "name": "Systems biology & single cells",
+    "terms": [
+     "Systems biology",
+     "Single-cell analysis",
+     "Microfluidics, sensors and devices",
+     "Computer vision and image analysis",
+     "Dynamical systems and differential equations"
+    ],
+    "members": [
+     "steve-kay",
+     "adam-maclean",
+     "andrew-mcmahon",
+     "don-b-arnold",
+     "stacey-finley",
+     "scott-fraser",
+     "julia-schwartzman",
+     "peter-yingxiao-wang"
+    ]
+   },
+   {
+    "name": "Genomics & statistical genetics",
+    "terms": [
+     "Statistical genetics",
+     "Population genetics",
+     "Genome assembly and sequence analysis",
+     "Regulatory genomics and epigenomics",
+     "Software, databases and curation"
+    ],
+    "members": [
+     "peter-calabrese",
+     "mark-chaisson",
+     "liang-chen",
+     "michael-edge",
+     "geoffrey-fudenberg",
+     "jazlyn-mooney",
+     "andrew-smith",
+     "fengzhu-sun",
+     "simon-tavare",
+     "michael-waterman",
+     "charleston-chiang",
+     "arun-durvasula",
+     "steven-gazal",
+     "sheng-li",
+     "nicholas-mancuso",
+     "bodour-salhia",
+     "chang-shu",
+     "paul-thomas"
+    ]
+   },
+   {
+    "name": "Neuroimaging analysis",
+    "terms": [
+     "Neuroimaging analysis",
+     "Computer vision and image analysis",
+     "Software, databases and curation",
+     "Causal, longitudinal and mediation analysis",
+     "Neural data analysis"
+    ],
+    "members": [
+     "andrei-irimia",
+     "rory-spence",
+     "paul-thompson",
+     "arthur-toga"
+    ]
+   },
+   {
+    "name": "Machine learning & health data",
+    "terms": [
+     "Language models and text analysis",
+     "Health informatics",
+     "Deep learning",
+     "Control, optimization and system identification",
+     "Machine learning"
+    ],
+    "members": [
+     "jerry-s-h-lee",
+     "ruishan-liu",
+     "yan-liu",
+     "meisam-razaviyayn"
+    ]
+   },
+   {
+    "name": "Ecosystem modeling",
+    "terms": [
+     "Ecosystem and biogeochemical modeling",
+     "Metabolomics and metabolic modeling",
+     "Metagenomics and microbiome analysis",
+     "Spatial statistics and geospatial data",
+     "Health informatics"
+    ],
+    "members": [
+     "naomi-levine"
+    ]
+   }
+  ]
+ },
+ "all/field": {
+  "description": "QCB and related USC departments by research field",
+  "clusters": [
+   {
+    "name": "Physical modeling & simulation",
+    "terms": [
+     "vortex",
+     "molecular dynamics",
+     "free energy",
+     "quantum",
+     "adsorption",
+     "electronic",
+     "materials",
+     "electronic structure"
+    ],
+    "members": [
+     "rosa-di-felice",
+     "krishna-garikipati",
+     "eva-kanso",
+     "aiichiro-nakano",
+     "paul-newton",
+     "arieh-warshel"
+    ]
+   },
+   {
+    "name": "Imaging & biophysics",
+    "terms": [
+     "imaging",
+     "ultrasound",
+     "zebrafish",
+     "microscopy",
+     "fluorescence",
+     "nanoparticles",
+     "beamforming",
+     "microtubule"
+    ],
+    "members": [
+     "peter-foster",
+     "scott-fraser",
+     "christoph-haselwandter",
+     "peter-yingxiao-wang",
+     "xianrui-cheng",
+     "eun-chung",
+     "francesco-cutrale",
+     "zhengchang-kou",
+     "ellis-meng",
+     "maral-mousavi",
+     "fabien-pinaud",
+     "keyue-shen",
+     "le-trinh",
+     "thai-truong",
+     "yaoheng-yang",
+     "jesse-yen",
+     "cristina-zavaleta",
+     "qifa-zhou"
+    ]
+   },
+   {
+    "name": "Machine learning & optimization",
+    "terms": [
+     "learning",
+     "models",
+     "gaussian",
+     "differential privacy",
+     "asymptotics",
+     "optimization",
+     "spatial",
+     "gaussian process"
+    ],
+    "members": [
+     "ruishan-liu",
+     "yan-liu",
+     "meisam-razaviyayn",
+     "lu-zhang"
+    ]
+   },
+   {
+    "name": "Brain, behavior & neuroimaging",
+    "terms": [
+     "brain",
+     "cortex",
+     "neurons",
+     "neural",
+     "synaptic",
+     "cortical",
+     "motor",
+     "social"
+    ],
+    "members": [
+     "don-b-arnold",
+     "andrei-irimia",
+     "rory-spence",
+     "paul-thompson",
+     "arthur-toga",
+     "lisa-aziz-zadeh",
+     "antoine-bechara",
+     "sarah-bottjer",
+     "jean-bouteiller",
+     "vasileios-christopoulos",
+     "antonio-damasio",
+     "hanna-damasio",
+     "morteza-dehghani",
+     "dion-dickman",
+     "assal-habibi",
+     "joel-hahn",
+     "justin-haldar",
+     "bruce-herring",
+     "s-hires",
+     "judith-hirsch",
+     "mary-immordino-yang",
+     "anand-joshi",
+     "jonas-kaplan",
+     "michael-khoo",
+     "emily-liman",
+     "gerald-loeb",
+     "vasilis-marmarelis",
+     "lauren-mcelvain",
+     "david-mckemy",
+     "bartlett-mel",
+     "john-monterosso",
+     "jeffrey-moore",
+     "michael-quick",
+     "larry-swanson",
+     "francisco-valero-cuevas",
+     "alan-watts",
+     "xiao-fei-yang"
+    ]
+   },
+   {
+    "name": "Ocean & microbial ecology",
+    "terms": [
+     "marine",
+     "microbial",
+     "ocean",
+     "bacteria",
+     "nitrogen",
+     "carbon",
+     "phytoplankton",
+     "trichodesmium"
+    ],
+    "members": [
+     "naomi-levine",
+     "julia-schwartzman",
+     "james-boedicker",
+     "douglas-capone",
+     "david-caron",
+     "suzanne-edmands",
+     "moh-el-naggar",
+     "steven-finkel",
+     "jed-fuhrman",
+     "andrew-gracey",
+     "john-heidelberg",
+     "noelle-held",
+     "david-hutchins",
+     "carly-kenkel",
+     "dale-kiefer",
+     "karen-lloyd",
+     "donal-manahan",
+     "james-moffett",
+     "sergio-sanudo-wilhelmy",
+     "andrew-steen",
+     "cameron-thrash",
+     "eric-webb"
+    ]
+   },
+   {
+    "name": "Genomics & statistical genetics",
+    "terms": [
+     "genetic",
+     "gene",
+     "variants",
+     "methylation",
+     "genome-wide",
+     "genome",
+     "sequencing",
+     "risk"
+    ],
+    "members": [
+     "peter-calabrese",
+     "mark-chaisson",
+     "liang-chen",
+     "michael-edge",
+     "jazlyn-mooney",
+     "andrew-smith",
+     "fengzhu-sun",
+     "simon-tavare",
+     "michael-waterman",
+     "charleston-chiang",
+     "arun-durvasula",
+     "steven-gazal",
+     "sheng-li",
+     "nicholas-mancuso",
+     "chang-shu",
+     "paul-thomas",
+     "matt-dean",
+     "ian-ehrenreich",
+     "william-gauderman",
+     "juan-lewinger",
+     "chun-li",
+     "huaiyu-mi",
+     "sergey-nuzhdin",
+     "kimberly-siegmund",
+     "daniel-stram",
+     "richard-watanabe"
+    ]
+   },
+   {
+    "name": "Cancer & clinical research",
+    "terms": [
+     "cancer",
+     "patients",
+     "tumor",
+     "oncology",
+     "pediatric",
+     "children",
+     "clinical",
+     "survival"
+    ],
+    "members": [
+     "adam-maclean",
+     "stacey-finley",
+     "jerry-s-h-lee",
+     "bodour-salhia",
+     "todd-alonzo",
+     "donald-barkauskas",
+     "jonathan-buckley",
+     "willem-collier",
+     "david-d-argenio",
+     "natalie-delrocco",
+     "sandrah-eckel",
+     "james-hicks",
+     "hossein-jadvar",
+     "lingyun-ji",
+     "eric-kawaguchi",
+     "peter-kuhn",
+     "rong-lu",
+     "wendy-mack",
+     "joshua-millstein",
+     "michelle-nuno",
+     "jin-piao",
+     "trevor-pickering",
+     "lindsay-renfro",
+     "kelly-street"
+    ]
+   },
+   {
+    "name": "Development, stem cells & aging",
+    "terms": [
+     "aging",
+     "rna exosome",
+     "drosophila",
+     "hedgehog",
+     "kidney",
+     "cartilage",
+     "kidney development",
+     "melanogaster"
+    ],
+    "members": [
+     "andrew-mcmahon",
+     "berenice-benayoun",
+     "francesca-mariani",
+     "derrick-morton",
+     "john-tower"
+    ]
+   },
+   {
+    "name": "DNA, chromatin & protein structure",
+    "terms": [
+     "dna",
+     "binding",
+     "replication",
+     "transcription",
+     "protein",
+     "protein-dna",
+     "chromatin",
+     "dna shape"
+    ],
+    "members": [
+     "helen-berman",
+     "tsu-pei-chiu",
+     "geoffrey-fudenberg",
+     "vsevolod-katritch",
+     "steve-kay",
+     "remo-rohs",
+     "judith-kribelbauer",
+     "oscar-aparicio",
+     "paula-cannon",
+     "lin-chen",
+     "xiaojiang-chen",
+     "irene-chiolo",
+     "susan-forsburg",
+     "cornelius-gati",
+     "myron-goodman",
+     "michael-lieber",
+     "matthew-michael",
+     "phuong-pham",
+     "carolyn-phillips"
+    ]
+   }
+  ]
+ },
+ "all/technique": {
+  "description": "QCB and related USC departments by technique",
+  "clusters": [
+   {
+    "name": "Spatial statistics",
+    "terms": [
+     "Spatial statistics and geospatial data",
+     "Ecosystem and biogeochemical modeling",
+     "Bayesian modeling",
+     "Control, optimization and system identification",
+     "Deep learning"
+    ],
+    "members": [
+     "dale-kiefer",
+     "lu-zhang"
+    ]
+   },
+   {
+    "name": "Neural data & computation",
+    "terms": [
+     "Neural data analysis",
+     "Computational neuroscience",
+     "Computer vision and image analysis",
+     "Health informatics",
+     "Systems biology"
+    ],
+    "members": [
+     "don-b-arnold",
+     "sarah-bottjer",
+     "dion-dickman",
+     "bruce-herring",
+     "s-hires",
+     "judith-hirsch",
+     "bartlett-mel",
+     "michael-quick"
+    ]
+   },
+   {
+    "name": "Structure & molecular simulation",
+    "terms": [
+     "Structure determination",
+     "Structural bioinformatics",
+     "Molecular simulation",
+     "Docking and computational drug design",
+     "Regulatory genomics and epigenomics"
+    ],
+    "members": [
+     "helen-berman",
+     "tsu-pei-chiu",
+     "vsevolod-katritch",
+     "remo-rohs",
+     "rosa-di-felice",
+     "judith-kribelbauer",
+     "aiichiro-nakano",
+     "arieh-warshel",
+     "oscar-aparicio",
+     "lin-chen",
+     "xiaojiang-chen",
+     "cornelius-gati",
+     "myron-goodman",
+     "michael-lieber",
+     "emily-liman",
+     "david-mckemy",
+     "matthew-michael",
+     "phuong-pham"
+    ]
+   },
+   {
+    "name": "Genome folding",
+    "terms": [
+     "Regulatory genomics and epigenomics",
+     "Computer vision and image analysis",
+     "Computational neuroscience",
+     "Deep learning",
+     "Bayesian modeling"
+    ],
+    "members": [
+     "geoffrey-fudenberg",
+     "irene-chiolo"
+    ]
+   },
+   {
+    "name": "Microbiome & marine omics",
+    "terms": [
+     "Metagenomics and microbiome analysis",
+     "Ecosystem and biogeochemical modeling",
+     "Proteomics",
+     "Genome assembly and sequence analysis",
+     "Transcriptomics"
+    ],
+    "members": [
+     "naomi-levine",
+     "julia-schwartzman",
+     "douglas-capone",
+     "david-caron",
+     "moh-el-naggar",
+     "steven-finkel",
+     "jed-fuhrman",
+     "john-heidelberg",
+     "noelle-held",
+     "david-hutchins",
+     "karen-lloyd",
+     "james-moffett",
+     "sergio-sanudo-wilhelmy",
+     "andrew-steen",
+     "cameron-thrash",
+     "eric-webb"
+    ]
+   },
+   {
+    "name": "Single-cell analysis",
+    "terms": [
+     "Single-cell analysis",
+     "Transcriptomics",
+     "Computer vision and image analysis",
+     "Systems biology",
+     "Proteomics"
+    ],
+    "members": [
+     "adam-maclean",
+     "andrew-mcmahon",
+     "jerry-s-h-lee",
+     "susan-forsburg",
+     "peter-kuhn",
+     "rong-lu",
+     "francesca-mariani",
+     "lauren-mcelvain",
+     "jeffrey-moore",
+     "kelly-street"
+    ]
+   },
+   {
+    "name": "Clinical trials & biostatistics",
+    "terms": [
+     "Clinical trials and survival analysis",
+     "Causal, longitudinal and mediation analysis",
+     "Bayesian modeling",
+     "Pharmacokinetic modeling",
+     "Health informatics"
+    ],
+    "members": [
+     "todd-alonzo",
+     "donald-barkauskas",
+     "paula-cannon",
+     "eun-chung",
+     "willem-collier",
+     "natalie-delrocco",
+     "sandrah-eckel",
+     "lingyun-ji",
+     "eric-kawaguchi",
+     "wendy-mack",
+     "joshua-millstein",
+     "michelle-nuno",
+     "jin-piao",
+     "trevor-pickering",
+     "lindsay-renfro"
+    ]
+   },
+   {
+    "name": "Genomics & statistical genetics",
+    "terms": [
+     "Statistical genetics",
+     "Population genetics",
+     "Genome assembly and sequence analysis",
+     "Transcriptomics",
+     "Regulatory genomics and epigenomics"
+    ],
+    "members": [
+     "peter-calabrese",
+     "mark-chaisson",
+     "liang-chen",
+     "michael-edge",
+     "jazlyn-mooney",
+     "andrew-smith",
+     "fengzhu-sun",
+     "simon-tavare",
+     "michael-waterman",
+     "charleston-chiang",
+     "arun-durvasula",
+     "steven-gazal",
+     "sheng-li",
+     "nicholas-mancuso",
+     "bodour-salhia",
+     "chang-shu",
+     "paul-thomas",
+     "berenice-benayoun",
+     "jonathan-buckley",
+     "matt-dean",
+     "suzanne-edmands",
+     "ian-ehrenreich",
+     "william-gauderman",
+     "andrew-gracey",
+     "james-hicks",
+     "carly-kenkel",
+     "juan-lewinger",
+     "chun-li",
+     "donal-manahan",
+     "huaiyu-mi",
+     "derrick-morton",
+     "sergey-nuzhdin",
+     "carolyn-phillips",
+     "kimberly-siegmund",
+     "daniel-stram",
+     "john-tower",
+     "richard-watanabe"
+    ]
+   },
+   {
+    "name": "Language models & health data",
+    "terms": [
+     "Language models and text analysis",
+     "Health informatics",
+     "Deep learning",
+     "Machine learning",
+     "Spatial statistics and geospatial data"
+    ],
+    "members": [
+     "ruishan-liu",
+     "yan-liu",
+     "morteza-dehghani"
+    ]
+   },
+   {
+    "name": "Neuroimaging analysis",
+    "terms": [
+     "Neuroimaging analysis",
+     "Deep learning",
+     "Language models and text analysis",
+     "Causal, longitudinal and mediation analysis",
+     "Neural data analysis"
+    ],
+    "members": [
+     "andrei-irimia",
+     "rory-spence",
+     "paul-thompson",
+     "arthur-toga",
+     "lisa-aziz-zadeh",
+     "antoine-bechara",
+     "antonio-damasio",
+     "hanna-damasio",
+     "assal-habibi",
+     "joel-hahn",
+     "justin-haldar",
+     "mary-immordino-yang",
+     "hossein-jadvar",
+     "anand-joshi",
+     "jonas-kaplan",
+     "john-monterosso",
+     "larry-swanson",
+     "alan-watts",
+     "xiao-fei-yang"
+    ]
+   },
+   {
+    "name": "Dynamical modeling & control",
+    "terms": [
+     "Dynamical systems and differential equations",
+     "Control, optimization and system identification",
+     "Physics-based simulation",
+     "Robotics and motion analysis",
+     "Systems biology"
+    ],
+    "members": [
+     "steve-kay",
+     "stacey-finley",
+     "peter-foster",
+     "krishna-garikipati",
+     "christoph-haselwandter",
+     "eva-kanso",
+     "paul-newton",
+     "meisam-razaviyayn",
+     "james-boedicker",
+     "jean-bouteiller",
+     "xianrui-cheng",
+     "vasileios-christopoulos",
+     "david-d-argenio",
+     "michael-khoo",
+     "gerald-loeb",
+     "vasilis-marmarelis",
+     "francisco-valero-cuevas"
+    ]
+   },
+   {
+    "name": "Imaging physics & devices",
+    "terms": [
+     "Imaging physics and reconstruction",
+     "Microfluidics, sensors and devices",
+     "Computer vision and image analysis",
+     "Physics-based simulation",
+     "Molecular simulation"
+    ],
+    "members": [
+     "scott-fraser",
+     "peter-yingxiao-wang",
+     "francesco-cutrale",
+     "zhengchang-kou",
+     "ellis-meng",
+     "maral-mousavi",
+     "fabien-pinaud",
+     "keyue-shen",
+     "le-trinh",
+     "thai-truong",
+     "yaoheng-yang",
+     "jesse-yen",
+     "cristina-zavaleta",
+     "qifa-zhou"
+    ]
+   }
+  ]
+ }
+}

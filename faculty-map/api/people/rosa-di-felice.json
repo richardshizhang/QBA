@@ -1,0 +1,318 @@
+{
+ "id": "rosa-di-felice",
+ "name": "Rosa Di Felice",
+ "title": "Professor of Physics and Astronomy, and Quantitative and Computational Biology",
+ "department": "Physics and Astronomy",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "difelice@usc.edu",
+ "website": "https://dornsife.usc.edu/compbionano/difelice/",
+ "profile": "https://dornsife.usc.edu/profile/rosa-di-felice/",
+ "photo": "https://static.wixstatic.com/media/be55f0_8a93ed602e1e4627a06bb7bc7b92ed44~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_8a93ed602e1e4627a06bb7bc7b92ed44~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/rosa-di-felice.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Physical modeling & simulation",
+   "qcb/technique": "Structure & molecular simulation",
+   "all/field": "Physical modeling & simulation",
+   "all/technique": "Structure & molecular simulation"
+  },
+  "topics": [
+   {
+    "topic": "Molecular Junctions and Nanostructures",
+    "share": 0.158
+   },
+   {
+    "topic": "DNA and Nucleic Acid Chemistry",
+    "share": 0.144
+   },
+   {
+    "topic": "Advanced Chemical Physics Studies",
+    "share": 0.112
+   },
+   {
+    "topic": "CRISPR and Genetic Engineering",
+    "share": 0.089
+   },
+   {
+    "topic": "Surface Chemistry and Catalysis",
+    "share": 0.079
+   }
+  ],
+  "terms": [
+   "adsorption",
+   "electronic",
+   "electronic structure",
+   "quantum",
+   "charge",
+   "surface",
+   "dna",
+   "molecular",
+   "functional theory",
+   "density functional",
+   "charge transfer",
+   "surfaces",
+   "molecular dynamics",
+   "guanine",
+   "calculations",
+   "g-quadruplex",
+   "molecules",
+   "electron",
+   "electronic properties",
+   "annealing"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Molecular simulation",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.495,
+   "papers": 61,
+   "of_papers": 143,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Probing Electrostatic Interactions in DNA-Bound CRISPR/Cas9 Complexes by Molecular Dynamics Simulations",
+    "year": 2024,
+    "venue": "ACS Omega",
+    "url": "https://doi.org/10.1021/acsomega.4c04359"
+   }
+  },
+  {
+   "method": "Structural bioinformatics",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.078,
+   "papers": 7,
+   "of_papers": 143,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Probing Electrostatic Interactions in DNA-Bound CRISPR/Cas9 Complexes by Molecular Dynamics Simulations",
+    "year": 2024,
+    "venue": "ACS Omega",
+    "url": "https://doi.org/10.1021/acsomega.4c04359"
+   }
+  },
+  {
+   "method": "Docking and computational drug design",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 143,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.049,
+   "papers": 7,
+   "of_papers": 143,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Unraveling the mechanism of tip-enhanced molecular energy transfer",
+    "year": 2024,
+    "venue": "Communications Chemistry",
+    "url": "https://doi.org/10.1038/s42004-024-01118-1"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 143,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": 3,
+  "members_source": "estimate",
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 143,
+  "h_index": 41,
+  "citations": 5383,
+  "first_paper_year": 1992,
+  "papers_per_year": {
+   "2017": 1,
+   "2018": 4,
+   "2019": 1,
+   "2020": 4,
+   "2021": 3,
+   "2022": 1,
+   "2023": 1,
+   "2024": 4,
+   "2025": 1,
+   "2026": 1
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "A Quantum Computational Method for Corrosion Inhibition",
+   "year": 2025,
+   "venue": "Journal of Chemical Theory and Computation",
+   "url": "https://doi.org/10.1021/acs.jctc.5c00469"
+  },
+  {
+   "title": "Probing Electrostatic Interactions in DNA-Bound CRISPR/Cas9 Complexes by Molecular Dynamics Simulations",
+   "year": 2024,
+   "venue": "ACS Omega",
+   "url": "https://doi.org/10.1021/acsomega.4c04359"
+  },
+  {
+   "title": "A Perspective on Sustainable Computational Chemistry Software Development and Integration",
+   "year": 2023,
+   "venue": "Journal of Chemical Theory and Computation",
+   "url": "https://doi.org/10.1021/acs.jctc.3c00419"
+  },
+  {
+   "title": "The impact of G-quadruplex dynamics on inter-tetrad electronic couplings: a hybrid computational study",
+   "year": 2022,
+   "venue": "Physical Chemistry Chemical Physics",
+   "url": "https://doi.org/10.1039/d2cp03505g"
+  },
+  {
+   "title": "Effects of Structural Dynamics on Charge Carrier Transfer in B-DNA: A Combined MD and RT-TDDFT Study",
+   "year": 2021,
+   "venue": "The Journal of Physical Chemistry B",
+   "url": "https://doi.org/10.1021/acs.jpcb.0c11489"
+  }
+ ],
+ "grants": [],
+ "collaborators_at_usc": [
+  {
+   "id": "remo-rohs",
+   "name": "Remo Rohs",
+   "shared_papers": 5,
+   "strength": 0.829,
+   "years": [
+    2013,
+    2020
+   ]
+  },
+  {
+   "id": "aiichiro-nakano",
+   "name": "Aiichiro Nakano",
+   "shared_papers": 2,
+   "strength": 0.533,
+   "years": [
+    2024,
+    2026
+   ]
+  },
+  {
+   "id": "lin-chen",
+   "name": "Lin Chen",
+   "shared_papers": 1,
+   "strength": 0.2,
+   "years": [
+    2020,
+    2020
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "aiichiro-nakano",
+    "name": "Aiichiro Nakano"
+   },
+   {
+    "id": "arieh-warshel",
+    "name": "Arieh Warshel"
+   },
+   {
+    "id": "christoph-haselwandter",
+    "name": "Christoph Haselwandter"
+   },
+   {
+    "id": "krishna-garikipati",
+    "name": "Krishna Garikipati"
+   },
+   {
+    "id": "remo-rohs",
+    "name": "Remo Rohs"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "arieh-warshel",
+    "name": "Arieh Warshel"
+   },
+   {
+    "id": "aiichiro-nakano",
+    "name": "Aiichiro Nakano"
+   },
+   {
+    "id": "vsevolod-katritch",
+    "name": "Vsevolod \"Seva\" Katritch"
+   },
+   {
+    "id": "remo-rohs",
+    "name": "Remo Rohs"
+   },
+   {
+    "id": "tsu-pei-chiu",
+    "name": "Tsu-Pei Chiu"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "aiichiro-nakano",
+    "name": "Aiichiro Nakano"
+   },
+   {
+    "id": "arieh-warshel",
+    "name": "Arieh Warshel"
+   },
+   {
+    "id": "fabien-pinaud",
+    "name": "Fabien Pinaud"
+   },
+   {
+    "id": "moh-el-naggar",
+    "name": "Moh El-Naggar"
+   },
+   {
+    "id": "christoph-haselwandter",
+    "name": "Christoph Haselwandter"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "arieh-warshel",
+    "name": "Arieh Warshel"
+   },
+   {
+    "id": "aiichiro-nakano",
+    "name": "Aiichiro Nakano"
+   },
+   {
+    "id": "vsevolod-katritch",
+    "name": "Vsevolod \"Seva\" Katritch"
+   },
+   {
+    "id": "remo-rohs",
+    "name": "Remo Rohs"
+   },
+   {
+    "id": "myron-goodman",
+    "name": "Myron Goodman"
+   }
+  ]
+ }
+}

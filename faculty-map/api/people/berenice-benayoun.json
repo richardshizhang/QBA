@@ -1,0 +1,356 @@
+{
+ "id": "berenice-benayoun",
+ "name": "Berenice Benayoun",
+ "title": "Associate Professor of Gerontology and Biological Sciences",
+ "department": "Gerontology",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": null,
+ "website": "https://gero.usc.edu/labs/benayounlab/",
+ "profile": "https://gero.usc.edu/faculty/berenice-benayoun-phd/",
+ "photo": null,
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/berenice-benayoun.html",
+ "research": {
+  "areas": {
+   "all/field": "Development, stem cells & aging",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Genetics, Aging, and Longevity in Model Organisms",
+    "share": 0.269
+   },
+   {
+    "topic": "Sex and Gender in Healthcare",
+    "share": 0.081
+   },
+   {
+    "topic": "Reproductive Biology and Fertility",
+    "share": 0.058
+   },
+   {
+    "topic": "Chromosomal and Genetic Variations",
+    "share": 0.058
+   },
+   {
+    "topic": "Gut microbiota and health",
+    "share": 0.042
+   }
+  ],
+  "terms": [
+   "aging",
+   "sex",
+   "age-related",
+   "age-related diseases",
+   "ovarian aging",
+   "macrophages",
+   "biological sex",
+   "killifish",
+   "immunosenescence",
+   "turquoise killifish",
+   "brain aging",
+   "african turquoise",
+   "neutrophils",
+   "phagocytosis",
+   "immune",
+   "longevity",
+   "female",
+   "immunity",
+   "lifespan",
+   "peritoneal macrophages"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.245,
+   "papers": 25,
+   "of_papers": 112,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Shared and niche-specific transcriptional signatures of macrophage aging revealed by a cross-tissue meta-analysis",
+    "year": 2026,
+    "venue": "BMC Biology",
+    "url": "https://doi.org/10.1186/s12915-026-02672-x"
+   }
+  },
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.122,
+   "papers": 11,
+   "of_papers": 112,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Shared and niche-specific transcriptional signatures of macrophage aging revealed by a cross-tissue meta-analysis",
+    "year": 2026,
+    "venue": "BMC Biology",
+    "url": "https://doi.org/10.1186/s12915-026-02672-x"
+   }
+  },
+  {
+   "method": "Regulatory genomics and epigenomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.108,
+   "papers": 10,
+   "of_papers": 112,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "The interplay of epigenetic remodelling and transposon-mediated genomic instability in ageing and longevity",
+    "year": 2026,
+    "venue": "Open Biology",
+    "url": "https://doi.org/10.1098/rsob.250093"
+   }
+  },
+  {
+   "method": "Causal, longitudinal and mediation analysis",
+   "family": "Statistics",
+   "level": "demonstrated",
+   "share_of_papers": 0.054,
+   "papers": 4,
+   "of_papers": 112,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Estropausal gut microbiota transplant improves measures of ovarian function in adult mice",
+    "year": 2026,
+    "venue": "Nature Aging",
+    "url": "https://doi.org/10.1038/s43587-026-01069-3"
+   }
+  },
+  {
+   "method": "Metagenomics and microbiome analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.053,
+   "papers": 4,
+   "of_papers": 112,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Estropausal gut microbiota transplant improves measures of ovarian function in adult mice",
+    "year": 2026,
+    "venue": "Nature Aging",
+    "url": "https://doi.org/10.1038/s43587-026-01069-3"
+   }
+  },
+  {
+   "method": "Metabolomics and metabolic modeling",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.047,
+   "papers": 4,
+   "of_papers": 112,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Estropausal gut microbiota transplant improves measures of ovarian function in adult mice",
+    "year": 2026,
+    "venue": "Nature Aging",
+    "url": "https://doi.org/10.1038/s43587-026-01069-3"
+   }
+  },
+  {
+   "method": "Statistical genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.042,
+   "papers": 4,
+   "of_papers": 112,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Multi-ancestry GWAS reveals loci linked to human variation in LINE-1- and Alu-insertion numbers",
+    "year": 2025,
+    "venue": "Translational Medicine of Aging",
+    "url": "https://doi.org/10.1016/j.tma.2025.02.001"
+   }
+  },
+  {
+   "method": "Machine learning",
+   "family": "Machine learning",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 112,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  },
+  {
+   "method": "Software, databases and curation",
+   "family": "Engineering",
+   "level": "potential",
+   "share_of_papers": 0.0,
+   "papers": 0,
+   "of_papers": 112,
+   "lab_website_says_so": true,
+   "firsthand_note": null,
+   "example_paper": null
+  }
+ ],
+ "lab": {
+  "members": 28,
+  "members_source": "website",
+  "members_page": "https://gero.usc.edu/labs/benayounlab/people/",
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 112,
+  "h_index": 29,
+  "citations": 5715,
+  "first_paper_year": 2011,
+  "papers_per_year": {
+   "2017": 2,
+   "2018": 3,
+   "2019": 9,
+   "2020": 8,
+   "2021": 8,
+   "2022": 12,
+   "2023": 10,
+   "2024": 8,
+   "2025": 21,
+   "2026": 18
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Estropausal gut microbiota transplant improves measures of ovarian function in adult mice",
+   "year": 2026,
+   "venue": "Nature Aging",
+   "url": "https://doi.org/10.1038/s43587-026-01069-3"
+  },
+  {
+   "title": "The interplay of epigenetic remodelling and transposon-mediated genomic instability in ageing and longevity",
+   "year": 2026,
+   "venue": "Open Biology",
+   "url": "https://doi.org/10.1098/rsob.250093"
+  },
+  {
+   "title": "A multi-omic atlas in the African turquoise killifish reveals increased glucocorticoid signaling as a hallmark of brain aging",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.04.09.717549"
+  },
+  {
+   "title": "The problem with one-size-fits-all medicine: Biological sex and the aging immune system",
+   "year": 2026,
+   "venue": "PLoS Biology",
+   "url": "https://doi.org/10.1371/journal.pbio.3003763"
+  },
+  {
+   "title": "Shared and niche-specific transcriptional signatures of macrophage aging revealed by a cross-tissue meta-analysis",
+   "year": 2026,
+   "venue": "BMC Biology",
+   "url": "https://doi.org/10.1186/s12915-026-02672-x"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "wendy-mack",
+   "name": "Wendy Jean Mack",
+   "shared_papers": 3,
+   "strength": 0.165,
+   "years": [
+    2025,
+    2026
+   ]
+  },
+  {
+   "id": "adam-maclean",
+   "name": "Adam MacLean",
+   "shared_papers": 1,
+   "strength": 0.1,
+   "years": [
+    2025,
+    2025
+   ]
+  },
+  {
+   "id": "john-tower",
+   "name": "John Tower",
+   "shared_papers": 1,
+   "strength": 0.083,
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  {
+   "id": "andrew-smith",
+   "name": "Andrew Smith",
+   "shared_papers": 1,
+   "strength": 0.05,
+   "years": [
+    2024,
+    2024
+   ]
+  },
+  {
+   "id": "lin-chen",
+   "name": "Lin Chen",
+   "shared_papers": 1,
+   "strength": 0.033,
+   "years": [
+    2024,
+    2024
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "john-tower",
+    "name": "John Tower"
+   },
+   {
+    "id": "chang-shu",
+    "name": "Chang (April) Shu"
+   },
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "rory-spence",
+    "name": "Rory Spence"
+   },
+   {
+    "id": "derrick-morton",
+    "name": "Derrick Morton"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "kelly-street",
+    "name": "Kelly N. Street"
+   },
+   {
+    "id": "andrew-smith",
+    "name": "Andrew Smith"
+   },
+   {
+    "id": "james-hicks",
+    "name": "James Hicks"
+   },
+   {
+    "id": "john-tower",
+    "name": "John Tower"
+   }
+  ]
+ }
+}

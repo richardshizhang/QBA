@@ -1,0 +1,292 @@
+{
+ "id": "james-hicks",
+ "name": "James Hicks",
+ "title": "Professor (Research) of Molecular and Cellular Biosciences",
+ "department": "Molecular and Cellular Biosciences",
+ "group": "related",
+ "group_name": "Related USC department",
+ "institution": "University of Southern California",
+ "email": "james.hicks@usc.edu",
+ "website": null,
+ "profile": "https://dornsife.usc.edu/profile/james-hicks/",
+ "photo": "https://dornsife.usc.edu/wp-content/uploads/2023/04/photo_1061050-500x700.jpg?v=1793917785",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/james-hicks.html",
+ "research": {
+  "areas": {
+   "all/field": "Cancer & clinical research",
+   "all/technique": "Genomics & statistical genetics"
+  },
+  "topics": [
+   {
+    "topic": "Cancer Genomics and Diagnostics",
+    "share": 0.299
+   },
+   {
+    "topic": "Ocular Oncology and Treatments",
+    "share": 0.187
+   },
+   {
+    "topic": "Prostate Cancer Treatment and Research",
+    "share": 0.074
+   },
+   {
+    "topic": "Single-cell and spatial transcriptomics",
+    "share": 0.066
+   },
+   {
+    "topic": "Genomic variations and chromosomal abnormalities",
+    "share": 0.041
+   }
+  ],
+  "terms": [
+   "tumor",
+   "liquid biopsy",
+   "aqueous humor",
+   "cancer",
+   "copy number",
+   "retinoblastoma",
+   "circulating tumor",
+   "ctcs",
+   "breast",
+   "tumor cells",
+   "single-cell",
+   "number alterations",
+   "patients",
+   "bench bedside",
+   "cell-free dna",
+   "genomic",
+   "scnas",
+   "ctc",
+   "somatic copy",
+   "sequencing"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Single-cell analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.232,
+   "papers": 44,
+   "of_papers": 249,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "GeTMoR: Simultaneous genomic, transcriptomic, and morphological profiling of rare single cells",
+    "year": 2024,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.1101/2024.09.29.615279"
+   }
+  },
+  {
+   "method": "Proteomics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.1,
+   "papers": 15,
+   "of_papers": 249,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Simultaneous expression of epithelial and immune cell markers in circulating tumor cells identified in patients with stage 4 breast cancer",
+    "year": 2025,
+    "venue": "Communications Medicine",
+    "url": "https://doi.org/10.1038/s43856-025-01024-0"
+   }
+  },
+  {
+   "method": "Genome assembly and sequence analysis",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.065,
+   "papers": 19,
+   "of_papers": 249,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Tracing the tumor lineage",
+    "year": 2010,
+    "venue": "Molecular Oncology",
+    "url": "https://doi.org/10.1016/j.molonc.2010.04.010"
+   }
+  },
+  {
+   "method": "Transcriptomics",
+   "family": "Genomics",
+   "level": "potential",
+   "share_of_papers": 0.088,
+   "papers": 19,
+   "of_papers": 249,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Polyploid cancer cells reveal signatures of chemotherapy resistance",
+    "year": 2024,
+    "venue": "Oncogene",
+    "url": "https://doi.org/10.1038/s41388-024-03212-z"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.054,
+   "papers": 10,
+   "of_papers": 249,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Abstract 1434: Scalable, unsupervised deep learning frameworks for rare event detection and single cell phenotyping in enrichment free liquid biopsies.",
+    "year": 2026,
+    "venue": "Cancer Research",
+    "url": "https://doi.org/10.1158/1538-7445.am2026-1434"
+   }
+  }
+ ],
+ "lab": {
+  "members": null,
+  "members_source": null,
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": null
+ },
+ "stats": {
+  "papers": 249,
+  "h_index": 75,
+  "citations": 35760,
+  "first_paper_year": 1976,
+  "papers_per_year": {
+   "2017": 14,
+   "2018": 13,
+   "2019": 18,
+   "2020": 17,
+   "2021": 12,
+   "2022": 11,
+   "2023": 8,
+   "2024": 10,
+   "2025": 6,
+   "2026": 7
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Simultaneous expression of epithelial and immune cell markers in circulating tumor cells identified in patients with stage 4 breast cancer",
+   "year": 2025,
+   "venue": "Communications Medicine",
+   "url": "https://doi.org/10.1038/s43856-025-01024-0"
+  },
+  {
+   "title": "Polyploid cancer cells reveal signatures of chemotherapy resistance",
+   "year": 2024,
+   "venue": "Oncogene",
+   "url": "https://doi.org/10.1038/s41388-024-03212-z"
+  },
+  {
+   "title": "GeTMoR: Simultaneous genomic, transcriptomic, and morphological profiling of rare single cells",
+   "year": 2024,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.1101/2024.09.29.615279"
+  },
+  {
+   "title": "Early Breast Cancer Evolution by Autosomal Broad Copy Number Alterations",
+   "year": 2022,
+   "venue": "International Journal of Genomics",
+   "url": "https://doi.org/10.1155/2022/9332922"
+  },
+  {
+   "title": "Modeling the Onset of Symptoms of COVID-19",
+   "year": 2020,
+   "venue": "Frontiers in Public Health",
+   "url": "https://doi.org/10.3389/fpubh.2020.00473"
+  }
+ ],
+ "grants": null,
+ "collaborators_at_usc": [
+  {
+   "id": "peter-kuhn",
+   "name": "Peter Kuhn",
+   "shared_papers": 103,
+   "strength": 12.321,
+   "years": [
+    2013,
+    2026
+   ]
+  },
+  {
+   "id": "andrew-smith",
+   "name": "Andrew Smith",
+   "shared_papers": 4,
+   "strength": 0.625,
+   "years": [
+    2009,
+    2019
+   ]
+  },
+  {
+   "id": "jerry-s-h-lee",
+   "name": "Jerry S.H. Lee",
+   "shared_papers": 6,
+   "strength": 0.303,
+   "years": [
+    2019,
+    2023
+   ]
+  },
+  {
+   "id": "bodour-salhia",
+   "name": "Bodour Salhia",
+   "shared_papers": 1,
+   "strength": 0.038,
+   "years": [
+    2019,
+    2019
+   ]
+  }
+ ],
+ "most_similar": {
+  "all/field": [
+   {
+    "id": "peter-kuhn",
+    "name": "Peter Kuhn"
+   },
+   {
+    "id": "jerry-s-h-lee",
+    "name": "Jerry S.H. Lee"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "jonathan-buckley",
+    "name": "Jonathan David Buckley"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "sheng-li",
+    "name": "Sheng Li"
+   },
+   {
+    "id": "kelly-street",
+    "name": "Kelly N. Street"
+   },
+   {
+    "id": "bodour-salhia",
+    "name": "Bodour Salhia"
+   },
+   {
+    "id": "jerry-s-h-lee",
+    "name": "Jerry S.H. Lee"
+   },
+   {
+    "id": "peter-kuhn",
+    "name": "Peter Kuhn"
+   }
+  ]
+ }
+}

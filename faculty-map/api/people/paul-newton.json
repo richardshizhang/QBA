@@ -1,0 +1,485 @@
+{
+ "id": "paul-newton",
+ "name": "Paul Newton",
+ "title": "Professor of Aerospace and Mechanical Engineering, Mathematics, and Quantitative and Computational Biology",
+ "department": "Aerospace and Mechanical Engineering",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "newton@usc.edu",
+ "website": "https://newton.usc.edu",
+ "profile": "https://viterbi.usc.edu/directory/faculty/Newton/Paul",
+ "photo": "https://static.wixstatic.com/media/be55f0_6588649f37d94522aee8bdbf67b20118~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_6588649f37d94522aee8bdbf67b20118~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/paul-newton.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Physical modeling & simulation",
+   "qcb/technique": "Physics-based modeling",
+   "all/field": "Physical modeling & simulation",
+   "all/technique": "Dynamical modeling & control"
+  },
+  "topics": [
+   {
+    "topic": "Mathematical Biology Tumor Growth",
+    "share": 0.285
+   },
+   {
+    "topic": "Fluid Dynamics and Turbulent Flows",
+    "share": 0.214
+   },
+   {
+    "topic": "Evolutionary Game Theory and Cooperation",
+    "share": 0.066
+   },
+   {
+    "topic": "Cancer Cells and Metastasis",
+    "share": 0.043
+   },
+   {
+    "topic": "Brain Metastases and Treatment",
+    "share": 0.041
+   }
+  ],
+  "terms": [
+   "vortex",
+   "point vortices",
+   "game theory",
+   "vortex dynamics",
+   "sphere",
+   "dynamical",
+   "evolutionary",
+   "cancer",
+   "tumor",
+   "model",
+   "schedules",
+   "vorticity",
+   "motion",
+   "equilibria",
+   "street",
+   "scaling laws",
+   "dipole",
+   "fluid",
+   "mechanics",
+   "relative equilibria"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Stochastic and agent-based modeling",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.444,
+   "papers": 44,
+   "of_papers": 156,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Generation–Establishment Tradeoffs Shape the Temporal Window of Recombinant Evolution",
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.04.07.717007"
+   }
+  },
+  {
+   "method": "Dynamical systems and differential equations",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.305,
+   "papers": 43,
+   "of_papers": 156,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Gaming the cancer–immunity cycle by synchronizing the dose schedules",
+    "year": 2025,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "url": "https://doi.org/10.1073/pnas.2423775122"
+   }
+  },
+  {
+   "method": "Physics-based simulation",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.093,
+   "papers": 17,
+   "of_papers": 156,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Cellular interactions constrain tumor growth",
+    "year": 2019,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "url": "https://doi.org/10.1073/pnas.1804150116"
+   }
+  },
+  {
+   "method": "Control, optimization and system identification",
+   "family": "Mathematical modeling",
+   "level": "demonstrated",
+   "share_of_papers": 0.078,
+   "papers": 6,
+   "of_papers": 156,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Design of two-stage multidrug chemotherapy schedules using replicator game dynamics",
+    "year": 2024,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.1101/2024.07.16.603768"
+   }
+  },
+  {
+   "method": "Deep learning",
+   "family": "Machine learning",
+   "level": "demonstrated",
+   "share_of_papers": 0.064,
+   "papers": 4,
+   "of_papers": 156,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Reinforcement learning for chemotherapy scheduling in a stochastic tumor evolution model",
+    "year": 2026,
+    "venue": "Physical review. E",
+    "url": "https://doi.org/10.1103/cbkw-5s4b"
+   }
+  },
+  {
+   "method": "Population genetics",
+   "family": "Genomics",
+   "level": "demonstrated",
+   "share_of_papers": 0.043,
+   "papers": 3,
+   "of_papers": 156,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Chemotherapy dose scheduling via Q-learning in a Markov tumor model",
+    "year": 2025,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.1101/2025.06.05.658118"
+   }
+  }
+ ],
+ "lab": {
+  "members": 6,
+  "members_source": "estimate",
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 156,
+  "h_index": 30,
+  "citations": 3652,
+  "first_paper_year": 1987,
+  "papers_per_year": {
+   "2017": 5,
+   "2018": 10,
+   "2019": 4,
+   "2020": 4,
+   "2021": 6,
+   "2022": 3,
+   "2023": 2,
+   "2024": 2,
+   "2025": 2,
+   "2026": 3
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Generation–Establishment Tradeoffs Shape the Temporal Window of Recombinant Evolution",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.64898/2026.04.07.717007"
+  },
+  {
+   "title": "Reinforcement learning for chemotherapy scheduling in a stochastic tumor evolution model",
+   "year": 2026,
+   "venue": "Physical review. E",
+   "url": "https://doi.org/10.1103/cbkw-5s4b"
+  },
+  {
+   "title": "Scaling laws for the spread of defection in evolutionary games on networks",
+   "year": 2026,
+   "venue": "Physical review. E",
+   "url": "https://doi.org/10.1103/25qf-sfsw"
+  },
+  {
+   "title": "Gaming the cancer–immunity cycle by synchronizing the dose schedules",
+   "year": 2025,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.2423775122"
+  },
+  {
+   "title": "Chemotherapy dose scheduling via Q-learning in a Markov tumor model",
+   "year": 2025,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "url": "https://doi.org/10.1101/2025.06.05.658118"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NSF",
+   "funder": "DMS",
+   "kind": null,
+   "title": "N-Vortex Problems: Modeling, Analysis, and Numerics",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2008,
+   "end_date": "2014-08-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0804629",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMS",
+   "kind": null,
+   "title": "N-Vortex Problems: Analysis, Computation, and Data Acquisition",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2005,
+   "end_date": "2009-01-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0504308",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMS",
+   "kind": null,
+   "title": "N-Vortex Problems",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2002,
+   "end_date": "2005-06-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0203581",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMS",
+   "kind": null,
+   "title": "Dynamical Models for the Interaction of Shocks with Dispersive Waves",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 1998,
+   "end_date": "2001-04-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9800797",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMS",
+   "kind": null,
+   "title": "Southwest Regional Workshop on New Directions in Dynamical Systems",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 2000,
+   "end_date": "2001-02-28",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0084771",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "ECCS",
+   "kind": null,
+   "title": "REG: Modelling and Visualization in Aerospace Engineering",
+   "role": "co-PI",
+   "institution": "USC",
+   "start_year": 1995,
+   "end_date": "1997-05-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9424385",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMS",
+   "kind": null,
+   "title": "Mathematical Sciences: Asymptotics of Forced Amplitude Equations from Hydrodynamic Stability Theory",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 1994,
+   "end_date": "1997-05-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9400032",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMS",
+   "kind": null,
+   "title": "Mathematical Sciences: Asymptotic and Computational Techniques for Amplitude Equations and Weak Turbulence Models",
+   "role": "PI",
+   "institution": "University of Illinois Urbana-Champaign",
+   "start_year": 1991,
+   "end_date": "1993-11-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9101371",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMS",
+   "kind": null,
+   "title": "Mathematical Sciences: Mathematical Computation at the Center for Complex Systems Research",
+   "role": "PI",
+   "institution": "University of Illinois Urbana-Champaign",
+   "start_year": 1991,
+   "end_date": "1993-11-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9105813",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "DMS",
+   "kind": null,
+   "title": "Mathematical Sciences: Mathematical Techniques for Unstable Physical Processes",
+   "role": "PI",
+   "institution": "University of Illinois Urbana-Champaign",
+   "start_year": 1990,
+   "end_date": "1991-10-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9000593",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "eva-kanso",
+   "name": "Eva Kanso",
+   "shared_papers": 17,
+   "strength": 9.417,
+   "years": [
+    2007,
+    2014
+   ]
+  },
+  {
+   "id": "peter-kuhn",
+   "name": "Peter Kuhn",
+   "shared_papers": 22,
+   "strength": 3.258,
+   "years": [
+    2011,
+    2021
+   ]
+  },
+  {
+   "id": "bodour-salhia",
+   "name": "Bodour Salhia",
+   "shared_papers": 3,
+   "strength": 0.197,
+   "years": [
+    2021,
+    2024
+   ]
+  },
+  {
+   "id": "arthur-toga",
+   "name": "Arthur Toga",
+   "shared_papers": 2,
+   "strength": 0.13,
+   "years": [
+    2021,
+    2022
+   ]
+  },
+  {
+   "id": "jerry-s-h-lee",
+   "name": "Jerry S.H. Lee",
+   "shared_papers": 2,
+   "strength": 0.117,
+   "years": [
+    2020,
+    2020
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "eva-kanso",
+    "name": "Eva Kanso"
+   },
+   {
+    "id": "krishna-garikipati",
+    "name": "Krishna Garikipati"
+   },
+   {
+    "id": "stacey-finley",
+    "name": "Stacey Finley"
+   },
+   {
+    "id": "peter-foster",
+    "name": "Peter Foster"
+   },
+   {
+    "id": "meisam-razaviyayn",
+    "name": "Meisam Razaviyayn"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "krishna-garikipati",
+    "name": "Krishna Garikipati"
+   },
+   {
+    "id": "eva-kanso",
+    "name": "Eva Kanso"
+   },
+   {
+    "id": "christoph-haselwandter",
+    "name": "Christoph Haselwandter"
+   },
+   {
+    "id": "meisam-razaviyayn",
+    "name": "Meisam Razaviyayn"
+   },
+   {
+    "id": "stacey-finley",
+    "name": "Stacey Finley"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "eva-kanso",
+    "name": "Eva Kanso"
+   },
+   {
+    "id": "krishna-garikipati",
+    "name": "Krishna Garikipati"
+   },
+   {
+    "id": "stacey-finley",
+    "name": "Stacey Finley"
+   },
+   {
+    "id": "meisam-razaviyayn",
+    "name": "Meisam Razaviyayn"
+   },
+   {
+    "id": "aiichiro-nakano",
+    "name": "Aiichiro Nakano"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "krishna-garikipati",
+    "name": "Krishna Garikipati"
+   },
+   {
+    "id": "eva-kanso",
+    "name": "Eva Kanso"
+   },
+   {
+    "id": "christoph-haselwandter",
+    "name": "Christoph Haselwandter"
+   },
+   {
+    "id": "michael-khoo",
+    "name": "Michael C.K. Khoo"
+   },
+   {
+    "id": "francisco-valero-cuevas",
+    "name": "Francisco Valero-Cuevas"
+   }
+  ]
+ }
+}

@@ -1,0 +1,439 @@
+{
+ "id": "arieh-warshel",
+ "name": "Arieh Warshel",
+ "title": "Dana and David Dornsife Chair in Chemistry; Distinguished Professor of Chemistry, Biochemistry, Chemical Engineering and Materials Science, and Quantitative and Computational Biology",
+ "department": "Chemistry",
+ "group": "joint",
+ "group_name": "Joint QCB faculty",
+ "institution": "University of Southern California",
+ "email": "warshel@usc.edu",
+ "website": "https://laetro.usc.edu/arieh%20warshel.html",
+ "profile": "https://dornsife.usc.edu/chemistry/faculty/arieh-warshel/",
+ "photo": "https://static.wixstatic.com/media/be55f0_7556038de19b4504a6282759ba62f3f8~mv2.jpg/v1/fill/w_240,h_300,al_c,q_85/be55f0_7556038de19b4504a6282759ba62f3f8~mv2.jpg",
+ "page": "https://richardshizhang.github.io/QBA/faculty-map/directory/arieh-warshel.html",
+ "research": {
+  "areas": {
+   "qcb/field": "Physical modeling & simulation",
+   "qcb/technique": "Structure & molecular simulation",
+   "all/field": "Physical modeling & simulation",
+   "all/technique": "Structure & molecular simulation"
+  },
+  "topics": [
+   {
+    "topic": "Protein Structure and Dynamics",
+    "share": 0.23
+   },
+   {
+    "topic": "Chemical Reaction Mechanisms",
+    "share": 0.149
+   },
+   {
+    "topic": "Advanced Chemical Physics Studies",
+    "share": 0.066
+   },
+   {
+    "topic": "Receptor Mechanisms and Signaling",
+    "share": 0.052
+   },
+   {
+    "topic": "Computational Drug Discovery Methods",
+    "share": 0.051
+   }
+  ],
+  "terms": [
+   "free energy",
+   "catalysis",
+   "electrostatic",
+   "enzyme",
+   "catalytic",
+   "proton",
+   "valence bond",
+   "reaction",
+   "protein",
+   "calculations",
+   "coarse-grained",
+   "coarse-grained models",
+   "energy landscape",
+   "activation",
+   "nobel",
+   "proton transfer",
+   "energies",
+   "hydrolysis",
+   "transition state",
+   "enzymes"
+  ]
+ },
+ "methods": [
+  {
+   "method": "Molecular simulation",
+   "family": "Structural biology",
+   "level": "demonstrated",
+   "share_of_papers": 0.386,
+   "papers": 189,
+   "of_papers": 515,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "On the origin of the ionic strength control of the motility of kinesin-14",
+    "year": 2026,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "url": "https://doi.org/10.1073/pnas.2618972123"
+   }
+  },
+  {
+   "method": "Computer vision and image analysis",
+   "family": "Imaging",
+   "level": "potential",
+   "share_of_papers": 0.106,
+   "papers": 69,
+   "of_papers": 515,
+   "lab_website_says_so": false,
+   "firsthand_note": null,
+   "example_paper": {
+    "title": "Revisiting the protomotive vectorial motion of F 0 -ATPase",
+    "year": 2019,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "url": "https://doi.org/10.1073/pnas.1909032116"
+   }
+  }
+ ],
+ "lab": {
+  "members": 10,
+  "members_source": "estimate",
+  "members_page": null,
+  "note": null,
+  "qcb_phd_students": 0
+ },
+ "stats": {
+  "papers": 515,
+  "h_index": 125,
+  "citations": 60071,
+  "first_paper_year": 1968,
+  "papers_per_year": {
+   "2017": 10,
+   "2018": 7,
+   "2019": 5,
+   "2020": 7,
+   "2021": 5,
+   "2022": 8,
+   "2023": 7,
+   "2024": 10,
+   "2025": 17,
+   "2026": 9
+  }
+ },
+ "recent_papers": [
+  {
+   "title": "Systematic Modeling of Covalent Inhibitors of SARS-CoV-2 Main Protease and Its Mutants",
+   "year": 2026,
+   "venue": "ACS Catalysis",
+   "url": "https://doi.org/10.1021/acscatal.6c00726"
+  },
+  {
+   "title": "How important are quantum mechanical effects in controlling biological functions: Enzymes, electron transfer and bird navigation",
+   "year": 2026,
+   "venue": "Protein Science",
+   "url": "https://doi.org/10.1002/pro.70683"
+  },
+  {
+   "title": "On the origin of the ionic strength control of the motility of kinesin-14",
+   "year": 2026,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.2618972123"
+  },
+  {
+   "title": "Biochemical and Computational Characterization of Haloalkane Dehalogenase Variants Designed by Generative AI: Accelerating the SN2 Step",
+   "year": 2025,
+   "venue": "Journal of the American Chemical Society",
+   "url": "https://doi.org/10.1021/jacs.4c15551"
+  },
+  {
+   "title": "The Action of Plastic Degrading Enzyme Is Accelerated Mainly Due to an Increase in Thermal Stability Rather Than by an Inherent Catalytic Effect",
+   "year": 2025,
+   "venue": "Journal of the American Chemical Society",
+   "url": "https://doi.org/10.1021/jacs.5c10598"
+  }
+ ],
+ "grants": [
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R35",
+   "title": "Multiscale Simulations of Biological Systems and Processes",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2017,
+   "end_date": "2027-08-31",
+   "url": "https://reporter.nih.gov/project-details/11401133",
+   "active": true
+  },
+  {
+   "source": "NSF",
+   "funder": "MBS",
+   "kind": null,
+   "title": "Computer Simulations of G-proteins and Molecular Machines",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2022,
+   "end_date": "2027-06-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2142727",
+   "active": true
+  },
+  {
+   "source": "NSF",
+   "funder": "MCB",
+   "kind": null,
+   "title": "Computer Simulations of G-proteins and Molecular Machines",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2017,
+   "end_date": "2022-06-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1707167",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCI",
+   "kind": "U19",
+   "title": "Computational Core",
+   "role": "center project",
+   "institution": "USC",
+   "start_year": 2013,
+   "end_date": "2019-08-31",
+   "url": "https://reporter.nih.gov/project-details/9326244",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "MCB",
+   "kind": null,
+   "title": "Structure Function Correlation of G-Proteins",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2013,
+   "end_date": "2018-06-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1243719",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R01",
+   "title": "Computer Simulation of Enzymatic Reactions",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 1978,
+   "end_date": "2018-03-31",
+   "url": "https://reporter.nih.gov/project-details/9247023",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NIGMS",
+   "kind": "R01",
+   "title": "Computer Simulation of Electron and Proton Transfer",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 1988,
+   "end_date": "2017-07-31",
+   "url": "https://reporter.nih.gov/project-details/9122427",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "MCB",
+   "kind": null,
+   "title": "Structure Function Correlation of G-Proteins",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2009,
+   "end_date": "2014-03-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0836400",
+   "active": false
+  },
+  {
+   "source": "NIH",
+   "funder": "NCI",
+   "kind": "U19",
+   "title": "Computational Core",
+   "role": "center project",
+   "institution": "USC",
+   "start_year": 2004,
+   "end_date": "2013-07-13",
+   "url": "https://reporter.nih.gov/project-details/8381144",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "MCB",
+   "kind": null,
+   "title": "Structure Function Correlation of G-Proteins",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2004,
+   "end_date": "2009-06-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0342276",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "MCB",
+   "kind": null,
+   "title": "Structure Function Correlation of G-Proteins",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 2001,
+   "end_date": "2005-06-30",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=0003872",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "MCB",
+   "kind": null,
+   "title": "Structure Function Correlation of G-Proteins",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 1998,
+   "end_date": "2001-12-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9808638",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "CHE",
+   "kind": null,
+   "title": "Hydrophobic and Hydrophilic Forces in Membrane and Globular Proteins (Part II)",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 1985,
+   "end_date": "1989-02-28",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=8519194",
+   "active": false
+  },
+  {
+   "source": "NSF",
+   "funder": "MCB",
+   "kind": null,
+   "title": "Theoretical Studies of the Primary Event in the Visual Process",
+   "role": "PI",
+   "institution": "USC",
+   "start_year": 1983,
+   "end_date": "1987-03-31",
+   "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=8303385",
+   "active": false
+  }
+ ],
+ "collaborators_at_usc": [
+  {
+   "id": "myron-goodman",
+   "name": "Myron Goodman",
+   "shared_papers": 14,
+   "strength": 4.767,
+   "years": [
+    1995,
+    2012
+   ]
+  },
+  {
+   "id": "xiaojiang-chen",
+   "name": "Xiaojiang Chen",
+   "shared_papers": 1,
+   "strength": 0.333,
+   "years": [
+    2009,
+    2009
+   ]
+  }
+ ],
+ "most_similar": {
+  "qcb/field": [
+   {
+    "id": "rosa-di-felice",
+    "name": "Rosa Di Felice"
+   },
+   {
+    "id": "aiichiro-nakano",
+    "name": "Aiichiro Nakano"
+   },
+   {
+    "id": "christoph-haselwandter",
+    "name": "Christoph Haselwandter"
+   },
+   {
+    "id": "helen-berman",
+    "name": "Helen Berman"
+   },
+   {
+    "id": "vsevolod-katritch",
+    "name": "Vsevolod \"Seva\" Katritch"
+   }
+  ],
+  "qcb/technique": [
+   {
+    "id": "aiichiro-nakano",
+    "name": "Aiichiro Nakano"
+   },
+   {
+    "id": "rosa-di-felice",
+    "name": "Rosa Di Felice"
+   },
+   {
+    "id": "vsevolod-katritch",
+    "name": "Vsevolod \"Seva\" Katritch"
+   },
+   {
+    "id": "remo-rohs",
+    "name": "Remo Rohs"
+   },
+   {
+    "id": "peter-foster",
+    "name": "Peter Foster"
+   }
+  ],
+  "all/field": [
+   {
+    "id": "rosa-di-felice",
+    "name": "Rosa Di Felice"
+   },
+   {
+    "id": "aiichiro-nakano",
+    "name": "Aiichiro Nakano"
+   },
+   {
+    "id": "christoph-haselwandter",
+    "name": "Christoph Haselwandter"
+   },
+   {
+    "id": "helen-berman",
+    "name": "Helen Berman"
+   },
+   {
+    "id": "cornelius-gati",
+    "name": "Cornelius Gati"
+   }
+  ],
+  "all/technique": [
+   {
+    "id": "aiichiro-nakano",
+    "name": "Aiichiro Nakano"
+   },
+   {
+    "id": "rosa-di-felice",
+    "name": "Rosa Di Felice"
+   },
+   {
+    "id": "myron-goodman",
+    "name": "Myron Goodman"
+   },
+   {
+    "id": "vsevolod-katritch",
+    "name": "Vsevolod \"Seva\" Katritch"
+   },
+   {
+    "id": "cornelius-gati",
+    "name": "Cornelius Gati"
+   }
+  ]
+ }
+}
