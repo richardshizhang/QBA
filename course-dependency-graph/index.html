@@ -24,7 +24,9 @@ try {
   /* QBA "Ribose" look. Cool greys, and two brand colours that each mean one thing:
      cardinal is you (your pick, your marks, the main button), gold is what a course opens up.
      Dark ink lines are what a course needs. Category colours never use red or yellow.
-     Layout: one top bar, the pannable map with a floating key, and a floating detail card on the right. */
+     Layout: the homepage's clear top bar, the map, one dock of controls, and words on the right that
+     give way to a card once something is picked.
+     Text sizes: 12 notes, 13 labels, 14 controls and codes, 15 card rows, 16 lead, 20, 28 card title, 40 opening line. */
   --bg: #f6f6f7;
   --surface: #ffffff;
   --sunk: #f0f0f2;
@@ -32,9 +34,10 @@ try {
   --muted: #5f5f67;
   --faint: #71717a;
   --line: #e4e4e7;
-  --edge: #d4d4d8;
+  --edge: #8e8e96;
   --wire: #c4c4cb;
   --you: #990000;
+  --you-deep: #7d0000;
   --on-you: #ffffff;
   --you-tint: #f9e6e6;
   --you-ring: #f5dada;
@@ -61,11 +64,13 @@ try {
   --shadow-panel: 0 12px 40px rgba(24, 24, 27, 0.10);
   --font-ui: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --r: 8px;
+  --gutter: clamp(20px, 4.5vw, 72px); /* the homepage's */
+  --bar: 56px;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #111113; --surface: #1a1a1d; --sunk: #232327; --ink: #ededef; --muted: #a1a1aa; --faint: #8b8b94;
-    --line: #2e2e33; --edge: #3f3f46; --wire: #4a4a52; --you: #e8565a; --on-you: #111113; --you-tint: #3a1d1f; --you-ring: #5a2427;
+    --line: #2e2e33; --edge: #6f6f78; --wire: #4a4a52; --you: #e8565a; --you-deep: #f27a7d; --on-you: #111113; --you-tint: #3a1d1f; --you-ring: #5a2427;
     --gold-case: transparent; --tint: #3b3211; --tint-line: #8a6d00; --dim-bg: #151517; --dim-line: #232327; --waived: #6f6f78;
     --c-core: #6f9be0; --c-computing: #3fb0a2; --c-specialization: #9a84dc; --c-capstone: #8a8ee0;
     --c-research: #8db45c; --c-electives: #b877c4; --c-outside: #a1a1aa; --bad: #ff6b6b; --warn: #f0a33a;
@@ -75,7 +80,7 @@ try {
 }
 :root[data-theme="dark"] {
   --bg: #111113; --surface: #1a1a1d; --sunk: #232327; --ink: #ededef; --muted: #a1a1aa; --faint: #8b8b94;
-  --line: #2e2e33; --edge: #3f3f46; --wire: #4a4a52; --you: #e8565a; --on-you: #111113; --you-tint: #3a1d1f; --you-ring: #5a2427;
+  --line: #2e2e33; --edge: #6f6f78; --wire: #4a4a52; --you: #e8565a; --you-deep: #f27a7d; --on-you: #111113; --you-tint: #3a1d1f; --you-ring: #5a2427;
   --gold-case: transparent; --tint: #3b3211; --tint-line: #8a6d00; --dim-bg: #151517; --dim-line: #232327; --waived: #6f6f78;
   --c-core: #6f9be0; --c-computing: #3fb0a2; --c-specialization: #9a84dc; --c-capstone: #8a8ee0;
   --c-research: #8db45c; --c-electives: #b877c4; --c-outside: #a1a1aa; --bad: #ff6b6b; --warn: #f0a33a;
@@ -108,176 +113,160 @@ a:hover { text-decoration-color: currentColor; }
 .cat-electives { --cat: var(--c-electives); }
 .cat-outside { --cat: var(--c-outside); }
 
-/* ---------- top bar: logo, tools, title, view, search ---------- */
+/* ---------- top bar: clear, and the same as the homepage's ---------- */
 .banner {
   flex: none;
   display: flex;
   align-items: center;
   gap: 16px;
-  height: 56px;
+  height: var(--bar);
   box-sizing: border-box;
-  padding-left: max(20px, env(safe-area-inset-left, 0px));
-  padding-right: max(16px, env(safe-area-inset-right, 0px));
-  background: var(--surface);
-  border-bottom: 1px solid var(--line);
-  font-size: 14px;
+  padding-left: max(var(--gutter), env(safe-area-inset-left, 0px));
+  padding-right: max(16px, calc(var(--gutter) - 8px), env(safe-area-inset-right, 0px));
   white-space: nowrap;
   position: relative;
-  z-index: 3;
+  z-index: 4;
 }
 .banner a { text-decoration: none; }
 .banner .home { display: flex; align-items: center; color: var(--you); font-weight: 700; font-size: 20px; letter-spacing: -0.03em; }
-.banner .home span { margin-left: 0; }
 .banner .mark { flex: none; }
-.banner nav { display: flex; gap: 4px; align-self: stretch; }
-.banner nav a { display: flex; align-items: center; padding: 0 8px; color: var(--muted); font-weight: 500; border-bottom: 2px solid transparent; margin-bottom: -1px; }
-.banner nav a:hover { color: var(--ink); }
-.banner nav a[aria-current] { border-bottom-color: var(--you); color: var(--ink); font-weight: 600; }
-.vsep { flex: none; width: 1px; height: 24px; background: var(--line); }
-.banner .brand { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 1px; }
-.banner .brand h1 { margin: 0; font-size: 15px; line-height: 1.2; font-weight: 600; letter-spacing: -0.01em; overflow: hidden; text-overflow: ellipsis; }
-.banner .brand p { margin: 0; font-size: 12px; line-height: 1.3; color: var(--faint); overflow: hidden; text-overflow: ellipsis; }
-.banner .aside { display: flex; gap: 2px; align-items: center; }
-.ib { flex: none; display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 9px; background: none; color: var(--ink); cursor: pointer; }
-.ib:hover { background: var(--sunk); }
-.ib svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.banner nav { display: flex; align-self: stretch; }
+.banner nav a { display: flex; align-items: center; padding: 0 10px; color: var(--muted); font-weight: 500; }
+.banner nav a:hover, .banner nav a[aria-current] { color: var(--ink); }
+.banner nav a[aria-current] { font-weight: 600; }
+.banner .aside { margin-left: auto; display: flex; gap: 2px; }
+.ib { flex: none; display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 8px; background: none; color: var(--muted); cursor: pointer; }
+.ib:hover { color: var(--ink); background: color-mix(in srgb, var(--ink) 6%, transparent); }
+.ib svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 #theme .sun, #theme[aria-pressed="true"] .moon { display: none; }
 #theme[aria-pressed="true"] .sun { display: block; }
+.sr { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 /* ---------- main layout ---------- */
 .app {
   flex: 1;
   min-height: 0;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(320px, 400px);
+  grid-template-columns: minmax(0, 1fr) calc(335px + var(--gutter));
 }
 .canvas { position: relative; display: flex; flex-direction: column; min-width: 0; min-height: 0; }
-.search { flex: 0 1 260px; min-width: 160px; }
-.search input {
-  width: 100%;
-  height: 38px;
-  box-sizing: border-box;
-  padding: 0 12px;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  background: var(--dim-bg);
-}
-.search input:hover { border-color: var(--edge); }
-.search input:focus { background: var(--surface); border-color: var(--ink); outline: none; box-shadow: 0 0 0 3px var(--sunk); }
-.search input::placeholder { color: var(--faint); }
-/* A slim strip of filters over the map, chips rather than a ruled row */
-.showbar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px 8px;
-  padding: 8px 16px;
-  border-bottom: 1px solid var(--line);
-  background: color-mix(in srgb, var(--surface) 70%, var(--bg));
-  font-size: 13px;
-}
-.showbar .lead { color: var(--muted); margin-right: 2px; }
-.toggle { display: inline-flex; align-items: center; gap: 7px; min-height: 30px; padding: 0 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); cursor: pointer; user-select: none; }
-.toggle:hover { border-color: var(--edge); }
-.toggle:has(input:checked) { border-color: var(--ink); }
-.toggle input { width: 14px; height: 14px; margin: 0; accent-color: var(--you); }
-.toggle .n { color: var(--muted); }
+#gather { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
 .btn {
-  height: 32px;
-  padding: 0 12px;
+  height: 36px;
+  padding: 0 14px;
   border: 1px solid var(--edge);
   border-radius: 10px;
-  background: var(--surface);
+  background: none;
   cursor: pointer;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 500;
 }
 .btn:hover { border-color: var(--ink); }
 .btn.danger { border-color: var(--you); color: var(--you); font-weight: 600; }
-.clear-wrap { display: inline-flex; align-items: center; gap: 8px; margin-left: auto; font-size: 13px; }
-.clear-wrap .link { padding: 0; border: 0; background: none; color: var(--muted); cursor: pointer; min-height: 24px; }
-.clear-wrap .link:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 
-/* ---------- key and zoom, floating over the map ---------- */
-.canvas > .foot {
+/* ---------- the dock: every map control in one place ---------- */
+.dock {
   position: absolute;
-  left: 16px;
-  right: 16px;
-  bottom: 16px;
-  z-index: 2;
+  left: max(var(--gutter), env(safe-area-inset-left, 0px));
+  bottom: max(24px, env(safe-area-inset-bottom, 0px));
+  z-index: 3;
   display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 12px;
-  font-size: 12.5px;
-  pointer-events: none;
+  align-items: center;
+  max-width: calc(100% - var(--gutter) - 12px);
+  min-height: 52px;
+  box-sizing: border-box;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: var(--shadow-float);
 }
-.foot > * { pointer-events: auto; }
-.key, .zoom { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow-float); }
-.key { min-width: 0; max-width: 100%; }
-.key summary { display: flex; align-items: center; gap: 14px; min-height: 42px; padding: 0 14px; cursor: pointer; list-style: none; color: var(--muted); white-space: nowrap; overflow: hidden; }
-.key summary::-webkit-details-marker { display: none; }
-.key summary > span { display: inline-flex; align-items: center; gap: 6px; }
-.key summary .kmore { color: var(--you); font-weight: 600; }
-.key[open] summary .kmore .show, .key:not([open]) summary .kmore .hide { display: none; }
-.key .ksep { width: 1px; height: 18px; background: var(--line); }
-@media (max-width: 1400px) { .key summary .kcat, .key summary .ksep { display: none; } }
-.key .rows { display: flex; flex-direction: column; gap: 6px; padding: 12px 14px; border-bottom: 1px solid var(--line); }
-.key[open] { display: flex; flex-direction: column-reverse; }
-.key .row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; }
-.key .row > b { width: 92px; font-weight: 600; }
-.key .row > span { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
-.sw { width: 8px; height: 8px; border-radius: 50%; background: var(--cat); }
-.sw.out { box-sizing: border-box; background: none; border: 1.5px dashed var(--cat); }
-.ln { width: 20px; height: 0; border-top: 1.5px solid var(--wire); }
-.ln.dash { border-top: 1.5px dashed var(--waived); }
+.dock .g { display: flex; align-items: center; gap: 2px; padding: 0 8px; }
+.dock .g + .g { background: linear-gradient(var(--line), var(--line)) left center / 1px 24px no-repeat; }
+.seg { height: 36px; padding: 0 14px; border: 0; border-radius: 8px; background: none; color: var(--muted); font-size: 14px; font-weight: 500; white-space: nowrap; cursor: pointer; }
+.seg:hover { color: var(--ink); }
+.seg[aria-pressed="true"], .seg[aria-expanded="true"] { background: var(--sunk); color: var(--ink); font-weight: 600; }
+.seg .n { color: var(--you); font-weight: 600; }
+.find { flex: 0 1 206px; min-width: 120px; cursor: text; }
+.find svg { flex: none; width: 16px; height: 16px; margin: 0 6px 0 8px; fill: none; stroke: var(--muted); stroke-width: 2; stroke-linecap: round; }
+.find input { flex: 1; min-width: 0; height: 36px; padding: 0; border: 0; outline: 0; background: none; font-size: 14px; }
+.find input::placeholder { color: var(--muted); opacity: 1; }
+.find:focus-within { border-radius: 10px; box-shadow: inset 0 0 0 2px var(--ink); }
+.zoom .ib { width: 36px; height: 36px; }
+.zoom .ib svg { width: 16px; height: 16px; stroke-width: 2; }
+.zoom .ib[aria-disabled="true"] { opacity: 0.35; cursor: default; background: none; }
+.zoom output { width: 74px; text-align: center; color: var(--muted); font-size: 13px; font-weight: 500; }
+
+/* Filters open above the dock */
+.filters {
+  position: absolute;
+  left: -1px;
+  bottom: calc(100% + 8px);
+  z-index: 1;
+  width: 320px;
+  max-width: calc(100vw - 2 * var(--gutter));
+  box-sizing: border-box;
+  padding: 8px 16px 12px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: var(--shadow-panel);
+}
+.toggle { display: flex; align-items: center; gap: 10px; min-height: 36px; cursor: pointer; user-select: none; }
+.toggle input { flex: none; width: 16px; height: 16px; margin: 0; accent-color: var(--you); }
+.toggle .n { color: var(--muted); }
+.toggle.term { justify-content: space-between; }
+.clear-wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 6px; padding-top: 10px; border-top: 1px solid var(--line); }
+.clear-wrap:empty { display: none; }
+.clear-wrap .link { padding: 0; border: 0; background: none; min-height: 24px; text-decoration: underline; text-decoration-color: var(--edge); text-underline-offset: 3px; cursor: pointer; }
+.clear-wrap .link:hover { text-decoration-color: currentColor; }
+
+/* ---------- the key, in "How to read the map" ---------- */
+.key { display: flex; flex-direction: column; gap: 16px; }
+.key ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.key li { display: flex; align-items: center; gap: 12px; }
+.key li > i:first-child { flex: none; }
+.key .slotw { flex: none; width: 24px; display: grid; place-items: center; }
+.sw { width: 18px; height: 12px; box-sizing: border-box; border-radius: 3px; border: 1.5px solid var(--cat); }
+.sw.out { border-style: dashed; }
+.ln { width: 20px; height: 0; border-top: 1.5px solid var(--faint); }
+.ln.dash { border-top: 1.5px dashed var(--faint); }
 .ln.needs { height: 2.5px; border: 0; border-radius: 2px; background: var(--ink); }
 .ln.opens { height: 3.5px; border: 0; border-radius: 2px; background: var(--gold); box-shadow: 0 0 0 1px var(--gold-case); }
-.lg-tick { width: 13px; height: 13px; box-sizing: border-box; border-radius: 50%; border: 2.5px solid var(--you); }
+.lg-tick { width: 14px; height: 14px; box-sizing: border-box; border-radius: 50%; border: 2.5px solid var(--you); }
 .lg-tick.on { border: 0; background: var(--you); }
 .lg-tick.waived { border: 0; background: var(--waived); }
 .lg-tick.cond { border-style: dashed; }
 .lg-tick.doing { border: 1.5px solid var(--half-edge); background: linear-gradient(90deg, var(--you) 50%, transparent 50%); }
-.lg-off { font-style: normal; font-size: 11px; font-weight: 600; color: var(--faint); }
-.term select { height: 24px; padding: 0 4px; border: 1px solid var(--edge); border-radius: 6px; background: var(--surface); font-size: 13px; }
-.zoom {
-  flex: none;
-  display: inline-flex;
-  align-items: center;
-  height: 44px;
-  box-sizing: border-box;
-  padding: 0 4px;
-  font-size: 13px;
-}
-.zoom button { width: 34px; height: 34px; padding: 0; border: 0; border-radius: 8px; background: none; cursor: pointer; font-size: 17px; }
-.zoom button:hover { background: var(--sunk); }
-.zoom .fit { width: auto; padding: 0 10px; font-size: 13px; font-weight: 500; }
-.zoom output { min-width: 44px; text-align: center; color: var(--muted); }
+.lg-off { font-style: normal; font-size: 12px; font-weight: 600; color: var(--faint); }
+.term select { height: 32px; padding: 0 6px; border: 1px solid var(--edge); border-radius: 8px; background: var(--surface); font-size: 14px; }
 
 #viewport {
   flex: 1;
   min-height: 0;
   overflow: auto;
   overscroll-behavior: contain;
-  background: var(--bg);
   cursor: grab;
 }
 #viewport.panning { cursor: grabbing; user-select: none; }
-#sizer { position: relative; margin-bottom: 76px; } /* room to scroll the last cards clear of the key */
+/* Zoomed in, the map runs on past the right edge; let it fade rather than stop dead. */
+#viewport.near { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent); }
+#sizer { position: relative; margin-left: max(var(--gutter), env(safe-area-inset-left, 0px)); margin-bottom: 92px; } /* room to scroll the last boxes clear of the dock */
+.near #sizer { border-right: 40px solid transparent; }
 #stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
 #edges { position: absolute; left: 0; top: 0; overflow: visible; }
 #nodes { position: absolute; left: 0; top: 0; }
 
 .colhead {
   position: absolute;
-  top: 14px;
+  top: 22px;
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 8px;
-  font-size: 12.5px;
-  font-weight: 600;
-  line-height: 1.2;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 18px;
+  white-space: nowrap;
   color: var(--muted);
 }
 .colbtn {
@@ -293,79 +282,58 @@ a:hover { text-decoration-color: currentColor; }
 }
 .colbtn:hover { color: var(--ink); }
 
-/* ---------- nodes ---------- */
+/* ---------- nodes ----------
+   A box's outline is its requirement's colour. The whole map shows codes only; zoomed in, each
+   course gets a circle to tick, its terms and its title. */
 .node {
   position: absolute;
   box-sizing: border-box;
-  border: 1px solid var(--line);
-  border-radius: var(--r);
-  background: var(--surface);
-  box-shadow: var(--shadow-sm);
-  cursor: default;
-}
-.node.outside { border-style: dashed; border-color: var(--wire); }
-.node.done.waived { background: var(--sunk); }
-.node .head {
   display: flex;
-  align-items: center;
-  gap: 6px;
-  width: 100%;
-  height: 28px;
-  box-sizing: border-box;
-  padding: 0 10px;
+  flex-direction: column;
+  border: 1.5px solid var(--cat);
+  border-radius: var(--r);
+  background: var(--bg);
+}
+.node.outside { border-style: dashed; }
+/* Once something is marked: white is yours or open to you, faded is still out of reach. */
+.marks .node { background: var(--surface); }
+.marks .node.locked { background: var(--bg); border-color: color-mix(in srgb, var(--cat) 44%, var(--bg)); }
+.node.done.waived { background: var(--sunk); }
+.node .head, .node .also {
+  position: absolute;
+  left: 0;
+  padding: 0;
   border: 0;
-  border-bottom: 1px solid var(--sunk);
   background: none;
   color: var(--muted);
   font-size: 12px;
-  font-weight: 600;
-  text-align: left;
-  cursor: pointer;
+  line-height: 16px;
   white-space: nowrap;
-  overflow: hidden;
 }
-.node .head::before, .node:not(.multi) .code::before {
-  content: "";
-  flex: none;
-  box-sizing: border-box;
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: var(--cat);
-}
-.node.outside .head::before, .node.outside:not(.multi) .code::before { background: none; border: 1.5px dashed var(--cat); }
-.node .head:hover { color: var(--ink); }
-.node .head-label { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
-.node .also {
-  padding: 0 10px;
-  font-size: 10.5px;
-  line-height: 14px;
-  color: var(--faint);
-  text-align: right;
-}
-.chip { display: flex; align-items: center; gap: 8px; height: 26px; padding: 0 8px 0 10px; box-sizing: border-box; border-radius: 6px; }
-.node:not(.multi) .chip { height: 100%; align-items: flex-start; padding: 9px 9px 0 10px; }
-/* The circle is 15px, drawn inside a 24px target. */
+.node .head { bottom: 100%; padding: 6px 0 2px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; cursor: pointer; }
+.node .head:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.node .also { top: calc(100% + 3px); }
+.chip { flex: 1; min-height: 0; display: flex; align-items: center; gap: 6px; box-sizing: border-box; padding: 0 10px 0 6px; border-radius: 6px; }
+.chip + .chip { border-top: 1px solid color-mix(in srgb, var(--cat) 25%, transparent); border-radius: 0 0 6px 6px; }
+/* The circle is 16px, drawn inside a 24px target. */
 .tick {
   flex: none;
   display: grid;
   place-items: center;
   width: 24px;
   height: 24px;
-  margin: -4.5px -5px;
   padding: 0;
   border: 0;
   background: none;
   cursor: pointer;
 }
-.node:not(.multi) .tick { margin-top: -4px; }
 .tick::before {
   content: "";
   grid-area: 1 / 1;
   box-sizing: border-box;
-  width: 15px;
-  height: 15px;
-  border: 1.5px solid var(--wire);
+  width: 16px;
+  height: 16px;
+  border: 1.5px solid var(--edge);
   border-radius: 50%;
   background: var(--surface);
 }
@@ -380,6 +348,12 @@ a:hover { text-decoration-color: currentColor; }
   transform: translateY(-1px) rotate(-45deg);
   opacity: 0;
 }
+/* On the whole map the circle only shows where it says something, and can't be pressed. */
+.whole .chip { justify-content: center; padding: 0 6px; gap: 5px; }
+.whole .tick { display: none; width: 14px; height: 14px; cursor: pointer; }
+.whole .tick::before { width: 14px; height: 14px; }
+.whole .chip:is([data-status="taken"], [data-status="credit"], [data-status="waived"], [data-status="doing"], [data-status="planned"]) .tick,
+.whole.marks .chip:is([data-status="ready"], [data-status="coreq"], [data-status="check"]):not(.offterm) .tick { display: grid; }
 /* Your marks are cardinal. Can take now: a cardinal ring, shown once something is marked */
 .marks .chip[data-status="ready"] .tick::before { border: 2.5px solid var(--you); }
 .chip[data-status="taken"] .tick::before, .chip[data-status="credit"] .tick::before { border: 0; background: var(--you); }
@@ -387,7 +361,7 @@ a:hover { text-decoration-color: currentColor; }
 .chip[data-status="unknown"] .tick::before { border-style: dotted; }
 .chip[data-status="waived"] .tick::before { border-color: var(--waived); background: var(--waived); }
 .chip[data-status="waived"] .tick::after { opacity: 1; width: 7px; height: 0; border-left: 0; border-bottom-color: var(--surface); transform: none; }
-.chip[data-status="waived"] .code { color: var(--muted); }
+.chip[data-status="waived"] .code, .marks .chip[data-status="locked"] .code { color: var(--muted); }
 /* Taking now: half filled */
 .chip[data-status="doing"] .tick::before { border: 1.5px solid var(--half-edge); background: linear-gradient(90deg, var(--you) 50%, var(--surface) 50%); }
 /* Can take, with a condition (a corequisite alongside, or an approval first): a broken ring */
@@ -398,99 +372,86 @@ a:hover { text-decoration-color: currentColor; }
 .main {
   flex: 1;
   min-width: 0;
+  align-self: stretch;
   display: flex;
   flex-direction: column;
-  gap: 3px;
+  justify-content: center;
   padding: 0;
   border: 0;
   background: none;
   text-align: left;
   cursor: pointer;
 }
+.whole .main { flex: 0 1 auto; }
+.whole .chip { cursor: pointer; }
 .line { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
-.code { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; line-height: 1.2; font-weight: 600; white-space: nowrap; }
-.ssn { display: flex; gap: 4px; font-size: 11px; line-height: 1; color: var(--muted); }
+.code { font-size: 14px; line-height: 18px; font-weight: 600; letter-spacing: -0.01em; white-space: nowrap; }
+.small .code { font-size: 12px; }
+.ssn { display: flex; gap: 4px; font-size: 12px; line-height: 16px; color: var(--muted); }
 .ssn i { font-style: normal; }
 .ssn i.none { color: var(--faint); }
-.ssn i.ap { padding: 1px 4px; margin: -2px 0; border-radius: 4px; box-shadow: inset 0 0 0 1px var(--edge); font-size: 9.5px; font-weight: 600; }
-.chip[data-status="credit"] .ssn i.ap { background: var(--you); color: var(--on-you); box-shadow: none; }
-.title {
-  font-size: 12px;
-  line-height: 1.28;
-  color: var(--muted);
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-}
-.main:hover .code { text-decoration: underline; text-underline-offset: 2px; }
+.ssn i.ap::after { content: "·"; margin-left: 4px; }
+.title { font-size: 12px; line-height: 16px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.main:hover .code, .whole .chip:hover .code { text-decoration: underline; text-underline-offset: 3px; }
 
 /* Your pick is the loudest thing on the map: a cardinal border in a pale cardinal halo.
    What it needs gets a dark ink border; what it opens up gets a pale gold fill.
    Everything else goes quiet but stays readable. */
-.node.self { border-color: var(--you); border-style: solid; box-shadow: inset 0 0 0 1px var(--you), 0 0 0 4px var(--you-ring), 0 6px 18px color-mix(in srgb, var(--you) 15%, transparent); z-index: 1; }
-.node.pre { border-color: var(--ink); border-style: solid; box-shadow: inset 0 0 0 1px var(--ink); }
-.node.post { border-color: var(--tint-line); border-style: solid; background: var(--tint); }
-.focusing .node.dim { background: var(--dim-bg); border-color: var(--dim-line); box-shadow: none; }
-.focusing .node.dim .code, .focusing .node.dim .head { color: var(--muted); }
-.focusing .node.dim .title { color: var(--faint); }
-.focusing .node.dim .head::before, .focusing .node.dim .code::before { opacity: 0.55; }
-.chip.hit-self { background: var(--sunk); }
-.node:not(.multi) .chip.hit-self { background: none; }
-.node.multi.post .chip:not(.hit-post) .code, .node.multi.pre .chip:not(.hit-pre) .code { color: var(--muted); }
+.focusing .node.self { border-color: var(--you); border-style: solid; background: var(--surface); box-shadow: inset 0 0 0 0.5px var(--you), 0 0 0 4px var(--you-ring); z-index: 1; }
+.focusing .node.pre { border-color: var(--ink); border-style: solid; background: var(--surface); box-shadow: inset 0 0 0 0.5px var(--ink); }
+.focusing .node.post { border-color: var(--tint-line); border-style: solid; background: var(--tint); }
+.focusing .node.dim { background: var(--bg); border-color: color-mix(in srgb, var(--wire) 60%, var(--bg)); }
+.focusing .node.dim .chip + .chip { border-top-color: var(--line); }
+.focusing .node.dim .code { color: var(--muted); }
+.focusing .node:not(.dim) .chip .code { color: var(--ink); }
+.node.multi .chip.hit-self { background: var(--you-tint); }
+.focusing .node.multi.post .chip:not(.hit-post) .code, .focusing .node.multi.pre .chip:not(.hit-pre) .code { color: var(--muted); }
 .chip.match { background: var(--you-tint); box-shadow: inset 0 0 0 1px var(--you); }
 
-.edge { fill: none; stroke: var(--wire); stroke-width: 1.25; }
-.edge.dashed { stroke-dasharray: 5 4; }
-.focusing .edge.dim { opacity: 0.4; }
-/* A highlighted line is two paths: a wide casing, and a core drawn over it. "Needs" is solid ink. */
+.edge, .core { fill: none; }
+.edge { stroke: var(--wire); stroke-width: 1.25; }
+.edge.dashed { stroke-dasharray: 4 4; }
+.focusing .edge.dim { opacity: 0.45; }
+/* From what you've done into what's open to you */
+.edge.live { stroke: var(--faint); stroke-width: 1.75; }
+/* "Needs" is solid ink. "Opens up" is drawn twice: a wide casing, and a gold core over it. */
 .edge.pre { stroke: var(--ink); stroke-width: 2.5; stroke-dasharray: none; }
-.edge.post, .edge.live { stroke: var(--gold-case); stroke-width: 5.5; }
-.core { fill: none; pointer-events: none; }
-.core.dashed { stroke-dasharray: 5 4; }
-.core.pre { stroke: var(--ink); stroke-width: 2.5; stroke-dasharray: none; }
-.core.post, .core.live { stroke: var(--gold); stroke-width: 3.5; }
-.arrow { fill: var(--wire); }
-.arrow.pre { fill: var(--ink); }
-.arrow.post { fill: var(--gold); stroke: var(--gold-case); stroke-width: 1.2; stroke-linejoin: round; }
+.edge.post { stroke: var(--gold-case); stroke-width: 5.5; stroke-dasharray: none; }
+.core { stroke: var(--gold); stroke-width: 3.5; }
+
+/* The opening: specks gather into the boxes, then the solid outlines take over. */
+.gathering .node, .gathering #edges { opacity: 0; }
+@media (prefers-reduced-motion: no-preference) { .node, #edges { transition: opacity 0.4s; } }
 
 /* ---------- panel ---------- */
-#panel {
-  min-width: 0;
-  overflow: auto;
-  margin: 16px 16px 16px 0;
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  background: var(--surface);
-  box-shadow: var(--shadow-panel);
-  padding-block: 18px 28px;
-  padding-inline: 24px;
-  scrollbar-width: thin;
-}
-#panel h2 { margin: 0; font: 700 26px/1.12 var(--font-ui); letter-spacing: -0.025em; text-wrap: balance; }
-#panel h3 { margin: 0 0 6px; font-size: 13.5px; line-height: 1.3; font-weight: 600; }
+#panel { min-width: 0; box-sizing: border-box; overflow: auto; scrollbar-width: thin; }
+/* Words sit straight on the page, as on the homepage. */
+#panel.words { display: flex; flex-direction: column; padding: 22px var(--gutter) 24px 15px; }
+#panel.words h2 { font-size: 40px; line-height: 1.03; letter-spacing: -0.035em; font-weight: 600; }
+/* Once something is picked they give way to a card. */
+#panel.card { margin: 16px 16px 16px 0; padding: 12px 24px 28px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); box-shadow: var(--shadow-panel); }
+#panel h2 { margin: 0; font-size: 28px; line-height: 1.08; letter-spacing: -0.03em; font-weight: 600; text-wrap: balance; }
+#panel h3 { margin: 0 0 8px; font-size: 13px; line-height: 1.3; font-weight: 600; color: var(--muted); }
 #panel p { margin: 0; }
-.stack { display: flex; flex-direction: column; gap: 18px; }
-.back {
-  align-self: flex-start;
-  padding: 0;
-  border: 0;
-  background: none;
-  color: var(--muted);
-  font-size: 13px;
-  min-height: 24px;
-  cursor: pointer;
-}
-.back:hover { color: var(--ink); }
+.stack { display: flex; flex-direction: column; gap: 20px; }
+.lead { margin: 14px 0 0 !important; font-size: 16px; line-height: 1.5; color: var(--muted); text-wrap: pretty; }
+.go { align-self: flex-start; min-height: 48px; margin-top: 20px; padding: 0 22px; border: 1px solid var(--you); border-radius: 10px; background: var(--you); color: var(--on-you); font-size: 16px; font-weight: 600; cursor: pointer; }
+.go:hover { background: var(--you-deep); border-color: var(--you-deep); }
+#panel .reqhead { margin: 30px 0 0; }
+.foot { margin: auto 0 0 !important; padding-top: 24px; font-size: 12px; line-height: 1.5; color: var(--muted); }
+.foot .inline-link { font-weight: 500; }
+/* The card's top row: which requirement it's for, and close */
+.cardtop { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-right: -12px; }
+.stack > .cardtop + * { margin-top: -12px; }
+.stack > .cardtop:has(.kicker:empty) + h2 { margin: -46px 44px 0 0; }
 .kicker { display: flex; flex-wrap: wrap; gap: 2px 14px; }
 .tag { display: inline-flex; align-items: center; gap: 7px; color: var(--muted); font-size: 13px; }
 .tag::before { content: ""; box-sizing: border-box; width: 8px; height: 8px; border-radius: 50%; background: var(--cat, var(--muted)); }
 .tag.cat-outside::before { background: none; border: 1.5px dashed var(--cat); }
-.bigcode { font-size: 14px; line-height: 1.3; font-weight: 600; }
 .meta { color: var(--muted); font-size: 13px; }
 .actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .take {
-  height: 40px;
+  min-height: 44px;
   padding: 0 18px;
   border: 1px solid var(--you);
   border-radius: 10px;
@@ -501,7 +462,7 @@ a:hover { text-decoration-color: currentColor; }
 }
 .take[aria-pressed="true"] { border-color: var(--edge); background: var(--surface); color: var(--ink); }
 .waive {
-  height: 40px;
+  min-height: 44px;
   padding: 0 16px;
   border: 1px solid var(--edge);
   border-radius: 10px;
@@ -519,12 +480,12 @@ a:hover { text-decoration-color: currentColor; }
 .status.waived::before { border: 0; background: var(--waived); }
 .status.cond::before { border: 2.5px dashed var(--you); }
 .status.doing::before { border: 1.5px solid var(--half-edge); background: linear-gradient(90deg, var(--you) 50%, var(--surface) 50%); }
-.conds { margin: -4px 0 0 22px; padding: 0; display: flex; flex-direction: column; gap: 6px; font-size: 13.5px; line-height: 1.5; }
+.conds { margin: -4px 0 0 22px; padding: 0; display: flex; flex-direction: column; gap: 6px; font-size: 14px; line-height: 1.5; }
 /* Something worth checking before planning around it */
-.flag { margin: 6px 0 0; padding-left: 9px; border-left: 3px solid var(--warn); font-size: 12.5px; line-height: 1.45; }
-.checkline { display: flex; align-items: flex-start; gap: 8px; font-size: 13.5px; line-height: 1.45; cursor: pointer; }
+.flag { margin: 6px 0 0; padding-left: 9px; border-left: 3px solid var(--warn); font-size: 13px; line-height: 1.45; }
+.checkline { display: flex; align-items: flex-start; gap: 8px; font-size: 14px; line-height: 1.45; cursor: pointer; }
 .checkline input { flex: none; width: 15px; height: 15px; margin: 2px 0 0; accent-color: var(--you); }
-.units { display: flex; align-items: center; gap: 8px; font-size: 13.5px; }
+.units { display: flex; align-items: center; gap: 8px; font-size: 14px; }
 .unit-rows { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 10px; }
 .unit-rows .note { flex-basis: 100%; margin: 0; }
 .units input { width: 58px; height: 30px; box-sizing: border-box; padding: 0 6px; border: 1px solid var(--edge); border-radius: var(--r); background: var(--surface); }
@@ -546,18 +507,21 @@ a:hover { text-decoration-color: currentColor; }
 }
 .cref:hover { text-decoration-color: var(--ink); }
 .cref.plain { text-decoration: none; cursor: help; color: var(--muted); font-weight: 500; }
-.note { color: var(--muted); font-size: 12.5px; }
+.note { color: var(--muted); font-size: 13px; }
 .prose { font: 15px/1.6 var(--font-ui); color: var(--ink); max-width: 62ch; }
 .prose.muted { color: var(--muted); }
 h3 .ln { display: inline-block; vertical-align: middle; width: 16px; margin-right: 8px; }
-h3 .ln.needs { background: var(--surface); }
 /* One spot per term: filled when the course ran */
 .terms { display: grid; grid-template-columns: repeat(auto-fill, minmax(26px, 1fr)); gap: 10px 4px; margin: 0; padding: 0; list-style: none; }
-.terms li { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 10.5px; line-height: 1; color: var(--muted); }
+.terms li { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 12px; line-height: 1; color: var(--muted); }
 /* One bar per term: tall and filled when the course ran */
 .terms li::before { content: ""; box-sizing: border-box; width: 100%; max-width: 26px; height: 8px; margin-top: 20px; border-radius: 4px; background: var(--line); }
 .terms li.on { color: var(--ink); font-weight: 600; }
 .terms li.on::before { height: 28px; margin-top: 0; background: var(--ink); }
+.leads { display: flex; align-items: baseline; gap: 10px; width: 100%; padding: 5px 0; border: 0; background: none; font-size: 15px; line-height: 1.4; text-align: left; cursor: pointer; }
+.leads b { flex: none; width: 84px; font-weight: 600; }
+.leads span { font-size: 14px; color: var(--muted); }
+.leads:hover b { text-decoration: underline; text-underline-offset: 3px; }
 .links { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13px; }
 .option {
   display: flex;
@@ -573,17 +537,33 @@ h3 .ln.needs { background: var(--surface); }
 .option:hover { border-color: var(--ink); }
 .option .row { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
 
-.sec, .credit { padding-bottom: 14px; border-bottom: 1px solid var(--line); }
-.sec:last-of-type { border-bottom: 0; }
-.sec-head, .credit summary { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; cursor: pointer; list-style: none; }
+/* The requirements: name, units, and one square per unit. Open one for the courses that count. */
+.sec { margin-top: 13px; }
+.sec-head, .credit summary { display: block; cursor: pointer; list-style: none; font-size: 14px; }
 .sec-head::-webkit-details-marker, .credit summary::-webkit-details-marker { display: none; }
-.sec-head strong, .credit summary > span:first-child { font-size: 14px; font-weight: 600; letter-spacing: -0.005em; }
-.sec-head strong::before, .credit summary > span:first-child::before { content: "▾"; display: inline-block; width: 1em; color: var(--muted); }
-.sec:not([open]) .sec-head strong::before, .credit:not([open]) summary > span:first-child::before { transform: rotate(-90deg); }
-.sec-body { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
-.prog { font-size: 12.5px; color: var(--muted); white-space: nowrap; }
+.sec-row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.sec-row strong { font-weight: 600; }
+.sec-row strong::after { content: ""; display: inline-block; width: 5px; height: 5px; margin: 0 0 2px 8px; border-right: 1.5px solid var(--edge); border-bottom: 1.5px solid var(--edge); transform: rotate(-45deg); }
+details[open] > summary .sec-row strong::after { transform: rotate(45deg); margin-bottom: 4px; }
+.sec-head:hover strong, .credit summary:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+.sq { display: flex; gap: 3px; margin-top: 5px; }
+.sq i { flex: 0 1 10px; height: 10px; box-sizing: border-box; border-radius: 2.5px; border: 1.5px solid color-mix(in srgb, var(--cat) 40%, transparent); }
+.sq i.done { background: var(--cat); border-color: var(--cat); }
+.sq i.doing { background: linear-gradient(90deg, var(--cat) 50%, transparent 50%); border-color: var(--cat); }
+.sq i.planned { border-color: var(--cat); }
+.sq i.waived { background: var(--waived); border-color: var(--waived); }
+.sec-body { display: flex; flex-direction: column; gap: 10px; margin: 10px 0 14px; }
+.opens { display: flex; flex-wrap: wrap; gap: 0 12px; margin-top: 3px; }
+.sec[open] + .opens { display: none; } /* the open list marks them itself */
+.open { display: inline-flex; align-items: baseline; gap: 5px; min-height: 24px; padding: 2px 0; border: 0; background: none; font-size: 13px; font-weight: 500; cursor: pointer; text-align: left; }
+.open b { font-weight: 500; text-decoration: underline; text-decoration-color: var(--edge); text-underline-offset: 3px; white-space: nowrap; }
+.open:hover b { text-decoration-color: currentColor; }
+.open .where { font-size: 12px; color: var(--muted); font-weight: 400; }
+.credit { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
+.prog { font-size: 14px; color: var(--muted); white-space: nowrap; }
 .prog.full { color: var(--ink); font-weight: 600; }
-.rule { font-size: 12.5px; color: var(--muted); }
+.prog-note { display: block; margin-top: 4px; font-size: 12px; color: var(--muted); }
+.rule { font-size: 13px; color: var(--muted); }
 /* Requirement lines are links led by a spot, not chips. The spot fills gold once the line is met. */
 .pills { display: flex; flex-wrap: wrap; gap: 2px 14px; }
 .pill {
@@ -599,18 +579,20 @@ h3 .ln.needs { background: var(--surface); }
 }
 .pill:hover { text-decoration: underline; text-underline-offset: 3px; }
 .pill::before { content: ""; flex: none; box-sizing: border-box; width: 9px; height: 9px; border-radius: 50%; background: var(--cat); }
+/* You can take it now: the same ring as on the map */
+.pill.can::before { width: 11px; height: 11px; border: 2.5px solid var(--you); background: none; }
 .pill.done { font-weight: 600; }
 .pill.done::before { width: 11px; height: 11px; border: 0; background: var(--you); }
-.pill.credit::after { content: "AP"; font-size: 10.5px; font-weight: 400; color: var(--muted); }
+.pill.credit::after { content: "AP"; font-size: 12px; font-weight: 400; color: var(--muted); }
 .pill.waived { color: var(--muted); font-weight: 400; }
 .pill.waived::before { width: 11px; height: 11px; border: 0; background: var(--waived); }
-.pill.waived::after { content: "waived"; font-size: 10.5px; color: var(--muted); }
+.pill.waived::after { content: "waived"; font-size: 12px; color: var(--muted); }
 .pill.doing { font-weight: 400; }
 .pill.doing::before { border: 1.5px solid var(--half-edge); background: linear-gradient(90deg, var(--you) 50%, var(--surface) 50%); }
 /* Met, but counted toward another requirement (or not needed here) */
 .pill.elsewhere { color: var(--muted); }
 .pill.elsewhere::before { background: none; border: 1.5px solid var(--wire); }
-.pill .where { font-size: 10.5px; color: var(--muted); }
+.pill .where { font-size: 12px; color: var(--muted); }
 .pill.placeholder { color: var(--muted); }
 .pill.placeholder::before { background: none; border: 1.5px dashed var(--wire); }
 .aptag {
@@ -620,7 +602,7 @@ h3 .ln.needs { background: var(--surface); }
   border-radius: 4px;
   box-shadow: inset 0 0 0 1px var(--edge);
   color: var(--muted);
-  font-size: 9.5px;
+  font-size: 12px;
   line-height: 1.2;
   font-weight: 600;
   vertical-align: 2px;
@@ -636,7 +618,7 @@ h3 .ln.needs { background: var(--surface); }
   border: 1px solid var(--edge);
   border-radius: 8px;
   background: var(--surface);
-  font-size: 12.5px;
+  font-size: 13px;
 }
 .track { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 8px; font-size: 13px; }
 .track b { font-weight: 600; min-width: 4.2em; }
@@ -653,8 +635,8 @@ h3 .ln.needs { background: var(--surface); }
 .status.planned::before { border: 1.5px solid var(--half-edge); background: radial-gradient(circle, var(--you) 0 2.8px, var(--surface) 3.4px); }
 .pill.planned { font-weight: 400; }
 .pill.planned::before { width: 11px; height: 11px; border: 1.5px solid var(--half-edge); background: radial-gradient(circle, var(--you) 0 2.2px, var(--surface) 2.8px); }
-.plan-start { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13.5px; }
-.plan-start select, .plan-add input, .bhead input { height: 34px; box-sizing: border-box; padding: 0 8px; border: 1px solid var(--edge); border-radius: var(--r); background: var(--surface); font-size: 13.5px; }
+.plan-start { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 14px; }
+.plan-start select, .plan-add input, .bhead input { height: 34px; box-sizing: border-box; padding: 0 8px; border: 1px solid var(--edge); border-radius: var(--r); background: var(--surface); font-size: 14px; }
 .plan-total { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; }
 .plan-total b { font: 700 26px/1.1 var(--font-ui); letter-spacing: -0.02em; }
 .plan-total .of { color: var(--muted); font-size: 13px; }
@@ -668,41 +650,33 @@ h3 .ln.needs { background: var(--surface); }
 .plan-add form .btn { height: 32px; flex: none; }
 .inline-link { padding: 0; border: 0; background: none; color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 
-/* Map / Plan switch, in the top bar */
-.modes { flex: none; display: inline-flex; padding: 3px; border-radius: 10px; background: var(--sunk); }
-.modes button { min-width: 60px; height: 32px; padding: 0 16px; border: 0; border-radius: 8px; background: none; color: var(--muted); font-size: 13px; font-weight: 500; cursor: pointer; }
-.modes button:hover { color: var(--ink); }
-.modes button[aria-pressed="true"] { background: var(--surface); color: var(--ink); font-weight: 600; box-shadow: 0 1px 2px rgba(24, 24, 27, 0.12); }
-.nowtag { display: inline-block; padding: 1px 6px; border-radius: 999px; background: var(--you); color: var(--on-you); font-size: 10.5px; line-height: 1.4; font-weight: 700; letter-spacing: 0.02em; vertical-align: 1px; }
+.nowtag { display: inline-block; padding: 1px 6px; border-radius: 999px; background: var(--you); color: var(--on-you); font-size: 12px; line-height: 1.4; font-weight: 700; letter-spacing: 0.02em; vertical-align: 1px; }
 
-/* "Showing Fall 2026": the plan term the map is counting from, first in the bar */
-.stepper { display: inline-flex; align-items: center; gap: 4px; padding-right: 16px; border-right: 1px solid var(--line); }
-.stepper .lead { margin-right: 4px; }
-.stepper { margin-right: 4px; }
-.stepper select { height: 30px; padding: 0 6px; border: 1px solid var(--ink); border-radius: 8px; background: var(--surface); font-size: 14px; font-weight: 600; }
-.stepper .step { width: 30px; height: 30px; padding: 0; border: 1px solid var(--edge); border-radius: 8px; background: var(--surface); font-size: 16px; line-height: 1; cursor: pointer; }
-.stepper .step:hover { border-color: var(--ink); }
-.stepper .step:disabled { opacity: 0.35; cursor: default; border-color: var(--edge); }
+/* "Fall 2026": the plan term the map is counting from */
+.stepper select { height: 32px; padding: 0 4px; border: 0; border-radius: 8px; background: var(--surface); font-size: 14px; font-weight: 600; cursor: pointer; }
+.stepper .step { width: 28px; height: 32px; padding: 0; border: 0; border-radius: 8px; background: none; font-size: 18px; line-height: 1; cursor: pointer; }
+.stepper .step:hover { background: var(--sunk); }
+.stepper .step:disabled { opacity: 0.35; cursor: default; background: none; }
 .stepper .nowtag { margin-left: 4px; }
 
 /* Plan mode: the board takes the map's place, and the side panel only opens for course details */
 #board { display: none; }
 .app.plan { grid-template-columns: minmax(0, 1fr); }
-.app.plan.focused { grid-template-columns: minmax(0, 1fr) minmax(320px, 400px); }
+.app.plan.focused { grid-template-columns: minmax(0, 1fr) calc(335px + var(--gutter)); }
 .app.plan:not(.focused) #panel { display: none; }
-.app.plan .showbar, .app.plan #viewport, .app.plan .foot { display: none; }
-.app.plan #board { flex: 1; min-height: 0; display: flex; flex-direction: column; margin: 0 24px; }
+.app.plan .maponly, .app.plan #viewport, .app.plan #gather { display: none; }
+.app.plan #board { flex: 1; min-height: 0; display: flex; flex-direction: column; margin: 0 24px 0 var(--gutter); }
 .bhead { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 28px; padding: 10px 0; border-bottom: 1px solid var(--line); }
 .bhead h2 { margin: 0; font: 700 20px/1.2 var(--font-ui); letter-spacing: -0.02em; }
-.bhead .meta { color: var(--muted); font-size: 12.5px; }
+.bhead .meta { color: var(--muted); font-size: 13px; }
 .bhead .units input { width: 64px; height: 30px; }
 .bhead .reset { margin-left: auto; display: inline-flex; align-items: center; gap: 8px; font-size: 13px; }
 .bnotes { display: flex; flex-direction: column; gap: 4px; padding: 8px 0 0; }
 .bnotes:empty { display: none; }
 .bbody { flex: 1; min-height: 0; display: grid; grid-template-columns: 252px minmax(0, 1fr); }
 .bstart { max-width: 62ch; padding: 24px 0; display: flex; flex-direction: column; gap: 14px; }
-.bstart h2 { margin: 0; font: 700 26px/1.15 var(--font-ui); letter-spacing: -0.025em; }
-.bfoot { padding: 8px 0 12px; border-top: 1px solid var(--line); }
+.bstart h2 { margin: 0; font: 600 28px/1.08 var(--font-ui); letter-spacing: -0.03em; }
+.bfoot { display: flex; align-items: center; box-sizing: border-box; min-height: 88px; padding: 8px 0 8px 380px; border-top: 1px solid var(--line); } /* beside the dock */
 
 /* What the plan still leaves out, as chips to click into the selected term */
 .tray { min-height: 0; overflow: auto; padding: 12px 16px 16px 0; border-right: 1px solid var(--line); }
@@ -714,9 +688,9 @@ h3 .ln.needs { background: var(--surface); }
 .tray .to { font-size: 12px; color: var(--muted); padding-left: 1.15em; }
 .tgroup { display: flex; flex-direction: column; gap: 5px; padding: 10px 0; border-bottom: 1px solid var(--line); }
 .tgroup:last-child { border-bottom: 0; }
-.tgroup h4 { margin: 0; font-size: 12.5px; font-weight: 600; display: flex; justify-content: space-between; gap: 8px; }
+.tgroup h4 { margin: 0; font-size: 13px; font-weight: 600; display: flex; justify-content: space-between; gap: 8px; }
 .tgroup h4 span { font-weight: 400; color: var(--muted); white-space: nowrap; }
-.tgroup .sub { font-size: 11.5px; color: var(--muted); }
+.tgroup .sub { font-size: 12px; color: var(--muted); }
 .tchips { display: flex; flex-wrap: wrap; gap: 4px; }
 .tchip { display: inline-flex; align-items: center; gap: 5px; min-height: 28px; padding: 0 9px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); font-size: 12px; font-weight: 600; cursor: pointer; }
 .tchip::before { content: ""; flex: none; box-sizing: border-box; width: 8px; height: 8px; border-radius: 50%; background: var(--cat, var(--wire)); }
@@ -725,7 +699,7 @@ h3 .ln.needs { background: var(--surface); }
 .tchip.locked { color: var(--muted); font-weight: 500; }
 .tchip:hover { border-color: var(--ink); background: var(--sunk); }
 .tchip .n { font-weight: 400; color: var(--muted); }
-.tray .all-done { font-size: 12.5px; color: var(--muted); padding-top: 10px; }
+.tray .all-done { font-size: 13px; color: var(--muted); padding-top: 10px; }
 
 /* Semester columns */
 .cols { min-width: 0; min-height: 0; overflow: auto; overscroll-behavior: contain; }
@@ -740,18 +714,18 @@ h3 .ln.needs { background: var(--surface); }
 .pcol.sel .chead .tname { cursor: default; text-decoration: none; }
 .chead .tunits { margin-left: auto; font-size: 12px; color: var(--muted); white-space: nowrap; }
 .chead .tunits.over { color: var(--bad); font-weight: 700; }
-.pcol .here { margin: -4px 0 0; font-size: 11.5px; color: var(--muted); }
+.pcol .here { margin: -4px 0 0; font-size: 12px; color: var(--muted); }
 .pcol .empty { font-size: 12px; color: var(--faint); }
-.addhere { min-height: 30px; border: 1px dashed var(--edge); border-radius: var(--r); background: none; color: var(--muted); font-size: 12.5px; cursor: pointer; }
+.addhere { min-height: 30px; border: 1px dashed var(--edge); border-radius: var(--r); background: none; color: var(--muted); font-size: 13px; cursor: pointer; }
 .addhere:hover { border-color: var(--ink); color: var(--ink); }
-.cflag { margin: 0; padding-left: 7px; border-left: 2px solid var(--bad); font-size: 11.5px; line-height: 1.4; }
+.cflag { margin: 0; padding-left: 7px; border-left: 2px solid var(--bad); font-size: 12px; line-height: 1.4; }
 .sumgap { flex: none; display: flex; align-items: center; }
-.sumgap button { writing-mode: vertical-rl; transform: rotate(180deg); padding: 10px 3px; border: 1px dashed var(--edge); border-radius: var(--r); background: none; color: var(--muted); font-size: 11.5px; cursor: pointer; }
+.sumgap button { writing-mode: vertical-rl; transform: rotate(180deg); padding: 10px 3px; border: 1px dashed var(--edge); border-radius: var(--r); background: none; color: var(--muted); font-size: 12px; cursor: pointer; }
 .sumgap button:hover { border-color: var(--ink); color: var(--ink); }
 .unsummer { align-self: flex-start; padding: 0; border: 0; background: none; color: var(--muted); font-size: 12px; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
-.dlist { display: flex; flex-direction: column; gap: 3px; font-size: 12.5px; }
-.dlist .cref { font-size: 12.5px; }
-.dlist .tag { margin-left: 4px; font-size: 10.5px; color: var(--muted); }
+.dlist { display: flex; flex-direction: column; gap: 3px; font-size: 13px; }
+.dlist .cref { font-size: 13px; }
+.dlist .tag { margin-left: 4px; font-size: 12px; color: var(--muted); }
 
 /* A course card */
 .pcard { position: relative; display: flex; flex-direction: column; gap: 2px; padding: 5px 4px 6px 9px; border: 1px solid var(--line); border-left: 3px solid var(--cat, var(--wire)); border-radius: 6px; background: var(--surface); cursor: grab; }
@@ -767,9 +741,9 @@ h3 .ln.needs { background: var(--surface); }
 .pcard .phname { font-weight: 600; white-space: nowrap; }
 .pcard .tu { flex: none; min-width: 18px; margin-right: 2px; text-align: right; font-size: 12px; color: var(--muted); }
 .pcard input.tu { width: 44px; height: 24px; box-sizing: border-box; padding: 0 3px; border: 1px solid var(--edge); border-radius: var(--r); background: var(--surface); color: var(--ink); }
-.pcard .ttl { font-size: 11.5px; line-height: 1.3; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.pcard .ttl { font-size: 12px; line-height: 1.3; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .pcard .iss { margin: 3px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 3px; }
-.pcard .iss li { padding-left: 7px; border-left: 2px solid var(--warn); font-size: 11.5px; line-height: 1.35; }
+.pcard .iss li { padding-left: 7px; border-left: 2px solid var(--warn); font-size: 12px; line-height: 1.35; }
 .pcard .iss li.bad { border-left-color: var(--bad); font-weight: 600; }
 .pcard .iss li .k { color: var(--warn); font-weight: 700; }
 .pcard .iss li.bad .k { color: var(--bad); }
@@ -784,39 +758,66 @@ h3 .ln.needs { background: var(--surface); }
 .mk-pre { fill: var(--ink); }
 .mk-post { fill: var(--gold); }
 
-@media (max-width: 860px) {
+/* ---------- phones and tablets ----------
+   The map stays put under the bar and the words are a sheet over it: their first lines show below
+   the map, and scrolling the page pulls the rest up. */
+@media (max-width: 1000px) {
   html, body { height: auto; }
-  .app { display: block; }
-  #viewport { flex: none; height: 62vh; height: 62svh; }
-  #sizer { margin-bottom: 0; }
-  .canvas > .foot { position: static; margin: 0; padding: 10px 16px 12px; border-top: 1px solid var(--line); align-items: flex-start; }
-  .key, .zoom { box-shadow: none; }
-  .key summary .kc, .key summary .ksep { display: none; }
-  .key .row > b { width: 100%; }
-  #panel { margin: 0; border: 0; border-top: 1px solid var(--line); border-radius: 0; box-shadow: none; padding-inline: max(16px, env(safe-area-inset-left, 0px)) max(16px, env(safe-area-inset-right, 0px)); }
-  .toggle { min-height: 34px; }
+  body { --peek: min(264px, 38svh); display: block; }
+  .banner { position: sticky; top: 0; background: var(--bg); }
+  .app, .app.plan.focused { display: block; }
+  .canvas { position: sticky; top: var(--bar); height: calc(100vh - var(--bar) - var(--peek)); height: calc(100svh - var(--bar) - var(--peek)); }
+  #panel, #panel.words, #panel.card {
+    position: relative;
+    z-index: 2;
+    margin: 0;
+    min-height: calc(100vh - var(--bar));
+    min-height: calc(100svh - var(--bar));
+    overflow: visible;
+    padding: 26px max(var(--gutter), env(safe-area-inset-right, 0px)) max(28px, env(safe-area-inset-bottom, 0px)) max(var(--gutter), env(safe-area-inset-left, 0px));
+    border: 0;
+    border-radius: 20px 20px 0 0;
+    background: var(--bg);
+    box-shadow: 0 -1px 0 var(--line), 0 -10px 32px rgba(24, 24, 27, 0.1);
+  }
+  #panel.card { background: var(--surface); padding-top: 18px; }
+  #panel::before { content: ""; position: absolute; top: 9px; left: 50%; width: 36px; height: 4px; margin-left: -18px; border-radius: 2px; background: var(--wire); }
+  #panel.words h2 { font-size: 32px; }
+  .sec-head { padding: 2px 0; }
+  .opens { gap: 2px 14px; }
+  .open { min-height: 32px; align-items: center; }
+  .dock { bottom: 12px; }
   .tx { width: 34px; height: 34px; }
-  .app.plan #board { margin: 0 16px; }
+  .pcard .tx { width: 30px; height: 30px; }
+  /* Plan mode is an ordinary page: the dock on top, then the terms */
+  .app.plan .canvas { position: static; height: auto; }
+  .app.plan .dock { position: static; margin: 8px var(--gutter); align-self: flex-start; order: -1; }
+  .app.plan #board { margin: 0 var(--gutter); }
   .bbody { display: block; }
+  .bfoot { padding: 12px 0; }
   .tray { overflow: visible; padding: 10px 0; border-right: 0; border-bottom: 1px solid var(--line); }
   .cols { overflow: visible; }
   .cols-inner { flex-direction: column; width: auto; padding: 12px 0 16px; }
   .pcol, .pcol.done-col { width: auto; }
   .sumgap button { writing-mode: horizontal-tb; transform: none; width: 100%; padding: 6px; }
   #board-arrows { display: none; }
-  .stepper { padding-right: 0; border-right: 0; flex-basis: 100%; }
-  .pcard .tx { width: 30px; height: 30px; }
-  .banner { flex-wrap: wrap; height: auto; gap: 8px 12px; padding-top: 8px; padding-bottom: 10px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(12px, env(safe-area-inset-right, 0px)); }
-  .banner nav { height: 40px; }
-  .banner .vsep { display: none; }
-  .banner .aside { margin-left: auto; }
-  .banner .brand { order: 5; flex: 1 1 100%; }
-  .banner .brand p { white-space: normal; }
-  .banner .modes { order: 6; }
-  .banner .search { order: 7; flex: 1 1 140px; }
 }
-@media (max-width: 1180px) and (min-width: 861px) {
-  .banner .brand p { display: none; }
+@media (max-width: 640px) {
+  .banner { gap: 8px; }
+  .banner nav a { padding: 0 8px; }
+  .dock { flex-wrap: wrap; right: var(--gutter); max-width: none; }
+  .dock .g { padding: 7px 4px; }
+  .dock .seg { padding: 0 11px; }
+  .zoom { margin-left: auto; }
+  .zoom output { display: none; }
+  .zoom .ib { width: 38px; }
+  .stepper { order: 5; flex: 1 1 100%; justify-content: center; border-top: 1px solid var(--line); }
+  .dock .g.stepper { background: none; }
+  /* Find sits over the map's top edge, where a map app puts it. 16px stops iOS zooming in on it. */
+  .app:not(.plan) .dock .find { position: fixed; top: calc(var(--bar) + 2px); left: var(--gutter); right: var(--gutter); height: 44px; padding: 0 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+  .find input { font-size: 16px; }
+  .canvas { padding-top: 52px; box-sizing: border-box; }
+  .app.plan .canvas { padding-top: 0; }
 }
 </style>
 </head>
@@ -827,44 +828,15 @@ h3 .ln.needs { background: var(--surface); }
     <a href="./" aria-current="page">Courses</a>
     <a href="https://richardshizhang.github.io/QBA/faculty-map/">Research</a>
   </nav>
-  <span class="vsep" aria-hidden="true"></span>
-  <div class="brand">
-    <h1 id="title">QBIO prerequisites</h1>
-    <p id="subtitle">Made by students in QBA, not by USC. Check with your advisor before you register.</p>
-  </div>
-  <div class="modes" role="group" aria-label="View">
-    <button type="button" data-mode="map" aria-pressed="true">Map</button>
-    <button type="button" data-mode="plan" aria-pressed="false">Plan</button>
-  </div>
-  <div class="search">
-    <input id="search" type="search" list="course-list" placeholder="Find a course, like QBIO 401" autocomplete="off" aria-label="Find a course">
-    <datalist id="course-list"></datalist>
-  </div>
   <div class="aside">
-    <button type="button" class="ib jump" data-jump="how" aria-label="How to use it" title="How to use it"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.4a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.2-2.4 3.7M12 17.2v.1"/></svg></button>
-    <button type="button" class="ib jump" data-jump="about-data" aria-label="About the data" title="About the data"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.6v.1"/></svg></button>
+    <button type="button" class="ib" data-about aria-label="How to read the map" title="How to read the map"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg></button>
     <button type="button" class="ib" id="theme" aria-pressed="false" aria-label="Dark mode" title="Dark mode"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg></button>
   </div>
 </header>
 
 <main class="app">
+  <h1 class="sr" id="title">QBIO course map</h1>
   <section class="canvas" aria-label="Prerequisite map">
-    <div class="showbar">
-      <span class="stepper" id="plan-term-wrap" hidden title="The map counts what your plan puts before this term as passed, and shows what's open in it">
-        <label class="lead" for="opt-plan">Showing</label>
-        <button type="button" class="step" id="plan-prev" aria-label="Earlier term">‹</button>
-        <select id="opt-plan"></select>
-        <button type="button" class="step" id="plan-next" aria-label="Later term">›</button>
-        <span class="nowtag" id="plan-now" hidden>Now</span>
-      </span>
-      <span class="lead">Show</span>
-      <label class="toggle"><input id="opt-electives" type="checkbox"> Electives <span class="n" id="elective-count"></span></label>
-      <label class="toggle"><input id="opt-outside" type="checkbox"> Prerequisites from outside the major</label>
-      <label class="toggle" id="credit-toggle" hidden><input id="opt-credit" type="checkbox"> AP and waived <span class="n" id="credit-count"></span></label>
-      <label class="toggle" id="taken-toggle" hidden title="Untick to hide courses you've taken and shift the rest left"><input id="opt-taken" type="checkbox"> What I've taken <span class="n" id="taken-count"></span></label>
-      <label class="toggle term" id="term-wrap" title="Grey out courses that don't run in that term">Planning for <select id="opt-term"><option value="">any term</option><option value="3">Fall</option><option value="1">Spring</option><option value="2">Summer</option></select></label>
-      <span class="clear-wrap" id="clear-wrap"></span>
-    </div>
     <div id="viewport">
       <div id="sizer">
         <div id="stage">
@@ -873,53 +845,33 @@ h3 .ln.needs { background: var(--surface); }
         </div>
       </div>
     </div>
-    <div class="foot">
-      <details class="key" id="key">
-        <summary>
-          <span class="kc kcat cat-core"><i class="sw"></i>Core science</span>
-          <span class="kc kcat cat-computing"><i class="sw"></i>Computing</span>
-          <span class="kc kcat cat-specialization"><i class="sw"></i>Specialization</span>
-          <span class="kc kcat cat-capstone"><i class="sw"></i>Capstone</span>
-          <span class="kc kcat cat-research"><i class="sw"></i>Research</span>
-          <i class="ksep" aria-hidden="true"></i>
-          <span class="kc"><i class="ln needs"></i>Needs</span>
-          <span class="kc"><i class="ln opens"></i>Opens up</span>
-          <span class="kc"><i class="lg-tick on"></i>Taken</span>
-          <span class="kmore"><span class="show">Full key</span><span class="hide">Hide key</span></span>
-        </summary>
-        <div class="rows">
-          <div class="row"><b>Requirement</b>
-            <span class="cat-core"><i class="sw"></i>Core science</span>
-            <span class="cat-computing"><i class="sw"></i>Computing</span>
-            <span class="cat-specialization"><i class="sw"></i>Specialization</span>
-            <span class="cat-capstone"><i class="sw"></i>Capstone</span>
-            <span class="cat-research"><i class="sw"></i>Research</span>
-            <span class="cat-electives"><i class="sw"></i>Elective</span>
-            <span class="cat-outside"><i class="sw out"></i>Outside the major</span>
-          </div>
-          <div class="row"><b>Your marks</b>
-            <span><i class="lg-tick on"></i>Taken or AP credit</span>
-            <span><i class="lg-tick doing"></i>Taking now</span>
-            <span id="key-planned" hidden><i class="lg-tick planned"></i><span id="key-planned-text"></span></span>
-            <span><i class="lg-tick"></i><span id="key-can">Can take now</span></span>
-            <span><i class="lg-tick cond"></i>Can take, with a corequisite or check</span>
-            <span><i class="lg-tick waived"></i>Waived</span>
-            <span id="key-offterm" hidden><i class="lg-off">Aa</i>Not offered in <b id="key-term" style="font-weight:600;margin-left:-2px"></b></span>
-            <span><i class="aptag" style="cursor:default;margin:0;font-style:normal">AP</i>AP can waive it</span>
-          </div>
-          <div class="row"><b>Lines</b>
-            <span><i class="ln"></i>Required</span>
-            <span><i class="ln dash"></i>One of several</span>
-            <span><i class="ln needs"></i>What it needs</span>
-            <span><i class="ln opens"></i>What it opens up</span>
-          </div>
-        </div>
-      </details>
-      <div class="zoom">
-        <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
-        <output id="zoom-level">100%</output>
-        <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
-        <button type="button" id="zoom-fit" class="fit">Fit</button>
+    <canvas id="gather" aria-hidden="true" hidden></canvas>
+    <div class="dock">
+      <div class="g" role="group" aria-label="View">
+        <button type="button" class="seg" data-mode="map" aria-pressed="true">Map</button>
+        <button type="button" class="seg" data-mode="plan" aria-pressed="false">Plan</button>
+      </div>
+      <label class="g find"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="search" type="search" list="course-list" placeholder="Find a course" autocomplete="off" aria-label="Find a course"></label>
+      <datalist id="course-list"></datalist>
+      <div class="g stepper maponly" id="plan-term-wrap" hidden role="group" aria-label="Plan term shown on the map" title="The map counts what your plan puts before this term as passed, and shows what's open in it">
+        <button type="button" class="step" id="plan-prev" aria-label="Earlier term">‹</button>
+        <select id="opt-plan" aria-label="Term"></select>
+        <button type="button" class="step" id="plan-next" aria-label="Later term">›</button>
+        <span class="nowtag" id="plan-now" hidden>Now</span>
+      </div>
+      <div class="g maponly"><button type="button" class="seg" id="filters-btn" aria-expanded="false" aria-controls="filters">Filters<span class="n" id="filters-n"></span></button></div>
+      <div class="g zoom maponly" role="group" aria-label="Zoom">
+        <button type="button" class="ib" id="zoom-out"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12"/></svg></button>
+        <output id="zoom-level">Whole map</output>
+        <button type="button" class="ib" id="zoom-in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12M12 6v12"/></svg></button>
+      </div>
+      <div class="filters maponly" id="filters" role="group" aria-label="Filters" hidden>
+        <label class="toggle"><input id="opt-electives" type="checkbox"> Upper-division electives <span class="n" id="elective-count"></span></label>
+        <label class="toggle"><input id="opt-outside" type="checkbox"> Prerequisites from outside the major</label>
+        <label class="toggle" id="credit-toggle" hidden><input id="opt-credit" type="checkbox"> AP and waived <span class="n" id="credit-count"></span></label>
+        <label class="toggle" id="taken-toggle" hidden title="Untick to hide courses you've taken and shift the rest left"><input id="opt-taken" type="checkbox"> What I've taken <span class="n" id="taken-count"></span></label>
+        <label class="toggle term" id="term-wrap" title="Grey out courses that don't run in that term">Planning for <select id="opt-term"><option value="">any term</option><option value="3">Fall</option><option value="1">Spring</option><option value="2">Summer</option></select></label>
+        <div class="clear-wrap" id="clear-wrap"></div>
       </div>
     </div>
     <section id="board" aria-label="Semester plan"></section>
@@ -957,8 +909,18 @@ h3 .ln.needs { background: var(--surface); }
   const STEP_WORDS = ["One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve"];
   const stepName = t => t <= 1 ? "Start here" : (STEP_WORDS[t - 2] || String(t - 1)) + (t === 2 ? " step in" : " steps in");
 
-  // Box geometry (px, before zoom). Node heights are fixed so layout can run before render.
-  const W = 196, GAP_X = 70, PAD = 22, TOP = 44, VGAP = 12, ROW = 26, HEAD = 28, PADB = 6, ALSO_H = 14, SINGLE_H = 66, DUMMY_H = 4;
+  // Box geometry (px, before zoom). Heights are fixed so layout can run before render. The same layout
+  // draws both views: the whole map shows codes only, and zoomed in each course gets a circle to tick,
+  // its terms and its title, with the requirement's name over the box (HEAD).
+  let W, GAP_X, TOP, VGAP, ROW, HEAD, ALSO_H, CLOSE;
+  const PAD = 4, DUMMY_H = 4;
+  const useGeometry = g => { ({ W, GAP_X, TOP, VGAP, ROW, HEAD, ALSO_H, CLOSE } = g); };
+  const NEAR = { W: 220, GAP_X: 74, TOP: 52, VGAP: 16, ROW: 48, HEAD: 18, ALSO_H: 18, CLOSE: true };
+  // The whole map takes the roomiest of these that fits the window's height, so the codes stay full size.
+  const WHOLE = [[32, 16], [30, 12], [27, 9]].map(([ROW, VGAP]) => ({ W: 146, GAP_X: 50, TOP: 56, VGAP, ROW, HEAD: 0, ALSO_H: 0 }));
+  const WHOLE_TIGHT = WHOLE.map(g => ({ ...g, W: 124, GAP_X: 26 })); // narrower windows
+  const WHOLE_SMALL = [{ W: 90, GAP_X: 22, TOP: 46, VGAP: 9, ROW: 28, HEAD: 0, ALSO_H: 0 }]; // phones
+  useGeometry(NEAR);
 
   // ---------- course helpers ----------
   const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[ch]);
@@ -975,6 +937,10 @@ h3 .ln.needs { background: var(--surface); }
     return [[/Fa/i, 3], [/Sp/i, 1], [/Su|Sm/i, 2]].filter(([re]) => re.test(t)).map(([, s]) => s);
   };
   const known = code => !!(R.courses[code] || C[code]);
+  const niceDate = iso => {
+    const m = String(iso || "").match(/^(\d{4})-(\d{2})-(\d{2})/);
+    return m ? +m[3] + " " + ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][+m[2] - 1] + " " + m[1] : "";
+  };
   const termName = t => D.seasons[t % 10] + " " + Math.floor(t / 10);
   const termShort = t => SEASON_SHORT[t % 10] + String(Math.floor(t / 10)).slice(2);
   const parseCode = text => {
@@ -1078,7 +1044,7 @@ h3 .ln.needs { background: var(--surface); }
   // cleared: waived requirement lines a department has also accepted as a prerequisite.
   // doing: courses you're taking this term. units: what you earned in variable-unit courses.
   // term: the season you're planning for ("3" Fall, "1" Spring, "2" Summer), or "" for any.
-  const state = { taken: new Set(), doing: new Set(), waived: new Set(), cleared: new Set(), abroad: new Set(), credit: {}, units: {}, term: "", creditOpen: null, collapsed: new Set(), electives: false, outside: true, showCredit: true, showTaken: true, zoom: 1, focus: null, plan: null, planTerm: null, mode: "map" };
+  const state = { taken: new Set(), doing: new Set(), waived: new Set(), cleared: new Set(), abroad: new Set(), credit: {}, units: {}, term: "", creditOpen: null, openSecs: new Set(), view: "", about: false, electives: false, outside: true, showCredit: true, showTaken: true, zoom: 1, focus: null, plan: null, planTerm: null, mode: "map" };
   try {
     const saved = JSON.parse(localStorage.getItem(STORE) || "null");
     if (saved) {
@@ -1095,7 +1061,8 @@ h3 .ln.needs { background: var(--surface); }
       if (typeof saved.outside === "boolean") state.outside = saved.outside;
       if (typeof saved.showCredit === "boolean") state.showCredit = saved.showCredit;
       if (typeof saved.showTaken === "boolean") state.showTaken = saved.showTaken;
-      state.collapsed = new Set((saved.collapsed || []).filter(id => R.sections.some(s => s.id === id)));
+      state.openSecs = new Set((saved.openSecs || []).filter(id => R.sections.some(s => s.id === id)));
+      if (saved.map === "whole" || saved.map === "near") state.view = saved.map; // "view" is an old plan setting
       state.abroad = new Set((saved.abroad || []).filter(id => /^abroad:[a-z]+:\d+$/.test(id)));
       Object.entries(saved.credit || {}).forEach(([id, v]) => {
         const ex = EXAMS.find(e => e.id === id);
@@ -1116,7 +1083,7 @@ h3 .ln.needs { background: var(--surface); }
   } catch (e) { state.plan = null; state.planTerm = null; }
   function save() {
     try {
-      localStorage.setItem(STORE, JSON.stringify({ taken: [...state.taken], doing: [...state.doing], waived: [...state.waived], cleared: [...state.cleared], units: state.units, term: state.term, credit: state.credit, electives: state.electives, outside: state.outside, showCredit: state.showCredit, showTaken: state.showTaken, collapsed: [...state.collapsed], abroad: [...state.abroad], plan: state.plan, planTerm: state.planTerm, mode: state.mode }));
+      localStorage.setItem(STORE, JSON.stringify({ taken: [...state.taken], doing: [...state.doing], waived: [...state.waived], cleared: [...state.cleared], units: state.units, term: state.term, credit: state.credit, electives: state.electives, outside: state.outside, showCredit: state.showCredit, showTaken: state.showTaken, openSecs: [...state.openSecs], map: state.view, abroad: [...state.abroad], plan: state.plan, planTerm: state.planTerm, mode: state.mode }));
     } catch (e) { /* ignore */ }
   }
 
@@ -1376,7 +1343,7 @@ h3 .ln.needs { background: var(--surface); }
     nodes.forEach((n, id) => { inE.set(id, []); outE.set(id, []); });
     edges.forEach(e => { inE.get(e.to).push(e); outE.get(e.from).push(e); });
     nodes.forEach(n => {
-      n.h = n.multi ? HEAD + ROW * n.courses.length + PADB + (n.otherSteps.length ? ALSO_H : 0) : SINGLE_H;
+      n.h = (n.multi ? HEAD : 0) + ROW * n.courses.length + (n.otherSteps.length ? ALSO_H : 0);
     });
 
     layout(nodes, edges, inE, outE);
@@ -1521,8 +1488,11 @@ h3 .ln.needs { background: var(--surface); }
     }
     // Close holes inside a column (everything below moves up together). Long arrows passing
     // through reserve thin lanes; keep the space around those tight too.
+    // The whole map has room to leave the holes, and so keeps every line short.
     const MAX_GAP = 48, LANE_GAP = 14;
+    const sparse = l => l.filter(n => n.kind !== "dummy").length < 5;
     const closeGaps = () => layers.forEach(l => {
+      if (!CLOSE || sparse(l)) return;
       for (let i = 1; i < l.length; i++) {
         const limit = l[i].kind === "dummy" || l[i - 1].kind === "dummy" ? LANE_GAP : MAX_GAP;
         const extra = y.get(l[i]) - (y.get(l[i - 1]) + l[i - 1].h) - limit;
@@ -1547,6 +1517,8 @@ h3 .ln.needs { background: var(--surface); }
     });
     setPos();
     closeGaps();
+    // A column of a few boxes lines up with its prerequisites instead, now that those have settled.
+    if (CLOSE) for (let it = 0; it < 3; it++) layers.filter(sparse).forEach(place);
     const minY = Math.min(...[...y.values()]);
     const colX = t => PAD + (t - T0) * (W + GAP_X);
     let maxY = 0;
@@ -1567,7 +1539,7 @@ h3 .ln.needs { background: var(--surface); }
     const cy = n => n.y + n.h / 2;
     nodes.forEach(n => {
       const outs = outE.get(n.id).slice().sort((a, b) => cy(a.chain[1]) - cy(b.chain[1]));
-      const span = n.multi ? [n.y + HEAD, n.y + n.h] : [n.y, n.y + n.h];
+      const span = [boxY(n), boxY(n) + boxH(n)];
       outs.forEach((e, i) => { e.y0 = span[0] + (span[1] - span[0]) * (i + 1) / (outs.length + 1); });
       const ins = inE.get(n.id).slice().sort((a, b) => cy(a.chain[a.chain.length - 2]) - cy(b.chain[b.chain.length - 2]));
       ins.forEach((e, i) => {
@@ -1581,6 +1553,9 @@ h3 .ln.needs { background: var(--surface); }
     });
   }
   const G_SIZE = { w: 0, h: 0, L: 1, T0: 1 };
+  // The outlined part of a node: its rows, without the name above or the note below.
+  const boxY = n => n.y + (n.multi ? HEAD : 0);
+  const boxH = n => ROW * n.courses.length;
 
   function edgePath(e) {
     const pts = [[e.chain[0].x + W, e.y0]];
@@ -1589,7 +1564,7 @@ h3 .ln.needs { background: var(--surface); }
       pts.push([d.x, yy], [d.x + W, yy]);
     }
     const last = e.chain[e.chain.length - 1];
-    pts.push([last.x - 1, e.y1]);
+    pts.push([last.x, e.y1]);
     let s = "M" + pts[0][0] + "," + pts[0][1].toFixed(1);
     for (let i = 1; i < pts.length; i++) {
       const [x0, y0] = pts[i - 1], [x1, y1] = pts[i];
@@ -1620,31 +1595,53 @@ h3 .ln.needs { background: var(--surface); }
   }
 
   const waiverTitle = code => "Can be waived with " + WAIVERS[code].map(ex => ex.name).join(" or ");
-  function chipHTML(code, single) {
+  function chipHTML(code) {
     const ap = WAIVERS[code] ? '<i class="ap" title="' + esc(waiverTitle(code)) + '">AP</i>' : "";
     return '<div class="chip" data-code="' + esc(code) + '">' +
       '<button type="button" class="tick" data-tick="' + esc(code) + '" aria-pressed="false" aria-label="Mark ' + esc(disp(code)) + ' as taken"></button>' +
       '<button type="button" class="main" data-course="' + esc(code) + '" title="' + esc(disp(code) + " · " + titleOf(code)) + '">' +
       '<span class="line"><span class="code">' + esc(disp(code)) + '</span><span class="ssn">' + ap + seasonsHTML(code) + "</span></span>" +
-      (single ? '<span class="title">' + esc(titleOf(code)) + "</span>" : "") +
-      "</button></div>";
+      '<span class="title">' + esc(titleOf(code)) + "</span></button></div>";
+  }
+  // On the whole map the circle is only a mark, so the code is the one thing to press.
+  const codeHTML = code => '<div class="chip" data-code="' + esc(code) + '"><i class="tick"></i>' +
+    '<button type="button" class="main" data-course="' + esc(code) + '" title="' + esc(titleOf(code)) + '"><span class="code">' + esc(disp(code)) + "</span></button></div>";
+
+  // ---------- two views of the same map ----------
+  const narrow = () => window.matchMedia("(max-width: 1000px)").matches; // the words are a sheet under the map
+  const isNear = () => state.view === "near";
+  const leftEdge = () => parseFloat(getComputedStyle(sizer).marginLeft) || 0;
+  const DOCK_ROOM = 92;
+  let drawnFor = ""; // the window size the whole map was last fitted to
+  function buildMap() {
+    if (isNear()) { useGeometry(NEAR); return buildGraph(); }
+    const vw = viewport.clientWidth, vh = viewport.clientHeight - DOCK_ROOM, room = vw - leftEdge() - 8, small = vw < 640;
+    let g;
+    for (const geo of small ? WHOLE_SMALL : room < 850 ? WHOLE_TIGHT : WHOLE) { useGeometry(geo); g = buildGraph(); if (G_SIZE.h <= vh) break; }
+    // Phones scroll sideways rather than shrink the codes; elsewhere the codes never go below 11px.
+    state.zoom = small ? 1 : Math.min(1.25, Math.max(0.8, Math.min(room / G_SIZE.w, vh / G_SIZE.h)));
+    drawnFor = vw + "x" + viewport.clientHeight;
+    return g;
   }
 
   function render() {
+    endGather();
     setPlanCtx();
-    G = buildGraph();
+    G = buildMap();
     const { w, h, L, T0 } = G_SIZE;
+    stage.classList.toggle("whole", !isNear());
+    stage.classList.toggle("small", W < 100);
+    viewport.classList.toggle("near", isNear());
     stage.style.width = w + "px";
     stage.style.height = h + "px";
     svg.setAttribute("width", w);
     svg.setAttribute("height", h);
     svg.setAttribute("viewBox", "0 0 " + w + " " + h);
 
-    const marker = (id, cls) => '<marker id="' + id + '" viewBox="0 0 8 8" refX="7.5" refY="4" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse" overflow="visible"><path class="' + cls + '" d="M0,0.5 L8,4 L0,7.5 z"/></marker>';
-    let s = "<defs>" + marker("ar", "arrow") + marker("ar-pre", "arrow pre") + marker("ar-post", "arrow post") + "</defs>";
+    let s = "";
     G.edges.forEach((e, i) => {
       e.idx = i;
-      s += '<path class="edge ' + (e.solid ? "solid" : "dashed") + '" data-i="' + i + '" marker-end="url(#ar)" d="' + edgePath(e) + '"/>';
+      s += '<path class="edge ' + (e.solid ? "solid" : "dashed") + '" data-i="' + i + '" d="' + edgePath(e) + '"/>';
     });
     svg.innerHTML = s + '<g id="cores"></g>';
     edgeEls.clear();
@@ -1657,16 +1654,11 @@ h3 .ln.needs { background: var(--surface); }
     }
     G.nodes.forEach(n => {
       const multi = n.multi;
-      html += '<div class="node ' + n.kind + " cat-" + n.cat + (multi ? " multi" : "") + '" data-node="' + esc(n.id) + '" style="left:' + n.x + "px;top:" + n.y + "px;width:" + W + "px;height:" + n.h + 'px">';
-      if (multi) {
-        html += '<button type="button" class="head" data-slot="' + esc(n.slot) + '" title="' + esc(slotName(n.slot)) + '">' +
-          '<span class="head-label">' + esc(slotName(n.slot)) + "</span></button>";
-        n.courses.forEach(c => { html += chipHTML(c, false); });
-        // A requirement split across steps names the other step(s) it also appears in.
-        if (n.otherSteps.length) html += '<div class="also">Other options: ' + n.otherSteps.map(t => stepName(t).toLowerCase()).join(", ") + "</div>";
-      } else {
-        html += chipHTML(n.courses[0], true);
-      }
+      html += '<div class="node ' + n.kind + " cat-" + n.cat + (multi ? " multi" : "") + '" data-node="' + esc(n.id) + '" style="left:' + n.x + "px;top:" + boxY(n) + "px;width:" + W + "px;height:" + boxH(n) + 'px">';
+      if (multi && HEAD) html += '<button type="button" class="head" data-slot="' + esc(n.slot) + '">' + esc(slotName(n.slot)) + "</button>";
+      n.courses.forEach(c => { html += isNear() ? chipHTML(c) : codeHTML(c); });
+      // A requirement split across steps names the other step(s) it also appears in.
+      if (n.otherSteps.length && ALSO_H) html += '<div class="also">Other options: ' + n.otherSteps.map(t => stepName(t).toLowerCase()).join(", ") + "</div>";
       html += "</div>";
     });
     nodesEl.innerHTML = html;
@@ -1684,6 +1676,11 @@ h3 .ln.needs { background: var(--surface); }
       ch.dataset.status = st;
       ch.classList.toggle("offterm", !isDone(st) && offTerm(code));
       const tick = ch.querySelector(".tick");
+      if (!isNear()) {
+        const says = { taken: "taken", doing: "taking now", planned: "in your plan", credit: "AP credit", waived: "waived" }[st];
+        ch.querySelector(".main").setAttribute("aria-label", disp(code) + ", " + titleOf(code) + (says ? ", " + says : ""));
+        return;
+      }
       tick.setAttribute("aria-pressed", st === "doing" ? "mixed" : st === "taken" || st === "credit" || st === "waived" ? "true" : "false");
       tick.setAttribute("aria-label", st === "credit" ? disp(code) + " waived by " + CREDIT.get(code).join(" and ")
         : st === "waived" ? disp(code) + ": requirement waived"
@@ -1703,7 +1700,7 @@ h3 .ln.needs { background: var(--surface); }
       const got = n.courses.some(earned);
       el.classList.toggle("done", got || n.courses.some(isWaived));
       el.classList.toggle("waived", !got && n.courses.some(isWaived));
-      el.classList.toggle("ready", !n.courses.some(doneCourse) && n.courses.some(open));
+      el.classList.toggle("locked", !n.courses.some(c => doneCourse(c) || open(c)));
     });
     liveEdges = new Set(anyMarks ? G.edges.filter(e =>
       G.nodes.get(e.from).courses.some(doneCourse) && [...e.courses].some(open)) : []);
@@ -1714,9 +1711,9 @@ h3 .ln.needs { background: var(--surface); }
     const takenMarks = state.taken.size + state.doing.size;
     document.getElementById("taken-toggle").hidden = !takenMarks && state.showTaken;
     document.getElementById("taken-count").textContent = "(" + takenMarks + ")";
-    document.getElementById("key-offterm").hidden = !seasonNow();
-    document.getElementById("key-term").textContent = seasonNow() ? termWord() : "";
-    // With a plan, the "Showing" stepper takes the place of "Planning for".
+    const set = [state.electives, !state.outside, !state.showCredit && creditMarks, !state.showTaken && takenMarks, state.term && !state.plan].filter(Boolean).length;
+    document.getElementById("filters-n").textContent = set ? " · " + set : "";
+    // With a plan, the term stepper takes the place of "Planning for".
     document.getElementById("term-wrap").hidden = !!state.plan;
     document.getElementById("plan-term-wrap").hidden = !state.plan;
     if (state.plan) {
@@ -1728,9 +1725,6 @@ h3 .ln.needs { background: var(--surface); }
       document.getElementById("plan-next").disabled = i >= ts.length - 1;
       document.getElementById("plan-now").hidden = state.planTerm !== now;
     }
-    document.getElementById("key-planned").hidden = !planCtx.term;
-    document.getElementById("key-planned-text").textContent = planCtx.term ? "Planned before " + asOf : "";
-    document.getElementById("key-can").textContent = planCtx.term ? "Can take in " + asOf : "Can take now";
     highlight();
     applyMode();
     renderBoard();
@@ -1752,26 +1746,21 @@ h3 .ln.needs { background: var(--surface); }
     nodesEl.querySelectorAll(".chip").forEach(ch => ch.classList.remove("hit-self", "hit-pre", "hit-post"));
     const cores = svg.querySelector("#cores");
     cores.textContent = "";
-    // A highlighted line is drawn twice: the edge itself goes wide and black, and a core sits on
-    // top of it. A ground-coloured core makes the double line for "needs"; a gold core makes
-    // "opens up". The arrowhead rides on the core so it stays on top.
+    // Lit lines go on top. "Opens up" is drawn twice: a wide casing, and a gold core over it.
     const lit = (p, kind) => {
-      p.removeAttribute("marker-end");
+      p.classList.add(kind);
       svg.appendChild(p);
+      if (kind !== "post") return;
       const c = p.cloneNode(false);
       c.removeAttribute("data-i");
-      c.setAttribute("class", "core " + kind + (p.classList.contains("dashed") ? " dashed" : ""));
-      c.setAttribute("marker-end", kind === "pre" ? "url(#ar-pre)" : "url(#ar-post)");
+      c.setAttribute("class", "core");
       cores.appendChild(c);
     };
-    edgeEls.forEach((p, e) => {
-      p.classList.remove("pre", "post", "dim", "live");
-      p.setAttribute("marker-end", "url(#ar)");
-    });
+    edgeEls.forEach(p => p.classList.remove("pre", "post", "dim", "live"));
     const finish = () => svg.appendChild(cores); // cores stay above every edge
     if (!f) {
       // The frontier: lines from what you've done into what you can take now.
-      edgeEls.forEach((p, e) => { if (liveEdges.has(e)) { p.classList.add("live"); lit(p, "live"); } });
+      edgeEls.forEach((p, e) => { if (liveEdges.has(e)) lit(p, "live"); });
       finish();
       return;
     }
@@ -1818,8 +1807,8 @@ h3 .ln.needs { background: var(--surface); }
     });
     // The selected course's chain takes over from the frontier.
     edgeEls.forEach((p, e) => {
-      if (preEdges.has(e)) { p.classList.add("pre"); lit(p, "pre"); }
-      else if (postEdges.has(e)) { p.classList.add("post"); lit(p, "post"); }
+      if (preEdges.has(e)) lit(p, "pre");
+      else if (postEdges.has(e)) lit(p, "post");
       else p.classList.add("dim");
     });
     finish();
@@ -1837,12 +1826,11 @@ h3 .ln.needs { background: var(--surface); }
     if (!slot) return OUTSIDE.has(code) ? ['<span class="tag cat-outside">Outside the major</span>'] : [];
     return slotRoles[slot].map(sec => {
       const cat = SECTION_CAT[sec];
-      let label = R.sections.find(s => s.id === sec).title.replace(/^Required /, "").replace(/ Courses?$/, "");
+      let label = SEC_NAME[sec].replace(/s$/, "");
       if (sec === "computing") {
         const tracks = R.sections.find(s => s.id === "computing").tracks.filter(t => t.lines.some(l => l.includes(code))).map(t => t.name.replace("Track ", ""));
         label = "Computing, track " + tracks.join(" & ");
       }
-      if (sec === "electives") label = "Upper-division elective";
       return '<span class="tag cat-' + cat + '">' + esc(label) + "</span>";
     });
   }
@@ -1899,9 +1887,8 @@ h3 .ln.needs { background: var(--surface); }
       '" step="1" value="' + earnedUnits(code) + '" data-units="' + esc(code) + '"></label>';
   }
 
-  // Back to whichever tab you came from.
-  // In plan mode the panel only holds course details, so "back" closes it.
-  const backButton = () => '<button type="button" class="back" data-home>← ' + (state.mode === "plan" ? "Back to plan" : "All requirements") + "</button>";
+  // A card's top row: what it belongs to, and close.
+  const cardTop = tags => '<div class="cardtop"><div class="kicker">' + tags + '</div><button type="button" class="ib" data-home aria-label="Close details" title="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>';
   const planItems = code => state.plan ? state.plan.items.filter(it => it.kind === "course" && it.code === code).sort((a, b) => a.term - b.term) : [];
   // GE categories a course also satisfies, by their placeholder names ("GE-D Life Sciences").
   const geLabels = code => ((C[code] && C[code].ge) || []).map(l => { const p = [...PH.values()].find(x => x.ge === l); return p ? p.label : "GE-" + l; });
@@ -1921,12 +1908,10 @@ h3 .ln.needs { background: var(--surface); }
     const st = statusOf(code);
     const pre = groupsOf(code), co = groupsOf(code, "co");
     const parts = [];
-    parts.push(backButton());
-    const tags = roleTags(code);
     const ge = geLabels(code);
-    parts.push("<div class=\"stack\" style=\"gap:8px\">" + (tags.length ? '<div class="kicker">' + tags.join("") + "</div>" : "") +
-      '<div class="bigcode">' + esc(catalogCode(code)) + (unitsOf(code) ? " · " + esc(unitsOf(code)) + " units" : "") + "</div>" +
-      "<h2>" + esc(titleOf(code) || disp(code)) + "</h2>" +
+    parts.push(cardTop(roleTags(code).join("")));
+    parts.push('<div class="stack" style="gap:8px"><h2>' + esc(titleOf(code) || disp(code)) + "</h2>" +
+      '<p class="meta">' + esc(catalogCode(code)) + (unitsOf(code) ? " · " + esc(unitsOf(code)) + " units" : "") + "</p>" +
       (ge.length ? '<p class="meta">Also counts for ' + esc(andList(ge)) + ".</p>" : "") + "</div>");
     if (known(code) && !PLACEMENT.has(code)) {
       parts.push('<div class="actions"><button type="button" class="take" data-tick="' + esc(code) + '" aria-pressed="' + (st === "taken") + '">' + (st === "taken" ? "Taken ✓" : "Mark as taken") + "</button>" +
@@ -2004,11 +1989,16 @@ h3 .ln.needs { background: var(--surface); }
       return "<div><h3>" + title + "</h3>" + (list.length ? '<ul class="reqs">' + list.map(g => groupLine(g, "or")).join("") + "</ul>" : "") +
         (key === "pre" && list.length > 1 ? '<p class="note" style="margin-top:6px">You need every line above.</p>' : "") + note + "</div>";
     };
-    parts.push(reqBlock("pre", '<span class="ln needs"></span>Take first', pre));
+    parts.push(reqBlock("pre", '<span class="ln needs"></span>Needs first', pre));
     parts.push(reqBlock("co", "Corequisites · before or alongside", co));
+    const opens = [...(unlocks[code] || [])].filter(known).sort();
+    if (opens.length) {
+      parts.push('<div><h3><span class="ln opens"></span>Opens up</h3>' + opens.map(c =>
+        '<button type="button" class="leads" data-goto-course="' + esc(c) + '"><b>' + esc(disp(c)) + "</b><span>" + esc(titleOf(c)) + "</span></button>").join("") + "</div>");
+    }
     if (TYPICAL[code]) parts.push('<p class="note">' + esc(TYPICAL[code].note) + "</p>");
     if (HIDDEN.has(code)) parts.push('<p class="note">' + esc(ADJ.hide.note) + "</p>");
-    if (st === "taken" && !state.showTaken) parts.push('<p class="note">Hidden from the map while taken courses are hidden. Tick "What I\'ve taken" above the map to show them.</p>');
+    if (st === "taken" && !state.showTaken) parts.push('<p class="note">Hidden from the map while taken courses are hidden. Tick "What I\'ve taken" in Filters to show them.</p>');
     if (WAIVERS[code]) {
       const rows = WAIVERS[code].map(ex => {
         const scores = ex.options.filter(o => o.waives.includes(code)).map(o => o.label.split(",")[0]);
@@ -2019,15 +2009,11 @@ h3 .ln.needs { background: var(--surface); }
           (ex.note ? '<br><span class="note">' + esc(ex.note) + "</span>" : "") + "</span></li>";
       });
       parts.push('<div><h3>Exam credit that waives it</h3><ul class="reqs">' + rows.join("") + "</ul>" +
-        '<p class="note" style="margin-top:6px">Enter your scores under AP &amp; placement credit on the requirements page. ' + esc(R.examCredit.stars) + "</p></div>");
+        '<p class="note" style="margin-top:6px">Enter your scores under AP &amp; placement credit, below the requirements. ' + esc(R.examCredit.stars) + "</p></div>");
     }
     if (rec.rec) parts.push("<div><h3>Recommended preparation</h3><p class=\"prose\">" + esc(rec.rec) + "</p></div>");
     if (rec.restr) parts.push("<div><h3>Registration restrictions</h3><p class=\"prose\">" + esc(rec.restr) + "</p></div>");
 
-    const opens = [...(unlocks[code] || [])].filter(known).sort();
-    if (opens.length) {
-      parts.push("<div><h3><span class=\"ln opens\"></span>Opens up</h3><div class=\"pills\" style=\"gap:4px 10px\">" + opens.map(crefHTML).join("") + "</div></div>");
-    }
     if (hasData(code)) {
       const listed = andList(catalogueSeasons(code).map(s => D.seasons[s]));
       const flag = termFlag(code);
@@ -2083,8 +2069,8 @@ h3 .ln.needs { background: var(--surface); }
   function slotView(id) {
     const s = R.slots[id];
     const tags = roleTags(s.courses[0]);
-    const parts = [backButton(),
-      '<div class="stack" style="gap:8px"><div class="kicker">' + tags.join("") + "</div><h2>" + esc(slotName(id)) + "</h2>" +
+    const parts = [cardTop(tags.join("")),
+      '<div class="stack" style="gap:8px"><h2>' + esc(slotName(id)) + "</h2>" +
       '<p class="meta">Take one of these ' + s.courses.length + " options. They count the same for the major.</p></div>",
       '<div class="actions">' + waiveButton(id) + "</div>"];
     if (state.waived.has(id)) parts.push('<p class="status waived">' + waivedText(id) + "</p>" + clearBox(id));
@@ -2187,6 +2173,7 @@ h3 .ln.needs { background: var(--surface); }
     }
     const tip = s.courses.map(disp).join(" / ") + (!where ? "" : where === "in progress" ? " (taking it now)" : where === "planned" ? " (in your plan)" : where === "extra" ? " (not needed here)"
       : where.startsWith("AP") ? " (AP credit skips the course but doesn't satisfy this requirement)" : " (counted " + where + ")");
+    if (!cls && started() && s.courses.some(c => canTake(statusOf(c)) && !offTerm(c))) cls = " can";
     return '<button type="button" class="pill cat-' + slotCat(id) + cls + '" ' + target + ' title="' + esc(tip) + '">' + esc(slotName(id)) +
       (where ? '<span class="where">' + esc(where) + "</span>" : "") + "</button>";
   }
@@ -2194,7 +2181,6 @@ h3 .ln.needs { background: var(--surface); }
   function creditSection() {
     if (!EXAMS.length) return "";
     const n = Object.keys(state.credit).length;
-    const open = state.creditOpen !== null ? state.creditOpen : n > 0;
     const rows = EXAMS.map(ex => {
       const id = "credit-" + ex.id;
       const none = ex.options[0].value === "pass" ? "Not taken" : "No credit";
@@ -2205,49 +2191,58 @@ h3 .ln.needs { background: var(--surface); }
         (ex.stars ? " · STARS " + esc(ex.stars) : "") + "</span></label>" +
         '<select id="' + id + '" data-exam="' + esc(ex.id) + '">' + opts + "</select></div>";
     }).join("");
-    return '<details class="credit" id="credit-box"' + (open ? " open" : "") + "><summary><span>AP &amp; placement credit</span>" +
-      '<span class="prog' + (n ? " full" : "") + '">' + (n ? n + " applied" : "optional") + "</span></summary>" +
+    return '<details class="credit" id="credit-box"' + (state.creditOpen ? " open" : "") + '><summary><span class="sec-row"><strong>AP &amp; placement credit</strong>' +
+      '<span class="prog' + (n ? " full" : "") + '">' + (n ? n + " applied" : "optional") + "</span></span></summary>" +
       '<div class="stack" style="gap:10px;margin-top:12px">' + rows +
       '<p class="note">' + esc(R.examCredit.summary) + ' <a href="' + esc(R.examCredit.source) + '" target="_blank" rel="noopener">USC AP credit chart ↗</a></p>' +
       '<p class="note">' + esc(R.examCredit.stars) + "</p>" +
       '<p class="note">' + esc(R.examCredit.noWaiver) + "</p></div></details>";
   }
 
+  // Something is marked, or the map is counting from a plan term, so "what can I take" has an answer.
+  const started = () => state.taken.size + state.doing.size + CREDIT.size + state.waived.size > 0 || !!planCtx.term;
+  // Short names for the catalogue's sections; opening one shows the catalogue's own title.
+  const SEC_NAME = { intro: "Introductory seminar", science: "Science and math", computing: "Computing", specialization: "Specialization", capstone: "Capstones", electives: "Upper-division electives", research: "Research" };
+
+  // The courses you could take, in requirement order: [code, note], by section.
+  function openCourses() {
+    const opts = g => g.o.map(b => b.map(disp).join(" + ")).join(" or ");
+    const list = [...G.nodes.values()].filter(n => n.kind === "slot").flatMap(n => n.courses)
+      .filter(c => canTake(statusOf(c)) && !slotSatisfied(courseSlot[c]))
+      .sort((a, b) => (G.nodes.get(G.nodeOf.get(a)).tier - G.nodes.get(G.nodeOf.get(b)).tier) || a.localeCompare(b));
+    const why = c => {
+      if (offTerm(c)) return [3, 1, 2].filter(x => offeredIn(c, x)).map(x => D.seasons[x]).join(" & ") + " only";
+      const st = statusOf(c), k = conditionsOf(c);
+      return st === "coreq" ? "with " + k.coreq.map(opts).join("; ") : st === "check" ? (k.approvals.length ? slotName(k.approvals[0]) + " waiver" : "restricted") : "";
+    };
+    const bySec = {};
+    list.forEach(c => { const sec = slotRoles[courseSlot[c]][0]; (bySec[sec] = bySec[sec] || []).push([c, why(c), offTerm(c)]); });
+    return { count: list.filter(c => !offTerm(c)).length, bySec };
+  }
+
+  // The words beside the map: what you can do, then the major as one square per unit. The squares
+  // double as the colour key.
   function homeView() {
-    const parts = [];
-    const doneSlot = slotSatisfied;
-
-    // What can I take next? Split by what still has to happen before you register.
-    const visible = new Set(G ? [...G.nodes.values()].filter(n => n.kind === "slot").flatMap(n => n.courses) : []);
-    if (state.taken.size || state.doing.size || CREDIT.size || state.waived.size || planCtx.term) {
-      const open = [...visible].filter(c => canTake(statusOf(c)) && !doneSlot(courseSlot[c]))
-        .sort((a, b) => (G.nodes.get(G.nodeOf.get(a)).tier - G.nodes.get(G.nodeOf.get(b)).tier) || a.localeCompare(b));
-      const nextPill = (c, where) => '<button type="button" class="pill cat-' + slotCat(courseSlot[c]) + '" data-goto-course="' + esc(c) + '">' + esc(disp(c)) +
-        (where ? '<span class="where">' + esc(where) + "</span>" : "") + "</button>";
-      const opts = g => g.o.map(b => b.map(disp).join(" + ")).join(" or ");
-      const inTerm = open.filter(c => !offTerm(c)), later = open.filter(offTerm);
-      const groups = [
-        ["", inTerm.filter(c => statusOf(c) === "ready").map(c => nextPill(c))],
-        ["With a corequisite, taken before or alongside", inTerm.filter(c => statusOf(c) === "coreq").map(c => nextPill(c, "with " + conditionsOf(c).coreq.map(opts).join("; ")))],
-        ["Once an approval or restriction is checked", inTerm.filter(c => statusOf(c) === "check").map(c => {
-          const k = conditionsOf(c);
-          return nextPill(c, k.approvals.length ? slotName(k.approvals[0]) + " waiver" : "restricted");
-        })],
-        ["Open, but not offered in " + termWord(), later.map(c => nextPill(c, [3, 1, 2].filter(s => offeredIn(c, s)).map(s => D.seasons[s]).join(" & ")))],
-      ].filter(([, pills]) => pills.length);
-      parts.push('<div class="stack" style="gap:8px"><h3>' + (planCtx.term ? "You can take in " + esc(termName(planCtx.term)) : "You can take next" + (state.term ? " · " + esc(termWord()) : "")) + "</h3>" +
-        (groups.length ? groups.map(([label, pills], i) => (label ? '<p class="note"' + (i ? ' style="margin-top:4px"' : "") + ">" + esc(label) + "</p>" : "") + '<div class="pills">' + pills.join("") + "</div>").join("")
-          : '<p class="meta">Nothing new has opened up among the courses shown.</p>') +
-        (planCtx.term ? '<p class="note">Counts the courses your plan puts before ' + esc(termName(planCtx.term)) + " as passed" + ([...state.doing].some(doingNow) ? ", and what you're taking now" : "") + ".</p>" : state.doing.size ? '<p class="note">Counts what you\'re taking now as passed.</p>' : "") + "</div>");
+    const parts = [], on = started(), open = on ? openCourses() : { count: 0, bySec: {} };
+    const link = (attr, text) => '<button type="button" class="inline-link" ' + attr + ">" + text + "</button>";
+    const apLink = link("data-open-credit", Object.keys(state.credit).length ? "Change AP credit" : "Add AP credit");
+    if (on) {
+      const when = planCtx.term ? "in " + termName(planCtx.term) : state.term ? "in " + termWord() : "next";
+      parts.push("<h2>" + (open.count ? open.count + (open.count === 1 ? " course" : " courses") + " you can take " + esc(when) : "Nothing new is open " + (when === "next" ? "yet" : esc(when))) + "</h2>");
+      const counts = planCtx.term ? "Counts what your plan puts before then as passed" + ([...state.doing].some(doingNow) ? ", and what you're taking now" : "") + "."
+        : state.doing.size ? "Counts what you're taking now as passed." : "Saved in this browser only.";
+      parts.push('<p class="lead">' + (isNear() ? "Keep ticking on the map." : link("data-near", "Tick more courses") + ".") + " " + esc(counts) + " " + apLink + "</p>");
+    } else if (isNear()) {
+      parts.push("<h2>Tick what you've taken</h2>");
+      parts.push('<p class="lead">Use the circle beside each course. Your ticks are saved in this browser only. ' + apLink + "</p>");
     } else {
-      parts.push('<p class="hint">Click a course to see what it needs and what it opens up. Tick the circle next to courses you have taken (a course\'s details also let you mark one you\'re taking now), add any AP credit below, and mark advisor waivers to see what you can take next. Everything is saved in this browser only.</p>');
+      parts.push("<h2>See what each course opens up</h2>");
+      parts.push('<p class="lead">Pick a course to see what it needs and where it leads. Courses in one box are alternatives.</p>');
+      parts.push('<button type="button" class="go" data-near>Tick what you\'ve taken</button>');
     }
-    parts.push(creditSection());
 
-    const year = R.catalogue.replace("USC Catalogue ", "");
-    parts.push('<div class="stack" style="gap:4px;margin-bottom:-8px"><h3>Major requirements · ' + esc(year) + " catalogue</h3>" +
-      '<p class="note">You follow the requirements of the catalogue year on your STARS report, usually the year you started at USC. If yours isn\'t ' + esc(year) + ", some of these may differ, so check with your advisor.</p></div>");
-    const alloc = allocate();
+    parts.push('<h3 class="reqhead">What the major asks for, one square per unit</h3>');
+    const alloc = allocate(), colored = on || state.abroad.size > 0;
     const pills = (ids, sec) => '<div class="pills">' + ids.map(id => pill(id, sec.id, alloc)).join("") + "</div>";
     // Unit fields for counted variable-unit courses (QBIO 490, QBIO 499).
     const unitFields = ids => {
@@ -2256,77 +2251,77 @@ h3 .ln.needs { background: var(--surface); }
         : "It runs for a variable number of units. If you take it more than once, enter the total.") + "</p></div>" : "";
     };
     R.sections.forEach(sec => {
-      const mine = alloc.counted[sec.id];
-      const inProgress = mine.filter(id => !isAbroad(id) && slotDoing(id)).length;
-      const planned = mine.filter(id => !isAbroad(id) && slotPlanned(id)).length;
-      let prog = "", done = false, body = sec.text ? '<p class="rule">' + esc(sec.text) + "</p>" : "";
-      if (sec.rule === "all") {
-        done = mine.length === sec.slots.length;
-        prog = mine.length + " / " + sec.slots.length;
-        body += pills(sec.slots, sec);
-      } else if (sec.rule === "track") {
-        const t = alloc.info[sec.id];
-        done = t.met === t.of;
-        prog = (t.met ? sec.tracks[t.track].name + " · " : "") + t.met + " / " + t.of;
+      const mine = alloc.counted[sec.id], real = mine.filter(id => !isAbroad(id));
+      const inProgress = real.filter(slotDoing).length, planned = real.filter(slotPlanned).length;
+      const total = parseInt(sec.units, 10), units = mine.reduce((n, id) => n + slotUnits(id), 0);
+      const track = alloc.info[sec.id];
+      const done = !inProgress && !planned && (sec.rule === "track" ? track.met === track.of : sec.rule === "all" ? mine.length === sec.slots.length
+        : sec.rule === "choose" ? mine.length >= sec.choose && units >= (sec.minUnits || 0) : units >= total);
+      let body = '<p class="rule">In the catalogue: ' + esc(sec.title) + "." + (sec.text ? " " + esc(sec.text) : "") + "</p>";
+      if (sec.rule === "track") {
         body += sec.tracks.map(tr =>
           '<div class="track"><b>' + esc(tr.name) + "</b>" + tr.lines.map(l => l.length === 1 ? pill(l[0], sec.id, alloc)
             : '<span class="note">one of</span> ' + l.map(x => pill(x, sec.id, alloc)).join(" ")).join('<span class="plus">+</span>') + "</div>"
         ).join("");
-      } else if (sec.rule === "choose" && sec.minUnits) {
-        const units = mine.reduce((s, id) => s + slotUnits(id), 0);
-        done = units >= sec.minUnits && mine.length >= sec.choose;
-        prog = units + " / " + sec.minUnits + " units";
-        if (state.electives) body += pills(sec.slots, sec);
-        else body += (mine.some(id => !isAbroad(id)) ? pills(mine.filter(id => !isAbroad(id)), sec) : "") +
-          '<button type="button" class="btn" data-show-electives>Show all ' + sec.slots.length + " elective options on the map</button>";
-        body += unitFields(mine);
-      } else if (sec.rule === "choose") {
-        done = mine.length >= sec.choose;
-        prog = Math.min(mine.length, sec.choose) + " / " + sec.choose;
-        body += pills(sec.slots, sec);
-      } else if (sec.rule === "research") {
-        const units = mine.reduce((s, id) => s + slotUnits(id), 0);
-        const need = parseFloat(sec.units) || 0;
-        done = units >= need;
-        prog = units + " / " + need + " units";
-        body += pills(sec.slots, sec) + unitFields(mine);
-      } else {
-        prog = sec.units + " units";
-        body += pills(sec.slots, sec);
-      }
-      if (inProgress) prog += " · " + inProgress + " in progress";
-      if (planned) prog += " · " + planned + " planned";
-      done = done && !inProgress && !planned;
+      } else if (sec.minUnits && !state.electives) {
+        body += (real.length ? pills(real, sec) : "") + '<button type="button" class="btn" data-show-electives>Show all ' + sec.slots.length + " on the map</button>";
+      } else body += pills(sec.slots, sec);
+      body += unitFields(mine);
       if (sec.abroadPlaceholders) body += '<div class="pills">' + abroadIds(sec).map(id => abroadPill(id, sec, alloc)).join("") + "</div>";
       if (sec.note) body += '<p class="note">' + esc(sec.note) + "</p>";
-      const open = !state.collapsed.has(sec.id);
-      parts.push('<details class="sec" data-sec="' + esc(sec.id) + '"' + (open ? " open" : "") + '><summary class="sec-head"><strong>' + esc(sec.title) +
-        ' <span class="note">' + esc(sec.units) + ' units</span></strong><span class="prog' + (done ? " full" : "") + '">' + esc(prog + (done ? " ✓" : "")) + "</span></summary>" +
-        '<div class="sec-body">' + body + "</div></details>");
-    });
-    if (R.sections.some(s => s.rule !== "all")) {
-      parts.push('<p class="note" style="margin-top:-6px">Each course counts toward one requirement only, as the catalogue requires; a course already used elsewhere is marked "in Computing", "in Specialization" and so on.</p>');
-    }
 
+      // Squares: done first, then waived, in progress and planned. With nothing marked they're all filled, as a key.
+      const kind = id => isAbroad(id) ? "done" : state.waived.has(id) ? "waived" : slotDoing(id) ? "doing" : slotPlanned(id) ? "planned" : "done";
+      const rank = ["done", "waived", "doing", "planned"];
+      const fill = mine.map(id => [kind(id), Math.round(slotUnits(id))]).sort((a, b) => rank.indexOf(a[0]) - rank.indexOf(b[0])).flatMap(([k, n]) => Array(n).fill(k));
+      const squares = Array.from({ length: total }, (_, i) => '<i class="' + (colored ? fill[i] || "" : "done") + '"></i>').join("");
+      const extra = [track && track.met ? "Closest to " + sec.tracks[track.track].name : "", inProgress ? inProgress + " in progress" : "", planned ? planned + " planned" : ""].filter(Boolean).join(" · ");
+      const opens = open.bySec[sec.id] || [];
+      parts.push('<div class="cat-' + SECTION_CAT[sec.id] + '"><details class="sec" data-sec="' + esc(sec.id) + '"' + (state.openSecs.has(sec.id) ? " open" : "") + '><summary class="sec-head">' +
+        '<span class="sec-row"><strong>' + esc(SEC_NAME[sec.id] || sec.title) + '</strong><span class="prog' + (done ? " full" : "") + '">' + (colored ? fmtU(units) + " of " : "") + esc(sec.units) + " units" + (done ? " ✓" : "") + "</span></span>" +
+        '<span class="sq" aria-hidden="true">' + squares + "</span>" + (extra ? '<span class="prog-note">' + esc(extra) + "</span>" : "") + "</summary>" +
+        '<div class="sec-body">' + body + "</div></details>" +
+        (opens.length ? '<div class="opens">' + opens.map(([c, why, off]) => '<button type="button" class="open' + (off ? " off" : "") + '" data-goto-course="' + esc(c) + '"><b>' + esc(disp(c)) + "</b>" + (why ? '<span class="where">' + esc(why) + "</span>" : "") + "</button>").join("") + "</div>" : "") + "</div>");
+    });
+    parts.push(creditSection());
+    const when = niceDate(D.generated);
+    parts.push('<p class="foot">By students in QBA, not by USC. From the ' + esc(R.catalogue.replace("USC Catalogue ", "")) + " catalogue" + (when ? ", checked " + when : "") + ". " + link("data-about", "How to read the map") + "</p>");
+    return parts.join("");
+  }
+
+  // The key, shown in "How to read the map".
+  function keyHTML() {
+    const row = (cls, mark, text) => "<li" + (cls ? ' class="' + cls + '"' : "") + '><span class="slotw"><i class="' + mark + '"></i></span>' + text + "</li>";
+    const asOf = planCtx.term ? termName(planCtx.term) : "";
+    return '<div class="key">' +
+      "<div><h3>Lines</h3><ul>" + row("", "ln needs", "What your pick needs") + row("", "ln opens", "What it opens up") + row("", "ln", "Required") + row("", "ln dash", "One of several options") + "</ul></div>" +
+      "<div><h3>Your marks</h3><ul>" + row("", "lg-tick on", "Taken or AP credit") + row("", "lg-tick doing", "Taking now") + (asOf ? row("", "lg-tick planned", "Planned before " + esc(asOf)) : "") +
+        row("", "lg-tick", asOf ? "Can take in " + esc(asOf) : "Can take now") + row("", "lg-tick cond", "Can take, with a corequisite or a check") + row("", "lg-tick waived", "Waived") +
+        (seasonNow() ? '<li><span class="slotw"><i class="lg-off">Aa</i></span>Not offered in ' + esc(termWord()) + "</li>" : "") + '<li><span class="slotw note">AP</span>An AP score can waive it</li></ul></div>' +
+      "<div><h3>Outlines</h3><ul>" + CAT_ORDER.map(c => row("cat-" + c, "sw" + (c === "outside" ? " out" : ""), { core: "Seminar, science and math", computing: "Computing", specialization: "Specialization", capstone: "Capstones", research: "Research", electives: "Upper-division electives", outside: "Outside the major" }[c])).join("") + "</ul></div></div>";
+  }
+
+  // "How to read the map": the key, the rules the map follows, and where the data comes from.
+  function aboutView() {
     const missing = Object.keys(R.courses).filter(c => !hasData(c)).map(disp);
-    parts.push('<div class="about"><h3 id="how" style="margin:6px 0 0">How to read the map</h3>' +
-      "<p><strong>Columns</strong> show the earliest you could take each course, one step after its prerequisites. Dark lines lead into the course you pick from what it needs; gold lines lead out to what it opens up. When a prerequisite can be met several ways, the column follows the fastest one; arrows show those fastest routes, and selecting a course also lights up its slower alternatives (such as MATH 407 for QBIO 475).</p>" +
-      "<p><strong>Can take now</strong> (a solid red ring) means every prerequisite is met. A dashed ring means you can take it once something else is sorted: a corequisite taken before or alongside it, a waived requirement that the department still has to accept as a prerequisite, or a restriction such as class standing or permission. The course's details say which. Courses you're taking now count as passed, so the map shows what opens up next term, and \"Planning for\" greys out courses that don't run in the term you pick. Switch to <strong>Plan</strong> at the top to lay out your semesters as columns. Once you have a plan, \"Showing\" takes the place of \"Planning for\": step it through your terms and the map counts the courses planned before that term as passed, counts courses in the same term toward corequisites, and greys out courses that don't run that season.</p>" +
+    return '<div class="stack">' + cardTop("") + "<h2>How to read the map</h2>" + keyHTML() + '<div class="about">' +
+      "<p><strong>Zoom</strong> with + and − beside the map. The whole map shows course codes; zoomed in, each course shows its title and terms, and a circle to tick once you've taken it.</p><p><strong>Columns</strong> show the earliest you could take each course, one step after its prerequisites. Dark lines lead into the course you pick from what it needs; gold lines lead out to what it opens up. When a prerequisite can be met several ways, the column follows the fastest one; the lines show those fastest routes, and selecting a course also lights up its slower alternatives (such as MATH 407 for QBIO 475).</p>" +
+      "<p><strong>Can take now</strong> (a solid red ring) means every prerequisite is met. A dashed ring means you can take it once something else is sorted: a corequisite taken before or alongside it, a waived requirement that the department still has to accept as a prerequisite, or a restriction such as class standing or permission. The course's details say which. Courses you're taking now count as passed, so the map shows what opens up next term, and \"Planning for\", under Filters, greys out courses that don't run in the term you pick. Switch to <strong>Plan</strong> to lay out your semesters as columns. Once you have a plan, the term beside the map takes the place of \"Planning for\": step it through your terms and the map counts the courses planned before that term as passed, counts courses in the same term toward corequisites, and greys out courses that don't run that season.</p>" +
       "<p><strong>Boxes with several codes</strong> are one requirement line from the catalogue (for example Physics I: PHYS 135a, 151, 161 or 171). If its options open up at different steps, the requirement appears once per step, with a note pointing to the other step. Once you tick or get AP credit for one option, the others are hidden.</p>" +
-      "<p><strong>AP credit and waivers</strong> move the courses they cover into an \"AP and waived\" column before the first one, and everything that depends on them shifts left. Ticking a course as taken only hides the other options of its requirement, unless you untick \"What I've taken\" above the map: that hides the courses you've taken and shifts everything else left, so the map starts from where you are now.</p>" +
+      "<p><strong>AP credit and waivers</strong> move the courses they cover into an \"AP and waived\" column before the first one, and everything that depends on them shifts left. Ticking a course as taken only hides the other options of its requirement, unless you untick \"What I've taken\" under Filters: that hides the courses you've taken and shifts everything else left, so the map starts from where you are now.</p>" +
       (HIDDEN.size ? "<p><strong>Left off the map:</strong> " + esc([...HIDDEN].map(disp).join(", ")) + ", which QBIO students rarely take. They still count for their requirements.</p>" : "") +
       Object.keys(TYPICAL).map(c => "<p>" + esc(TYPICAL[c].note) + "</p>").join("") +
       (ADJ.hideWhenTaken ? "<p>" + esc(ADJ.hideWhenTaken.note) + "</p>" : "") +
       (ADJ.keepTogether ? "<p>" + esc(ADJ.keepTogether.note) + "</p>" : "") +
       "<p><strong>F / Sp / Su</strong> show which terms the course actually ran between " + termName(D.terms[D.terms.length - 1]) + " and " + termName(D.terms[0]) + ".</p>" +
-      '<h3 id="about-data" style="margin:6px 0 0">About the data</h3>' +
+      '<h3 style="margin:10px 0 0">About the data</h3>' +
+      "<p>You follow the requirements of the catalogue year on your STARS report, usually the year you started at USC. This map uses " + esc(R.catalogue.replace("USC Catalogue ", "")) + ", so if yours is different, check with your advisor.</p>" +
       "<p>Requirements are transcribed from the <a href=\"" + esc(R.source) + "\" target=\"_blank\" rel=\"noopener\">" + esc(R.catalogue) + "</a>. " + (D.catalogueExport
         ? "Prerequisites and descriptions come from the catalogue (exported " + esc(String(D.catalogueExport.exported || "").slice(0, 10)) + "), falling back to the USC Schedule of Classes; offering history comes from the Schedule of Classes (updated " + esc(D.generated) + ")."
         : "Prerequisites, descriptions and offering history come from the USC Schedule of Classes (updated " + esc(D.generated) + "), which can leave out prerequisites the catalogue lists.") + " Entry-level prerequisites such as MATH 108 and CHEM 050 are treated as met, since most students place out of them. AP waivers follow the <a href=\"" + esc(R.examCredit.source) + "\" target=\"_blank\" rel=\"noopener\">Registrar's AP chart</a>, plus Viterbi's rule that AP Computer Science A or the CSCI 102 challenge exam lets you skip CSCI 102.</p>" +
       (missing.length ? "<p>No prerequisite data for " + esc(missing.join(", ")) + ", so their prerequisites are unknown here.</p>" : "") +
       (document.querySelector("script[data-goatcounter]") ? "<p>Visits to this page are counted with <a href=\"https://www.goatcounter.com\" target=\"_blank\" rel=\"noopener\">GoatCounter</a>, which uses no cookies and collects no personal data. Your ticks, credit and waivers never leave your browser.</p>" : "") +
-      "<p>This is an unofficial planning aid from QBA, the Quantitative Biology Association. Always confirm your plan with your QBIO advisor and your STARS report.</p></div>");
-    return '<div class="stack">' + parts.join("") + "</div>";
+      "<p>This is an unofficial planning aid from QBA, the Quantitative Biology Association. Always confirm your plan with your QBIO advisor and your STARS report.</p></div></div>";
   }
 
   // ---------- Plan board ----------
@@ -2483,25 +2478,25 @@ h3 .ln.needs { background: var(--surface); }
         const mine = alloc.counted[sec.id];
         const unmet = (sec.slots || []).filter(id => !slotSatisfied(id));
         if (sec.rule === "all") {
-          if (unmet.length) groups.push({ title: sec.title, left: unmet.length + " to go", lines: lines(unmet) });
+          if (unmet.length) groups.push({ title: SEC_NAME[sec.id] || sec.title, left: unmet.length + " to go", lines: lines(unmet) });
         } else if (sec.rule === "track") {
           const info = alloc.info[sec.id];
           if (info.met >= info.of) return;
           if (!info.met) {
-            groups.push({ title: sec.title, left: "pick a track", tracks: sec.tracks.map(tr => ({ name: tr.name, lines: lines(tr.lines.filter(l => !l.some(slotSatisfied)).flat()) })) });
+            groups.push({ title: SEC_NAME[sec.id] || sec.title, left: "pick a track", tracks: sec.tracks.map(tr => ({ name: tr.name, lines: lines(tr.lines.filter(l => !l.some(slotSatisfied)).flat()) })) });
           } else {
             const tr = sec.tracks[info.track];
-            groups.push({ title: sec.title, left: tr.name + " · " + (info.of - info.met) + " to go", lines: lines(tr.lines.filter(l => !l.some(slotSatisfied)).flat()) });
+            groups.push({ title: SEC_NAME[sec.id] || sec.title, left: tr.name + " · " + (info.of - info.met) + " to go", lines: lines(tr.lines.filter(l => !l.some(slotSatisfied)).flat()) });
           }
         } else if (sec.rule === "choose" && sec.minUnits) {
           const units = mine.reduce((s, id) => s + slotUnits(id), 0), need = Math.max(sec.minUnits - units, 0), more = Math.max(sec.choose - mine.length, 0);
-          if (need || more) groups.push({ title: sec.title, left: need ? fmtU(need) + " more units" : more + " more", electives: true });
+          if (need || more) groups.push({ title: SEC_NAME[sec.id] || sec.title, left: need ? fmtU(need) + " more units" : more + " more", electives: true });
         } else if (sec.rule === "choose") {
           const more = sec.choose - mine.length;
-          if (more > 0) groups.push({ title: sec.title, left: "pick " + more + " more", flat: true, lines: lines(unmet) });
+          if (more > 0) groups.push({ title: SEC_NAME[sec.id] || sec.title, left: "pick " + more + " more", flat: true, lines: lines(unmet) });
         } else if (sec.rule === "research") {
           const units = mine.reduce((s, id) => s + slotUnits(id), 0), need = (parseFloat(sec.units) || 0) - units;
-          if (need > 0) groups.push({ title: sec.title, left: fmtU(need) + " more units", flat: true, lines: lines(sec.slots) });
+          if (need > 0) groups.push({ title: SEC_NAME[sec.id] || sec.title, left: fmtU(need) + " more units", flat: true, lines: lines(sec.slots) });
         }
       });
     });
@@ -2669,8 +2664,8 @@ h3 .ln.needs { background: var(--surface); }
   function applyMode() {
     const plan = state.mode === "plan";
     appEl.classList.toggle("plan", plan);
-    appEl.classList.toggle("focused", !!state.focus);
-    document.querySelectorAll(".modes [data-mode]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.mode === state.mode)));
+    appEl.classList.toggle("focused", !!state.focus || state.about);
+    document.querySelectorAll(".dock [data-mode]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.mode === state.mode)));
   }
 
   // Plan buttons, on the board and in the course panel. Moving a course between terms changes
@@ -2736,9 +2731,10 @@ h3 .ln.needs { background: var(--surface); }
     const f = state.focus;
     const active = panel.contains(document.activeElement) ? document.activeElement.id : "";
     // In plan mode the panel is hidden until a course is picked, so there's no home view to build.
-    panel.innerHTML = !f ? (state.mode === "plan" ? "" : homeView())
+    panel.innerHTML = state.about ? aboutView() : !f ? (state.mode === "plan" ? "" : homeView())
       : f.kind === "slot" ? slotView(f.id) : courseView(f.id);
-    const key = f ? f.kind + f.id : state.mode;
+    panel.className = state.about || f ? "card" : "words";
+    const key = state.about ? "about" : f ? f.kind + f.id : state.mode;
     if (panel.dataset.view === key) panel.scrollTop = keep;
     else panel.scrollTop = 0;
     panel.dataset.view = key;
@@ -2778,6 +2774,7 @@ h3 .ln.needs { background: var(--surface); }
       state.electives = true; optElectives.checked = true; state.focus = focus; render();
     }
     state.focus = focus;
+    state.about = false;
     refresh();
     if (reveal && focus) {
       // A split requirement reveals its earliest box.
@@ -2787,9 +2784,17 @@ h3 .ln.needs { background: var(--surface); }
       })[0]) : G.nodeOf.get(focus.id);
       revealNode(id);
     }
-    if (window.matchMedia("(max-width: 860px)").matches && focus && !reveal) {
-      panel.scrollIntoView({ behavior: reduceMotion() ? "auto" : "smooth", block: "start" });
+    // On phones the map and the top of the card are both in view when the page is scrolled to the top.
+    if (narrow() && focus) {
+      const behavior = reduceMotion() ? "auto" : "smooth";
+      if (state.mode === "plan") panel.scrollIntoView({ behavior, block: "start" }); else window.scrollTo({ top: 0, behavior });
     }
+  }
+  function showAbout() {
+    state.about = true;
+    refresh();
+    if (narrow()) panel.scrollIntoView({ behavior: reduceMotion() ? "auto" : "smooth", block: "start" });
+    else panel.querySelector("[data-home]").focus({ preventScroll: true });
   }
   const reduceMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -2798,7 +2803,7 @@ h3 .ln.needs { background: var(--surface); }
     if (!n) return;
     const z = state.zoom;
     viewport.scrollTo({
-      left: Math.max(0, (n.x + W / 2) * z - viewport.clientWidth / 2),
+      left: Math.max(0, leftEdge() + (n.x + W / 2) * z - viewport.clientWidth / 2),
       top: Math.max(0, (n.y + n.h / 2) * z - viewport.clientHeight / 2),
       behavior: reduceMotion() ? "auto" : "smooth"
     });
@@ -2821,6 +2826,8 @@ h3 .ln.needs { background: var(--surface); }
       render();
       return;
     }
+    const chip = !isNear() && ev.target.closest(".chip");
+    if (chip) { const c = chip.dataset.code, f = state.focus; select(f && f.kind === "course" && f.id === c ? null : { kind: "course", id: c }, false); return; }
     const tick = ev.target.closest("[data-tick]");
     if (tick) {
       const c = tick.dataset.tick;
@@ -2840,7 +2847,21 @@ h3 .ln.needs { background: var(--surface); }
     const b = ev.target.closest("button, a");
     if (!b || b.tagName === "A" || b.hasAttribute("data-mode")) return;
     if (planClick(b)) return;
-    if (b.hasAttribute("data-home")) select(null);
+    if (b.hasAttribute("data-home")) { if (state.about) { state.about = false; refresh(); } else select(null); }
+    else if (b.hasAttribute("data-about")) showAbout();
+    else if (b.hasAttribute("data-near")) {
+      setView("near");
+      if (narrow()) window.scrollTo({ top: 0, behavior: reduceMotion() ? "auto" : "smooth" });
+      const first = nodesEl.querySelector("button.tick");
+      if (first) first.focus({ preventScroll: true });
+    }
+    else if (b.hasAttribute("data-open-credit")) {
+      state.creditOpen = true;
+      refresh();
+      const box = document.getElementById("credit-box");
+      box.scrollIntoView({ behavior: reduceMotion() ? "auto" : "smooth", block: "start" });
+      box.querySelector("select").focus({ preventScroll: true });
+    }
     else if (b.dataset.gotoCourse) select({ kind: "course", id: b.dataset.gotoCourse }, state.mode === "map");
     else if (b.dataset.gotoSlot) select({ kind: "slot", id: b.dataset.gotoSlot }, true);
     else if (b.dataset.tick) toggleTaken(b.dataset.tick);
@@ -2975,25 +2996,19 @@ h3 .ln.needs { background: var(--surface); }
   });
 
   // ---------- map / plan switch ----------
-  let fitted = false;
-  // The map's first zoom needs its width, which is 0 while the plan is showing.
-  function fitOnce() {
-    if (fitted || !viewport.clientWidth) return;
-    fitted = true;
-    if (viewport.clientWidth < G_SIZE.w) setZoom(Math.max(0.7, Math.min(1, viewport.clientWidth / G_SIZE.w)));
-  }
   function setMode(m) {
     if (state.mode === m) return;
     state.mode = m;
+    state.about = false;
     confirmReset = false;
     hoverItem = null;
-    refresh();
+    closeFilters();
     window.scrollTo(0, 0);
-    if (m === "map") {
-      fitOnce();
-      const f = state.focus;
-      if (f && f.kind === "course") requestAnimationFrame(() => revealNode(G.nodeOf.get(f.id)));
-    }
+    if (m === "plan") { refresh(); return; }
+    applyMode(); // the map has no size while the plan is showing, and fitting it needs one
+    render();
+    const f = state.focus;
+    if (f && f.kind === "course") requestAnimationFrame(() => revealNode(G.nodeOf.get(f.id)));
   }
   document.addEventListener("click", ev => {
     const b = ev.target.closest("[data-mode]");
@@ -3004,7 +3019,7 @@ h3 .ln.needs { background: var(--surface); }
     if (ev.target.id === "credit-box") state.creditOpen = ev.target.open;
     const sec = ev.target.dataset && ev.target.dataset.sec;
     if (sec) {
-      if (ev.target.open) state.collapsed.delete(sec); else state.collapsed.add(sec);
+      if (ev.target.open) state.openSecs.add(sec); else state.openSecs.delete(sec);
       save();
     }
   }, true);
@@ -3032,31 +3047,118 @@ h3 .ln.needs { background: var(--surface); }
     if (wasClick && !ev.target.closest(".node") && state.focus) select(null);
   });
   document.addEventListener("keydown", ev => {
-    if (ev.key === "Escape" && state.focus && document.activeElement !== searchInput) select(null);
+    if (ev.key !== "Escape" || document.activeElement === searchInput) return;
+    if (!filters.hidden) { closeFilters(); filtersBtn.focus(); }
+    else if (state.about) { state.about = false; refresh(); }
+    else if (state.focus) select(null);
   });
 
   // ---------- zoom ----------
-  const zoomLevel = document.getElementById("zoom-level");
+  const zoomLevel = document.getElementById("zoom-level"), zoomIn = document.getElementById("zoom-in"), zoomOut = document.getElementById("zoom-out");
   function applyZoom() {
-    stage.style.transform = "scale(" + state.zoom + ")";
-    sizer.style.width = G_SIZE.w * state.zoom + "px";
-    sizer.style.height = G_SIZE.h * state.zoom + "px";
-    zoomLevel.textContent = Math.round(state.zoom * 100) + "%";
+    const z = state.zoom, near = isNear();
+    stage.style.transform = "scale(" + z + ")";
+    sizer.style.width = G_SIZE.w * z + "px";
+    sizer.style.height = G_SIZE.h * z + "px";
+    zoomLevel.textContent = !near ? "Whole map" : z === 1 ? "Details" : Math.round(z * 100) + "%";
+    const name = (b, text, off) => { b.setAttribute("aria-label", text); b.title = text; b.setAttribute("aria-disabled", off); };
+    name(zoomIn, near ? "Zoom in" : "Zoom in for details", near && z >= 1.6);
+    name(zoomOut, near && z > 1 ? "Zoom out" : "Show the whole map", !near);
   }
   function setZoom(z) {
     const cx = (viewport.scrollLeft + viewport.clientWidth / 2) / state.zoom;
     const cy = (viewport.scrollTop + viewport.clientHeight / 2) / state.zoom;
-    state.zoom = Math.min(1.6, Math.max(0.3, z));
+    state.zoom = z;
     applyZoom();
     viewport.scrollLeft = cx * state.zoom - viewport.clientWidth / 2;
     viewport.scrollTop = cy * state.zoom - viewport.clientHeight / 2;
   }
-  // On wider screens the key floats over the bottom of the map, so fitting leaves room for it.
-  const keyRoom = () => (window.matchMedia("(max-width: 860px)").matches ? 0 : 68);
-  const fitZoom = () => Math.min(1, Math.max(0.3, Math.min(viewport.clientWidth / G_SIZE.w, (viewport.clientHeight - keyRoom()) / G_SIZE.h)));
-  document.getElementById("zoom-in").addEventListener("click", () => setZoom(state.zoom * 1.2));
-  document.getElementById("zoom-out").addEventListener("click", () => setZoom(state.zoom / 1.2));
-  document.getElementById("zoom-fit").addEventListener("click", () => { setZoom(fitZoom()); viewport.scrollTo(0, 0); });
+  // Switching views re-lays the same map out, and each box glides from where it was.
+  function setView(v) {
+    if (state.view === v) return;
+    const was = new Map();
+    nodeEls.forEach((el, id) => was.set(id, el.getBoundingClientRect()));
+    state.view = v;
+    state.zoom = 1;
+    render();
+    viewport.scrollTo(0, 0);
+    const f = state.focus, n = f && G.nodes.get(G.nodeOf.get(f.kind === "slot" ? R.slots[f.id].courses[0] : f.id));
+    if (n && isNear()) viewport.scrollTo(Math.max(0, (n.x + W / 2) - viewport.clientWidth / 2), Math.max(0, n.y + n.h / 2 - viewport.clientHeight / 2));
+    if (reduceMotion()) return;
+    const at = stage.getBoundingClientRect(), z = state.zoom;
+    nodeEls.forEach((el, id) => {
+      const r = was.get(id), { left, top, width, height } = el.style;
+      if (r) el.animate([{ left: (r.left - at.left) / z + "px", top: (r.top - at.top) / z + "px", width: r.width / z + "px", height: r.height / z + "px" }, { left, top, width, height }],
+        { duration: 420, easing: "cubic-bezier(0.3, 0.7, 0.2, 1)" });
+    });
+    svg.animate([{ opacity: 0 }, { opacity: 0, offset: 0.55 }, { opacity: 1 }], 650);
+  }
+  zoomIn.addEventListener("click", () => { if (!isNear()) setView("near"); else if (state.zoom < 1.6) setZoom(Math.min(1.6, state.zoom * 1.265)); });
+  zoomOut.addEventListener("click", () => { if (isNear()) { if (state.zoom > 1.01) setZoom(Math.max(1, state.zoom / 1.265)); else setView("whole"); } });
+
+  // ---------- filters ----------
+  const filters = document.getElementById("filters"), filtersBtn = document.getElementById("filters-btn");
+  function closeFilters() { filters.hidden = true; filtersBtn.setAttribute("aria-expanded", "false"); }
+  filtersBtn.addEventListener("click", () => {
+    filters.hidden = !filters.hidden;
+    filtersBtn.setAttribute("aria-expanded", String(!filters.hidden));
+  });
+  document.addEventListener("pointerdown", ev => { if (!filters.hidden && !ev.target.closest("#filters, #filters-btn")) closeFilters(); });
+
+  // ---------- the opening ----------
+  // The homepage's particles gather into the boxes, then hand over to the solid outlines. Any click,
+  // key or scroll skips to the end.
+  const cloud = document.getElementById("gather");
+  let gatherRaf = 0, gatherTimer = 0;
+  function endGather() {
+    if (cloud.hidden) return;
+    cancelAnimationFrame(gatherRaf); clearTimeout(gatherTimer);
+    cloud.hidden = true;
+    stage.classList.remove("gathering");
+  }
+  function gather() {
+    const g = cloud.getContext && cloud.getContext("2d");
+    if (!g || reduceMotion() || document.hidden) return;
+    cloud.hidden = false;
+    const w = cloud.clientWidth, h = cloud.clientHeight, dpr = Math.min(2, window.devicePixelRatio || 1), z = state.zoom, left = leftEdge();
+    cloud.width = w * dpr; cloud.height = h * dpr;
+    const specks = [], rnd = Math.random;
+    G.nodes.forEach(n => {
+      const color = getComputedStyle(nodeEls.get(n.id)).getPropertyValue("--cat").trim(), bw = W * z, bh = ROW * z;
+      n.courses.forEach((c, i) => {
+        const x = left + n.x * z, y = (boxY(n) + i * ROW) * z;
+        for (let k = 0; k < 190; k++) {
+          let d = rnd() * 2 * (bw + bh), px, py;
+          if (d < bw) { px = x + d; py = y; } else if ((d -= bw) < bh) { px = x + bw; py = y + d; }
+          else if ((d -= bh) < bw) { px = x + bw - d; py = y + bh; } else { px = x; py = y + bh - (d - bw); }
+          const a = rnd() * 6.283, r = 30 + rnd() * 190;
+          specks.push([px, py, px + Math.cos(a) * r, py + Math.sin(a) * r * 0.8, rnd(), color, a]);
+        }
+      });
+    });
+    specks.sort((a, b) => a[5] < b[5] ? -1 : 1); // one colour at a time is much quicker to draw
+    stage.classList.add("gathering");
+    const t0 = performance.now();
+    const step = now => {
+      const t = (now - t0) / 1500, fade = Math.max(0, Math.min(1, (t - 1) / 0.35));
+      g.setTransform(dpr, 0, 0, dpr, 0, 0);
+      g.clearRect(0, 0, w, h);
+      g.globalAlpha = 0.85 * (1 - fade);
+      let color = "";
+      for (const p of specks) {
+        let u = Math.max(0, Math.min(1, t * 1.5 - p[4] * 0.5));
+        u = u * u * u * (u * (6 * u - 15) + 10);
+        const swirl = Math.sin(u * Math.PI) * 22;
+        if (p[5] !== color) g.fillStyle = color = p[5];
+        g.fillRect(p[2] + (p[0] - p[2]) * u + Math.cos(p[6] + u * 2) * swirl - 0.7, p[3] + (p[1] - p[3]) * u + Math.sin(p[6] + u * 2) * swirl - 0.7, 1.4, 1.4);
+      }
+      if (t >= 1) stage.classList.remove("gathering");
+      if (fade < 1) gatherRaf = requestAnimationFrame(step); else endGather();
+    };
+    gatherRaf = requestAnimationFrame(step);
+    gatherTimer = setTimeout(endGather, 2800); // a throttled tab still gets its map
+  }
+  ["pointerdown", "keydown", "wheel"].forEach(t => window.addEventListener(t, endGather, { passive: true }));
 
   // ---------- toggles & search ----------
   const optElectives = document.getElementById("opt-electives");
@@ -3130,16 +3232,7 @@ h3 .ln.needs { background: var(--surface); }
 
   // ---------- boot ----------
   const years = (R.catalogue.match(/(\d{4})\D+(\d{4})/) || []).slice(1);
-  const niceDate = iso => {
-    const m = String(iso || "").match(/^(\d{4})-(\d{2})-(\d{2})/);
-    return m ? +m[3] + " " + ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][+m[2] - 1] + " " + m[1] : "";
-  };
-  document.getElementById("title").textContent = "QBIO prerequisites" + (years.length === 2 ? ", " + years[0] + "–" + years[1].slice(2) : "");
-  // The top bar has room for a short byline; the full sentence is its tooltip.
-  const sub = document.getElementById("subtitle");
-  sub.textContent = "By students in QBA, not by USC · " + R.catalogue + (niceDate(D.generated) ? ", checked " + niceDate(D.generated) : "");
-  sub.title = "Made by students in QBA, not by USC. Requirements and prerequisites from the " + R.catalogue +
-    (niceDate(D.generated) ? ", checked " + niceDate(D.generated) : "") + ". Check with your advisor before you register.";
+  document.getElementById("title").textContent = "QBIO course map" + (years.length === 2 ? ", " + years[0] + "–" + years[1].slice(2) : "");
 
   // Dark mode. With nothing saved the page follows the system; the Research Map reads the same setting.
   const THEME_KEY = "qcb-map-theme", themeBtn = document.getElementById("theme");
@@ -3159,20 +3252,19 @@ h3 .ln.needs { background: var(--surface); }
   systemDark.addEventListener("change", showTheme);
   showTheme();
 
-  // "How to use it" and "About the data" live at the foot of the requirements panel.
-  document.querySelectorAll("[data-jump]").forEach(b => b.addEventListener("click", () => {
-    if (state.mode !== "map") setMode("map");
-    if (state.focus) select(null);
-    const target = document.getElementById(b.dataset.jump);
-    if (target) target.scrollIntoView({ behavior: reduceMotion() ? "auto" : "smooth", block: "start" });
-  }));
-  // The key starts folded to one line everywhere; "Full key" opens it.
+  document.querySelector(".banner [data-about]").addEventListener("click", showAbout);
 
+  // Coming back with marks opens on the detail you need; a first visit opens on the whole map.
+  const firstVisit = !state.view && !started() && !state.abroad.size;
+  if (!state.view) state.view = firstVisit ? "whole" : "near";
   render();
-  fitOnce();
   const fromHash = parseCode(decodeURIComponent(location.hash.slice(1)));
   if (fromHash && known(fromHash)) select({ kind: "course", id: fromHash }, true);
-  window.addEventListener("resize", () => applyZoom());
+  else if (!isNear() && !started() && state.mode === "map") gather();
+  // The whole map is fitted to the window, so fit it again when the window changes.
+  window.addEventListener("resize", () => {
+    if (state.mode === "map" && !isNear() && drawnFor !== viewport.clientWidth + "x" + viewport.clientHeight) render();
+  });
 })();
 </script>
 </body>
