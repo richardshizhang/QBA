@@ -2,7 +2,7 @@
 
 An interactive prerequisite map of USC's **Quantitative Biology (BS)**, built for QBA members planning their course order.
 
-**Live:** https://richardshizhang.github.io/QBA/course-dependency-graph/
+**Live:** https://qbausc.org/course-dependency-graph/
 
 - **Two views of one map.** It opens on the whole map, course codes only. Zoom in (+, or "Tick what you've taken") for each course's title, terms and a circle to tick. If you come back with courses marked, it opens zoomed in. The last view you used is remembered.
 - **Words on the right, controls at the bottom left.** The right side says what you can do next and lists the requirements, one square per unit; click one for its rules and courses. Map/Plan, search, Filters and zoom sit in one bar over the map. On phones and tablets the right side becomes a sheet that scrolls up over the map.
