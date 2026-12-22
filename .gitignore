@@ -1,6 +1,7 @@
 .DS_Store
 .cache/
 __pycache__/
+.wrangler/
 
 # Saved USC catalogue page (local reference only)
 /Program_ Quantitative Biology (BS) - University of Southern California*

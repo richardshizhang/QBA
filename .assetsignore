@@ -1,0 +1,18 @@
+# Files Cloudflare must not put on qbausc.org. Same syntax as .gitignore.
+# Keep .git here: the whole repo is the site's folder, and Wrangler doesn't leave .git out by itself.
+.git
+.gitignore
+.claude
+.wrangler
+node_modules
+wrangler.jsonc
+.env*
+.dev.vars*
+.npmrc
+.DS_Store
+__pycache__
+.cache
+
+# Local reference copies, also in .gitignore
+/Program_ Quantitative Biology (BS) - University of Southern California*
+/other_department_faculty
