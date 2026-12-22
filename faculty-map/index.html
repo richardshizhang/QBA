@@ -3048,7 +3048,7 @@ dialog form { text-align: right; margin-top: 12px; }
   <h3>Lines</h3>
   <p>Two people are joined if they share a paper. Each shared paper adds 1 ÷ (authors − 1) to the pair's strength, so a two-author paper counts 1 and a 100-author consortium paper about 0.01.</p>
   <h3>Finding your match</h3>
-  <p>The model above is too big to run in your browser, so it has already read about 66,000 research words and phrases, from these papers and from OpenAlex's list of keywords. Each one comes with a score for every faculty member, from how close its meaning is to their papers and how much of their work uses it. Your text is split into the longest terms it can find, so “protein engineering” stays one idea instead of “protein” plus “engineering”. If a phrase isn't on the list, the page says its words were matched separately. It shows the topics it read and the words it didn't use, like ones too general to tell people apart. Leaving a topic out lowers each person by how far above average their papers use it, so people known for it move down the list. When no one stands out by more than about 1.5 standard deviations, or half of what you typed isn't in these papers, the page says the match is weak. Nothing you type leaves your browser. Given only the title of a paper it hadn't seen, this finds the real author in the top 5 about 93% of the time (88% with related fields added, where there are more people to choose from), but your own words will be vaguer than a title. Your dot sits at the weighted average of your closest matches, which is an estimate: t-SNE and UMAP have no exact way to add a new point. A thrown dot works in reverse, blending the people nearest where it lands.</p>
+  <p>The model above is too big to run in your browser, so it has already read about 66,000 research words and phrases, from these papers and from OpenAlex's list of keywords. Each one comes with a score for every faculty member, from how close its meaning is to their papers and how much of their work uses it. That means someone can match a word their papers never use, so “In their papers” only lists topics found in a title or abstract, and the rest are marked as related work. Your text is split into the longest terms it can find, so “protein engineering” stays one idea instead of “protein” plus “engineering”. If a phrase isn't on the list, the page says its words were matched separately. “Wet lab” is read from the bench methods papers name, like PCR or cell culture, leaving out papers that also mention computing, and “dry lab” or “coding” as computational work. The page shows the topics it read and the words it didn't use, like ones too general to tell people apart. Leaving a topic out lowers each person by how far above average their papers use it, so people known for it move down the list. When no one stands out by more than about 1.5 standard deviations, or half of what you typed isn't in these papers, the page says the match is weak. Nothing you type leaves your browser. Given only the title of a paper it hadn't seen, this finds the real author in the top 5 about 93% of the time (88% with related fields added, where there are more people to choose from), but your own words will be vaguer than a title. Your dot sits at the weighted average of your closest matches, which is an estimate: t-SNE and UMAP have no exact way to add a new point. A thrown dot works in reverse, blending the people nearest where it lands.</p>
   <h3>Lab sizes</h3>
   <p>Bigger marks are bigger labs. For <span id="about-counted"></span> labs that's everyone the lab's own website lists, including the PI and any undergraduates. Labs differ in who they list and how often they update, so compare these loosely. The other <span id="about-estimated"></span> are estimates: USC co-authors on the person's senior-author papers since 2023, plus anyone QCB lists in the lab, plus the PI. Checked against the labs we could count, these are about right on average, but about a quarter are off by more than a factor of two. <span id="about-unknown"></span> faculty have no count and too few recent USC papers to estimate, so their marks are drawn at a typical size of <span class="typical-lab"></span>.</p>
   <h3>Stats</h3>
@@ -3066,7 +3066,7 @@ dialog form { text-align: right; margin-top: 12px; }
   <form method="dialog"><button class="btn">Close</button></form>
 </dialog>
 
-<script src="map-data.js?v=a487ee33fb"></script>
+<script src="map-data.js?v=e8da55b1d0"></script>
 <script>
 (() => {
 "use strict";
@@ -4518,7 +4518,8 @@ function loadMatch(scope = S.scope) {
     return {
       terms, n: raw.n, top: raw.top, longest: raw.longest, unit: raw.range / 127, aliases: raw.aliases, breaks: new Set(raw.breaks), skip: new Set([...raw.skip, ...OPINION_WORDS]),
       index: new Map(terms.map((t, k) => [t.replaceAll("-", " ").split(" ").map(stem).join(" "), k])), rarity: bytes(raw.rarity),
-      people: bytes(raw.people), scores: new Int8Array(bytes(raw.scores).buffer), floor: new Int8Array(bytes(raw.floor).buffer),
+      people: bytes(raw.people), scores: new Int8Array(bytes(raw.scores).buffer), used: new Uint16Array(bytes(raw.used).buffer),
+      phrases: raw.phrases.map(([find, say]) => [new RegExp(find, "g"), say]), floor: new Int8Array(bytes(raw.floor).buffer),
     };
   });
   return matchTables[scope].then((table) => { if (scope === S.scope) M = table; });
@@ -4529,6 +4530,12 @@ function termRow(k) {
   const row = new Float64Array(M.n).fill(M.floor[k] * M.unit);
   for (let c = k * M.top; c < (k + 1) * M.top; c++) row[M.people[c]] = M.scores[c] * M.unit;
   return row;
+}
+// The people term k points at most, and whether each one uses it in a title or abstract.
+function termPeople(k) {
+  const people = new Map();
+  for (let n = 0; n < M.top; n++) people.set(M.people[k * M.top + n], Boolean((M.used[k] >> n) & 1));
+  return people;
 }
 
 // These match stem() and runs() in scripts/build_match_data.py, which built the terms.
@@ -4572,7 +4579,8 @@ const OPINION_WORDS = ["avoid", "avoiding", "hate", "dislike", "instead", "prefe
 const CONTRACTION = /\b(do|does|did|is|are|was|were|ca|wo|could|would|should|have|has|had)n['’]?t\b/g;
 
 function readText(text) {
-  const clean = text.toLowerCase().slice(0, 4000).replace(CONTRACTION, "$1 not")
+  const plain = text.toLowerCase().slice(0, 4000).replace(CONTRACTION, "$1 not").replace(/\s+/g, " ");
+  const clean = M.phrases.reduce((t, [find, say]) => t.replace(find, say), plain)
     .replace(/[a-z0-9-]+/g, (w) => (Object.hasOwn(M.aliases, w) ? M.aliases[w] : w));
   const found = new Map(), missing = new Set(), apart = new Set(), skipped = new Set();
   for (const run of runsOf(clean)) {
@@ -4622,9 +4630,12 @@ function textDot(reading, text, edits = noEdits()) {
     const row = rows.get(k), base = M.floor[k] * M.unit;
     for (let i = 0; i < M.n; i++) value[i] -= Math.max(0, row[i] - base);
   }
-  const why = (j) => used.map(([t, k]) => [t, rows.get(k)[j] * M.rarity[k]]).filter(([, v]) => v > 0)
+  // A topic is only a reason for the people it points at most. Everyone else shares its
+  // floor score, so it doesn't set them apart.
+  const people = new Map(used.map(([t, k]) => [t, termPeople(k)]));
+  const why = (j) => used.map(([t, k]) => [t, people.get(t).has(j) ? rows.get(k)[j] * M.rarity[k] : 0]).filter(([, v]) => v > 0)
     .sort((a, b) => b[1] - a[1]).slice(0, 3).map(([t]) => t);
-  const links = rankLinks(value, why);
+  const links = rankLinks(value, why).map((l) => ({ ...l, named: new Set(l.terms.filter((t) => people.get(t).get(l.j))) }));
   const w = new Float64Array(M.n), top = value[links[0].j];
   links.slice(0, 5).forEach(({ j }) => { w[j] = Math.exp((value[j] - top) / 0.4); });
   const terms = used.slice().sort((a, b) => M.rarity[b[1]] - M.rarity[a[1]]).map(([t]) => t);
@@ -4699,7 +4710,7 @@ const linkEls = Array.from({ length: 5 }, (_, n) => {
     onpointerenter: (ev) => {
       const l = S.you && S.you.links[n];
       if (l) showTip([el("b", {}, P[l.j].name), el("span", {}, `Your ${["", "2nd ", "3rd ", "4th ", "5th "][n]}closest match`),
-        l.terms.length ? el("span", {}, l.terms.join(", ")) : null], ev.clientX, ev.clientY);
+        l.terms.length ? el("span", {}, reason(l)) : null], ev.clientX, ev.clientY);
     },
     onpointermove: (ev) => moveTip(ev.clientX, ev.clientY),
     onpointerleave: hideTip,
@@ -4738,7 +4749,8 @@ function drawYou() {
   ripple.setAttribute("cx", x);
   ripple.setAttribute("cy", y);
   const shownLinks = you.links.slice(0, 5).filter((l) => l.rel >= 0.3);
-  const boxes = [{ x: x - 20, y: y - 32, w: 40, h: 46 }, ...marksAndLabels], same = new Set(shownLinks.map((l) => l.terms[0])).size < 2;
+  const boxes = [{ x: x - 20, y: y - 32, w: 40, h: 46 }, ...marksAndLabels], topicOf = ({ terms, named }) => terms.find((t) => named?.has(t)) || terms[0];
+  const same = new Set(shownLinks.map(topicOf)).size < 2;
   shownLinks.forEach(({ j }) => { const r = markR[j] + 2; boxes.push({ x: pts[j][0] - r, y: pts[j][1] - r, w: 2 * r, h: 2 * r }, ...nameBox(j)); });
   you.links.slice(0, 5).forEach((link, n) => {
     if (link.rel < 0.3) return;
@@ -4750,7 +4762,7 @@ function drawYou() {
       line.setAttribute("x2", ex); line.setAttribute("y2", ey);
     }
     parts.line.setAttribute("stroke-width", (0.8 + 1.8 * link.rel).toFixed(2));
-    const text = link.terms[0];   // the shared topic; the line's width already shows the order
+    const text = topicOf(link);   // the shared topic, one their papers name if there is one; the line's width already shows the order
     if (g < 1 || !text || same) return;   // one topic for everyone says nothing new
     const w = textWidth(text, `500 12px ${FONT}`) + 6, h = 14;
     // Tuck the label under or over the person's name, so it reads as theirs. If it
@@ -5115,7 +5127,24 @@ $("#bar").addEventListener("submit", (ev) => {
 
 // Rows give the order and the shared topics, not a score: a percentage of the top
 // match reads like a compatibility rating, which this isn't.
-const matchRow = (link, typed) => foundRow(link.j, !link.terms.length ? "" : typed ? `In their papers: ${link.terms.join(", ")}` : link.terms.join(", "));
+const matchRow = (link) => foundRow(link.j, reason(link));
+
+// Half of a typed match is closeness in meaning, so someone can rank for a word their
+// papers never use. Only topics found in a title or abstract are said to be in their papers.
+function reason({ terms, named }) {
+  if (!named) return terms.join(", ");   // a thrown dot, whose topics are the person's own
+  const near = terms.filter((t) => !named.has(t));
+  return [named.size ? `In their papers: ${[...named].join(", ")}` : "", near.length ? `Related work, not the exact words: ${near.join(", ")}` : ""].filter(Boolean).join(". ");
+}
+// With one topic, says so when at least half the list is there for related work alone.
+function nearNote(you, rows) {
+  if (you.used.length !== 1 || you.weak) return "";
+  const near = rows.filter((l) => l.terms.length && !l.named.size).length, topic = quoted([you.used[0][0]]);
+  if (near * 2 < rows.length) return "";
+  const whose = near === rows.length ? "any of these people's paper titles or abstracts" : `the paper titles or abstracts of ${near} of these ${rows.length} people`;
+  return `We didn't find ${topic} in ${whose}. They're here because their work is close in meaning.`;
+}
+const WET_LAB = "wet-lab methods";   // the topic build_match_data.py makes from bench methods
 
 // The matcher reads topics, not sentences, so a "not" or a past tense changes nothing.
 const NOT = /\b(not|no|don[’']?t|never|without|avoid|except|rather than|instead of|hate|dislike)\b/i;
@@ -5206,14 +5235,17 @@ function youPanel() {
       ? el("p", { class: "sub" }, `${you.apart.slice(0, 3).map((t) => `“${t}”`).join(", ")} ${you.apart.length > 1 ? "aren't phrases" : "isn't a phrase"} we know, so the words were matched separately.`) : null,
     typed && !you.weak && !you.apart.length && you.found.length === 1 && !you.found[0][0].includes(" ")
       ? el("p", { class: "sub" }, "That's only one word to go on. Name a few more topics or methods for better matches.") : null,
+    typed && nearNote(you, rows) ? el("p", { class: "sub" }, nearNote(you, rows)) : null,
+    typed && you.found.some(([t]) => t === WET_LAB && !you.edits.removed.has(t))
+      ? el("p", { class: "sub" }, "Here “wet-lab methods” means papers that name bench work, such as PCR or cell culture, and no computing. That can't show what students in a lab do, so check its website.") : null,
     typed && caveat(you.text) ? el("p", { class: "sub" }, caveat(you.text)) : null,
     typed && byTechnique()
       ? el("p", { class: "sub" }, "These are the same matches as By field. They come from your topics, so By technique only moves your dot onto the technique map.") : null,
     typed && you.weak ? el("p", { class: "weak" }, el("b", {}, "Weak match. "), weakNote(you)) : null,
-    rows.length ? el("ol", { class: "who-list" }, rows.map((l) => matchRow(l, typed)))
+    rows.length ? el("ol", { class: "who-list" }, rows.map(matchRow))
       : el("p", { class: "sub" }, "Leaving those topics out leaves no one. Use one of them again to see matches."),
     el("p", { class: "foot" }, typed
-      ? "Ranked by how strongly their papers use your topics. It knows nothing about openings, mentoring or fit, so treat it as a reading list, not a recommendation."
+      ? "Ranked by how much their papers use your topics or come close to them. It knows nothing about openings, mentoring or fit, so treat it as a reading list, not a recommendation."
       : "Ranked by how close their research is to this spot. It knows nothing about openings, mentoring or fit, so treat it as a reading list, not a recommendation."),
     el("p", { class: "lean" }, byTechnique() ? "Closest group: " : "Closest area: ", clusterTag(lean)),
     typed && rows.length ? askAiBox(you, rows) : null,

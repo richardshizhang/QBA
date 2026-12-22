@@ -25,6 +25,11 @@ papers must be about something, which "better understanding" isn't. Keywords fro
 scripts/fetch_keywords.py add standard phrases no paper here uses, as long as all their
 words are familiar here, which keeps "metabolic engineering" and loses "gothic fiction".
 
+Meaning can rank someone highly for a word their papers never use, so each term also
+says which of its people use it in a title or abstract. The page only says "In their
+papers" about those. "Wet lab" is about how someone works, not a topic papers name, so
+wet_lab_scores() reads it from the bench methods they mention.
+
     .venv/bin/python scripts/build_match_data.py              # build both files
     .venv/bin/python scripts/build_match_data.py --evaluate   # also report accuracy
 
@@ -119,6 +124,28 @@ ALIASES = {
     # In these papers "coding" nearly always means coding regions of DNA.
     "coding": "computational", "programming": "computational",
 }
+# How students say it, as patterns the page replaces before it reads the text. "Lab" alone
+# is ignored, so without these "wet lab" is read as "wet" and finds people who study water.
+WET_LAB = "wet-lab methods"
+LAB_WORDS = r"(?: (?:work|methods?|techniques?|skills?|experiments?|experience|research))?"
+PHRASES = [
+    [r"\b(?:wet|dry) ?(?:and|or|/|&|\+) ?(?:wet|dry)[ -]?labs?\b" + LAB_WORDS + r"\b", f"{WET_LAB}, computational"],
+    [r"\bwet[ -]?lab(?:s|oratory|oratories)?\b" + LAB_WORDS + r"\b", WET_LAB],
+    [r"\bbench[ -]?(?:work|science|research|experiments?|techniques?|skills)\b", WET_LAB],
+    [r"\bdry[ -]?lab(?:s|oratory|oratories)?\b" + LAB_WORDS + r"\b", "computational"],
+]
+# A paper counts as wet-lab work if its title or abstract names a bench method and no
+# computing. Without the second half, people who analyze other labs' data come first.
+BENCH = re.compile(r"""western[ ]blot|immunoblot|immunoprecipitat|immunohistochem|immunofluoresc|immunostain|transfect
+    |\bknock(?:ed)?[ -]?(?:out|down|in)\b|\bs[ih]RNA|\bCRISPR|\b(?:RT-)?q?PCR\b|polymerase[ ]chain[ ]reaction|\bin[ ]vitro\b
+    |cell[ ]cultures?\b|cultured[ ](?:\w+[ ])?(?:cells|neurons)|\bcell[ ]lines?\b|\bplasmids?\b|mutagenesis|\btransgenic\b
+    |\bmutant[ ](?:mice|strains?|flies|embryos)|\bmice\b|zebrafish|\bpurified\b|crystalliz|x-ray[ ]crystallograph
+    |cryo-?EM\b|cryo-?electron|electrophoresis|flow[ ]cytometry|\bassays?\b|confocal|live[- ](?:cell[ ])?imaging|patch[- ]clamp
+    |\bNMR\b|mass[ ]spectromet|\borganoids?\b|\bxenograft|in[ ]situ[ ]hybridi[sz]ation|yeast[ ]two-hybrid""", re.I | re.X)
+COMPUTING = re.compile(r"""\balgorithms?\b|\bsoftware\b|\bopen[- ]source\b|\bgithub\b|\bpipelines?\b|machine[ ]learning|deep[ ]learning
+    |neural[ ]networks?\b|statistical[ ](?:model|method|framework|test)|\bcomputational|\bsimulat|mathematical[ ]model|\bbayesian\b
+    |\bbioinformatic|web[ ]?server|\bin[ ]silico\b|numerical|\bR[ ]package|\bpython\b|molecular[ ]dynamics""", re.I | re.X)
+WET_LAB_PRIOR = 5     # weighted papers of the average person's mix added to everyone's own
 # scikit-learn's stop list includes words that mean something here, so "computer vision"
 # and "immune system" could never be phrases. Only true function words break a phrase.
 MEANINGFUL = {
@@ -172,6 +199,13 @@ def terms_in(run):
         for i in range(len(keys) - n + 1):
             written = words[i] + "".join(joins[j] + words[j] for j in range(i + 1, i + n))
             yield " ".join(keys[i:i + n]), written
+
+
+def in_text(papers, keys):
+    """Papers x terms: whether a title or abstract uses the term. OpenAlex's keywords
+    don't count here, because they can name a topic the paper never spells out."""
+    return term_matrix([{key: 1 for part in (w["title"] or "", w["abstract"] or "") for run in runs(part) for key, _ in terms_in(run)}
+                        for w in papers], keys)
 
 
 def count_terms(papers):
@@ -283,6 +317,21 @@ def score_people(C, Q, W, E, keys):
     return 0.5 * (meaning - meaning.mean(axis=0)) / (meaning.std(axis=0) + 1e-6) + 0.5 * (evidence - evidence.mean(axis=0)) / (spread + 1e-6)
 
 
+def wet_lab_papers(papers):
+    texts = [f'{w["title"] or ""}. {w["abstract"] or ""}' for w in papers]
+    return np.array([bool(BENCH.search(t)) and not COMPUTING.search(t) for t in texts], dtype=np.float64)
+
+
+def wet_lab_scores(wet, papers, W):
+    """How far each person's share of wet-lab papers is above average. Only papers with an
+    abstract count, since titles rarely name a method. WET_LAB_PRIOR stops someone with
+    a handful of papers coming first on those alone."""
+    W = W * np.array([bool(w["abstract"]) for w in papers])
+    found, total = W @ wet, W.sum(axis=1)
+    share = (found + WET_LAB_PRIOR * found.sum() / total.sum()) / (total + WET_LAB_PRIOR)
+    return (share - share.mean()) / share.std()
+
+
 def split_run(words, index, rarity):
     """The fewest terms that cover a run: a phrase beats its words, and the rarer of two
     phrases wins a tie. Words that are ignored anyway cost nothing, so they don't push a
@@ -369,8 +418,11 @@ def to_bytes(values):
     return np.round(np.clip(values / Z_RANGE, -1, 1) * 127).astype(np.int8)
 
 
-def write_table(path, name, H, top, terms, rarity):
+def write_table(path, name, H, used, top, terms, rarity):
+    """`used` is people x terms: who uses the term in a title or abstract."""
     best = np.argsort(-H, axis=0)
+    assert top <= 16   # `used` keeps one bit per stored person, in 16
+    bits = (np.take_along_axis(used, best[:top], axis=0) * (1 << np.arange(top))[:, None]).sum(axis=0)
     table = {
         "n": H.shape[0],
         "range": Z_RANGE,
@@ -380,10 +432,12 @@ def write_table(path, name, H, top, terms, rarity):
         "rarity": b64(np.round(np.clip(rarity / rarity.max(), 0, 1) * 255).astype(np.uint8).tobytes()),
         "people": b64(best[:top].T.astype(np.uint8).tobytes()),
         "scores": b64(to_bytes(np.take_along_axis(H, best[:top], axis=0).T).tobytes()),
+        "used": b64(bits.astype("<u2").tobytes()),   # bit n: the term's nth person uses it
         "floor": b64(to_bytes(np.take_along_axis(H, best[top:top + 1], axis=0)[0]).tobytes()),
         "breaks": sorted(FUNCTION_WORDS),   # a phrase never runs across these
         "skip": sorted(IGNORED),            # ignored as single words, kept inside phrases
         "aliases": ALIASES,
+        "phrases": PHRASES,
     }
     with open(path, "w", encoding="utf-8") as f:
         f.write("// Generated by scripts/build_match_data.py. Don't edit by hand.\n")
@@ -412,10 +466,21 @@ def main():
         evaluate(papers, W, E)
 
     keys, terms, Q, C = build_terms(papers, E)
-    rarity = rarity_of(C)
-    assert all(" ".join(stem(w) for w in t.replace("-", " ").split()) == k for t, k in zip(terms, keys))
-    write_table(OUT, "QCB_MATCH", score_people(C, Q, W[:MAP_SIZES["qcb"]], E, keys), TOP_PEOPLE["qcb"], terms, rarity)
-    write_table(OUT_EXTENDED, "QCB_MATCH_EXTENDED", score_people(C, Q, W, E, keys), TOP_PEOPLE["all"], terms, rarity)
+    T = in_text(papers, keys)
+    wet = wet_lab_papers(papers)
+    rarity = np.append(rarity_of(C), math.log((1 + len(papers)) / (1 + wet.sum())) + 1)
+
+    all_keys, all_terms = [*keys, " ".join(stem(w) for w in WET_LAB.replace("-", " ").split())], [*terms, WET_LAB]
+    assert len(set(all_keys)) == len(all_keys)
+    assert all(" ".join(stem(w) for w in t.replace("-", " ").split()) == k for t, k in zip(all_terms, all_keys))
+
+    def write(path, name, n, top):
+        H = np.vstack([score_people(C, Q, W[:n], E, keys).T, wet_lab_scores(wet, papers, W[:n])]).T
+        used = np.vstack([np.asarray((W[:n] > 0).astype(np.float64) @ T).T, (W[:n] > 0) @ wet]).T > 0
+        write_table(path, name, H, used, top, all_terms, rarity)
+
+    write(OUT, "QCB_MATCH", MAP_SIZES["qcb"], TOP_PEOPLE["qcb"])
+    write(OUT_EXTENDED, "QCB_MATCH_EXTENDED", len(order), TOP_PEOPLE["all"])
     phrases = sum(" " in k for k in keys)
     unused = int((np.asarray((C > 0).sum(axis=0)).ravel() == 0).sum())
     print(f"{len(keys)} terms: {len(keys) - phrases} words and {phrases} phrases, {unused} of them only from keywords")
