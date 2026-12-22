@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Share cards</title>
+<!-- The pictures people see when they share a link: one 1200 × 630 card per page, drawn with the homepage's own
+     particles and data. Pick one with ?card=home, courses, research or history. website/README.md says how to save them. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap">
+<style>
+:root {
+  color-scheme: light;
+  --is-dark: 0;
+  --bg: #f6f6f7; --ink: #18181b; --muted: #5f5f67; --line: #e4e4e7; --edge: #8e8e96; --you: #990000;
+  --p-main: #990000; --p-gold: #d69e00; --p-ink: #18181b; --p-wire: #8e8e98;
+  --s-blue: #3b6db3; --s-orange: #b5468f; --s-aqua: #23857a; --s-yellow: #4f7f33;
+  --s-magenta: #85488a; --s-green: #66778a; --s-violet: #6e56b0; --s-red: #44489c;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+body { position: relative; background: var(--bg); color: var(--ink); font: 28px/1.4 "Instrument Sans", system-ui, sans-serif; }
+#field { position: fixed; inset: 0; width: 1200px; height: 630px; }
+.words { position: absolute; z-index: 1; inset: 56px auto 56px 64px; display: flex; flex-direction: column; }
+.logo { display: flex; align-items: center; color: var(--you); font-weight: 700; font-size: 40px; line-height: 1; letter-spacing: -0.03em; }
+h1 { margin: auto 0 0; font-weight: 600; font-size: 76px; line-height: 1.02; letter-spacing: -0.035em; text-wrap: balance; }
+p { margin: 22px 0 auto; color: var(--muted); }
+.site { color: var(--ink); font-weight: 600; }
+[data-stage] { position: absolute; }
+.labels { position: absolute; inset: 0; }
+.labels span { position: absolute; left: 0; top: 0; white-space: nowrap; font-weight: 600; line-height: 1; }
+[data-stage="courses"] .labels span { letter-spacing: -0.01em; }
+[data-stage="faculty"] .labels span { font-size: 21px; padding: 6px 10px; border-radius: 8px; background: color-mix(in srgb, var(--bg) 82%, transparent); opacity: 0; }
+[data-stage="faculty"] .labels span.on { opacity: 1; }
+[data-hue="blue"] { color: var(--s-blue); } [data-hue="orange"] { color: var(--s-orange); } [data-hue="aqua"] { color: var(--s-aqua); }
+[data-hue="yellow"] { color: var(--s-yellow); } [data-hue="magenta"] { color: var(--s-magenta); } [data-hue="green"] { color: var(--s-green); }
+[data-hue="violet"] { color: var(--s-violet); } [data-hue="red"] { color: var(--s-red); }
+.tip, .tip-ring { display: none; }
+
+.home .words { width: 620px; }
+.home [data-stage] { left: 590px; top: 10px; width: 610px; height: 610px; }
+.courses .words { width: 400px; }
+.courses h1, .research h1 { font-size: 66px; }
+.courses [data-stage] { left: 500px; top: -118px; width: 1300px; height: 866px; } /* larger than the card, so the codes are big enough to read */
+.courses .labels span { font-size: 21px; }
+.research .words { width: 520px; }
+.research [data-stage] { left: 555px; top: 0; width: 630px; height: 630px; }
+.history .words { width: 620px; }
+.history p { margin-bottom: 0; }
+.history .site { margin: 14px 0 auto; }
+.axis { position: absolute; z-index: 1; bottom: 26px; translate: -50% 0; font-size: 20px; line-height: 1; color: var(--muted); }
+.key { position: absolute; z-index: 1; right: 64px; bottom: 62px; width: 300px; font-size: 20px; line-height: 1.3; color: var(--muted); text-align: right; text-wrap: balance; }
+</style>
+</head>
+<body>
+<canvas id="field"></canvas>
+<div class="words">
+  <div class="logo"><svg width="60" height="60" viewBox="0 0 100 100"><path d="M76.32 51.85L67.99 77.51H28.01L15.66 39.49L48 16L69.82 31.85M67.99 77.51L86.9 92.3" fill="none" stroke="currentColor" stroke-width="9.5"/><circle cx="80.34" cy="39.49" r="6.5" fill="none" stroke="#ffcc00" stroke-width="5.5"/></svg>BA</div>
+  <h1></h1>
+  <p></p>
+  <div class="site">qbausc.org</div>
+</div>
+<script>
+const CARDS = { // headline, the line under it, and for the sculptures how many seconds of turning to stop at
+  home: ["We do biology with math and code.", "Quantitative Biology Association at USC", 0],
+  courses: ["See what each course opens up", "The QBIO Course Map", 0],
+  research: ["Find the professor who studies what you’re into", "The QCB Research Map", 25],
+  history: ["How QCB grew", "Computational biology at USC, 1982 to today"],
+};
+const card = new URLSearchParams(location.search).get("card") || "home";
+document.body.className = card;
+document.querySelector("h1").textContent = CARDS[card][0];
+document.querySelector("p").textContent = CARDS[card][1];
+if (card === "history") drawHistory();
+else {
+  const stage = document.createElement("div");
+  stage.dataset.stage = { home: "hero", courses: "courses", research: "faculty" }[card];
+  if (card !== "home") stage.innerHTML = '<div class="labels"></div>';
+  document.body.append(stage);
+  innerWidth = 1200; innerHeight = 630; // scene.js draws fewer points when it finds a small window
+  for (const name of ["home-data", "shapes", "scene"]) {
+    const script = document.createElement("script");
+    script.src = `../${name}.js`; script.async = false; // in this order
+    if (name === "scene") script.onload = () => { if (card === "home") QBAScene.show("ribose"); QBAScene.still(true, CARDS[card][2]); };
+    document.body.append(script);
+  }
+}
+
+// Everyone in QCB today, left to right by the year they joined USC and stacked as a running count, stippled like the
+// sculptures. People whose year isn't known are left out, as on the history page.
+async function drawHistory() {
+  const data = (name) => fetch(`../../faculty-map/data/${name}.json`).then((r) => r.json());
+  const [history, layout, names] = await Promise.all(["history", "layout", "cluster-names"].map(data));
+  const cluster = Object.fromEntries(layout.faculty.map((f) => [f.id, f.cluster]));
+  const area = Object.fromEntries(names.map((n) => [cluster[n.anchor], n]));
+  const people = Object.entries(history.faculty).filter(([, f]) => f.usc)
+    .map(([id, f]) => ({ year: f.usc, ...area[cluster[id]] })).sort((a, b) => a.year - b.year);
+  const css = getComputedStyle(document.documentElement), field = document.getElementById("field");
+  field.width = 1200; field.height = 630;
+  const ctx = field.getContext("2d"), R = 21;
+  const X = (year) => 96 + (year - 1976) / (2025 - 1976) * 1008, Y = (i) => 552 - i / (people.length - 1) * 470;
+  let s = 7; // a fixed seed, so the picture only changes when the data does
+  const rnd = () => { s = (s + 0x6d2b79f5) | 0; let t = Math.imul(s ^ (s >>> 15), 1 | s); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  ctx.fillStyle = css.getPropertyValue("--edge"); ctx.fillRect(64, 582, 1072, 1);
+  people.forEach((p, i) => {
+    ctx.fillStyle = css.getPropertyValue(`--s-${p.color}`);
+    for (let k = 0; k < 620; k++) {
+      const z = rnd(), a = rnd() * 2 * Math.PI, r = Math.sqrt(1 - z * z), x = r * Math.cos(a), y = r * Math.sin(a); // the half facing us
+      const lit = Math.max(0, (-0.5 * x - 0.65 * y + 0.6 * z) / 1.017);
+      ctx.globalAlpha = Math.min(1, 0.34 + 0.75 * (1 - lit) + 0.3 * (1 - z) ** 1.5);
+      ctx.beginPath(); ctx.arc(X(p.year) + x * R, Y(i) + y * R, 0.8, 0, 2 * Math.PI); ctx.fill();
+    }
+  });
+  for (const year of [1982, 2000, 2025]) {
+    const el = document.createElement("div"); el.className = "axis"; el.textContent = year; el.style.left = `${X(year)}px`; document.body.append(el);
+  }
+  const key = document.createElement("div"); key.className = "key"; key.textContent = "Each sphere is one of today’s QCB faculty, at the year they joined USC";
+  document.body.append(key);
+}
+</script>
+</body>
+</html>

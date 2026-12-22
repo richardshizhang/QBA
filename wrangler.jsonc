@@ -1,0 +1,13 @@
+// How Cloudflare serves this repo at qbausc.org. Each push to main deploys it, so there's no need to run Wrangler by hand.
+// The course map, the research map and the homepage are plain files, with no build step.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "qba",
+  "compatibility_date": "2026-12-17",
+  "observability": { "enabled": true },
+  "assets": {
+    "directory": ".",
+    // An address that doesn't exist gets 404.html. Without this line the answer is an empty page.
+    "not_found_handling": "404-page"
+  }
+}

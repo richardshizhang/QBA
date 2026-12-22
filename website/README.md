@@ -25,5 +25,24 @@ People who ask their system for less motion get still shapes. Without WebGL, the
 | `scene.js` | The renderer, morphs, pointer input and labels |
 | `home-data.js` | Course and faculty data, generated |
 | `scripts/build_home_data.mjs` | Builds `home-data.js` from the two maps' data |
+| `share/` | The pictures shown when someone shares a link: one each for the homepage, both maps and the history page |
+| `scripts/share-cards.html` | The page those pictures are screenshots of |
 
 After either map's data changes, run `node website/scripts/build_home_data.mjs`. The units table and the "48 faculty" in `index.html` are typed by hand, so check those too.
+
+## Share pictures
+
+Each page's `og:` and `twitter:` tags name its picture in `share/`. To remake them after a change to the look, the wording or the data, serve the repo as above and take a screenshot of each card:
+
+```bash
+for card in home courses research history; do
+  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --hide-scrollbars \
+    --force-color-profile=srgb --force-prefers-reduced-motion --window-size=1200,630 --virtual-time-budget=5000 \
+    --screenshot="$PWD/website/share/$card.png" \
+    "http://127.0.0.1:8127/website/scripts/share-cards.html?card=$card"
+done
+```
+
+Slack, iMessage and others keep the old picture for a while. A new file name gets around that.
+
+The root `index.html` only forwards here, but it's what qbausc.org itself serves, so it carries the homepage's tags too. If you change them, change both.

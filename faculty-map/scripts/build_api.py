@@ -12,6 +12,7 @@ to be in that page. This writes:
   person's full record, clusters.json and methods.json group them.
 - llms.txt here and at the site's root: what the site is, what it can't tell you, and where
   the files are.
+- sitemap.xml at the site's root: every public page's address, for search engines.
 
 Everything comes from map-data.js and map-data-extended.js, so it can't drift from the
 page. PhD students appear only as a count per lab: their names stay on the map page and
@@ -252,8 +253,9 @@ def build(verbose=True):
     write_page_section(records, index)
     write_text(os.path.join(ROOT, "llms.txt"), llms_txt(index, n_qcb, len(records)))
     write_text(os.path.join(os.path.dirname(ROOT), "llms.txt"), home_llms_txt(n_qcb, len(records)))
+    write_text(os.path.join(os.path.dirname(ROOT), "sitemap.xml"), sitemap(records))
     if verbose:
-        print(f"wrote api/, directory/, llms.txt and the faculty section of index.html ({len(records)} people)")
+        print(f"wrote api/, directory/, llms.txt, sitemap.xml and the faculty section of index.html ({len(records)} people)")
 
 
 # ---------- Plain HTML for chat assistants ----------
@@ -267,16 +269,16 @@ def link(url, text):
 
 
 PAGE_STYLE = """
-:root { --bg: #f4f4f1; --surface: #ffffff; --ink: #16181c; --muted: #5d6066; --line: #dcdcd5; --gold: #ffcc00; }
+:root { color-scheme: light; --bg: #f6f6f7; --surface: #ffffff; --ink: #18181b; --muted: #5f5f67; --line: #e4e4e7; --gold: #ffcc00; }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) { --bg: #121316; --surface: #1b1d21; --ink: #ecece8; --muted: #a3a5aa; --line: #33353a; }
+  :root:not([data-theme="light"]) { color-scheme: dark; --bg: #111113; --surface: #1a1a1d; --ink: #ededef; --muted: #a1a1aa; --line: #2e2e33; }
 }
-:root[data-theme="dark"] { --bg: #121316; --surface: #1b1d21; --ink: #ecece8; --muted: #a3a5aa; --line: #33353a; }
+:root[data-theme="dark"] { color-scheme: dark; --bg: #111113; --surface: #1a1a1d; --ink: #ededef; --muted: #a1a1aa; --line: #2e2e33; }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 "Libre Franklin", system-ui, sans-serif; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 "Instrument Sans", system-ui, sans-serif; }
 main { max-width: 52rem; margin: 0 auto; padding: 24px 16px 64px; }
-h1 { font: 600 1.9rem/1.2 "Source Serif 4", Georgia, serif; margin: 0 0 8px; }
-h2 { font: 600 1.35rem/1.25 "Source Serif 4", Georgia, serif; margin: 40px 0 8px; }
+h1 { font-size: 1.9rem; font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; margin: 0 0 8px; }
+h2 { font-size: 1.35rem; font-weight: 600; line-height: 1.25; letter-spacing: -0.015em; margin: 40px 0 8px; }
 h3 { font-size: 1.05rem; margin: 0 0 4px; }
 a { color: inherit; text-underline-offset: 2px; }
 .lede, .muted { color: var(--muted); }
@@ -294,6 +296,7 @@ li { margin: 2px 0; }
 
 
 def page(title, description, body, path):
+    """One page of directory/. `path` is its address there; Cloudflare drops the .html, so person pages go without it."""
     up = "../"
     return f"""<!doctype html>
 <html lang="en">
@@ -306,7 +309,7 @@ def page(title, description, body, path):
 <link rel="canonical" href="{SITE}directory/{path}">
 <link rel="alternate" type="text/plain" href="{up}llms.txt" title="Guide for AI assistants">
 <link rel="alternate" type="application/json" href="{up}api/index.json" title="JSON data">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400..700&family=Source+Serif+4:opsz,wght@8..60,400..700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap">
 <style>{PAGE_STYLE}</style>
 </head>
 <body>
@@ -526,7 +529,7 @@ def write_directory(records, index):
 """
         write_text(os.path.join(DIRECTORY, f"{r['id']}.html"),
                    page(f"{r['name']}, USC faculty", f"{r['name']}'s research, methods, lab and contact, from the QCB Research Map.", body,
-                        f"{r['id']}.html"))
+                        r["id"]))
 
     def group_section(title, rows):
         blocks = "".join(f'<section class="person" id="{esc(r["id"])}"><h3><a href="{esc(r["id"])}.html">{esc(r["name"])}</a></h3>'
@@ -602,6 +605,18 @@ It doesn't know who is taking students. Tell students to check with the lab.
 ## Course map
 
 - [QBIO course map]({HOME}course-dependency-graph/): prerequisites for the Quantitative Biology BS. Needs JavaScript.
+"""
+
+
+def sitemap(records):
+    """Every public page, at the address it really has, so search engines aren't sent through a redirect."""
+    urls = [f"{HOME}website/", f"{HOME}course-dependency-graph/", SITE, f"{SITE}history", f"{SITE}directory/"]
+    urls += [f"{SITE}directory/{r['id']}" for r in records]
+    rows = "".join(f"  <url><loc>{esc(u)}</loc></url>\n" for u in urls)
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<!-- Written by faculty-map/scripts/build_api.py -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{rows}</urlset>
 """
 
 
