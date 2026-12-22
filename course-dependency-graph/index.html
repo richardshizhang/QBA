@@ -670,7 +670,10 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
 .bhead h2 { margin: 0; font: 700 20px/1.2 var(--font-ui); letter-spacing: -0.02em; }
 .bhead .meta { color: var(--muted); font-size: 13px; }
 .bhead .units input { width: 64px; height: 30px; }
-.bhead .reset { margin-left: auto; display: inline-flex; align-items: center; gap: 8px; font-size: 13px; }
+.bhead .reset { margin-left: auto; display: inline-flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 8px; font-size: 13px; }
+.bhead .said { color: var(--muted); }
+.bhead .said:empty { margin-right: -8px; } /* no gap before the buttons while it says nothing */
+.bhead .said input { width: 180px; height: 32px; margin-left: 8px; }
 .bnotes { display: flex; flex-direction: column; gap: 4px; padding: 8px 0 0; }
 .bnotes:empty { display: none; }
 .bbody { flex: 1; min-height: 0; display: grid; grid-template-columns: 252px minmax(0, 1fr); }
@@ -758,6 +761,48 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
 .mk-pre { fill: var(--ink); }
 .mk-post { fill: var(--gold); }
 
+/* ---------- plan links ---------- */
+/* Under the top bar: what became of a link you opened, or the choice it leaves you */
+.link-note { flex: none; }
+.link-note > div { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 8px var(--gutter); border-block: 1px solid var(--line); background: var(--surface); }
+.link-note p { margin: 0; max-width: 96ch; }
+
+/* ---------- print ----------
+   The plan as one sheet, for Print or the browser's own print command in Plan mode. fillPrint() picks
+   the largest text that fits, so every size here is in em. Always black on white. */
+#print { display: none; }
+#print.measure { display: block; position: absolute; left: 0; top: 0; width: 700px; visibility: hidden; }
+#print { background: #fff; color: #000; font-size: 10pt; line-height: 1.32; }
+#print h1, #print h2, #print h3, #print p, #print ul { margin: 0; padding: 0; }
+#print ul { list-style: none; }
+#print header { display: flex; justify-content: space-between; gap: 2em; padding-bottom: 0.7em; border-bottom: 1.5pt solid #000; }
+#print h1 { font-size: 1.9em; line-height: 1.1; letter-spacing: -0.02em; }
+#print header p { margin-top: 0.25em; }
+#print .pr-sum { flex: none; max-width: 34%; text-align: right; }
+#print .pr-sum b { font-size: 1.35em; }
+#print .pr-terms { display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); gap: 0.9em 1.5em; padding: 0.9em 0; }
+#print .pr-terms section { break-inside: avoid; }
+#print h2 { font-size: 1em; }
+#print .pr-terms h2 { display: flex; justify-content: space-between; padding-bottom: 0.15em; border-bottom: 0.5pt solid #777; }
+#print .pr-terms h2 span { font-weight: 400; }
+#print .pr-terms li { padding-top: 0.22em; }
+#print .pr-c { display: flex; gap: 0.5em; }
+#print .pr-c b { flex: none; font-weight: 600; }
+#print .pr-c i { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-style: normal; color: #444; }
+#print .pr-c .pr-w { overflow-wrap: anywhere; flex: 1; min-width: 0; }
+#print .pr-flag { padding-left: 0.9em; text-indent: -0.7em; font-size: 0.92em; }
+#print .pr-flag.bad { font-weight: 700; }
+#print .pr-rest { display: grid; grid-template-columns: 3fr 2fr; gap: 0.4em 1.5em; padding-top: 0.7em; border-top: 0.5pt solid #777; }
+#print .pr-rest li { padding-top: 0.15em; }
+#print .pr-rest > p { grid-column: 1 / -1; }
+@media print {
+  @page { size: portrait; margin: 0.45in; }
+  html:has(#print:not(:empty)) { color-scheme: light !important; background: #fff; } /* or the dark theme colours the margins */
+  body:has(#print:not(:empty)) { display: block; height: auto; background: #fff; }
+  body:has(#print:not(:empty)) > :not(#print) { display: none !important; }
+  #print:not(:empty) { display: block; }
+}
+
 /* ---------- phones and tablets ----------
    The map stays put under the bar and the words are a sheet over it: their first lines show below
    the map, and scrolling the page pulls the rest up. */
@@ -766,7 +811,8 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
   body { --peek: min(264px, 38svh); display: block; }
   .banner { position: sticky; top: 0; background: var(--bg); }
   .app, .app.plan.focused { display: block; }
-  .canvas { position: sticky; top: var(--bar); height: calc(100vh - var(--bar) - var(--peek)); height: calc(100svh - var(--bar) - var(--peek)); }
+  .canvas { position: sticky; top: calc(var(--bar) + var(--note, 0px)); height: calc(100vh - var(--bar) - var(--note, 0px) - var(--peek)); height: calc(100svh - var(--bar) - var(--note, 0px) - var(--peek)); }
+  .link-note:not(.over-plan) { position: sticky; top: var(--bar); z-index: 3; }
   #panel, #panel.words, #panel.card {
     position: relative;
     z-index: 2;
@@ -814,10 +860,11 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
   .stepper { order: 5; flex: 1 1 100%; justify-content: center; border-top: 1px solid var(--line); }
   .dock .g.stepper { background: none; }
   /* Find sits over the map's top edge, where a map app puts it. 16px stops iOS zooming in on it. */
-  .app:not(.plan) .dock .find { position: fixed; top: calc(var(--bar) + 2px); left: var(--gutter); right: var(--gutter); height: 44px; padding: 0 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+  .app:not(.plan) .dock .find { position: fixed; top: calc(var(--bar) + var(--note, 0px) + 2px); left: var(--gutter); right: var(--gutter); height: 44px; padding: 0 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
   .find input { font-size: 16px; }
   .canvas { padding-top: 52px; box-sizing: border-box; }
   .app.plan .canvas { padding-top: 0; }
+  .bhead .reset { margin-left: 0; justify-content: flex-start; }
 }
 </style>
 </head>
@@ -833,6 +880,8 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
     <button type="button" class="ib" id="theme" aria-pressed="false" aria-label="Dark mode" title="Dark mode"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg></button>
   </div>
 </header>
+
+<section id="link-note" class="link-note" aria-label="Plan link" aria-live="polite"></section>
 
 <main class="app">
   <h1 class="sr" id="title">QBIO course map</h1>
@@ -878,6 +927,8 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
   </section>
   <aside id="panel" aria-live="polite"></aside>
 </main>
+
+<div id="print"></div>
 
 <script src="graph-data.js"></script>
 <script>
@@ -936,7 +987,8 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
     const t = (C[code] && C[code].cterms) || "";
     return [[/Fa/i, 3], [/Sp/i, 1], [/Su|Sm/i, 2]].filter(([re]) => re.test(t)).map(([, s]) => s);
   };
-  const known = code => !!(R.courses[code] || C[code]);
+  const own = (o, k) => typeof k === "string" && Object.hasOwn(o, k); // so a link can't pass "constructor" off as a course
+  const known = code => own(R.courses, code) || own(C, code);
   const niceDate = iso => {
     const m = String(iso || "").match(/^(\d{4})-(\d{2})-(\d{2})/);
     return m ? +m[3] + " " + ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][+m[2] - 1] + " " + m[1] : "";
@@ -1045,17 +1097,35 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
   // doing: courses you're taking this term. units: what you earned in variable-unit courses.
   // term: the season you're planning for ("3" Fall, "1" Spring, "2" Summer), or "" for any.
   const state = { taken: new Set(), doing: new Set(), waived: new Set(), cleared: new Set(), abroad: new Set(), credit: {}, units: {}, term: "", creditOpen: null, openSecs: new Set(), view: "", about: false, electives: false, outside: true, showCredit: true, showTaken: true, zoom: 1, focus: null, plan: null, planTerm: null, mode: "map" };
+  // Marks are checked one by one, whether they come from this browser or a plan link; anything
+  // that doesn't fit is dropped.
+  function loadMarks(saved) {
+    const list = k => Array.isArray(saved[k]) ? saved[k] : [], pairs = k => Object.entries(saved[k] && typeof saved[k] === "object" ? saved[k] : {});
+    const taken = new Set(list("taken").filter(known)), waived = new Set(list("waived").filter(id => own(R.slots, id) || OUTSIDE.has(id)));
+    const marks = {
+      taken, waived,
+      doing: new Set(list("doing").filter(c => known(c) && !taken.has(c))),
+      cleared: new Set(list("cleared").filter(id => own(R.slots, id) && waived.has(id))),
+      abroad: new Set(list("abroad").filter(id => {
+        const m = /^abroad:([a-z]+):(\d+)$/.exec(id), sec = m && R.sections.find(s => s.id === m[1]);
+        return !!sec && +m[2] >= 1 && +m[2] <= (sec.abroadPlaceholders || 0);
+      })),
+      units: {}, credit: {}
+    };
+    pairs("units").forEach(([c, v]) => {
+      const r = known(c) && unitRange(c);
+      if (r && Number.isInteger(v) && v >= r[0] && v <= MAX_UNITS) marks.units[c] = v;
+    });
+    pairs("credit").forEach(([id, v]) => {
+      const ex = EXAMS.find(e => e.id === id);
+      if (ex && ex.options.some(o => o.value === v)) marks.credit[id] = v;
+    });
+    return marks;
+  }
   try {
     const saved = JSON.parse(localStorage.getItem(STORE) || "null");
     if (saved) {
-      state.taken = new Set((saved.taken || []).filter(known));
-      state.doing = new Set((saved.doing || []).filter(c => known(c) && !state.taken.has(c)));
-      state.waived = new Set((saved.waived || []).filter(id => R.slots[id] || OUTSIDE.has(id)));
-      state.cleared = new Set((saved.cleared || []).filter(id => R.slots[id] && state.waived.has(id)));
-      Object.entries(saved.units || {}).forEach(([c, v]) => {
-        const r = unitRange(c);
-        if (r && Number.isInteger(v) && v >= r[0] && v <= MAX_UNITS) state.units[c] = v;
-      });
+      Object.assign(state, loadMarks(saved));
       if (["", "1", "2", "3"].includes(saved.term)) state.term = saved.term;
       if (typeof saved.electives === "boolean") state.electives = saved.electives;
       if (typeof saved.outside === "boolean") state.outside = saved.outside;
@@ -1063,11 +1133,6 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
       if (typeof saved.showTaken === "boolean") state.showTaken = saved.showTaken;
       state.openSecs = new Set((saved.openSecs || []).filter(id => R.sections.some(s => s.id === id)));
       if (saved.map === "whole" || saved.map === "near") state.view = saved.map; // "view" is an old plan setting
-      state.abroad = new Set((saved.abroad || []).filter(id => /^abroad:[a-z]+:\d+$/.test(id)));
-      Object.entries(saved.credit || {}).forEach(([id, v]) => {
-        const ex = EXAMS.find(e => e.id === id);
-        if (ex && ex.options.some(o => o.value === v)) state.credit[id] = v;
-      });
     }
   } catch (e) { /* storage unavailable: start fresh */ }
   // The plan loads on its own, so a damaged plan can't take your other marks with it.
@@ -1081,10 +1146,15 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
     // The plan used to be a tab of the side panel ("view"); it is a full-page mode now.
     if (saved && (saved.mode === "plan" || saved.view === "plan")) state.mode = "plan";
   } catch (e) { state.plan = null; state.planTerm = null; }
+  // While a link's plan is on screen and you haven't chosen yet, this holds what the browser had,
+  // and nothing is saved.
+  let mine = null;
   function save() {
+    if (mine) return false;
     try {
       localStorage.setItem(STORE, JSON.stringify({ taken: [...state.taken], doing: [...state.doing], waived: [...state.waived], cleared: [...state.cleared], units: state.units, term: state.term, credit: state.credit, electives: state.electives, outside: state.outside, showCredit: state.showCredit, showTaken: state.showTaken, openSecs: [...state.openSecs], map: state.view, abroad: [...state.abroad], plan: state.plan, planTerm: state.planTerm, mode: state.mode }));
-    } catch (e) { /* ignore */ }
+      return true;
+    } catch (e) { return false; }
   }
 
   // course -> labels of the exams the student entered that waive it
@@ -2306,7 +2376,7 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
     const missing = Object.keys(R.courses).filter(c => !hasData(c)).map(disp);
     return '<div class="stack">' + cardTop("") + "<h2>How to read the map</h2>" + keyHTML() + '<div class="about">' +
       "<p><strong>Zoom</strong> with + and − beside the map. The whole map shows course codes; zoomed in, each course shows its title and terms, and a circle to tick once you've taken it.</p><p><strong>Columns</strong> show the earliest you could take each course, one step after its prerequisites. Dark lines lead into the course you pick from what it needs; gold lines lead out to what it opens up. When a prerequisite can be met several ways, the column follows the fastest one; the lines show those fastest routes, and selecting a course also lights up its slower alternatives (such as MATH 407 for QBIO 475).</p>" +
-      "<p><strong>Can take now</strong> (a solid red ring) means every prerequisite is met. A dashed ring means you can take it once something else is sorted: a corequisite taken before or alongside it, a waived requirement that the department still has to accept as a prerequisite, or a restriction such as class standing or permission. The course's details say which. Courses you're taking now count as passed, so the map shows what opens up next term, and \"Planning for\", under Filters, greys out courses that don't run in the term you pick. Switch to <strong>Plan</strong> to lay out your semesters as columns. Once you have a plan, the term beside the map takes the place of \"Planning for\": step it through your terms and the map counts the courses planned before that term as passed, counts courses in the same term toward corequisites, and greys out courses that don't run that season.</p>" +
+      "<p><strong>Can take now</strong> (a solid red ring) means every prerequisite is met. A dashed ring means you can take it once something else is sorted: a corequisite taken before or alongside it, a waived requirement that the department still has to accept as a prerequisite, or a restriction such as class standing or permission. The course's details say which. Courses you're taking now count as passed, so the map shows what opens up next term, and \"Planning for\", under Filters, greys out courses that don't run in the term you pick. Switch to <strong>Plan</strong> to lay out your semesters as columns. Once you have a plan, the term beside the map takes the place of \"Planning for\": step it through your terms and the map counts the courses planned before that term as passed, counts courses in the same term toward corequisites, and greys out courses that don't run that season." + (OWN_PAGE ? " <strong>Copy link</strong> takes the plan, with your ticks, AP credit and waivers, to another browser or to your advisor, and <strong>Print</strong> puts it on one page." : "") + "</p>" +
       "<p><strong>Boxes with several codes</strong> are one requirement line from the catalogue (for example Physics I: PHYS 135a, 151, 161 or 171). If its options open up at different steps, the requirement appears once per step, with a note pointing to the other step. Once you tick or get AP credit for one option, the others are hidden.</p>" +
       "<p><strong>AP credit and waivers</strong> move the courses they cover into an \"AP and waived\" column before the first one, and everything that depends on them shifts left. Ticking a course as taken only hides the other options of its requirement, unless you untick \"What I've taken\" under Filters: that hides the courses you've taken and shifts everything else left, so the map starts from where you are now.</p>" +
       (HIDDEN.size ? "<p><strong>Left off the map:</strong> " + esc([...HIDDEN].map(disp).join(", ")) + ", which QBIO students rarely take. They still count for their requirements.</p>" : "") +
@@ -2320,7 +2390,7 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
         ? "Prerequisites and descriptions come from the catalogue (exported " + esc(String(D.catalogueExport.exported || "").slice(0, 10)) + "), falling back to the USC Schedule of Classes; offering history comes from the Schedule of Classes (updated " + esc(D.generated) + ")."
         : "Prerequisites, descriptions and offering history come from the USC Schedule of Classes (updated " + esc(D.generated) + "), which can leave out prerequisites the catalogue lists.") + " Entry-level prerequisites such as MATH 108 and CHEM 050 are treated as met, since most students place out of them. AP waivers follow the <a href=\"" + esc(R.examCredit.source) + "\" target=\"_blank\" rel=\"noopener\">Registrar's AP chart</a>, plus Viterbi's rule that AP Computer Science A or the CSCI 102 challenge exam lets you skip CSCI 102.</p>" +
       (missing.length ? "<p>No prerequisite data for " + esc(missing.join(", ")) + ", so their prerequisites are unknown here.</p>" : "") +
-      (document.querySelector("script[data-goatcounter]") ? "<p>Visits to this page are counted with <a href=\"https://www.goatcounter.com\" target=\"_blank\" rel=\"noopener\">GoatCounter</a>, which uses no cookies and collects no personal data. Your ticks, credit and waivers never leave your browser.</p>" : "") +
+      (document.querySelector("script[data-goatcounter]") ? "<p>Visits to this page are counted with <a href=\"https://www.goatcounter.com\" target=\"_blank\" rel=\"noopener\">GoatCounter</a>, which uses no cookies and collects no personal data. Your ticks, credit and waivers stay in your browser unless you copy a plan link. The link holds them after its #, a part that browsers never send to a website, so only the people you give it to can see them.</p>" : "") +
       "<p>This is an unofficial planning aid from QBA, the Quantitative Biology Association. Always confirm your plan with your QBIO advisor and your STARS report.</p></div></div>";
   }
 
@@ -2338,6 +2408,9 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
   const currentTerm = () => { const d = new Date(), m = d.getMonth(); return d.getFullYear() * 10 + (m < 5 ? 1 : m < 7 ? 2 : 3); };
   const phFor = letter => [...PH.values()].find(p => p.ge === letter);
   const catOf = code => courseSlot[code] ? slotCat(courseSlot[code]) : "outside";
+  // The copy on claude.ai runs in a frame, where printing is blocked and what follows the # in a link
+  // never arrives, so Copy link and Print are left out there.
+  const OWN_PAGE = window.self === window.top;
   let planMsg = "", confirmReset = false, trayOpen = null, boardFirst = true, focusAdd = false;
   // Prerequisite links between cards: "ok" ones show on hover, "bad" ones (out of order) always.
   let boardLinks = { ok: [], bad: [] }, hoverItem = null;
@@ -2422,6 +2495,18 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
     return out;
   }
 
+  // Units toward the degree: planned, marked taken or in progress outside the plan, and typed in.
+  function planTotals() {
+    const P = state.plan, placed = placedCourses(), degree = PLANNER.degreeUnits || 128;
+    const outside = [...state.taken, ...state.doing].filter(c => !placed.has(c));
+    const plannedU = P.items.reduce((s, it) => s + itemUnits(it), 0), outsideU = outside.reduce((s, c) => s + earnedUnits(c), 0);
+    const total = plannedU + outsideU + P.prior;
+    return { plannedU, outside, outsideU, total, degree, short: degree - total };
+  }
+  // Done before the plan: taken, AP credit, and courses in progress that aren't in it.
+  const doingOutside = () => { const placed = placedCourses(); return [...state.doing].filter(c => !placed.has(c)); };
+  const doneRows = () => [...state.taken].map(c => [c, ""]).concat([...CREDIT.keys()].filter(c => !state.taken.has(c)).map(c => [c, "AP"]), doingOutside().map(c => [c, "now"]));
+
   function startHTML() {
     const base = Math.floor((D.terms.find(t => t % 10 === 3) || D.terms[0]) / 10), opts = [];
     for (let y = base - 4; y <= base + 1; y++) opts.push(y * 10 + 1, y * 10 + 3);
@@ -2431,7 +2516,7 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
       '<div class="plan-start"><label for="plan-start">Your first term at USC</label><select id="plan-start">' +
       opts.map(t => '<option value="' + t + '"' + (t === pick ? " selected" : "") + ">" + termName(t) + "</option>").join("") + "</select>" +
       '<button type="button" class="take" data-plan-start>Start a plan</button></div>' +
-      '<p class="note">The plan has eight Fall and Spring terms from there, and you can add a Summer between any two. It is saved in this browser only.</p></div>';
+      '<p class="note">The plan has eight Fall and Spring terms from there, and you can add a Summer between any two. It is saved in this browser only' + (OWN_PAGE ? "; Copy link takes it to another one" : "") + ".</p></div>";
   }
 
   function addBox(t) {
@@ -2467,9 +2552,8 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
   }
 
   // What the plan still leaves out of the major and GE, counting every planned course as done.
-  // Each course is a chip that adds it to the selected term; its ring says whether it's open then.
-  function trayHTML() {
-    const T = state.planTerm, groups = [];
+  function stillNeeded() {
+    const groups = [];
     withTerm(99999, () => {
       const alloc = allocate();
       const lineCourses = id => { const cs = R.slots[id].courses.filter(c => !HIDDEN.has(c)); return cs.length ? cs : R.slots[id].courses; };
@@ -2500,6 +2584,15 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
         }
       });
     });
+    // GE and the advising sheet's other courses, as placeholders.
+    const { n } = phCounts();
+    const ge = [...PH.values()].map(p => ({ p, left: (p.count || 0) - (n.get(p.id) || 0) })).filter(x => x.left > 0);
+    return { groups, ge, geLeft: ge.reduce((s, x) => s + x.left, 0) };
+  }
+
+  // Each course is a chip that adds it to the selected term; its ring says whether it's open then.
+  function trayHTML() {
+    const T = state.planTerm, { groups, ge, geLeft } = stillNeeded();
     // Open or not is judged in the selected term.
     const chip = c => withTerm(T, () => {
       const st = statusOf(c), open = canTake(st) && !offTerm(c);
@@ -2514,13 +2607,10 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
       (g.tracks ? g.tracks.map(tr => '<div class="sub">' + esc(tr.name) + "</div>" + lineHTML(tr.lines, true)).join("")
         : g.electives ? '<button type="button" class="inline-link" data-show-electives style="font-size:12.5px;align-self:flex-start">Pick electives on the map</button>'
         : lineHTML(g.lines, g.flat)) + "</div>");
-    // GE and the advising sheet's other courses, as placeholders.
-    const { n } = phCounts();
     const phChip = (p, left) => '<button type="button" class="tchip ph" data-plan-ph="' + esc(p.id) + '" draggable="true" data-drag="ph:' + esc(p.id) + '"' +
       (p.note ? ' title="' + esc(p.note) + '"' : "") + ">" + esc(p.label) + (left > 1 ? ' <span class="n">×' + left + "</span>" : "") + "</button>";
-    const need = [...PH.values()].filter(p => p.count && (n.get(p.id) || 0) < p.count);
-    if (need.length) body.push('<div class="tgroup"><h4>GE and writing<span>' + need.reduce((s, p) => s + p.count - (n.get(p.id) || 0), 0) + " to go</span></h4>" +
-      '<div class="tchips">' + need.map(p => phChip(p, p.count - (n.get(p.id) || 0))).join("") + "</div></div>");
+    if (ge.length) body.push('<div class="tgroup"><h4>GE and writing<span>' + geLeft + " to go</span></h4>" +
+      '<div class="tchips">' + ge.map(x => phChip(x.p, x.left)).join("") + "</div></div>");
     const also = [...PH.values()].filter(p => !p.count);
     if (also.length) body.push('<div class="tgroup"><h4>Also</h4><div class="tchips">' + also.map(p => phChip(p, 0)).join("") + "</div></div>");
     const open = trayOpen !== null ? trayOpen : !window.matchMedia("(max-width: 860px)").matches;
@@ -2531,13 +2621,9 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
   function boardHTML() {
     const P = state.plan;
     if (!P) return startHTML();
-    const terms = planTerms(), T = state.planTerm, maxU = PLANNER.maxTermUnits || 18, degree = PLANNER.degreeUnits || 128, now = currentTerm();
-    const placed = placedCourses();
-    const plannedU = P.items.reduce((s, it) => s + itemUnits(it), 0);
-    const outside = [...state.taken, ...state.doing].filter(c => !placed.has(c));
-    const outsideU = outside.reduce((s, c) => s + earnedUnits(c), 0);
-    const total = plannedU + outsideU + P.prior, short = degree - total;
-    const doingOut = [...state.doing].filter(c => !placed.has(c)), many = doingOut.length > 1;
+    const terms = planTerms(), T = state.planTerm, maxU = PLANNER.maxTermUnits || 18, now = currentTerm();
+    const { plannedU, outside, outsideU, total, degree, short } = planTotals();
+    const doingOut = doingOutside(), many = doingOut.length > 1;
     const target = terms.includes(now) ? now : null;
     const src = PLANNER.sources || {};
     const link = x => x && x.url ? '<a href="' + esc(x.url) + '" target="_blank" rel="noopener">' + esc(x.name) + "</a>" : "";
@@ -2548,14 +2634,15 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
       '<label class="units meta" for="plan-prior">AP and transfer units <input id="plan-prior" type="number" inputmode="numeric" min="0" max="200" step="1" value="' + P.prior + '"></label>' +
       '<span class="reset">' + (confirmReset
         ? "Delete this plan" + (k ? " and its " + k + (k === 1 ? " item" : " items") : "") + '? <button type="button" class="btn danger" data-plan-reset-yes>Delete plan</button><button type="button" class="btn" data-plan-reset-no>Keep</button>'
-        : '<button type="button" class="btn" data-plan-reset>Clear plan</button>') + "</span></div>";
+        : (OWN_PAGE ? '<span class="said" id="plan-said" role="status"></span><button type="button" class="btn" id="plan-link" data-plan-link title="Copy a link that opens this plan, with your ticks, AP credit and waivers, in another browser">Copy link</button>' +
+            '<button type="button" class="btn" id="plan-print" data-plan-print title="Print this plan, or save it as a PDF">Print</button>' : "") +
+          '<button type="button" class="btn" data-plan-reset>Clear plan</button>') + "</span></div>";
     const notes = (doingOut.length ? '<p class="note">You\'re taking ' + esc(andList(doingOut.map(disp))) + " now, and " + (many ? "they aren't" : "it isn't") + " in your plan, so " + (many ? "they count" : "it counts") + " as passed in every term." +
       (target ? ' <button type="button" class="inline-link" data-plan-doing="' + target + '">Put ' + (many ? "them" : "it") + " in " + termName(target) + "</button>" : "") + "</p>" : "");
 
-    // Done before the plan: taken, AP credit, and courses in progress that aren't in it.
-    const doneRows = [...state.taken].map(c => [c, ""]).concat([...CREDIT.keys()].filter(c => !state.taken.has(c)).map(c => [c, "AP"]), doingOut.map(c => [c, "now"]));
+    const rows = doneRows();
     const doneCol = '<section class="pcol done-col" aria-label="Done before the plan"><div class="chead"><b style="font-size:13px">Done</b><span class="tunits">' + fmtU(outsideU + P.prior) + " u</span></div>" +
-      (doneRows.length ? '<div class="dlist">' + doneRows.map(([c, tag]) => '<div><button type="button" class="cref" data-goto-course="' + esc(c) + '">' + esc(disp(c)) + "</button>" + (tag ? '<span class="tag">' + tag + "</span>" : "") + "</div>").join("") + "</div>"
+      (rows.length ? '<div class="dlist">' + rows.map(([c, tag]) => '<div><button type="button" class="cref" data-goto-course="' + esc(c) + '">' + esc(disp(c)) + "</button>" + (tag ? '<span class="tag">' + tag + "</span>" : "") + "</div>").join("") + "</div>"
         : '<p class="empty">Courses you mark as taken on the map show here.</p>') + "</section>";
 
     boardLinks = { ok: okLinks(), bad: [] };
@@ -2665,6 +2752,7 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
     const plan = state.mode === "plan";
     appEl.classList.toggle("plan", plan);
     appEl.classList.toggle("focused", !!state.focus || state.about);
+    linkNote.classList.toggle("over-plan", plan);
     document.querySelectorAll(".dock [data-mode]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.mode === state.mode)));
   }
 
@@ -2720,10 +2808,195 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
       render();
       return true;
     }
+    if (b.hasAttribute("data-plan-link")) { copyLink(); return true; }
+    if (b.hasAttribute("data-plan-print")) { fillPrint(); window.print(); return true; }
     if (b.hasAttribute("data-plan-reset")) { confirmReset = true; refresh(); return true; }
     if (b.hasAttribute("data-plan-reset-no")) { confirmReset = false; refresh(); return true; }
     if (b.hasAttribute("data-plan-reset-yes")) { state.plan = null; state.planTerm = null; confirmReset = false; hoverItem = null; render(); return true; }
     return false;
+  }
+
+  // ---------- plan links ----------
+  // "Copy link" puts the plan and your marks after the # of this page's address. It is what save()
+  // stores, minus the view settings, with the items packed shorter: listed by term, each a letter
+  // for its kind and then its code, placeholder id or label, paired with its units if you set them.
+  // The "1." is the format's version. Whatever comes back goes through loadMarks and loadPlan.
+  const LINK = "plan=", LINK_MAX = 50000, ITEMS_MAX = 300;
+  const KINDS = { c: ["course", "code"], p: ["ph", "ph"], w: ["write", "label"] };
+  const MARK_SETS = ["taken", "doing", "waived", "cleared", "abroad"], MARK_MAPS = ["units", "credit"];
+  const linkNote = document.getElementById("link-note");
+  const hashText = () => { const h = location.hash.slice(1); try { return decodeURIComponent(h); } catch (e) { return h; } };
+  const dropHash = () => history.replaceState(null, "", location.pathname + location.search);
+
+  function packPlan() {
+    const out = {}, P = state.plan;
+    MARK_SETS.forEach(k => { if (state[k].size) out[k] = [...state[k]]; });
+    MARK_MAPS.forEach(k => { if (Object.keys(state[k]).length) out[k] = state[k]; });
+    if (P) {
+      const terms = {};
+      P.items.forEach(it => {
+        const letter = Object.keys(KINDS).find(l => KINDS[l][0] === it.kind), text = letter + it[KINDS[letter][1]];
+        (terms[it.term] = terms[it.term] || []).push(it.units === undefined ? text : [text, it.units]);
+      });
+      out.plan = { start: P.start, summers: P.summers, prior: P.prior, terms };
+    }
+    return JSON.stringify(out);
+  }
+  function planLink() {
+    const bytes = new TextEncoder().encode(packPlan());
+    const text = btoa(Array.from(bytes, b => String.fromCharCode(b)).join("")).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+    return location.href.replace(/[?#].*$/, "") + "#" + LINK + "1." + text;
+  }
+  // The plan and marks in this page's address: null when it isn't a plan link, { bad } when it can't
+  // be read. "lost" counts what was in it but isn't on this map.
+  function readLink() {
+    const h = hashText();
+    if (!h.startsWith(LINK)) return null;
+    try {
+      // Stops at the first character a link can't hold, such as a full stop picked up from a message.
+      const text = /^1\.([\w-]+)/.exec(h.slice(LINK.length))[1];
+      if (text.length > LINK_MAX) return { bad: true };
+      const bytes = Uint8Array.from(atob(text.replace(/-/g, "+").replace(/_/g, "/")), ch => ch.charCodeAt(0));
+      const raw = JSON.parse(new TextDecoder("utf-8", { fatal: true }).decode(bytes));
+      const items = Object.entries(raw.plan.terms || {}).flatMap(([t, list]) => list.map(x => {
+        const [text, units] = Array.isArray(x) ? x : [x], kind = KINDS[text[0]];
+        return kind ? { kind: kind[0], [kind[1]]: text.slice(1), term: +t, units } : null;
+      }));
+      if (items.length > ITEMS_MAX) return { bad: true };
+      const marks = loadMarks(raw), plan = loadPlan({ start: raw.plan.start, summers: raw.plan.summers, prior: raw.plan.prior, items });
+      if (!plan) return { bad: true };
+      const size = o => Array.isArray(o) ? o.length : o instanceof Set ? o.size : Object.keys(o || {}).length;
+      const lost = MARK_SETS.concat(MARK_MAPS).reduce((s, k) => s + size(raw[k]) - size(marks[k]), items.length - plan.items.length);
+      return { ...marks, plan, lost };
+    } catch (e) { return { bad: true }; }
+  }
+
+  // Puts a set of marks and a plan on screen. The caller renders.
+  function showPlan(data) {
+    Object.assign(state, data, { focus: null, about: false });
+    computeCredit();
+    confirmReset = false; hoverItem = null; boardFirst = true;
+  }
+  function putBack() { showPlan(mine); mine = null; }
+
+  // Opens the link in the address, if there is one. In a browser with nothing saved the plan is
+  // simply yours. Otherwise it shows without being saved, until you keep yours or replace it.
+  function openLink() {
+    const got = readLink();
+    if (!got) return false;
+    if (mine) putBack();
+    const before = packPlan(), was = Object.fromEntries(MARK_SETS.concat(MARK_MAPS, ["plan", "planTerm", "mode"]).map(k => [k, state[k]]));
+    if (got.bad) {
+      dropHash();
+      sayLink("<b>That plan link is damaged or cut short, so it can't be opened.</b> Copy the whole link again, or ask for a new one." + (before === "{}" ? "" : " What you have saved here hasn't changed."));
+      return true;
+    }
+    const { lost, ...data } = got;
+    showPlan({ ...data, mode: "plan" });
+    const ts = planTerms(), now = currentTerm();
+    state.planTerm = ts.includes(now) ? now : ts[0];
+    const missing = lost > 0 ? " " + (lost === 1 ? "One thing in it isn't" : lost + " things in it aren't") + " on this map, so " + (lost === 1 ? "it was" : "they were") + " left out." : "";
+    if (before === "{}" || before === packPlan()) {
+      dropHash();
+      const kept = save();
+      sayLink((before !== "{}" ? "<b>This is the plan you already have here.</b>" : "<b>Opened the plan from your link.</b> " + (kept ? "It is saved in this browser now." : "This browser won't save it, so keep the link.")) + missing);
+    } else {
+      mine = was;
+      sayLink("<b>You're looking at a plan from a link.</b> This browser already has " + (was.plan ? "a plan" : "marks") + " of its own, and nothing is saved until you choose." + missing, true);
+    }
+    return true;
+  }
+  // html is this page's own wording, never text from a link.
+  function sayLink(html, choice) {
+    linkNote.innerHTML = !html ? "" : "<div><p>" + html + "</p>" + (choice
+      ? '<button type="button" class="btn" data-link-keep>Keep mine</button><button type="button" class="btn danger" data-link-replace>Replace mine with this</button>'
+      : '<button type="button" class="btn" data-link-ok>OK</button>') + "</div>";
+    sizeNote();
+  }
+  // On phones the map and its search box sit under the note, so they need its height.
+  const sizeNote = () => document.documentElement.style.setProperty("--note", linkNote.offsetHeight + "px");
+  window.addEventListener("resize", sizeNote);
+  linkNote.addEventListener("click", ev => {
+    const b = ev.target.closest("button");
+    if (!b) return;
+    if (b.hasAttribute("data-link-keep")) putBack();
+    mine = null; // so what's on screen is saved from here on
+    dropHash();
+    sayLink("");
+    applyMode();
+    render();
+    document.querySelector('.dock [data-mode][aria-pressed="true"]').focus({ preventScroll: true });
+  });
+
+  let saidTimer = 0;
+  async function copyLink() {
+    const link = planLink(), said = document.getElementById("plan-said");
+    clearTimeout(saidTimer);
+    said.textContent = "";
+    try {
+      await navigator.clipboard.writeText(link);
+      said.textContent = "Link copied, with your ticks and AP credit";
+      saidTimer = setTimeout(() => { said.textContent = ""; }, 8000);
+    } catch (e) {
+      // No clipboard access: show the link to copy by hand.
+      const box = document.createElement("input");
+      box.readOnly = true;
+      box.value = link;
+      box.setAttribute("aria-label", "Link to this plan");
+      said.append("Couldn't copy it for you. Copy it from here:", box);
+      box.focus();
+      box.select();
+    }
+  }
+
+  // ---------- print ----------
+  const printEl = document.getElementById("print");
+  function printHTML() {
+    const terms = planTerms(), T = planTotals(), maxU = PLANNER.maxTermUnits || 18, hasSummer = state.plan.summers.length > 0;
+    const count = (n, one) => fmtU(n) + " " + one;
+    const links = boardLinks; // itemIssues() adds to these, and they belong to the board
+    const termHTML = t => {
+      const its = state.plan.items.filter(it => it.term === t), u = termUnits(t);
+      return "<section><h2>" + termName(t) + "<span>" + fmtU(u) + " units</span></h2><ul>" + its.map(it => {
+        const ph = it.kind === "ph" && PH.get(it.ph);
+        return '<li><div class="pr-c">' + (it.kind === "course" ? "<b>" + esc(disp(it.code)) + "</b><i>" + esc(titleOf(it.code)) + "</i>" : '<span class="pr-w">' + esc(ph ? ph.label : it.label) + "</span>") +
+          "<span>" + fmtU(itemUnits(it)) + "</span></div>" + itemIssues(it, t, its).list.map(x => '<p class="pr-flag' + (x.bad ? " bad" : "") + '">! ' + esc(x.text) + "</p>").join("") + "</li>";
+      }).join("") + (its.length ? "" : "<li>Nothing planned yet</li>") + (u > maxU ? '<li><p class="pr-flag bad">! More than ' + maxU + " units. Check with your advisor.</p></li>" : "") + "</ul></section>";
+    };
+    // One row per school year: Fall, Spring, then Summer if the plan has any.
+    const years = [...new Set(terms.map(t => Math.floor(t / 10) - (t % 10 === 3 ? 0 : 1)))];
+    const grid = years.map(y => [y * 10 + 3, y * 10 + 11].concat(hasSummer ? y * 10 + 12 : []).map(t => terms.includes(t) ? termHTML(t) : "<section></section>").join("")).join("");
+    boardLinks = links;
+
+    const { groups, ge, geLeft } = stillNeeded();
+    const line = l => l.courses.length > 1 ? slotName(l.id) + (R.slots[l.id].label ? " (" + l.courses.map(disp).join(" or ") + ")" : " or " + l.courses.slice(1).map(disp).join(" or ")) : disp(l.courses[0]);
+    const orList = a => a.length > 1 ? a.slice(0, -1).join(", ") + " or " + a[a.length - 1] : a.join("");
+    const need = groups.map(g => [g.title, g.left, g.tracks ? g.tracks.map(tr => tr.name).join(" or ") : g.electives ? "" : g.flat ? (g.lines.length > 4 ? "" : orList(g.lines.map(line))) : g.lines.map(line).join("; ")]);
+    if (ge.length) need.push(["GE and writing", geLeft + " to go", ge.map(x => x.p.label + (x.left > 1 ? " ×" + x.left : "")).join("; ")]);
+    const done = doneRows().map(([c, tag]) => disp(c) + (tag ? " (" + (tag === "AP" ? "AP credit" : "taking now") + ")" : ""))
+      .concat([...state.waived].map(id => (R.slots[id] ? slotName(id) : disp(id)) + " (waived)"))
+      .concat([...state.abroad].map(id => "Study abroad " + id.split(":")[1].replace("electives", "elective") + " " + id.split(":")[2]));
+    const parts = [count(T.plannedU, "planned")].concat(T.outside.length ? count(T.outsideU, "taken or in progress") : [], state.plan.prior ? count(state.plan.prior, "AP and transfer") : []);
+    return "<header><div><h1>QBIO semester plan</h1><p>" + termName(terms[0]) + " to " + termName(terms[terms.length - 1]) + ". Checked against the " + esc(R.catalogue) + ".</p>" +
+      "<p><b>Unofficial.</b> A planning aid from students in QBA, not from USC. Confirm it with your QBIO advisor and your STARS report.</p></div>" +
+      '<div class="pr-sum"><p><b>' + fmtU(T.total) + " of " + T.degree + " units</b></p><p>" + (T.short > 0 ? fmtU(T.short) + " short" : "Meets the total") + "</p>" + (parts.length > 1 ? "<p>" + parts.join(", ") + "</p>" : "") + "</div></header>" +
+      '<div class="pr-terms" style="--cols:' + (hasSummer ? 3 : 2) + '">' + grid + "</div>" +
+      '<div class="pr-rest"><section><h2>Still needed</h2><ul>' + (need.length ? need.map(([title, left, text]) => "<li><b>" + esc(title) + "</b>, " + esc(left) + (text ? ": " + esc(text) : "") + "</li>").join("") : "<li>Every major requirement, GE and writing course is in this plan or done.</li>") + "</ul></section>" +
+      "<section><h2>Done or in progress outside the plan</h2><p>" + (done.length ? esc(done.join(", ")) : "Nothing marked") + "</p></section>" +
+      "<p>Printed " + niceDate(todayISO()) + " from qbausc.org/course-dependency-graph</p></div>";
+  }
+  const todayISO = () => { const d = new Date(), two = n => String(n).padStart(2, "0"); return d.getFullYear() + "-" + two(d.getMonth() + 1) + "-" + two(d.getDate()); };
+  // In Plan mode, printing gives the plan; on the map it prints the page as it is. The text steps
+  // down from 10.5pt until the sheet fits the narrower of A4 and Letter's widths and the shorter height.
+  function fillPrint() {
+    if (state.mode !== "plan" || !state.plan) { printEl.innerHTML = ""; return; }
+    printEl.innerHTML = printHTML();
+    printEl.classList.add("measure");
+    for (let pt = 10.5; pt >= 6.5; pt -= 0.25) {
+      printEl.style.fontSize = pt + "pt";
+      if (printEl.offsetHeight <= 945) break;
+    }
+    printEl.classList.remove("measure");
   }
 
   function renderPanel() {
@@ -3257,10 +3530,14 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
   // Coming back with marks opens on the detail you need; a first visit opens on the whole map.
   const firstVisit = !state.view && !started() && !state.abroad.size;
   if (!state.view) state.view = firstVisit ? "whole" : "near";
+  const linked = openLink();
   render();
-  const fromHash = parseCode(decodeURIComponent(location.hash.slice(1)));
+  const fromHash = linked ? null : parseCode(hashText());
   if (fromHash && known(fromHash)) select({ kind: "course", id: fromHash }, true);
-  else if (!isNear() && !started() && state.mode === "map") gather();
+  else if (!linked && !isNear() && !started() && state.mode === "map") gather();
+  // A plan link pasted into a tab that already has the map open only changes the address.
+  window.addEventListener("hashchange", () => { if (openLink()) { applyMode(); render(); } });
+  window.addEventListener("beforeprint", fillPrint);
   // The whole map is fitted to the window, so fit it again when the window changes.
   window.addEventListener("resize", () => {
     if (state.mode === "map" && !isNear() && drawnFor !== viewport.clientWidth + "x" + viewport.clientHeight) render();
