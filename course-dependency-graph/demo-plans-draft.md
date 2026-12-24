@@ -8,7 +8,7 @@ There are two sets: four plans with no AP credit, then five for students who arr
 
 **First year.** Every plan has QBIO 490 (2 units) in the first fall as an introduction to research, and QBIO 105 in the first spring. The only GE courses in year 1 are WRIT 150 and the GE seminar. GE-A, B and C wait until year 3 or later, so the last year is heavy on GEs.
 
-**The first-fall QBIO 490** is the student-led section, listed in the schedule as "Multi-Omic Data Analysis" and capped at 2 units. It needs clearance by emailing the instructor. The plans count its 2 units toward the 6 research units; confirm that with an advisor.
+**The first-fall QBIO 490** is the student-led section, listed in the schedule as "Multi-Omic Data Analysis" and capped at 2 units. It needs clearance by emailing the instructor. Its 2 units count toward the 6 research units (confirmed by Richard, 2026-12-23).
 
 **Capstones.** QBIO 481 needs only MATH 125, and QBIO 310 opens the other three. Plans with AP credit take the first capstone in the second fall; plans without take it in the third fall. A student with AP Calculus could even take QBIO 481 in the first fall.
 
@@ -47,7 +47,7 @@ Accounting and finance in the first spring and valuation in the second fall, in 
 - **The weak point is the first spring.** ACCT 410 and BUAD 306 run together, although BUAD 306 recommends accounting first. BUAD 200 (economics) is now in the first fall, which helps. ACCT 410 has needed clearance in three of the last four terms, both are full for Spring 2027, and I did not confirm that a student who has not declared the minor gets in. **Fallback:** ACCT 410 in the first spring, BUAD 306 that summer or the next fall, FBE 421 in the second spring.
 - **One 18-unit term,** the fourth fall. The minor brings this plan to 130 units.
 - **GE overlap:** IR 308 Economic Globalization (GE-C and GE-G) and HIST 251 History of Science, Technology and Medicine (GE-C and GE-H), both in the last spring. HIST 251 ran in Fall 2025 and is listed for Spring 2027, so check the term.
-- **Ask an advisor:** whether 18 Marshall units plus 8 CSCI units leave enough Dornsife units to graduate. USC wants 16 units unique to the minor, and all 18 are.
+- **Dornsife units:** a minor lowers the number of Dornsife units needed, so the 18 Marshall units fit (confirmed by Richard, 2026-12-23). USC wants 16 units unique to the minor, and all 18 are.
 
 ### How this fits healthcare investment banking recruiting
 

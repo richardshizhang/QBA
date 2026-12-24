@@ -1413,7 +1413,7 @@ window.QBIO_DATA = {
    "check": [
     "ACCT 410 often needs clearance, and BUAD 306 recommends taking accounting first. If you can't get both in the first spring, move BUAD 306 to the summer or next fall.",
     "One term is 18 units.",
-    "Ask whether 18 Marshall units leave enough Dornsife units to graduate."
+    "18 units are in Marshall. A minor lowers the number of Dornsife units you need, so they fit."
    ]
   },
   {
