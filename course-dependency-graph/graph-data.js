@@ -1320,6 +1320,775 @@ window.QBIO_DATA = {
    ]
   }
  },
+ "demos": [
+  {
+   "id": "finance",
+   "name": "QBIO + Business Finance minor (healthcare banking timeline)",
+   "desc": "Accounting and finance in the first spring and valuation in the second fall, in time for sophomore-year banking recruiting.",
+   "total": 130.0,
+   "plan": {
+    "start": 20273,
+    "summers": [],
+    "prior": 0,
+    "terms": {
+     "20273": [
+      "pwrit150",
+      "cBISC 120",
+      "cMATH 125",
+      [
+       "wBUAD 200 Economic Foundations for Business",
+       2
+      ],
+      [
+       "cQBIO 490",
+       2
+      ]
+     ],
+     "20281": [
+      "pgesm",
+      [
+       "wACCT 410 Foundations of Accounting",
+       4
+      ],
+      [
+       "wBUAD 306 Business Finance",
+       4
+      ],
+      "cQBIO 105",
+      [
+       "cQBIO 490",
+       2
+      ]
+     ],
+     "20283": [
+      [
+       "wFBE 421 Financial Analysis and Valuation",
+       4
+      ],
+      "cCSCI 113",
+      "cCHEM 105A",
+      "plang"
+     ],
+     "20291": [
+      [
+       "wFBE 460 Mergers, Acquisitions and Restructuring",
+       4
+      ],
+      "cQBIO 310",
+      "cCSCI 114",
+      "plang"
+     ],
+     "20293": [
+      "cQBIO 481",
+      "cBISC 220",
+      "cMATH 126",
+      "plang"
+     ],
+     "20301": [
+      "cQBIO 478",
+      "cQBIO 401",
+      "cPHYS 135A",
+      "pge-b"
+     ],
+     "20303": [
+      "cQBIO 460",
+      "cBISC 325",
+      "pwrit340",
+      "pge-a",
+      [
+       "cQBIO 490",
+       2
+      ]
+     ],
+     "20311": [
+      "cQBIO 465",
+      "cBISC 313",
+      "pge-c",
+      "pge-c"
+     ]
+    }
+   },
+   "group": "none",
+   "assumes": "No AP credit, placement into MATH 125 and CHEM 105a, and three language courses.",
+   "check": [
+    "ACCT 410 often needs clearance, and BUAD 306 recommends taking accounting first. If you can't get both in the first spring, move BUAD 306 to the summer or next fall.",
+    "One term is 18 units.",
+    "Ask whether 18 Marshall units leave enough Dornsife units to graduate."
+   ]
+  },
+  {
+   "id": "computational",
+   "name": "Computational",
+   "desc": "Track 1 computing, then algorithms, AI and machine learning.",
+   "total": 128.0,
+   "plan": {
+    "start": 20273,
+    "summers": [],
+    "prior": 0,
+    "terms": {
+     "20273": [
+      "pwrit150",
+      "cMATH 125",
+      "cBISC 120",
+      "cCSCI 102",
+      [
+       "cQBIO 490",
+       2
+      ]
+     ],
+     "20281": [
+      "pgesm",
+      "cCSCI 103",
+      "cMATH 126",
+      "cQBIO 105",
+      [
+       "pelective",
+       2
+      ]
+     ],
+     "20283": [
+      "cCSCI 170",
+      "cCHEM 105A",
+      "cBISC 220",
+      "plang"
+     ],
+     "20291": [
+      "cCSCI 104",
+      "cQBIO 310",
+      "cMATH 225",
+      "plang"
+     ],
+     "20293": [
+      "cCSCI 270",
+      "cQBIO 481",
+      "cPHYS 151",
+      "plang"
+     ],
+     "20301": [
+      "cQBIO 478",
+      "cQBIO 465",
+      "pge-a",
+      [
+       "cQBIO 490",
+       2
+      ],
+      [
+       "pelective",
+       2
+      ]
+     ],
+     "20303": [
+      "cQBIO 460",
+      "cCSCI 360",
+      "pwrit340",
+      "pge-b"
+     ],
+     "20311": [
+      "pge-c",
+      "pge-c",
+      "pelective",
+      [
+       "cQBIO 490",
+       2
+      ],
+      [
+       "pelective",
+       2
+      ]
+     ]
+    }
+   },
+   "group": "none",
+   "assumes": "No AP credit, placement into MATH 125 and CHEM 105a, and three language courses.",
+   "check": [
+    "Fall of year 3 is heavy: CSCI 270, QBIO 481 and PHYS 151."
+   ]
+  },
+  {
+   "id": "wetlab",
+   "name": "Wet lab or pre-health",
+   "desc": "Track 2 computing, organic chemistry, biochemistry and two terms of physics.",
+   "total": 128.0,
+   "plan": {
+    "start": 20273,
+    "summers": [],
+    "prior": 0,
+    "terms": {
+     "20273": [
+      "pwrit150",
+      "cCHEM 105A",
+      "cBISC 120",
+      [
+       "cQBIO 490",
+       2
+      ],
+      [
+       "pelective",
+       2
+      ]
+     ],
+     "20281": [
+      "pgesm",
+      "cCHEM 105B",
+      "cMATH 125",
+      "cQBIO 105",
+      [
+       "pelective",
+       2
+      ]
+     ],
+     "20283": [
+      "cCHEM 322A",
+      "cBISC 220",
+      "cCSCI 113",
+      "plang"
+     ],
+     "20291": [
+      "cCHEM 322B",
+      "cQBIO 310",
+      "cCSCI 114",
+      "plang"
+     ],
+     "20293": [
+      "cBISC 320",
+      "cQBIO 481",
+      "cPHYS 135A",
+      "plang"
+     ],
+     "20301": [
+      "cBISC 330",
+      "cPHYS 135B",
+      "cQBIO 401",
+      "pge-a"
+     ],
+     "20303": [
+      "cQBIO 475",
+      "pwrit340",
+      "pge-b",
+      [
+       "cQBIO 490",
+       2
+      ],
+      [
+       "pelective",
+       2
+      ]
+     ],
+     "20311": [
+      "pge-c",
+      "pge-c",
+      "pelective",
+      [
+       "cQBIO 490",
+       2
+      ],
+      [
+       "pelective",
+       2
+      ]
+     ]
+    }
+   },
+   "group": "none",
+   "assumes": "No AP credit, placement into MATH 125 and CHEM 105a, and three language courses.",
+   "check": [
+    "Pre-health students should check each school's own course list."
+   ]
+  },
+  {
+   "id": "undecided",
+   "name": "Undecided",
+   "desc": "Track 3 computing and a second term of chemistry, so both directions stay open into the second year.",
+   "total": 128.0,
+   "plan": {
+    "start": 20273,
+    "summers": [],
+    "prior": 0,
+    "terms": {
+     "20273": [
+      "pwrit150",
+      "cBISC 120",
+      "cCHEM 105A",
+      "cCSCI 102",
+      [
+       "cQBIO 490",
+       2
+      ]
+     ],
+     "20281": [
+      "pgesm",
+      "cMATH 125",
+      "cCSCI 103",
+      "cQBIO 105",
+      [
+       "pelective",
+       2
+      ]
+     ],
+     "20283": [
+      "cCHEM 105B",
+      "cBISC 220",
+      "cCSCI 114",
+      "plang"
+     ],
+     "20291": [
+      "cQBIO 310",
+      "cQBIO 401",
+      "cMATH 126",
+      "plang"
+     ],
+     "20293": [
+      "cQBIO 460",
+      "cQBIO 481",
+      "cPHYS 135A",
+      "plang"
+     ],
+     "20301": [
+      "cQBIO 478",
+      "cBISC 313",
+      "pge-a",
+      [
+       "cQBIO 490",
+       2
+      ],
+      [
+       "pelective",
+       2
+      ]
+     ],
+     "20303": [
+      "pwrit340",
+      "pge-b",
+      "pelective",
+      [
+       "cQBIO 490",
+       2
+      ],
+      [
+       "pelective",
+       2
+      ]
+     ],
+     "20311": [
+      "cQBIO 465",
+      "pge-c",
+      "pge-c",
+      "pelective"
+     ]
+    }
+   },
+   "group": "none",
+   "assumes": "No AP credit, placement into MATH 125 and CHEM 105a, and three language courses.",
+   "check": [
+    "The plan forks after year 2. For wet lab, add CHEM 322a and BISC 320; for computing, add CSCI 170 and then CSCI 270 or 360."
+   ]
+  },
+  {
+   "id": "ap-four-years",
+   "name": "AP head start, four years",
+   "desc": "Undecided between wet lab and computing, with light terms and room to explore.",
+   "total": 128.0,
+   "credit": {
+    "calc-bc": "5",
+    "cs-a": "45",
+    "chem": "45",
+    "bio": "120"
+   },
+   "plan": {
+    "start": 20273,
+    "summers": [],
+    "prior": 24,
+    "terms": {
+     "20273": [
+      "pwrit150",
+      "cCHEM 105B",
+      "cBISC 220",
+      [
+       "cQBIO 490",
+       2
+      ]
+     ],
+     "20281": [
+      "pgesm",
+      "cCSCI 103",
+      "cQBIO 310",
+      "cQBIO 105"
+     ],
+     "20283": [
+      "cQBIO 481",
+      "cQBIO 460",
+      "cCSCI 114"
+     ],
+     "20291": [
+      "cQBIO 478",
+      "cQBIO 401",
+      "cMATH 225"
+     ],
+     "20293": [
+      "cPHYS 135A",
+      "pge-a",
+      "pelective",
+      [
+       "cQBIO 490",
+       2
+      ]
+     ],
+     "20301": [
+      "cQBIO 465",
+      "cBISC 313",
+      "pge-b"
+     ],
+     "20303": [
+      "pwrit340",
+      "pge-c",
+      "pelective",
+      [
+       "cQBIO 490",
+       2
+      ]
+     ],
+     "20311": [
+      "pge-c",
+      "pelective",
+      "pelective"
+     ]
+    }
+   },
+   "group": "ap",
+   "assumes": "24 AP units: Calculus BC (5), Computer Science A, Chemistry, Biology, U.S. History and a language, each 4 or 5.",
+   "check": [
+    "Terms of 12 to 14 units leave room for a minor, study abroad or more research."
+   ]
+  },
+  {
+   "id": "three-years-computational",
+   "name": "Three years, computational",
+   "desc": "Track 1 computing, algorithms and AI in six terms of 16 units.",
+   "total": 128.0,
+   "credit": {
+    "calc-bc": "5",
+    "cs-a": "45",
+    "chem": "45",
+    "bio": "120"
+   },
+   "plan": {
+    "start": 20273,
+    "summers": [],
+    "prior": 32,
+    "terms": {
+     "20273": [
+      "pwrit150",
+      "cBISC 220",
+      "cMATH 225",
+      [
+       "cQBIO 490",
+       2
+      ],
+      [
+       "pelective",
+       2
+      ]
+     ],
+     "20281": [
+      "pgesm",
+      "cCSCI 103",
+      "cQBIO 310",
+      "cQBIO 105",
+      [
+       "cQBIO 490",
+       2
+      ]
+     ],
+     "20283": [
+      "cCSCI 170",
+      "cQBIO 481",
+      "cQBIO 460",
+      "cPHYS 151"
+     ],
+     "20291": [
+      "cCSCI 104",
+      "cQBIO 478",
+      "cQBIO 465",
+      "pelective"
+     ],
+     "20293": [
+      "cCSCI 270",
+      "cCSCI 360",
+      "pwrit340",
+      "pge-b"
+     ],
+     "20301": [
+      "pge-a",
+      "pge-c",
+      "pge-c",
+      [
+       "cQBIO 490",
+       2
+      ],
+      [
+       "pelective",
+       2
+      ]
+     ]
+    }
+   },
+   "group": "ap",
+   "assumes": "32 AP units: Calculus BC (5), Computer Science A, Chemistry, Biology, U.S. History, a language and two more, each 4 or 5.",
+   "check": [
+    "Several courses run once a year, so one missed course can cost a year.",
+    "Year 2 is the hardest: CSCI 170, QBIO 460, QBIO 481 and PHYS 151 in one fall.",
+    "MATH 225 has needed clearance in recent falls."
+   ]
+  },
+  {
+   "id": "three-years-wetlab",
+   "name": "Three years, wet lab",
+   "desc": "Organic chemistry from the first spring, then biochemistry, in six terms of 16 units.",
+   "total": 128.0,
+   "credit": {
+    "calc-bc": "5",
+    "cs-a": "45",
+    "chem": "45",
+    "bio": "120"
+   },
+   "plan": {
+    "start": 20273,
+    "summers": [],
+    "prior": 32,
+    "terms": {
+     "20273": [
+      "pwrit150",
+      "cCHEM 105B",
+      "cBISC 220",
+      [
+       "cQBIO 490",
+       2
+      ],
+      [
+       "pelective",
+       2
+      ]
+     ],
+     "20281": [
+      "pgesm",
+      "cCHEM 322A",
+      "cQBIO 310",
+      "cQBIO 105",
+      [
+       "cQBIO 490",
+       2
+      ]
+     ],
+     "20283": [
+      "cCHEM 322B",
+      "cBISC 320",
+      "cQBIO 481",
+      "cCSCI 113"
+     ],
+     "20291": [
+      "cQBIO 478",
+      "cQBIO 401",
+      "cCSCI 114",
+      "cPHYS 135A"
+     ],
+     "20293": [
+      "cBISC 330",
+      "pwrit340",
+      "pge-a",
+      "pge-b"
+     ],
+     "20301": [
+      "pge-c",
+      "pge-c",
+      "pelective",
+      [
+       "cQBIO 490",
+       2
+      ],
+      [
+       "pelective",
+       2
+      ]
+     ]
+    }
+   },
+   "group": "ap",
+   "assumes": "32 AP units: Calculus BC (5), Computer Science A, Chemistry, Biology, U.S. History, a language and two more, each 4 or 5.",
+   "check": [
+    "The second fall is the hardest: CHEM 322b, BISC 320, QBIO 481 and CSCI 113.",
+    "This is not a pre-med plan. Many medical schools don't accept AP credit for biology or chemistry, and it has one term of physics."
+   ]
+  },
+  {
+   "id": "hardest-first",
+   "name": "Hardest first, machine learning",
+   "desc": "Calculus III and advanced physics in the first fall, a capstone in the second, machine learning by the end of year 2, finished a term early.",
+   "total": 128.0,
+   "credit": {
+    "calc-bc": "5",
+    "cs-a": "45",
+    "chem": "45",
+    "bio": "120"
+   },
+   "plan": {
+    "start": 20273,
+    "summers": [],
+    "prior": 24,
+    "terms": {
+     "20273": [
+      "pgesm",
+      "cMATH 226",
+      "cPHYS 161",
+      [
+       "cQBIO 490",
+       2
+      ]
+     ],
+     "20281": [
+      "pwrit150",
+      "cCSCI 103",
+      "cCSCI 170",
+      "cQBIO 105",
+      [
+       "cQBIO 490",
+       2
+      ]
+     ],
+     "20283": [
+      "cCSCI 104",
+      "cMATH 407",
+      "cMATH 225",
+      "cQBIO 481"
+     ],
+     "20291": [
+      "cCSCI 270",
+      "cCSCI 467",
+      "cQBIO 310",
+      "cBISC 220"
+     ],
+     "20293": [
+      "cQBIO 475",
+      "cQBIO 460",
+      "cMATH 447",
+      [
+       "cQBIO 490",
+       2
+      ]
+     ],
+     "20301": [
+      "cMATH 408",
+      "pwrit340",
+      "pge-a",
+      "pge-b"
+     ],
+     "20303": [
+      "pge-c",
+      "pge-c",
+      "pelective"
+     ]
+    }
+   },
+   "group": "ap",
+   "assumes": "24 AP units: Calculus BC (5), Computer Science A, Chemistry, Biology, U.S. History and a language, each 4 or 5.",
+   "check": [
+    "Stacking hard courses early can cost you GPA. PHYS 151 is a softer choice than PHYS 161.",
+    "MATH 226 has needed clearance in recent falls."
+   ]
+  },
+  {
+   "id": "ap-finance",
+   "name": "QBIO + Business Finance minor, with AP (healthcare banking timeline)",
+   "desc": "The same recruiting timeline with lighter terms, and a 12-unit fall while applications are open.",
+   "total": 130.0,
+   "credit": {
+    "calc-bc": "5",
+    "cs-a": "45",
+    "chem": "45",
+    "bio": "120"
+   },
+   "plan": {
+    "start": 20273,
+    "summers": [],
+    "prior": 24,
+    "terms": {
+     "20273": [
+      "pwrit150",
+      "cBISC 220",
+      "cPHYS 135A",
+      [
+       "wBUAD 200 Economic Foundations for Business",
+       2
+      ],
+      [
+       "cQBIO 490",
+       2
+      ]
+     ],
+     "20281": [
+      "pgesm",
+      [
+       "wACCT 410 Foundations of Accounting",
+       4
+      ],
+      [
+       "wBUAD 306 Business Finance",
+       4
+      ],
+      "cQBIO 105",
+      [
+       "cQBIO 490",
+       2
+      ]
+     ],
+     "20283": [
+      [
+       "wFBE 421 Financial Analysis and Valuation",
+       4
+      ],
+      "cQBIO 481",
+      "cCSCI 113"
+     ],
+     "20291": [
+      [
+       "wFBE 460 Mergers, Acquisitions and Restructuring",
+       4
+      ],
+      "cQBIO 310",
+      "cCSCI 114"
+     ],
+     "20293": [
+      "cQBIO 460",
+      "cBISC 325",
+      "cMATH 225",
+      [
+       "cQBIO 490",
+       2
+      ]
+     ],
+     "20301": [
+      "cQBIO 478",
+      "cQBIO 401",
+      "cBISC 313"
+     ],
+     "20303": [
+      "pwrit340",
+      "pge-a",
+      "pge-b"
+     ],
+     "20311": [
+      "cQBIO 465",
+      "pge-c",
+      "pge-c"
+     ]
+    }
+   },
+   "group": "ap",
+   "assumes": "24 AP units: Calculus BC (5), Computer Science A, Chemistry, Biology, U.S. History and a language, each 4 or 5.",
+   "check": [
+    "ACCT 410 often needs clearance, and BUAD 306 recommends taking accounting first. If you can't get both in the first spring, move BUAD 306 to the summer or next fall."
+   ]
+  }
+ ],
  "courses": {
   "BISC 120": {
    "src": 20271,

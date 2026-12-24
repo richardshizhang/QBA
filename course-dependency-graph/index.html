@@ -694,6 +694,18 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
 .bbody { flex: 1; min-height: 0; display: grid; grid-template-columns: 252px minmax(0, 1fr); }
 .bstart { max-width: 62ch; padding: 24px 0; display: flex; flex-direction: column; gap: 14px; }
 .bstart h2 { margin: 0; font: 600 28px/1.08 var(--font-ui); letter-spacing: -0.03em; }
+/* Demo plans: on the start screen, or over your plan from its header */
+.demos { overflow: auto; min-height: 0; padding-bottom: 88px; }
+.demos .bstart { padding-bottom: 8px; }
+.demos .grp { margin: 18px 0 2px; font: 600 17px/1.3 var(--font-ui); }
+.demos .grp + .hint { margin: 0 0 10px; max-width: 78ch; }
+.demo-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none; }
+.demo-list > li { display: flex; flex-direction: column; gap: 6px; padding: 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.demo-list h4 { margin: 0; font-size: 15px; line-height: 1.3; }
+.demo-list p { margin: 0; font-size: 13px; }
+.demo-list summary { font-size: 13px; color: var(--muted); cursor: pointer; }
+.demo-list details ul { margin: 6px 0 0; padding-left: 18px; font-size: 13px; }
+.demo-list .btn { align-self: flex-start; margin-top: auto; }
 .bfoot { display: flex; align-items: center; box-sizing: border-box; min-height: 88px; padding: 8px 0 8px 380px; border-top: 1px solid var(--line); } /* beside the dock */
 
 /* What the plan still leaves out, as chips to click into the selected term */
@@ -2522,16 +2534,53 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
   const doingOutside = () => { const placed = placedCourses(); return [...state.doing].filter(c => !placed.has(c)); };
   const doneRows = () => [...state.taken].map(c => [c, ""]).concat([...CREDIT.keys()].filter(c => !state.taken.has(c)).map(c => [c, "AP"]), doingOutside().map(c => [c, "now"]));
 
+  // Demo plans (data/demo-plans.json). Opening one only shows it: like a link's plan, nothing is
+  // saved until you choose. They're written for a Fall start and shift to the year you pick.
+  const DEMOS = Array.isArray(D.demos) ? D.demos : [];
+  const DEMO_GROUPS = [["none", "Without AP credit", ""], ["ap", "With AP credit and no language courses",
+    "The planner doesn't apply AP credit to GE or language, so \"Still needed\" will list some that your exams cover."]];
+  let demosOpen = false, demo = null;
+  function demoData(p, year) {
+    const by = (year - Math.floor(p.plan.start / 10)) * 10, terms = {};
+    Object.entries(p.plan.terms).forEach(([t, list]) => { terms[+t + by] = list; });
+    return unpackPlan({ ...p, plan: { ...p.plan, start: p.plan.start + by, summers: p.plan.summers.map(t => t + by), terms } });
+  }
+  function demosHTML() {
+    if (!DEMOS.length) return "";
+    return '<p class="hint" style="max-width:78ch">These follow the ' + esc(R.catalogue) + ". They are unofficial and <b>no advisor has reviewed them</b>, so check yours with one. \"Still needed\" will list GE-B, G and H on purpose: the GE seminar covers one GE-B, and a GE-A, B or C course can also count for G or H if you pick one on both lists. QBIO 490 in the first fall is the student-led section, listed as Multi-Omic Data Analysis; ask your advisor whether it counts toward your research units.</p>" +
+      DEMO_GROUPS.map(([g, title, text]) => '<h3 class="grp">' + title + '</h3><p class="hint">' + text + '</p><ul class="demo-list">' + DEMOS.filter(p => p.group === g).map(p =>
+        "<li><h4>" + esc(p.name) + "</h4><p>" + esc(p.desc) + '</p><p class="note">' + Object.keys(p.plan.terms).length + " terms, " + fmtU(p.total) + " units" + (p.plan.prior ? " with AP" : "") + "</p>" +
+        '<details><summary>Assumptions and cautions</summary><ul><li>Assumes ' + esc(p.assumes.replace(/^No /, "no ")) + "</li>" + p.check.map(x => "<li>" + esc(x) + "</li>").join("") + "</ul></details>" +
+        '<button type="button" class="btn" data-demo="' + esc(p.id) + '" aria-label="View the demo plan ' + esc(p.name) + '">View plan</button></li>').join("") + "</ul>").join("");
+  }
+  function openDemo(id) {
+    const p = DEMOS.find(p => p.id === id), pick = document.getElementById("plan-start");
+    if (!p) return;
+    const year = Math.floor((pick ? +pick.value : state.plan ? state.plan.start : p.plan.start) / 10);
+    const { lost, ...data } = demoData(p, year);
+    const had = packPlan() !== "{}";
+    if (!mine) mine = snapshot();
+    showPlan({ ...data, mode: "plan" });
+    state.planTerm = planTerms()[0];
+    demo = p;
+    sayLink("<b>You're looking at a demo plan.</b> Nothing is saved until you choose." + (had ? " Using it replaces your own plan, ticks and AP credit." : " Use it to make it yours and edit it."),
+      ["Back to demo plans", had ? "Replace mine with this" : "Use this plan"]);
+    applyMode();
+    render();
+    board.querySelector("h2").focus({ preventScroll: true });
+  }
+
   function startHTML() {
     const base = Math.floor((D.terms.find(t => t % 10 === 3) || D.terms[0]) / 10), opts = [];
     for (let y = base - 4; y <= base + 1; y++) opts.push(y * 10 + 1, y * 10 + 3);
     const now = currentTerm(), pick = opts.filter(t => t <= now && t % 10 === 3).pop() || base * 10 + 3;
-    return '<div class="bstart"><h2>Plan your semesters</h2>' +
+    return '<div class="demos"><div class="bstart"><h2>Plan your semesters</h2>' +
       '<p class="hint">Lay out your courses term by term on a board of semester columns. A panel on the left lists what the major and GE still need; click one to add it to the term you pick. Cards turn red when a prerequisite is planned for the same or a later term, and amber when one isn\'t planned at all or the course doesn\'t run that season.</p>' +
       '<div class="plan-start"><label for="plan-start">Your first term at USC</label><select id="plan-start">' +
       opts.map(t => '<option value="' + t + '"' + (t === pick ? " selected" : "") + ">" + termName(t) + "</option>").join("") + "</select>" +
       '<button type="button" class="take" data-plan-start>Start a plan</button></div>' +
-      '<p class="note">The plan has eight Fall and Spring terms from there, and you can add a Summer between any two. It is saved in this browser only' + (OWN_PAGE ? "; Copy link takes it to another one" : "") + ".</p></div>";
+      '<p class="note">The plan has eight Fall and Spring terms from there, and you can add a Summer between any two. It is saved in this browser only' + (OWN_PAGE ? "; Copy link takes it to another one" : "") + ".</p>" +
+      (DEMOS.length ? "<h2>Or start from a demo plan</h2>" : "") + "</div>" + demosHTML() + "</div>";
   }
 
   function addBox(t) {
@@ -2546,6 +2595,8 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
   function cardHTML(it, terms, iss) {
     const ph = it.kind === "ph" && PH.get(it.ph);
     const label = it.kind === "course" ? disp(it.code) : ph ? ph.label : it.label;
+    // "ACCT 410 Foundations of Accounting" written in: the code on top and the title under it, so both show.
+    const split = it.kind === "write" && /^([A-Z]{2,4} \d{3}\w*) (.+)$/.exec(it.label);
     const r = it.kind === "course" && unitRange(it.code);
     const fixed = it.kind === "course" && !r && parseFloat(unitsOf(it.code)) > 0;
     const units = fixed ? '<span class="tu" title="Units">' + fmtU(itemUnits(it)) + "</span>"
@@ -2556,8 +2607,8 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
       (to ? ' aria-label="Move ' + esc(label) + " to " + termName(to) + '" title="Move to ' + termName(to) + '"' : " disabled") + ">" + ch + "</button>";
     const name = it.kind === "course"
       ? '<button type="button" class="cref" data-goto-course="' + esc(it.code) + '" title="Details for ' + esc(disp(it.code)) + '">' + esc(disp(it.code)) + "</button>"
-      : '<span class="phname" title="' + esc(label + (ph && ph.note ? ". " + ph.note : "")) + '">' + esc(label) + "</span>";
-    const sub = it.kind === "course" ? titleOf(it.code) : ph ? "Placeholder" : "Written in";
+      : '<span class="phname" title="' + esc(label + (ph && ph.note ? ". " + ph.note : "")) + '">' + esc(split ? split[1] : label) + "</span>";
+    const sub = it.kind === "course" ? titleOf(it.code) : ph ? "Placeholder" : split ? split[2] : "Written in";
     return '<article class="pcard' + (it.kind === "course" ? " cat-" + catOf(it.code) : " ph") + (iss.level ? " " + iss.level : "") + '" draggable="true" data-item="' + it.id + '">' +
       '<div class="top">' + name + units + shift(prev, -1, "‹") + shift(next, 1, "›") +
       '<button type="button" class="tx" data-plan-remove="' + it.id + '" aria-label="Remove ' + esc(label) + " from " + termName(it.term) + '" title="Remove">×</button></div>' +
@@ -2636,6 +2687,8 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
   function boardHTML() {
     const P = state.plan;
     if (!P) return startHTML();
+    if (demosOpen && !demo) return '<div class="demos"><div class="bstart"><h2 tabindex="-1">Demo plans</h2><p class="hint">They start in the same year as your plan. Looking at one doesn\'t change yours.</p>' +
+      '<div><button type="button" class="btn" data-demos-close>Back to my plan</button></div></div>' + demosHTML() + "</div>";
     const terms = planTerms(), T = state.planTerm, maxU = PLANNER.maxTermUnits || 18, now = currentTerm();
     const { plannedU, outside, outsideU, total, degree, short } = planTotals();
     const doingOut = doingOutside(), many = doingOut.length > 1;
@@ -2643,7 +2696,7 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
     const src = PLANNER.sources || {};
     const link = x => x && x.url ? '<a href="' + esc(x.url) + '" target="_blank" rel="noopener">' + esc(x.name) + "</a>" : "";
     const k = P.items.length;
-    const head = '<div class="bhead"><div><h2>My plan</h2><p class="meta">' + termName(terms[0]) + " to " + termName(terms[terms.length - 1]) + "</p></div>" +
+    const head = '<div class="bhead"><div><h2 tabindex="-1">' + (demo ? esc("Demo: " + demo.name) : "My plan") + '</h2><p class="meta">' + termName(terms[0]) + " to " + termName(terms[terms.length - 1]) + "</p></div>" +
       '<div class="plan-total" title="' + esc(fmtU(plannedU) + " in your plan" + (outside.length ? ", " + fmtU(outsideU) + " from courses marked taken or in progress outside it" : "") + (P.prior ? ", " + P.prior + " other units" : "")) + '"><b>' + fmtU(total) + '</b><span class="of">of ' + degree + " units</span>" +
       '<span class="note">' + (short > 0 ? fmtU(short) + " short" : "meets the total ✓") + "</span></div>" +
       '<label class="units meta" for="plan-prior">AP and transfer units <input id="plan-prior" type="number" inputmode="numeric" min="0" max="200" step="1" value="' + P.prior + '"></label>' +
@@ -2651,7 +2704,8 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
         ? "Delete this plan" + (k ? " and its " + k + (k === 1 ? " item" : " items") : "") + '? <button type="button" class="btn danger" data-plan-reset-yes>Delete plan</button><button type="button" class="btn" data-plan-reset-no>Keep</button>'
         : (OWN_PAGE ? '<span class="said" id="plan-said" role="status"></span><button type="button" class="btn" id="plan-link" data-plan-link title="Copy a link that opens this plan, with your ticks, AP credit and waivers, in another browser">Copy link</button>' +
             '<button type="button" class="btn" id="plan-print" data-plan-print title="Print this plan, or save it as a PDF">Print</button>' : "") +
-          '<button type="button" class="btn" data-plan-reset>Clear plan</button>') + "</span></div>";
+          (demo ? "" : (DEMOS.length && !mine ? '<button type="button" class="btn" data-demos-open>Demo plans</button>' : "") +
+          '<button type="button" class="btn" data-plan-reset>Clear plan</button>')) + "</span></div>";
     const notes = (doingOut.length ? '<p class="note">You\'re taking ' + esc(andList(doingOut.map(disp))) + " now, and " + (many ? "they aren't" : "it isn't") + " in your plan, so " + (many ? "they count" : "it counts") + " as passed in every term." +
       (target ? ' <button type="button" class="inline-link" data-plan-doing="' + target + '">Put ' + (many ? "them" : "it") + " in " + termName(target) + "</button>" : "") + "</p>" : "");
 
@@ -2783,7 +2837,15 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
       render();
       return true;
     }
+    if (d.demo) { openDemo(d.demo); return true; }
     if (!P) return false;
+    if (b.hasAttribute("data-demos-open") || b.hasAttribute("data-demos-close")) {
+      demosOpen = b.hasAttribute("data-demos-open");
+      boardFirst = true;
+      refresh();
+      board.querySelector("h2").focus({ preventScroll: true });
+      return true;
+    }
     if (d.planTerm) { state.planTerm = +d.planTerm; focusAdd = b.hasAttribute("data-add-here"); render(); return true; }
     if (d.planAdd) { planMsg = addCourse(d.planAdd, state.planTerm); render(); return true; }
     if (d.planOut) { P.items = P.items.filter(it => !(it.kind === "course" && it.code === d.planOut && it.term === state.planTerm)); render(); return true; }
@@ -2862,6 +2924,19 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
     const text = btoa(Array.from(bytes, b => String.fromCharCode(b)).join("")).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
     return location.href.replace(/[?#].*$/, "") + "#" + LINK + "1." + text;
   }
+  // What packPlan wrote, checked: marks, a plan and the count of what was dropped.
+  function unpackPlan(raw) {
+    const items = Object.entries(raw.plan.terms || {}).flatMap(([t, list]) => list.map(x => {
+      const [text, units] = Array.isArray(x) ? x : [x], kind = KINDS[text[0]];
+      return kind ? { kind: kind[0], [kind[1]]: text.slice(1), term: +t, units } : null;
+    }));
+    if (items.length > ITEMS_MAX) return { bad: true };
+    const marks = loadMarks(raw), plan = loadPlan({ start: raw.plan.start, summers: raw.plan.summers, prior: raw.plan.prior, items });
+    if (!plan) return { bad: true };
+    const size = o => Array.isArray(o) ? o.length : o instanceof Set ? o.size : Object.keys(o || {}).length;
+    const lost = MARK_SETS.concat(MARK_MAPS).reduce((s, k) => s + size(raw[k]) - size(marks[k]), items.length - plan.items.length);
+    return { ...marks, plan, lost };
+  }
   // The plan and marks in this page's address: null when it isn't a plan link, { bad } when it can't
   // be read. "lost" counts what was in it but isn't on this map.
   function readLink() {
@@ -2873,16 +2948,7 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
       if (text.length > LINK_MAX) return { bad: true };
       const bytes = Uint8Array.from(atob(text.replace(/-/g, "+").replace(/_/g, "/")), ch => ch.charCodeAt(0));
       const raw = JSON.parse(new TextDecoder("utf-8", { fatal: true }).decode(bytes));
-      const items = Object.entries(raw.plan.terms || {}).flatMap(([t, list]) => list.map(x => {
-        const [text, units] = Array.isArray(x) ? x : [x], kind = KINDS[text[0]];
-        return kind ? { kind: kind[0], [kind[1]]: text.slice(1), term: +t, units } : null;
-      }));
-      if (items.length > ITEMS_MAX) return { bad: true };
-      const marks = loadMarks(raw), plan = loadPlan({ start: raw.plan.start, summers: raw.plan.summers, prior: raw.plan.prior, items });
-      if (!plan) return { bad: true };
-      const size = o => Array.isArray(o) ? o.length : o instanceof Set ? o.size : Object.keys(o || {}).length;
-      const lost = MARK_SETS.concat(MARK_MAPS).reduce((s, k) => s + size(raw[k]) - size(marks[k]), items.length - plan.items.length);
-      return { ...marks, plan, lost };
+      return unpackPlan(raw);
     } catch (e) { return { bad: true }; }
   }
 
@@ -2892,7 +2958,8 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
     computeCredit();
     confirmReset = false; hoverItem = null; boardFirst = true;
   }
-  function putBack() { showPlan(mine); mine = null; }
+  function putBack() { showPlan(mine); mine = null; demo = null; }
+  const snapshot = () => Object.fromEntries(MARK_SETS.concat(MARK_MAPS, ["plan", "planTerm", "mode"]).map(k => [k, state[k]]));
 
   // Opens the link in the address, if there is one. In a browser with nothing saved the plan is
   // simply yours. Otherwise it shows without being saved, until you keep yours or replace it.
@@ -2900,7 +2967,8 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
     const got = readLink();
     if (!got) return false;
     if (mine) putBack();
-    const before = packPlan(), was = Object.fromEntries(MARK_SETS.concat(MARK_MAPS, ["plan", "planTerm", "mode"]).map(k => [k, state[k]]));
+    demosOpen = false;
+    const before = packPlan(), was = snapshot();
     if (got.bad) {
       dropHash();
       sayLink("<b>That plan link is damaged or cut short, so it can't be opened.</b> Copy the whole link again, or ask for a new one." + (before === "{}" ? "" : " What you have saved here hasn't changed."));
@@ -2917,14 +2985,14 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
       sayLink((before !== "{}" ? "<b>This is the plan you already have here.</b>" : "<b>Opened the plan from your link.</b> " + (kept ? "It is saved in this browser now." : "This browser won't save it, so keep the link.")) + missing);
     } else {
       mine = was;
-      sayLink("<b>You're looking at a plan from a link.</b> This browser already has " + (was.plan ? "a plan" : "marks") + " of its own, and nothing is saved until you choose." + missing, true);
+      sayLink("<b>You're looking at a plan from a link.</b> This browser already has " + (was.plan ? "a plan" : "marks") + " of its own, and nothing is saved until you choose." + missing, ["Keep mine", "Replace mine with this"]);
     }
     return true;
   }
-  // html is this page's own wording, never text from a link.
+  // html is this page's own wording, never text from a link. choice: the labels to go back and to take the plan.
   function sayLink(html, choice) {
     linkNote.innerHTML = !html ? "" : "<div><p>" + html + "</p>" + (choice
-      ? '<button type="button" class="btn" data-link-keep>Keep mine</button><button type="button" class="btn danger" data-link-replace>Replace mine with this</button>'
+      ? '<button type="button" class="btn" data-link-keep>' + choice[0] + '</button><button type="button" class="btn danger" data-link-replace>' + choice[1] + '</button>'
       : '<button type="button" class="btn" data-link-ok>OK</button>') + "</div>";
     sizeNote();
   }
@@ -2934,7 +3002,9 @@ details[open] > summary .sec-row strong::after { transform: rotate(45deg); margi
   linkNote.addEventListener("click", ev => {
     const b = ev.target.closest("button");
     if (!b) return;
-    if (b.hasAttribute("data-link-keep")) putBack();
+    if (b.hasAttribute("data-link-keep")) { const viewing = demo; putBack(); if (viewing) state.mode = "plan"; }
+    else if (b.hasAttribute("data-link-replace")) demosOpen = false;
+    demo = null;
     mine = null; // so what's on screen is saved from here on
     dropHash();
     sayLink("");

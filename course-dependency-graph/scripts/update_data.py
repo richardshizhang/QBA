@@ -220,6 +220,8 @@ def main():
     args = ap.parse_args()
     os.makedirs(args.cache, exist_ok=True)
 
+    with open(os.path.join(ROOT, "data", "demo-plans.json")) as f:
+        demos = json.load(f)["plans"]
     with open(os.path.join(ROOT, "data", "requirements.json")) as f:
         req = json.load(f)
     program_courses = set(req["courses"])
@@ -294,6 +296,7 @@ def main():
         "terms": terms,
         "seasons": SEASONS,
         "requirements": req,
+        "demos": demos,
         "courses": courses,
         "outside": sorted(outside),
         "titles": titles,
