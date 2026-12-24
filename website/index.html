@@ -173,8 +173,9 @@ main { overflow-x: clip; } /* labels can run past the edge on phones */
 .units .sq i { height: 14px; border-radius: 3px; background: var(--hue); }
 .units .n { color: var(--ink); font-size: 14px; font-variant-numeric: tabular-nums; margin-bottom: 6px; }
 
-.build { padding: 0 var(--gutter) clamp(88px, 14vh, 160px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px clamp(24px, 5vw, 96px); align-items: end; }
-.build p { color: var(--muted); max-width: 34em; }
+.join, .build { padding: 0 var(--gutter) clamp(88px, 14vh, 160px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px clamp(24px, 5vw, 96px); align-items: end; }
+.join { align-items: start; scroll-margin-top: clamp(24px, 8vh, 96px); }
+.join p, .build p { color: var(--muted); max-width: 34em; }
 footer { padding: 28px var(--gutter) 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; display: flex; flex-wrap: wrap; gap: 8px 40px; justify-content: space-between; }
 footer p { max-width: 60em; }
 
@@ -196,16 +197,23 @@ footer p { max-width: 60em; }
   .tool.courses, .tool.research { grid-template-columns: minmax(0, 1fr); align-content: center; padding-block: 56px; }
   .tool.courses [data-stage] { margin: 0 calc(var(--gutter) * -0.6); height: 88vw; }
   .tool.research [data-stage] { order: -1; height: 88vw; max-height: 60svh; }
-  .build { grid-template-columns: minmax(0, 1fr); }
+  .join, .build { grid-template-columns: minmax(0, 1fr); }
   .scale button { color: transparent; }
   .scale button[aria-pressed="true"] { color: var(--ink); }
 }
 @media (max-width: 560px) {
+  .banner { gap: 6px; padding-right: 8px; } /* three links and two buttons, down to 360px */
+  .banner nav a { padding: 0 6px; }
   .btn { padding: 0 18px; }
   .research .labels span { font-size: 11.5px; padding: 4px 6px; }
   .units > div { grid-template-columns: minmax(0, 1fr); }
   .units .sq { grid-template-columns: repeat(24, minmax(0, 1fr)); gap: 3px; }
   .units .sq i { height: auto; aspect-ratio: 1; border-radius: 2px; }
+}
+@media (max-width: 359px) {
+  .banner { gap: 4px; padding-left: 14px; }
+  .home span { display: none; }
+  .ib { width: 36px; }
 }
 </style>
 </head>
@@ -215,9 +223,10 @@ footer p { max-width: 60em; }
 
 <header class="banner">
   <a class="home" href="./" aria-label="QBA home" aria-current="page"><svg width="30" height="30" viewBox="0 0 100 100" aria-hidden="true"><path d="M76.32 51.85L67.99 77.51H28.01L15.66 39.49L48 16L69.82 31.85M67.99 77.51L86.9 92.3" fill="none" stroke="currentColor" stroke-width="9.5"/><circle cx="80.34" cy="39.49" r="6.5" fill="none" stroke="#ffcc00" stroke-width="5.5"/></svg><span aria-hidden="true">BA</span></a>
-  <nav aria-label="QBA tools">
+  <nav aria-label="QBA">
     <a href="../course-dependency-graph/">Courses</a>
     <a href="../faculty-map/">Research</a>
+    <a href="#join">Join</a>
   </nav>
   <div class="aside">
     <button type="button" class="ib" id="motion" aria-label="Pause motion" title="Pause motion"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M9 6v12M15 6v12"/><path class="play" d="M8 5.5v13l10.5-6.5z" hidden/></svg></button>
@@ -265,7 +274,14 @@ footer p { max-width: 60em; }
     <dl class="units" id="units"></dl>
   </section>
 
-  <!-- Join section: add it here once there's a meeting time, a mailing list or an Instagram to link to. -->
+  <!-- What QBA runs changes each year, so the events are dated. Update them when a new semester starts. -->
+  <section class="join" id="join" aria-labelledby="h-join">
+    <h2 id="h-join">Come join us</h2>
+    <div>
+      <p>QBA is for majors, minors and anyone curious about QBIO. In fall 2026 we ran weekly lounge nights, a mentorship program with a mixer, and a headshot day. We post what’s next on Instagram, so follow us there to hear about it.</p>
+      <div class="actions"><a class="btn main" href="https://www.instagram.com/usc_qba/">Follow @usc_qba on Instagram</a></div>
+    </div>
+  </section>
 
   <section class="build" aria-labelledby="h-build">
     <h2 id="h-build">Spot a mistake? Help us fix it</h2>

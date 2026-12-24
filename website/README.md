@@ -30,6 +30,10 @@ People who ask their system for less motion get still shapes. Without WebGL, the
 
 After either map's data changes, run `node website/scripts/build_home_data.mjs`. The units table and the "48 faculty" in `index.html` are typed by hand, so check those too.
 
+## Join section
+
+"Come join us" in `index.html` links to QBA's Instagram and says what the club ran in fall 2026. Update the semester and the events when a new one starts, and add a regular meeting time there if QBA has one. The header's Join link goes to `#join`, so `https://qbausc.org/website/#join` works as a link to share.
+
 ## Share pictures
 
 Each page's `og:` and `twitter:` tags name its picture in `share/`. To remake them after a change to the look, the wording or the data, serve the repo as above and take a screenshot of each card:
