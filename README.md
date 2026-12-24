@@ -1,6 +1,6 @@
 # QBA Projects
 
-Tools built for QBA, the Quantitative Biology Association, USC's student club for undergraduates in the Quantitative Biology (QBIO) major. Each project lives in its own folder.
+Tools built for QBA, the Quantitative Biology Association, USC's student club for anyone curious about quantitative biology (QBIO), major or not. Each project lives in its own folder.
 
 | Project | What it is |
 | --- | --- |
